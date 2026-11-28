@@ -1,0 +1,13 @@
+Young's Home Services - preview image credits
+All photos are the business's own, saved from its Facebook Page
+(https://www.facebook.com/p/Youngs-Home-Services-Rapid-City-61550298064398/) into
+~/revenue-fuel/website-ads/desk/photos/youngs-home-services/ on 2026-11-28. No stock images used.
+
+assets/pergola-patio.jpg       their photo; top 32px cropped (Facebook viewer icons removed). 725x529. Hero.
+assets/pavilion-mailboxes.jpg  their photo; top 32px (Facebook icons) and bottom asphalt cropped. 725x458.
+assets/pavilion-slab.jpg       their photo; bottom 25% (broken-concrete pile) cropped. 425x428.
+assets/greenhouse.jpg          their photo; bottom dirt strip cropped. 425x470.
+assets/barn-doors.jpg          their photo; cropped to the doors only. 356x440.
+assets/og.jpg                  1200x630 share image built from pergola-patio.jpg (photo shown at 1.19x) + their name.
+
+Not used (per notes): kids' bedroom photos, photo with a person, cluttered-room ceiling photo.

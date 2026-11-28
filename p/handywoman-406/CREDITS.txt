@@ -1,0 +1,18 @@
+Handywoman 406 preview: image credits
+
+All photos and the logo are the business's own, saved from the Handywoman 406 LLC Facebook Page
+(https://www.facebook.com/people/Handywoman-406-LLC/100093598305513/) on 2026-11-28.
+No stock photography is used anywhere on the page.
+
+assets/house-before.jpg      Their photo (exterior, taupe siding). Cropped 44,30-700,561 to remove Facebook viewer controls; 656x531, no resize.
+assets/house-after.jpg       Their photo (same house, light blue siding). Same crop; 656x531, no resize.
+assets/kitchen-before.jpg    Their photo (oak cabinets). 427x571, unchanged.
+assets/kitchen-after.jpg     Their photo (same kitchen, white cabinets). 427x571, unchanged.
+assets/new-build-progress.jpg Their photo (new build mid-job, painter on ladder). 528x299, unchanged.
+assets/new-build-done.jpg    Their photo (same new build, finished). 528x299, unchanged.
+assets/bathroom.jpg          Their photo ("Bathroom remodel" post). 254x571, unchanged.
+assets/logo.png              Their logo (logo.jpg), cropped to the Montana shape with the white background made transparent; 439x238.
+assets/og.jpg                1200x630 share image made for this preview from house-after.jpg (shown at 1.15x) + their logo, name set in Outfit.
+
+The diagonal "Montana stripe" texture on the page is CSS, drawn from the colors in their logo.
+Fonts: Outfit, Inter, Playfair Display (Google Fonts, OFL).

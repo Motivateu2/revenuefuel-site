@@ -1,0 +1,12 @@
+Salazar Lawn Care preview — image credits
+
+ALL PHOTOS ARE THE BUSINESS'S OWN (Salazar Lawn Care LLC Facebook Page, facebook.com/profile.php?id=100092714553214, saved 2026-11-28 into desk/photos/salazar-lawn-care/). Confirm use with the owner before launch.
+Black letterbox bars and Facebook viewer buttons cropped off; nothing else edited; no image upscaled (all stored at native size).
+  assets/hero-front-lawn.jpg   from front-curve-bed.jpg  (crop 36,19–709,528 → 673x509; removes top bar + viewer arrows). SUV is side-on, no plate visible, so no blur needed.
+  assets/fall-cleanup.jpg      from fall-yard-trees.jpg  (crop top 16px → 716x527)
+  assets/striped-backyard.jpg  from striped-backyard.jpg (crop 1px top/bottom → 661x497)
+  assets/sidewalk-edges.jpg    from sidewalk-edges.jpg   (no crop, 494x571)
+  assets/og.jpg                1200x630 share card: hero-front-lawn.jpg shown at 1.24x with the business name set in type
+
+STOCK: none.
+Icons and the stripe mark are drawn in inline SVG/CSS.

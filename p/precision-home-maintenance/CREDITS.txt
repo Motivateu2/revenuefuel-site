@@ -1,0 +1,16 @@
+Precision Home Maintenance preview — image credits
+
+ALL PHOTOS ARE THEIR OWN (Precision Home Maintenance Facebook Page, https://www.facebook.com/precisionhomemaintenance21/,
+saved 2026-11-28 to ~/revenue-fuel/website-ads/desk/photos/precision-home-maintenance/). Confirm use with Darrin/Mitch before launch.
+Files kept at native resolution (no upscaling); display scale on the page never exceeds 1.4x native.
+  assets/deck-pergola.jpg  425x571  Two-level deck, black rails, cedar pergola (hero, gallery, og image)
+  assets/deck-stairs.jpg   425x571  Deck staircase, black aluminum railing (Decks card, gallery, about)
+  assets/deck-walk.jpg     425x571  Deck walkway with black rails (spring season card, gallery)
+  assets/tile-tub.jpg      425x571  Subway-tile tub surround with niche (hero inset on desktop, Tile card, gallery, about)
+  assets/vanity.jpg        425x571  Half bath: wood vanity, arched mirror, 3-light fixture (Baths card, winter season card, gallery)
+  assets/fence.jpg         725x531  Wood privacy fence (gallery) — cropped 30px off the top to remove Facebook viewer UI (X, logo, zoom icons)
+  assets/og.jpg            1200x630 Built from deck-pergola.jpg (shown at 469x630 = 1.10x) + name set in Archivo
+
+STOCK: none.
+Icons (kitchen, house, wrench) and the logo mark: simple SVG line drawings made for this preview; not their logo (they have none on file).
+Fonts: Archivo, IBM Plex Mono (Google Fonts, OFL).

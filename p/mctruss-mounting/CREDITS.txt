@@ -1,0 +1,20 @@
+McTruss Mounting & Services preview — image credits
+
+ALL IMAGES ARE THE BUSINESS'S OWN (McTruss Mounting & Services Facebook Page, facebook.com/McTrussWay22,
+saved 2026-11-28 to ~/revenue-fuel/website-ads/desk/photos/mctruss-mounting/). Confirm use with the owner before launch.
+No stock photos are used. No image is upscaled beyond its native pixel size in the files; on-page CSS display scale noted.
+
+  assets/hero.jpg          from tv-fireplace.jpg (395x531). TV mounted over a fireplace mantel. EDIT: the TV screen
+                           (a streaming home screen showing other brands' ads/logos) was filled dark so the TV reads as off.
+                           Display: phone hero 0.99x at 390px (capped at 540px wide = 1.37x on tablets); desktop hero 520x699 (1.32x); step 3 card 0.69-0.95x.
+  assets/step-mark.jpg     from wall-prep.jpg (425x571), unedited. Wall marked, in-wall ports set. Display 0.64-0.89x.
+  assets/step-bracket.jpg  from bracket-wired.jpg (395x531), unedited. Full-motion bracket + in-wall cable kit. Display 0.69-0.95x.
+  assets/assembly.jpg      from furniture-assembly.jpg (425x571), unedited. Cabinet mid-assembly.
+                           Display 0.64-1.36x (max 1.36x on desktop at 1180px wrap).
+  assets/fan.jpg           from ceiling-fan.jpg (725x561), cropped to 717x527 to remove Facebook viewer icons at the top
+                           edge. Caged ceiling fan/light. Display 0.38-0.80x.
+  assets/og.jpg            1200x630 share card made for this preview: hero.jpg at 1.19x on the right, name set in Archivo
+                           on their purple/gold.
+
+Fonts: Archivo, Inter, Caveat (Google Fonts, OFL).
+Map: hand-drawn SVG from approximate town coordinates (no map tiles).

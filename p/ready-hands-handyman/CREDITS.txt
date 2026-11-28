@@ -1,0 +1,18 @@
+Ready Hands Handyman preview — image credits
+
+REAL (Ready Hands Handyman Facebook Page, https://www.facebook.com/profile.php?id=61553456039126, saved 2026-11-28
+into desk/photos/ready-hands-handyman/) — the owner's own phone photos; confirm use with Michael before launch.
+All originals are 261x571 portrait. Cropped from the top; never upscaled in the file.
+  assets/ceiling-before.jpg  Water-stained ceiling opened up to insulation. Top 343px kept (60%): crew and kitchen/fridge removed.
+  assets/ceiling-panels.jpg  New ceiling panels going up. Top 314px kept (55%): private room below removed.
+  assets/ceiling-done.jpg    Finished smooth ceiling. Top 314px kept (55%): kitchen, fridge photos and thumbs-up removed.
+  assets/garage-opener.jpg   New garage door opener, thumbs-up, open door. Bottom 40px cut (Galaxy S25 Ultra watermark).
+  assets/stairs-carpet.jpg   Clean carpeted staircase. Bottom 40px cut (watermark).
+  assets/og.jpg              1200x630 share image: type on navy + ceiling-before.jpg and ceiling-done.jpg at 250px wide (0.96x).
+
+Max on-page display scale (CSS px / native px): story steps on desktop 300/261 = 1.15x; service cards on desktop ~1.10x;
+everything on a 390px phone is under 1x. No image exceeds 1.4x.
+
+STOCK: none.
+Icons: hand-drawn inline SVG. Wordmark + check-mark badge: built in HTML/CSS for this preview (their real logo not available).
+Fonts: Bricolage Grotesque, Inter, Caveat (Google Fonts, OFL).

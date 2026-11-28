@@ -1,0 +1,17 @@
+Fast Right Remodeling Service preview — image credits
+
+ALL PHOTOS ARE THE BUSINESS'S OWN, saved from the Fast Right Remodeling Service Facebook Page
+(https://www.facebook.com/frrscompany/) on 2026-11-27 (desk/photos/fast-right-remodeling/).
+Each was cropped only to remove Facebook viewer controls (close/zoom icons, black bar); none were upscaled.
+Confirm use with the owner before launch.
+
+  assets/patio-cover.jpg        725x531  New wood patio cover over a slab behind a brick house, crew member working (hero, services, gallery)
+  assets/shower-floor.jpg       725x420  Mosaic tile shower pan with large tile walls
+  assets/shower-bench.jpg       725x420  Tiled shower bench over a mosaic floor
+  assets/subway-shower.jpg      425x571  White subway-tile shower with a black mosaic accent band
+  assets/ceiling-fan-beams.jpg  712x531  Vaulted room with dark beams and a large ceiling fan, walls open mid-remodel
+
+  assets/og.jpg  1200x630  Link-preview card: patio-cover.jpg shown at 1.19x with the business name set over a navy panel.
+
+NO STOCK PHOTOS are used. The house/roof mark and "F.R.R.S." panel are drawn in SVG/CSS (they have no logo on file);
+the service-area graphic is an illustration, not a survey map.

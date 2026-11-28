@@ -1,0 +1,18 @@
+Van Eps Remodeling & Repair — image credits
+
+All photos are the business's own, saved from its Facebook Page
+(https://www.facebook.com/p/van-eps-remodeling-repair-llc-100089071191158/) on 2026-11-28.
+Source copies: ~/revenue-fuel/website-ads/desk/photos/van-eps-remodeling/
+No stock or Unsplash images are used anywhere on the page.
+
+assets/coastal-stairs.jpg   725x535  (top 26px cropped to remove Facebook viewer icons)  hero, services, gallery, og.jpg
+assets/siding-window.jpg    725x535  (top 26px cropped to remove Facebook viewer icons)  services, gallery
+assets/ac-stand-before.jpg  395x499  (top 32px cropped; removes the AC maker's logo)      services ("The problem"), gallery
+assets/new-stairs.jpg       425x571  (as saved)                                            season card, coast section, gallery
+assets/balconies.jpg        425x571  (as saved)                                            services, coast section, gallery
+assets/vanity.jpg           425x571  (as saved)                                            season card, services, gallery
+assets/wainscoting.jpg      261x199  (as saved; shown at native size, never enlarged)     "Latest from our page" card
+assets/og.jpg               1200x630 built from coastal-stairs.jpg (photo scaled 1.18x) with the business name set over it
+
+Not used: the cartoon/caricature image on their Facebook Page.
+Logo mark "VE" on the page is a simple wordmark made for this preview (the business has no logo on file).

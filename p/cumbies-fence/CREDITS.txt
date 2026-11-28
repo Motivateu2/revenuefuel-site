@@ -1,0 +1,15 @@
+Cumbies Fence and Gate preview: image credits
+
+All photos are the business's own, saved from the Cumbies Fence and Gate & more Facebook Page
+(https://www.facebook.com/people/Cumbies-Fence-and-Gate-more/61570692891480/) on 2026-11-28.
+No stock photos are used anywhere on the page.
+
+assets/privacy-fence-oak.jpg  Their photo: new wood privacy fence under live oaks by a garage. Facebook viewer icons cropped off the top (725x535 native). Used in the hero.
+assets/backyard-fence.jpg     Their photo: backyard enclosed by new privacy fence, from the porch. Top 26px cropped (725x535).
+assets/picket-gate.jpg        Their photo: picket fence + double gate across a gravel drive. Top 26px cropped; the house number on the porch post is blurred for privacy (725x535).
+assets/gate-fence-oaks.jpg    Their photo: privacy fence with a gate under oaks. Top 26px cropped (725x535).
+assets/og.jpg                 1200x630 link-preview card made from privacy-fence-oak.jpg (photo shown at 1.18x) with the name set in Big Shoulders Display.
+
+Not used: their logo graphic (AI-generated art). The wordmark and gate icon on the page are drawn in SVG for this preview.
+Fence illustrations in the planner and service tiles: drawn in SVG for this preview.
+Fonts: Big Shoulders Display, Barlow, Barlow Condensed, Playfair Display (Google Fonts, SIL Open Font License).

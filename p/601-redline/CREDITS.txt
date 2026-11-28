@@ -1,0 +1,17 @@
+601 Redline Pressure Washing preview: image credits
+
+ALL images are the business's own, saved from their Facebook Page (facebook.com/601redlinepressurewashing) into
+/Users/user/revenue-fuel/website-ads/desk/photos/601-redline/ on 2026-11-28. No stock images are used. Confirm use with the owner before launch.
+
+  assets/rig-tank.jpg        Crop of rig-truck.jpg (x58-480, full height; 422x561). Removes Facebook UI icons and the "7 Brew" sign. Desktop hero + og image.
+  assets/rig-tank-close.jpg  Crop of rig-truck.jpg (x0-345, y140-561; 345x421). Phone hero.
+  assets/siding-before.jpg   Crop of siding-before-after.jpg top half (x106-660, y5-278; 554x273). Burned-in label + FB icons cropped off. Slider.
+  assets/siding-after.jpg    Crop of siding-before-after.jpg bottom half (x105-659, y282-555; 554x273), aligned to the before. Slider.
+  assets/porch-1/2/3.jpg     The three rows of porch-before-after.jpg (622x213, 622x177, 622x177). Their BEFORE/AFTER labels and logo badge are burned in and kept.
+  assets/ramp-before.jpg     ramp-before.jpg, unchanged size (425x571).
+  assets/ramp-after.jpg      ramp-after.jpg, unchanged size (425x571).
+  assets/church-before.jpg   Crop of the top steeple row, BEFORE tile, of church-roof-graphic.jpg (x12-172, y88-189; 160x101). The flyer itself is not shown.
+  assets/church-after.jpg    Same row, AFTER tile (x202-362, y88-189; 160x101).
+  assets/og.jpg              1200x630 share card: navy panel with their name + rig-tank.jpg at 1.12x.
+
+Not used: their AI-art flyers, a phone-screenshot photo, a car-dealer post, the full church flyer.

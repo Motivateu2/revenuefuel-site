@@ -1,0 +1,10 @@
+All photos are JSK Services LLC's own, saved from their Facebook Page
+(https://www.facebook.com/profile.php?id=100057430420218) on 2026-11-27. No stock images used.
+
+assets/backyard-mowed.jpg   - striped backyard under fall trees (425x571, native size)
+assets/leaf-row.jpg         - same backyard mid leaf-cleanup (425x571, native size)
+assets/commercial-beds.jpg  - commercial lot, shrubs + pine straw islands (425x571, native size)
+assets/pine-straw-beds.jpg  - curved pine straw beds along a drive (425x571, native size)
+assets/field-from-cab.jpg   - mowed field from the tractor cab (407x517, native size)
+assets/commercial-strip.jpg - mowed commercial strip; top 165px cropped off to remove a third-party van (425x406)
+assets/og.jpg               - 1200x630 share card: backyard-mowed.jpg at 1.10x on a green panel with their name

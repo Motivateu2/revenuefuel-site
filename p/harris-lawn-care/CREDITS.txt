@@ -1,0 +1,16 @@
+Image credits: Harris Lawn Care and Landscaping preview
+
+All photos are the business's own, saved from the Harris Lawn Care and Landscaping LLC Facebook Page
+(https://www.facebook.com/profile.php?id=100057433509274) into
+~/revenue-fuel/website-ads/desk/photos/harris-lawn-care/ on 2026-11-28. No stock images are used.
+
+assets/cabin-landscape.jpg  - their hunting-cabin job (725x531; cropped 30px off the top to remove Facebook viewer icons; not resized)
+assets/cabin-side-bed.jpg   - same cabin, side bed (425x571, unchanged copy)
+assets/terraced-beds.jpg    - terraced retaining-wall beds (425x571, unchanged copy)
+assets/porch-wall-bed.jpg   - block wall and rock bed along a porch (425x571, unchanged copy)
+assets/new-lawn.jpg         - their "little over a month" new lawn (425x571, unchanged copy)
+assets/striped-lawn.jpg     - freshly striped lawn (425x571, unchanged copy)
+assets/og.jpg               - 1200x630 link card built from cabin-landscape.jpg (photo drawn at 1.19x) with their name set in Schibsted Grotesk
+
+Fonts: Schibsted Grotesk, DM Sans, Playfair Display (Google Fonts, SIL Open Font License).
+The "H" mark in the nav is a simple monogram drawn for this preview; it is not their logo (none found in the notes).

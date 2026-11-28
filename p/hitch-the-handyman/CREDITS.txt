@@ -1,0 +1,15 @@
+All photos are the business's own, saved from the Hitch the Handyman Facebook Page
+(https://www.facebook.com/profile.php?id=61550597527404) and supplied in
+/Users/user/revenue-fuel/website-ads/desk/photos/hitch-the-handyman/.
+No stock photos used.
+
+assets/brown-trim-front.jpg  - own photo; cropped 26px top to remove Facebook viewer icons; native 725x535 (not upscaled)
+assets/green-shutters.jpg    - own photo; cropped top/left/right to remove Facebook viewer icons and arrows; 673x535
+assets/green-garage.jpg      - own photo; Facebook icons cropped; car license plate blurred; 725x535
+assets/side-gutters.jpg      - own photo; Facebook icons cropped; 725x535
+assets/porch-wide.jpg        - own photo; Facebook icons cropped; 725x535
+assets/porch-column.jpg      - own photo; unchanged 425x571
+assets/fireplace-mantel.jpg  - own photo; unchanged 395x531
+assets/og.jpg                - 1200x630 share card built from brown-trim-front.jpg (photo shown at 1.18x) + name in Big Shoulders Display
+Fonts: Google Fonts (Big Shoulders Display, Figtree, Caveat, Playfair Display), SIL Open Font License.
+Icons and radius map: hand-drawn inline SVG.

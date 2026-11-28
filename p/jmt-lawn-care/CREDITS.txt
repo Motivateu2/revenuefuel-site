@@ -1,0 +1,19 @@
+JMT Lawn Care & Landscaping preview: image credits
+
+ALL PHOTOS ARE THEIR OWN (JMT Lawn Care & Landscaping LLC Facebook Page, https://www.facebook.com/jmtlawncare,
+saved by the desk on 2026-11-28 into website-ads/desk/photos/jmt-lawn-care/). Confirm use with the owner before launch.
+No stock images are used anywhere on the page.
+
+  assets/slab-pad.jpg          425x571, unchanged   Graded red-dirt building pad, dust, pines (hero, card 02 inset, og)
+  assets/block-foundation.jpg  425x571, unchanged   Prepped pad inside a block foundation outline (card 02)
+  assets/skid-steer.jpg        425x571, unchanged   Their red Kubota track loader working dirt (card 01)
+  assets/new-sod-homes.jpg     425x571, unchanged   New sod lawns along sidewalks at new homes (card 03)
+  assets/sod-bed.jpg           425x571, unchanged   New sod + mulched shrub bed against a brick house (hero desktop, card 04, og)
+  assets/slope-lawn.jpg        725x514              Mowed slope lawn by a house, crew member at left (card 05, closing CTA)
+                                                    Cropped 17px off the top to remove the Facebook photo-viewer bar; not resized.
+  assets/og.jpg                1200x630             Share image built from slab-pad.jpg + sod-bed.jpg (each shown at 1.10x) with
+                                                    their name set in type.
+
+Logo: redrawn in HTML/CSS/SVG (JMT with green M, grass blades and arc) from their logo (logo.jpg); the logo file itself is not used.
+Award: shown as TEXT only, word for word from their Page intro. The award certificate/plaque graphics are not used.
+Map in "Where we work": decorative illustration, not a real map.

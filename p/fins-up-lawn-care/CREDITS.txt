@@ -1,0 +1,17 @@
+Fins Up Lawn Care preview — image credits
+
+REAL (Fins Up Lawn Care LLC Facebook Page, facebook.com/profile.php?id=61584341802075, saved 2026-11-28) — owner's photos; confirm use with the owner before launch. All kept at native 425x571.
+  assets/mowed-lot.jpg          Freshly cut roadside lot under a big oak (hero background on phones; Grass cutting card; gallery)
+  assets/tree-cutting.jpg       Crew member running a chainsaw on a downed tree (desktop hero; Tree cutting card; gallery)
+  assets/pine-straw-bed.jpg     Fresh pine straw bed by a brick porch (desktop hero; Pine straw card; gallery)
+  assets/apartments-lawn.jpg    Mowed lawn at an apartment building (desktop hero; Commercial grounds card; gallery; og.jpg)
+  assets/overgrown-before.jpg   Chest-high overgrowth on a lot (Lot clearing card; gallery)
+  assets/overgrown-lot.jpg      Overgrown lot with a path cut in (gallery)
+  assets/pine-straw-fence.jpg   Pine straw along a fence beside a brick walk (gallery)
+  assets/og.jpg                 1200x630 share image: apartments-lawn.jpg (scaled 1.10x) + their name, redrawn badge, phone, town
+
+NOT USED: flyer-reference.jpg (their holiday flyer; the house/lights art is AI-generated). Its wording is used; the image is not.
+Logo: redrawn in inline SVG (navy circle, gold ring and lettering, gold riding mower on green grass) from the badge on their Facebook Page.
+Christmas lights on the page are drawn in CSS/SVG, not photos.
+
+STOCK: none.

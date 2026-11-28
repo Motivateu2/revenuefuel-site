@@ -1,0 +1,18 @@
+Landscape Legacy preview — image credits
+
+ALL images are Landscape Legacy's own photos, saved from their Facebook Page
+(https://www.facebook.com/profile.php?id=61573570893129) on 2026-11-28. No stock images are used.
+Facebook viewer icons/arrows were cropped off; no image is upscaled in the file (native size kept).
+Confirm photo use with the owner before launch.
+
+  assets/paver-walkway-dock.jpg  two-tone paver walkway to a waterfront dock (hero, gallery)   673x533
+  assets/paver-steps-dock.jpg    paver steps with border down to a boat dock (card 01, gallery) 673x533
+  assets/rock-bed-sago.jpg       river-rock bed, sago palm, stone edging (card 02, gallery)     725x533
+  assets/shrub-planting.jpg      new shrubs along a paver patio (card 03, gallery)              725x533
+  assets/pool-yard.jpg           pool with new gravel border (card 04, gallery)                 725x533
+  assets/paver-pad.jpg           charcoal paver pad by a house (gallery). House number BLURRED. 725x533
+  assets/equipment-rig.jpg       mini excavator, dump trailer, pickup (cleanup band, gallery)   725x533
+  assets/og.jpg                  1200x630 share card built from paver-walkway-dock.jpg (photo drawn at 1.20x) + name
+
+Logo: oak-tree mark and wordmark redrawn in SVG/CSS (Anton, lime + dark green) after the colors and
+oak-tree mark on their storm flyer. The flyer itself is AI-styled art and is NOT displayed anywhere.

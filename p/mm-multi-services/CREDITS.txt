@@ -1,0 +1,18 @@
+Image credits: M&M Multi-Services preview
+
+All photos are M&M Multi-Services LLC's own, saved from their Facebook Page
+(https://www.facebook.com/MM-Multi-Services-LLC-61550524131659/) on 2026-11-27.
+No stock images are used anywhere on the page.
+
+assets/ranch-gate.jpg      their custom welded ranch entrance + star gate. Facebook viewer bar cropped off;
+                           the private ranch name on the gate plate is blurred out. 725x457, native size (1.0x).
+assets/ranch-drive.jpg     their welded pipe fence along a ranch drive. Viewer bar cropped; distant gate
+                           name plate painted out. 725x455, native size.
+assets/cedar-gate.jpg      their steel-framed cedar gate between stone columns. Viewer bar cropped. 725x456, native.
+assets/privacy-corner.jpg  their cedar privacy fence, backyard corner. Viewer icons cropped. 725x531, native.
+assets/privacy-yard.jpg    their cedar privacy fence, backyard wide view. Viewer icons cropped. 725x531, native.
+assets/fence-oak.jpg       their cedar privacy fence behind an oak. Viewer icons cropped. 725x531, native.
+assets/fence-street.jpg    their privacy fence along a street lot. 500x375, native.
+assets/skid-steer.jpg      their tracked skid steer. 425x571, native.
+assets/og.jpg              1200x630 share card made from ranch-gate.jpg (photo drawn at 1.38x) + their name.
+Fonts: Big Shoulders Display, Manrope, Playfair Display (Google Fonts, OFL).

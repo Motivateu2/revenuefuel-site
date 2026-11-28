@@ -1,0 +1,13 @@
+All photos are the business's own, saved from the Navarre Lawns, LLC Facebook Page (https://www.facebook.com/NavarreLawns/) on 2026-11-28.
+Facebook viewer buttons cropped off the top of the three landscape shots. No image was upscaled; files are at native size or smaller.
+
+assets/striped-lawn.jpg   striped-lawn.jpg, top 30px cropped (725x531); small pickup's front plate softly blurred as a precaution
+assets/stripes-band.jpg   top 300px of striped-lawn.jpg (725x300)
+assets/rig.jpg            scag-mower.jpg, top 30px cropped (725x531); red pickup's rear plate softly blurred as a precaution
+assets/lawn-driveway.jpg  lawn-sidewalk.jpg, top 30px cropped (725x531)
+assets/edge-mailbox.jpg   edged-mailbox.jpg (425x571, unchanged)
+assets/edge-street.jpg    edged-street.jpg (425x571, unchanged)
+assets/og.jpg             1200x630 share card built from edge-mailbox.jpg (shown at 1.22x) with the business name set in Archivo
+
+No stock photography is used.
+Fonts: Archivo and Inter via Google Fonts (SIL Open Font License).

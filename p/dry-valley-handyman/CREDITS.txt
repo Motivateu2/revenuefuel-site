@@ -1,0 +1,15 @@
+Dry Valley Handyman preview: image credits
+
+ALL IMAGES ARE THE BUSINESS'S OWN (Dry Valley Handyman Facebook Page, https://www.facebook.com/dryvalleyhandyman,
+saved to ~/revenue-fuel/website-ads/desk/photos/dry-valley-handyman/ on 2026-11-29). Confirm use with the owner before launch.
+Originals are 415x558 (741x558 dining room); upscaled 2x with Lanczos + light sharpening for the page.
+
+  assets/tile-shower.jpg     from tile-shower.jpg: finished walk-in tile shower (hero, gallery, OG image)
+  assets/bath-finished.jpg   from bath-finished-skylight.jpg, right 6% cropped off (personal items at the edge)
+  assets/bath-progress.jpg   from bath-tile-progress.jpg: same bathroom mid-job
+  assets/dining-room.jpg     from dining-room-remodel.jpg, top 40px cropped off (Facebook viewer icons)
+  assets/deck-build.jpg      from deck-build.jpg: new elevated deck, crew visible from a distance
+  assets/og.jpg              1200x630 built with Pillow from tile-shower.jpg + the business name (Arial Black / Avenir Next)
+
+STOCK: none used.
+Logo: none found; the diamond mark is a simple CSS/SVG motif taken from the diamond accent tile band in their bathroom job. Not their logo.

@@ -1,0 +1,18 @@
+CDM Painting Company preview — image credits
+
+ALL images on this page are CDM Painting Company's own photos, saved from their Facebook Page
+(https://www.facebook.com/cdmpaintingco) on 2026-11-29. No stock photos are used. Confirm use with the owner before launch.
+
+  assets/kitchen-after.jpg      Kitchen after: light-gray painted cabinets, white ceiling (from kitchen-after.jpg, 409x550, upscaled 2x)
+                                Used: mobile hero background, desktop hero card, before/after slider (after), "Our work" gallery
+  assets/kitchen-before.jpg     Same kitchen before: dark wood cabinets (from kitchen-before.jpg, center-cropped to match the after photo, upscaled 2x)
+                                Used: before/after slider (before)
+  assets/house-exterior.jpg     Two-story house, charcoal-blue siding, white trim (from house-exterior-repaint.jpg; right 30% cropped off
+                                to remove the parked cars / plate, top strip cropped to remove Facebook UI icons)
+                                Used: desktop hero inset, "Our work" gallery
+  assets/commercial-building.jpg Green metal commercial building with brick porch (from commercial-metal-building.jpg; top strip cropped
+                                to remove Facebook UI icons). Used: "Our work" gallery
+  assets/og.jpg                 1200x630 share image: kitchen-after.jpg + business name set in Archivo (rendered locally)
+
+Logo: none found. The small "CDM" paint-chip mark in the nav is a simple text mark built in CSS for this preview (not their logo).
+Fonts: Archivo, Figtree, Playfair Display (Google Fonts, OFL).

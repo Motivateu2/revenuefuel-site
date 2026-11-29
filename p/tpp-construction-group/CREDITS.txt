@@ -1,0 +1,20 @@
+TPP Construction Group preview: image credits
+
+REAL (TPP Construction Group's Facebook Page, facebook.com/tppconstructiongroup/, saved 2026-11-29 to
+~/revenue-fuel/website-ads/desk/photos/tpp-construction-group/). Owner's photos; confirm use with TPP before launch.
+All were small (about 415x558); upscaled 2x with Lanczos + light sharpening.
+  assets/after.jpg      from bath-after-marble.jpg: remodeled bathroom (marble-look tile, gold fixtures, black vanity).
+                        Used in the hero, the before/after slider (After), and the gallery.
+  assets/before.jpg     from bath-before.jpg (cropped 10px each side): the same bathroom before the remodel.
+                        Used in the before/after slider (Before) and the gallery.
+  assets/niche.jpg      from tub-niche-detail.jpg: close-up of the tub surround and accent-tile niche. Bathroom-remodels card + gallery.
+  assets/gutted.jpg     from bath-gutted.jpg: a different bathroom gutted to the studs mid-remodel. Gallery ("In progress").
+  assets/hero-blur.jpg  blurred, darkened copy of bath-after-marble.jpg: desktop hero backdrop only.
+  assets/og.jpg         1200x630 share image built from bath-after-marble.jpg with the business name set in Avenir Next Condensed.
+  NOT USED: walkin-shower.jpg (polished, may be a listing photo, per the Facebook notes).
+
+DRAWN (made for this preview, no outside source):
+  "New builds" house-framing line drawing and "Commercial work" storefront line drawing: inline SVG.
+  Blue Boot Rodeo boot icon: inline SVG.
+
+STOCK: none.

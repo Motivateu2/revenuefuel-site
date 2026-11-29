@@ -1,0 +1,12 @@
+Fowler's Exterior Cleaning preview — image credits
+
+THEIR OWN PHOTOS (saved from the Fowler's Exterior Cleaning Facebook Page,
+https://www.facebook.com/profile.php?id=100090495530546 , on 2026-11-28):
+- assets/metal-roof-clean.jpg  — cleaned blue metal roof (hero, gallery)
+- assets/metal-roof-scrub.jpg  — metal roof mid-clean with brush (gallery)
+- assets/siding-house.jpg      — yellow vinyl-sided house, house-wash job (gallery)
+- assets/og.jpg                — 1200x630 share image built from metal-roof-clean.jpg with their name set in DIN Condensed
+
+Reference only (not used on the page): brothers-flyer.jpg (their promo flyer; logo colors taken from it)
+
+STOCK: none. Icons, water-drop mark and decorative shapes are inline SVG/CSS drawn for this page.

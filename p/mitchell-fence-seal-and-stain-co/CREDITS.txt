@@ -1,0 +1,14 @@
+Image credits: Mitchell Fence - Seal and Stain Co. preview
+
+All photos are the business's own, saved from their Facebook Page
+(https://www.facebook.com/Mitchellfenceco/) on 2026-11-29:
+- assets/stained-privacy-fence.jpg: stained dog-ear privacy fence under trees (hero, compare toggle, gallery)
+- assets/stained-fence-long.jpg: stained privacy run with basketball goal (wood privacy card, gallery, call-to-action background)
+- assets/new-fence-steel-posts.jpg: new pressure-treated privacy fence on steel posts (compare toggle, "look closer" pins, gallery)
+- assets/stain-grain-detail.jpg: crop of stained-privacy-fence.jpg (sealing & staining card)
+- assets/og.jpg: link-preview image made from stained-privacy-fence.jpg with the business name set on it
+
+Not used on the page: free-estimates-graphic.jpg (their photo with text overlay; reference only).
+
+No stock photos. The ornamental, chain link and supplies card art and the service-area map are hand-drawn SVG/CSS.
+Logo mark (three pickets) is a placeholder mark drawn for the preview, not the business's logo.

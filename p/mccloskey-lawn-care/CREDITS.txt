@@ -1,0 +1,14 @@
+McCloskey Lawn Care preview — image credits
+
+REAL (McCloskey Lawn Care Facebook Page, https://www.facebook.com/profile.php?id=100076479819582,
+saved to ~/revenue-fuel/website-ads/desk/photos/mccloskey-lawn-care/ on 2026-11-28) — the owner's own photos
+of one landscape-refresh job. Confirm use with the owner before launch.
+  assets/porch-beds-refresh.jpg     Brick home, covered porch, edged + mulched beds (hero, summer panel, step 04)
+  assets/fresh-mulch-beds.jpg       Curved bed, fresh dark mulch, daylilies (spring panel, step 03, call-section background)
+  assets/beds-in-progress.jpg       Side beds mid-job, mulch bags staged (step 02)
+  assets/tree-bed-before-mulch.jpg  Tree bed edged/weeded before mulch (step 01)
+  assets/og.jpg                     1200x630 share image made from porch-beds-refresh.jpg + business name/phone text
+
+NO STOCK PHOTOS USED. The winter (snow) and fall (leaves) panels and the snowfall section are drawn in CSS/SVG,
+not photos, because the business has no snow or fall photos.
+Logo mark ("M" tile) is a placeholder mark designed for the preview, not the business's own logo (none found).

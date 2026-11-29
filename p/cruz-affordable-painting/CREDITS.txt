@@ -1,0 +1,16 @@
+Cruz Affordable Painting preview: image credits
+
+ALL PHOTOS ARE THE BUSINESS'S OWN, saved from the Cruz Affordable Painting LLC Facebook Page
+(https://www.facebook.com/p/cruz-affordable-painting-llc-100091978154292/) on 2026-11-29.
+Confirm use with the owner before launch.
+
+  assets/kitchen-finished.jpg    Finished kitchen: white shaker cabinets, black hex-tile backsplash, fresh trim.
+                                 Cropped 58px off the left and right to remove Facebook's carousel arrows (1120x860).
+                                 Used in the hero (phone and desktop) and as step 04.
+  assets/kitchen-masked.jpg      Kitchen wrapped in plastic and tape before spraying (694x930). Used in the desktop hero inset ("Prep") and as step 02.
+  assets/trim-hallway.jpg        Hallway with new door casings and header trim, under drop cloths (432x930). Used as step 03.
+  assets/room-masked-yellow.jpg  Room masked for painting, furniture under plastic (694x930). Used as step 01.
+  assets/og.jpg                  1200x630 share image, made from kitchen-finished.jpg with the business name set in Arial Black.
+
+STOCK: none used.
+Logo: none exists. The hex "C" mark and the "CRUZ / Affordable Painting" wordmark were drawn for this preview in HTML/SVG; the hexagon echoes their black hex-tile backsplash.

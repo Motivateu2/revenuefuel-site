@@ -1,0 +1,14 @@
+Image credits: Natural State Land and Tree preview (built 2026-11-29)
+
+All photos on this page are the business's own, saved from the Natural State Land and Tree Facebook Page
+(https://www.facebook.com/profile.php?id=61585821613311), collected in
+~/revenue-fuel/website-ads/desk/photos/natural-state-land-and-tree/.
+
+assets/truck-dusk.jpg    <- bucket-truck-fall.jpg (their bucket truck at dusk under fall oaks). A small private road sign with names at bottom right was blurred.
+assets/truck-oak.jpg     <- bucket-truck-oak.jpg (their bucket truck under a tall oak, company decal on the body)
+assets/bucket-pine.jpg   <- bucket-in-pine.jpg (the bucket working in a tall pine)
+assets/rigging-dusk.jpg  <- night-rigging.jpg, cropped to the top 630 px so the retailer-branded house wrap at the bottom is removed
+assets/og.jpg            <- made from truck-dusk.jpg (1200x630) with the business name, services and phone set on it
+
+No stock photos are used. Service-card and equipment illustrations (stump, tree + mulcher, skid steer) are simple inline SVG drawings made for this page.
+Fonts: Big Shoulders Display, Inter, Playfair Display (Google Fonts, OFL).

@@ -1,0 +1,16 @@
+Legendary Landscapes preview: image credits
+
+All photos on this page are Legendary Landscapes' own, saved from their Facebook Page
+(https://www.facebook.com/profile.php?id=100088514147814) on 2026-11-28 and provided in
+~/revenue-fuel/website-ads/desk/photos/legendary-landscapes/. No stock photos are used.
+
+assets/pond-clearing.jpg       their photo: tracked loader with mulcher clearing brush beside a pond (hero, gallery, "right now" collage, OG image). Unaltered.
+assets/woods-mulching.jpg      their photo: loader mulching understory in hardwood woods (collage, gallery, final call-to-action background). Unaltered.
+assets/cleared-lot.jpg         their photo: freshly mulched lot. Cropped to the top 70% to remove the photographer's shadow.
+assets/lawn-aeration.jpg       their photo: stand-on aerator on a shaded lawn (gallery). Unaltered.
+assets/mulcher-on-trailer.jpg  their photo: loader + forestry mulcher head on their trailer (gallery). Cropped top/bottom; bottom crop removes a third-party trailer decal ("ORANGE L...").
+assets/mulcher-closeup.jpg     same photo, tighter crop (sky removed) for the "Brush in. Mulch out." section.
+assets/og.jpg                  1200x630 social card built from pond-clearing.jpg with the business name, trades and phone set in type.
+
+Icons and the tree mark are simple inline SVGs drawn for this preview (not their actual logo file).
+Fonts: Big Shoulders Display, Inter, Playfair Display (Google Fonts, SIL Open Font License).

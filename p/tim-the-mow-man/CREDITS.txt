@@ -1,0 +1,13 @@
+Tim The Mow Man preview: image credits
+
+All photos on this page are the business's own, saved from the Tim The Mow Man Facebook Page
+(https://www.facebook.com/profile.php?id=61578626084119), fall 2026. No stock photos are used.
+
+assets/mulch-sago-bed.jpg       their photo: fresh mulch bed, sago palms, white stucco house (hero, season card, gallery)
+assets/front-walk-after.jpg     their photo: edged front walk and fresh cut under a magnolia (hero inset on desktop, gallery)
+assets/yard-before-crew.jpg     their photo: leafy front yard with their trailer, truck and crew member (season card, gallery)
+assets/magnolia-bed-leaves.jpg  their photo: magnolia leaves raked in a bed mid-cleanup (season card, gallery)
+assets/og.jpg                   built by Revenue Fuel from mulch-sago-bed.jpg + text (1200x630 link preview)
+
+Icons and the striped "mow lines" mark are drawn in inline SVG/CSS for this preview (not their Facebook logo).
+Fonts: Archivo, Inter, Playfair Display (Google Fonts, SIL Open Font License).

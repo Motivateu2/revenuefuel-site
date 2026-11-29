@@ -1,0 +1,16 @@
+Knights Tree Service preview · image credits
+
+All photos are the business's own, saved from the Knights Tree Service Facebook Page
+(https://www.facebook.com/KnightsTrees) on 2026-11-29. No stock images are used.
+
+assets/chipper-truck-job.jpg      their chipper truck at a residential job (hero, gallery)
+assets/alley-overgrown-before.jpg overgrown alley with their grapple loader, "Before" label is theirs (gallery)
+assets/alley-cleared-after.jpg    same alley cleared, "After" label is theirs (gallery)
+assets/alley-cleared-after-2.jpg  same alley cleared, closer angle, "After" label is theirs (gallery)
+assets/ba-before.jpg              crop of alley-overgrown-before.jpg above the burned-in label (before/after slider)
+assets/ba-after.jpg               crop of alley-cleared-after.jpg above the burned-in label (before/after slider)
+assets/rig-grapple.jpg            crop of alley-overgrown-before.jpg showing the skid steer grapple ("The rig" section)
+assets/og.jpg                     1200x630 share image built from chipper-truck-job.jpg with their name and phone
+
+Fonts: Big Shoulders Display, Inter, Playfair Display (Google Fonts, OFL).
+Icons: hand-drawn inline SVG.

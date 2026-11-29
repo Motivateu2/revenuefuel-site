@@ -1,0 +1,24 @@
+Lifeline Tree Service LLC preview: image credits
+
+ALL IMAGES ARE LIFELINE'S OWN (saved from their Facebook Page, facebook.com/profile.php?id=61582143685639, on 2026-11-28,
+via ~/revenue-fuel/website-ads/desk/photos/lifeline-tree-service/). No stock photos are used anywhere on the page.
+Confirm use with Michael Taylor before launch.
+
+  assets/truck-willows.jpg   Black flatbed + dump trailer loaded with willow branches under tall willows (560x744, from truck-willows.jpg)
+                             Used: mobile hero, desktop hero (right half), gallery, final call-to-action background, og.jpg
+  assets/cottonwood-job.jpg  Dead cottonwood mid-removal with rigging rope, white houses, blue sky (554x744, from cottonwood-job.jpg)
+                             Used: desktop hero (left half), Tree removal card, gallery
+  assets/pine-after.jpg      Shaped pine in a green lawn beside a cream house (988x674, from pine-after.jpg)
+                             Used: Tree trimming card, gallery
+  assets/street-after.jpg    Front yard cleared after a removal, Lifeline trailer at the curb (988x505; bottom 25% with the
+                             photographer's shadow cropped off, from street-after.jpg)
+                             Used: gallery
+  assets/logo-black.png      Their logo lockup (tree + climber + "Lifeline Tree Service"), cut out of their business card
+                             (business-card.jpg) and made transparent. Used: owner section.
+  assets/mark-white.png,     The tree-and-climber mark alone (lettering removed), cut from the same business card.
+  assets/mark-black.png      Used: nav, footer, text-thread avatar, og.jpg.
+  assets/og.jpg              1200x630 share image built for this preview: truck-willows.jpg + their mark + name set in
+                             Avenir Next Condensed.
+
+Everything else (brush strokes, icons, service-area map) is drawn in inline SVG/CSS for this page.
+Map town positions are plotted from real latitude/longitude; the route lines are schematic, not road-accurate.

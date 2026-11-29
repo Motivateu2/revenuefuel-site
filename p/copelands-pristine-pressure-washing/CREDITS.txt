@@ -1,0 +1,20 @@
+Copeland's Pristine Pressure Washing preview — image credits
+
+REAL (Copeland's Pristine Pressure Washing Facebook Page, https://www.facebook.com/profile.php?id=61556726527059,
+saved 2026-11-28 to ~/revenue-fuel/website-ads/desk/photos/copelands-pristine-pressure-washing/) — the owner's own job photos.
+Bottom ~6% cropped off each to remove the phone-camera watermark + timestamp; upscaled 2x (Lanczos) from 332px originals.
+Confirm use with the owner before launch.
+  assets/after.jpg         Clean black gutter with gutter guard after service (from gutter-guard-clean.jpg, dated Nov 17 2026)
+                           Used: phone hero background, desktop hero "After" card, slider "After" side.
+  assets/before.jpg        Gutter packed with brown leaves (from gutter-clogged-before.jpg, dated Nov 16 2026)
+                           Used: desktop hero "Before" card, slider "Before" side.
+  assets/leaves-guard.jpg  Leaves piled on a gutter guard down a long roof line (from leaves-on-guard-before.jpg, Nov 2026)
+                           Used: Fall cleanup section photo, captioned "Before".
+  assets/og.jpg            1200x630 link-preview image built from before.jpg + after.jpg with the name set in HTML/CSS.
+
+Not used on the page: services-flyer.jpg (reference only, for colors, wording and logo style).
+Logo: rebuilt in HTML/CSS (Kaushan Script + Archivo Black Italic, royal blue / lime green) from the logo on their flyer.
+The flyer's five-star graphic is NOT reproduced (it is not a rating).
+
+STOCK: none. Water-spray lines, droplet mark, leaves and icons are inline SVG drawn for this page.
+Fonts: Google Fonts (Archivo, Inter, Kaushan Script), SIL Open Font License.

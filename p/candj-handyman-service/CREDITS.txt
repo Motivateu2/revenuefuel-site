@@ -1,0 +1,15 @@
+C&J Handyman Service preview: image credits
+
+All images are the business's own photos, saved from their Facebook Page
+(https://www.facebook.com/1coxconstruction1/) on 2026-11-28. No stock images are used.
+
+assets/truck-trailer.jpg  Their white pickup and enclosed trailer lettered "C&J Handyman · 989-714-7484 · Construction & Remodeling".
+                          Source: desk/photos/candj-handyman-service/truck-trailer.jpg. Edits: another company's truck lettering ("ABE")
+                          and a background "SAVE" sign blurred, a small RV brand mark blurred, Facebook carousel arrow and bottom pavement cropped off.
+assets/new-deck.jpg       Finished pressure-treated deck with black metal balusters. Source: desk/photos/candj-handyman-service/new-deck.jpg.
+                          Edit: bottom 7% cropped to remove a Facebook name caption.
+assets/deck-joists.jpg    New deck framing with flashing tape on the joists. Source: desk/photos/candj-handyman-service/deck-joists.jpg.
+                          Edit: bottom 7% cropped to remove a Facebook name caption.
+assets/og.jpg             1200x630 share image built from truck-trailer.jpg with the business name, services, town and phone set on it.
+
+Fonts: Archivo, Inter, Yellowtail (Google Fonts, SIL Open Font License). Icons: hand-drawn inline SVG.

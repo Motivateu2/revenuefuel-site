@@ -1,0 +1,13 @@
+Frame by Frame Carpentry preview: image credits
+
+All photos are the business's own, saved from the Frame by Frame Carpentry, LLC Facebook Page
+(https://www.facebook.com/profile.php?id=61570519034411) on 2026-11-28 and supplied in
+~/revenue-fuel/website-ads/desk/photos/frame-by-frame-carpentry/. One basement-bathroom job.
+
+assets/drain-dig.jpg             Theirs. Slab cut open, drain line dug out. Cropped 46px each side to remove Facebook carousel arrows.
+assets/rough-in-framing.jpg      Theirs. Framed wall, copper supply stubs, insulation. Cropped 46px each side to remove Facebook carousel arrows.
+assets/tub-surround-drywall.jpg  Theirs. Tub and surround with niche, drywall hung. Unaltered (re-saved).
+assets/bath-finished.jpg         Theirs. Finished bathroom. Unaltered (re-saved). Used as hero.
+assets/og.jpg                    Built for this preview (1200x630) from bath-finished.jpg with the business name set in Avenir Next Condensed.
+
+No stock photos are used. Icons are hand-drawn inline SVG. Fonts: Google Fonts (Archivo, Inter, JetBrains Mono, Playfair Display), SIL Open Font License.

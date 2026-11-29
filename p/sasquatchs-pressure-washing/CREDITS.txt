@@ -1,0 +1,15 @@
+Image credits: Sasquatch's Pressure Washing preview
+
+All photos on this page are the business's own, saved from the Sasquatch's Pressure Washing LLC Facebook Page
+(https://www.facebook.com/p/Sasquatchs-Pressure-Washing-LLC-100087008607369/) on 2026-11-29.
+No stock images are used.
+
+assets/roof-wash-brick.jpg      Their photo: tech soft-washing the roof of a red-brick two-story. Facebook viewer icons cropped off the top.
+assets/roof-wash-colonial.jpg   Their photo: tech on the roof of a white colonial, spraying the shingles. Unedited.
+assets/night-station-wash.jpg   Their photo: gas-station canopy and lot washed at night. Facebook viewer icons cropped off;
+                                the station brand sign, the store sign, a window poster showing a street address and a
+                                beer neon are blurred so the client is not named.
+assets/og.jpg                   1200x630 share image built from roof-wash-brick.jpg, text set in Anton and Permanent Marker (Google Fonts, OFL/Apache).
+
+Icons and the footprint mark are hand-drawn inline SVG made for this preview (not the business's logo; they have none on file).
+Fonts: Anton, Inter, Permanent Marker via Google Fonts.

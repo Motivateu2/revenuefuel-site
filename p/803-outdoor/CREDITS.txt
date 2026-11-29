@@ -1,0 +1,13 @@
+803 Outdoor preview: image credits
+
+REAL (all from 803 Outdoor's own Facebook Page, https://www.facebook.com/803outdoor, saved 2026-11-29
+into ~/revenue-fuel/website-ads/desk/photos/803-outdoor/). Owner's photos; confirm use with the owner before launch.
+Facebook viewer overlays (logo, zoom icons) cropped off; upscaled with Lanczos + light sharpening.
+  assets/patio-seatwall.jpg  from paver-patio-seatwall.jpg: new gray paver patio with block seat walls (hero, services card, gallery)
+  assets/patio-detail.jpg    from paver-patio-detail.jpg: large-format pavers, charcoal border band (spotlight, gallery)
+  assets/mulch-bed.jpg       from mulch-bed-block-edge.jpg: mulch bed, plants, stepped block edging (services card, gallery)
+  assets/track-loader.jpg    from track-loader.jpg: their mini track loader + dump trailer (services card, gallery)
+  assets/og.jpg              1200x630 share image built from patio-seatwall.jpg with the name set on it
+  Logo: round green/white "803 OUTDOOR" mark rebuilt in SVG from the logo described on their Facebook Page (not the original file).
+
+STOCK: none used.

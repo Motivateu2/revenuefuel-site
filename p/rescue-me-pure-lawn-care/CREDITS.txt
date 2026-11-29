@@ -1,0 +1,18 @@
+Rescue Me Pure Lawn Care preview — image credits
+
+REAL (Rescue Me Pure LawnCare Facebook Page, https://www.facebook.com/people/Rescue-Me-Pure-LawnCare/100063551323691/,
+saved 2026-11-28 to ~/revenue-fuel/website-ads/desk/photos/rescue-me-pure-lawn-care/) — the owner's own photos; confirm use with Anthony before launch:
+  assets/yard-before.jpg  Yellow cape-style house, lawn and walks covered in fallen leaves (BEFORE)
+                          from yard-leaves-before.jpg; Facebook viewer arrows cropped off; visible house number blurred
+  assets/yard-after.jpg   Same house and lawn after the cleanup (AFTER; also the hero)
+                          from yard-after.jpg; Facebook viewer bar and arrows cropped off; faint house number blurred
+  assets/mower-fall.jpg   Their orange zero-turn mower on a striped lawn under gold fall trees (Lawn mowing card)
+                          from mower-fall.jpg, unchanged
+  assets/og.jpg           1200x630 link-share image made from yard-after.jpg with the business name and phone set on it
+
+NOT SHOWN: business-card.jpg (reference only for brand colors honey yellow / black / grass green; it carries the home address and email).
+
+DRAWN FOR THIS PREVIEW (no outside source): hexagon + grass logo mark, honey jar and bee illustration, honeycomb pattern,
+honey-drip edge, all icons (inline SVG/CSS). The card's cartoon bear is NOT reproduced.
+
+STOCK: none.

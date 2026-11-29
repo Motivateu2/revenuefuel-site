@@ -1,0 +1,14 @@
+Martone Tree Service preview: image credits
+
+All photos on this page are the business's own, saved from the Martone Tree Service Facebook Page
+(https://www.facebook.com/profile.php?id=61587076027970) on 2026-11-29. No stock photos are used.
+
+assets/mulched-cedar-clearing.jpg  Martone Tree Service Facebook Page (their photo): mulched cleared strip under live oaks, orange forestry mulcher. Used in hero, service card 01, og.jpg.
+assets/cedar-and-loader.jpg        Martone Tree Service Facebook Page (their photo): cedar trimmed up beside their track loader. Used in service card 02 and the Billy & Jill section.
+assets/lot-cleared.jpg             Martone Tree Service Facebook Page (their photo): cleared lot, stacked wood by a gravel drive. Used in service card 03 and the "makeover" banner.
+assets/storm-limb-cleanup.jpg      Martone Tree Service Facebook Page (their photo): worker cutting broken limbs near a power pole. Used in service card 04.
+assets/og.jpg                      Built for this preview from mulched-cedar-clearing.jpg (their photo) with the business name set in DIN Condensed.
+
+Logo mark (cedar tree icon) is a simple SVG drawn for this preview; the business has no logo we could find.
+Map: Google Maps embed of Belton, TX (town-level, no street address).
+Fonts: Big Shoulders Display, Inter, Playfair Display (Google Fonts, OFL).

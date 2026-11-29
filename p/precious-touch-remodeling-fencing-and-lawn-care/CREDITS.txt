@@ -1,0 +1,12 @@
+Precious Touch Remodeling Fencing and Lawn Care preview — image credits
+
+ALL images are the business's own (saved from their Facebook Page, facebook.com/profile.php?id=100057225348669, on 2026-11-29). No stock photos are used.
+Confirm use with the owner before launch.
+
+  assets/turf-yard.jpg        From turf-yard-after.jpg. Bottom "AFTER" caption and white margin cropped off; upscaled to 1225px with light sharpening. (hero, gallery, OG image)
+  assets/chainlink-fence.jpg  From chainlink-fence-yard.jpg. Top strip with Facebook UI icons cropped off; upscaled to 1400px. (gallery, contact background)
+  assets/picket-fence.jpg     From picket-fence-install.jpg. Cropped to the fence and their yard sign (parked SUV and house number removed); the neighbor's house-name sign is blurred. Upscaled to 1032px. (gallery)
+  assets/logo.jpg             Their logo, unchanged (nav, trust card, footer).
+  assets/og.jpg               1200x630 share image built from turf-yard.jpg with their name, services and phone set in Archivo.
+
+Graphics: icons and the picket-fence divider are hand-drawn inline SVG. Fonts: Archivo, DM Sans, Playfair Display (Google Fonts, OFL).

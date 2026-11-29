@@ -1,0 +1,24 @@
+GOAT Lawn Maintenance & Pressure Washing preview — image credits
+
+ALL PHOTOS ON THIS PAGE ARE THE BUSINESS'S OWN, saved from the GOAT Lawn Maintenance & Pressure Washing LLC
+Facebook Page (https://www.facebook.com/profile.php?id=61586368926257) on 2026-11-29. Confirm use with the owner before launch.
+No stock photos are used.
+
+  assets/hero.jpg            striped-lawn.jpg — striped lawn beside a building with live oaks (hero, Mowing card, gallery, og image)
+  assets/hedge-1..4-before.jpg / hedge-1..4-after.jpg
+                             cropped from hedge-trim-collage.jpg — their 4 before/after shrub pairs (left = before, right = after)
+                             used in the before/after slider, Hedge card and gallery
+  assets/mulch-before.jpg    mulch-bed-collage.jpg, top-right panel — overgrown bed (before)
+  assets/mulch-after.jpg     mulch-bed-collage.jpg, bottom-left panel — new mulch bed + edging (after).
+                             House number "472" on the porch column was painted out.
+  assets/mulch-ring-1.jpg    mulch-bed-collage.jpg, top-left upper panel
+  assets/mulch-ring-2.jpg    mulch-bed-collage.jpg, top-left lower panel
+                             (bottom-right panels not used: house numbers on garages)
+  assets/yard-before.jpg     leafy-yard-before.jpg — leaf-covered front yard (before). Facebook viewer UI cropped off;
+                             car licence plate and a neighbour's house number blurred.
+  assets/goat-badge.jpg      mascot.jpg — head of their own cartoon goat mascot, cropped to a round badge.
+                             Cropped so the nicknames on the mascot's arms are not shown.
+  assets/og.jpg              1200x630 share image built from hero.jpg + goat-badge.jpg with their name set in Anton.
+
+Illustration: the Pressure washing card uses a CSS-drawn concrete graphic (no photo) because no pressure-washing photo was available.
+Fonts: Anton, Barlow, Barlow Condensed, Playfair Display (Google Fonts, SIL Open Font License).

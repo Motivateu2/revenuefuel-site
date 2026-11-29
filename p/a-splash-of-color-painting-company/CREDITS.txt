@@ -1,0 +1,9 @@
+All photos on this page belong to A Splash of Color Painting Company, saved from their Facebook Page (https://www.facebook.com/SPLASHOFCOLORLLC/):
+- assets/blue-bedroom.jpg      : soft-blue bedroom, white trim (hero, gallery)
+- assets/bath-refresh.jpg      : pale-blue bathroom with white wainscot (hero on desktop, gallery)
+- assets/vaulted-bedroom.jpg   : vaulted bedroom painted white (hero on desktop, gallery)
+- assets/master-bath-before.jpg: dated master bath with dark wallpaper ("before" / the kind of room they refresh)
+- assets/logo.jpg              : their splatter logo, cropped from the Page logo
+- assets/og.jpg                : social share image built from blue-bedroom, bath-refresh and vaulted-bedroom + their logo
+No stock photos used. The room illustration in the color planner and the paint splatters are hand-drawn inline SVG.
+Fonts: Bricolage Grotesque and Instrument Sans (Google Fonts, SIL Open Font License).

@@ -1,0 +1,19 @@
+Stonecat Construction Group preview: image credits
+
+REAL (Stonecat Construction Group's own Facebook Page, facebook.com/profile.php?id=61571337034360,
+saved 2026-11-29 to ~/revenue-fuel/website-ads/desk/photos/stonecat-construction-group/). Owner's photos; confirm use before launch.
+  assets/hero.jpg        New deck + screened porch on a gray-shingle home (from deck-screened-porch.jpg; top 36px cropped
+                         to remove Facebook viewer icons; upscaled to 1480px with Lanczos + light sharpening)
+  assets/porch.jpg       Crop of the same photo (screened porch + stairs), used as the phone hero and porch card
+  assets/framing.jpg     Crew in orange shirts framing a pavilion roof (from crew-framing-roof.jpg, upscaled to 840px)
+  assets/masonry.jpg     Crew rebuilding brick front steps (from brick-steps-rebuild.jpg, upscaled to 840px)
+  assets/logo.jpg        Their logo (from logo.jpg, unchanged)
+  assets/logo-face.jpg   Crop of the mountain-lion face from their logo (nav mark, ticket, favicon-style tiles)
+  assets/og.jpg          1200x630 link preview built from hero.jpg + logo-face.jpg with their name set in HTML type
+
+NOT USED: two polished real-estate-style photos from the page (stone/brick entry stairs, green double vanity); may be listing photos.
+
+STOCK: none. No Unsplash or other third-party images are used.
+Textures on the "Remodels" and "Outdoor living" cards are CSS gradients, not photos.
+
+Fonts: Archivo, Cinzel, Inter, Playfair Display (Google Fonts, SIL Open Font License).

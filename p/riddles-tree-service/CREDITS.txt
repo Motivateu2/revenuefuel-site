@@ -1,0 +1,10 @@
+Images — all are Riddle's Tree Service's own photos, saved from their Facebook Page
+(https://www.facebook.com/Riddlestreeservice/) on 2026-11-29.
+
+assets/bucket-truck.jpg  — their lime-green RIDDLES bucket truck (Facebook viewer bar cropped off; a store sign in the background blurred). Upscaled 2x, Lanczos.
+assets/storm-limbs.jpg   — roadside tree with storm-broken limbs, their bucket truck beside it. Upscaled 2x.
+assets/winter-tree.jpg   — tall bare tree in snow with their truck parked below. Upscaled 2x.
+assets/og.jpg            — 1200x630 share image made from storm-tree-trim.jpg (their photo) + their name set in Arial Black.
+
+No stock photography used. Icons are inline SVG drawn for this page.
+Fonts: Google Fonts (Archivo, Bangers, Manrope), SIL Open Font License.

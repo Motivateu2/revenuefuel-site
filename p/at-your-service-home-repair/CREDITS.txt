@@ -1,0 +1,15 @@
+Image credits: At Your Service Home Repair preview
+
+All photos are the business's own, saved from the At Your Service Home Repair LLC Facebook Page
+(https://www.facebook.com/profile.php?id=100083528254144) on 2026-11-28 into
+~/revenue-fuel/website-ads/desk/photos/at-your-service-home-repair/.
+
+assets/siding-before.jpg   - buckled vinyl siding (before). Their photo, unchanged.
+assets/siding-after.jpg    - same wall after siding repair. Their photo, unchanged.
+assets/deck-stain-half.jpg - deck mid-stain with red rose. Their photo, unchanged. Used in hero, gallery, og.jpg.
+assets/new-steps.jpg       - new stair treads. Their photo, bottom 14% cropped (photographer's shadow).
+assets/deck-stained.jpg    - finished stained deck. Their photo, right 10% cropped (finger in frame).
+assets/og.jpg              - 1200x630 share image built from deck-stain-half.jpg with the business name set in DIN Condensed.
+
+No stock photography is used. Icons and the house/star badge are inline SVG drawn for this preview.
+Fonts: Archivo, Public Sans, Saira Stencil One (Google Fonts, OFL).

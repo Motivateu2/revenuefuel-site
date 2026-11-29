@@ -1,0 +1,11 @@
+Jones Trades and Services preview · image credits
+
+All photos are the business's own, saved from their Facebook Page (https://www.facebook.com/JonesTrades) on 2026-11-28:
+- assets/timber-wall.jpg: timber retaining wall + steps with grading (hero, services, gallery)
+- assets/bar-stools-row.jpg: commercial bar stools with re-covered seats (cropped to remove Facebook viewer UI and the TV)
+- assets/bar-stools-angle.jpg: same stools in perspective (gallery)
+- assets/chair-reupholstered.jpg: re-upholstered stool in the shop (services, gallery)
+- assets/sloth-climbing-tree.jpg: custom climbing structure for an animal exhibit (about section)
+- assets/og.jpg: 1200x630 share image made from timber-wall.jpg with the business name set on it
+
+No stock photography used. Icons are inline SVG drawn for this page. Fonts: Big Shoulders Display, Inter, JetBrains Mono (Google Fonts, OFL).

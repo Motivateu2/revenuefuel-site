@@ -1,0 +1,13 @@
+A&J Lawn Care & Maintenance preview — image credits
+
+REAL (A&J's own Facebook Page, facebook.com/A.J.LawnCare.Maintenance, saved 2026-11-28 into
+~/revenue-fuel/website-ads/desk/photos/aandj-lawn-care-and-maintenance/) — owner's photos; confirm use before launch:
+  assets/before.jpg      Brick colonial front lawn covered in fallen leaves (BEFORE)   from brick-colonial-leaves-before.jpg (694x930)
+  assets/after.jpg       Same brick colonial, lawn, walk and steps cleared (AFTER)      from brick-colonial-after.jpg (694x930)
+                         Used in the hero, the before/after slider, the gallery and og.jpg
+  assets/arborvitae.jpg  Four arborvitae planted along a picket fence                  from arborvitae-planting.jpg (694x930)
+  assets/patio.jpg       Backyard patio and pool cover area cleared of leaves           from patio-cleared.jpg (694x930)
+  assets/og.jpg          1200x630 share image: their after.jpg + their name, made for this preview
+
+STOCK: none. The holiday-lights strand and all icons/logo mark are drawn in SVG/CSS for this preview (no photos).
+Fonts: Archivo, Instrument Sans, Playfair Display (Google Fonts, OFL).

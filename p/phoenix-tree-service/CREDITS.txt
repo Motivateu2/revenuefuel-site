@@ -1,0 +1,14 @@
+Phoenix Tree Service preview — image credits
+
+REAL (Phoenix Tree Service Facebook Page, facebook.com/profile.php?id=100071208026660, saved by the desk 2026-11-29) — the business's own photos; confirm use with the owner before launch. Originals are 415x558, used as-is (not upscaled in the files):
+  assets/pine-climb-crew.jpg     Climber up a tall pine, crew in pink shirts + hi-vis helmets below (hero, gallery, OG image)
+  assets/stump-before-grind.jpg  Fresh-cut stump in a lawn before grinding (gallery, Step 1)
+  assets/stump-grinding.jpg      Crew member running a yellow stump grinder (gallery, Step 2)
+  assets/hero-blur.jpg           Heavily blurred copy of pine-climb-crew.jpg, desktop hero backdrop only
+  assets/og.jpg                  1200x630 link-preview card built from pine-climb-crew.jpg + business name/phone
+
+STOCK (Unsplash License, https://unsplash.com/license) — NOT Phoenix's work; used only as a background behind the Service Area section:
+  assets/plateau-pines.jpg       "Aerial view of pine trees in mist" — Dan Otis
+                                 https://unsplash.com/photos/OYFHT4X5isg  (images.unsplash.com/photo-1502252430442-aac78f397426)
+
+Logo mark: a simple pine/flame glyph drawn in SVG for this preview (Phoenix has no logo on file); swap for theirs if they have one.

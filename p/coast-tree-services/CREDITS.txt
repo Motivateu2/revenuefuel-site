@@ -1,0 +1,18 @@
+Coast Tree Services preview: image credits
+
+THEIR OWN PHOTOS (saved from the Coast Tree Services LLC Facebook Page,
+https://www.facebook.com/p/Coast-Tree-Services-LLC-100090757909924/ , gathered 2026-11-29;
+originals in ~/revenue-fuel/website-ads/desk/photos/coast-tree-services/; light sharpening only, no edits to content)
+- assets/towable-lift-job.jpg    their orange towable boom lift on a lawn under live oaks (hero, "The lift" section)
+- assets/big-pine-round.jpg      fresh-cut pine round with a Stihl saw on top (desktop hero card, Tree removal card)
+- assets/yard-oaks-trimmed.jpg   front-yard oaks after trimming (Tree trimming card)
+- assets/limb-removal-after.jpg  oak beside a house after limbs over the roof were removed (Limbs off the roof card)
+- assets/og.jpg                  link-share image composed by Revenue Fuel from towable-lift-job.jpg + big-pine-round.jpg
+
+DRAWN FOR THIS PAGE (inline SVG, original, no third-party assets)
+- tree-ring logo mark and favicon, tree-ring pattern, stump-grinding tile, storm tile, service-area map
+
+STOCK PHOTOS
+- none used
+
+FONTS: Big Shoulders Display, Inter, Playfair Display (Google Fonts, SIL Open Font License)

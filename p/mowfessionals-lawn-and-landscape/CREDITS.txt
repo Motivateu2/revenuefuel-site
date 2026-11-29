@@ -1,0 +1,12 @@
+Image credits — Mowfessionals Lawn & Landscape preview
+
+All photos are the business's own, saved from The Mowfessionals Lawn & Landscape Facebook Page
+(https://www.facebook.com/profile.php?id=61580753254405) on 2026-11-29:
+- assets/backyard.jpg — green backyard lawn with sprinkler (hero, gallery, OG background). Cropped to remove Facebook viewer icons; resized.
+- assets/seeded-yard-sign.jpg — strawed front yard with their yard sign (gallery). Cropped/resized.
+- assets/night-crew.jpg — crew member spreading straw at night (gallery, closing section background). Cropped/resized.
+- assets/logo.jpg — their round "The Mowfessionals Property Maintenance" logo (nav, quote phone, closing section). Resized.
+- assets/og.jpg — 1200x630 share image built from assets/backyard.jpg + assets/logo.jpg with their name set in type.
+
+No stock photography used. The holiday house and the light strands are hand-drawn SVG/CSS on the page.
+Fonts: Big Shoulders Display, Inter, Kaushan Script (Google Fonts, SIL Open Font License).

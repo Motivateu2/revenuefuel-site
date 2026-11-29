@@ -1,0 +1,16 @@
+Discount Painting preview — image credits
+
+THEIRS (Discount Painting Facebook Page, https://www.facebook.com/discountpainting/, saved 2026-11-28 to
+~/revenue-fuel/website-ads/desk/photos/discount-painting/). Owner's photos; confirm use before launch.
+  assets/porch-railing.jpg  <- porch-rail-brick.jpg (red-brick porch, new white railing). Not resized (554x744).
+  assets/porch-rebuild.jpg  <- porch-rebuild-crew.jpg, cropped 40px off each side to remove Facebook viewer arrows (908x674).
+  assets/og.jpg             1200x630 share image made for this preview from porch-rail-brick.jpg + set type (DIN Condensed).
+  Logo: rebuilt in inline SVG (Oswald, black + gold) from their logo.jpg; the logo file itself is not shipped.
+
+STOCK — Unsplash License (https://unsplash.com/license). Mood shots only; NOT Discount Painting's work, and not used in the "work" gallery.
+  assets/stock-roller.jpg   Andrew Itaga, paint roller on a white wall
+                            https://unsplash.com/photos/T2z_b6PzlZk  (images.unsplash.com/photo-1693985120993-e9b203ce7631)
+  assets/stock-room.jpg     bright living room (white and brown living room set)
+                            https://unsplash.com/photos/white-and-brown-living-room-set-85pCvDWDMmI
+
+Fonts: Oswald, Manrope, Playfair Display (Google Fonts, SIL Open Font License). Icons: inline SVG drawn for this page.

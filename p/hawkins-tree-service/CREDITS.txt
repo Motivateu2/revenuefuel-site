@@ -1,0 +1,22 @@
+Hawkins Tree Service preview — image credits
+
+REAL (Hawkins Tree Service Facebook Page, https://www.facebook.com/profile.php?id=61589607902957, saved 2026-11-29)
+— the business's own photos; confirm use with the owner before launch. Original sizes kept (none larger than 1600px):
+  assets/bucket-truck.jpg            Their white bucket truck lettered "HAWKINS TREE SERVICE · Licensed & Insured · 269-578-8900",
+                                     crew member in helmet posing (1236x860). Used: hero card, gallery, og.jpg.
+  assets/cemetery-leaning-tree.jpg   Leaning dead tree among headstones, Marengo Township cemetery, before the job (694x930).
+                                     Used: job spotlight, gallery.
+  assets/leaning-trunk.jpg           Looking up a dead leaning trunk into the canopy (694x930). Used: hero background (darkened), gallery.
+  assets/og.jpg                      1200x630 share image made for this preview from bucket-truck.jpg + their name/phone set in Arial Black.
+
+  Brand mark / "truck door" card: rebuilt in HTML/CSS/SVG from the lettering on their truck (green lettering, brown branch with leaves).
+
+STOCK (Unsplash License, https://unsplash.com/license) — NOT Hawkins' work; darkened section backgrounds only, never in the gallery.
+No company names, logos, vehicles or uniforms in frame.
+  assets/storm-forest.jpg   Misty dark forest with light rays — images.unsplash.com/photo-1448375240586-882707db888b
+                            Background of the storm-request section (opacity .32 under a green overlay).
+  assets/pines.jpg          Sunlit stand of tall pine trunks — images.unsplash.com/photo-1425913397330-cf8af2ff40a1
+                            Background of the contact section (opacity .28 under a green overlay).
+  (Photographer pages could not be fetched; Unsplash blocks automated fetches. Same files are already used in other previews.)
+
+Fonts: Archivo, Inter, Playfair Display (Google Fonts, SIL Open Font License). Icons drawn inline as SVG for this page.

@@ -1,0 +1,15 @@
+Freshstart Landscapes preview — image credits
+
+ALL PHOTOS ARE THE BUSINESS'S OWN (Freshstart Landscapes Facebook Page,
+https://www.facebook.com/people/Freshstart-Landscapes/100092651797804/, saved 2026-11-29).
+Confirm use with the owner before launch. Facebook UI overlays were cropped off each image.
+
+  assets/lawn-blue-house.jpg        striped-lawn-blue-house.jpg — striped residential lawn, blue house. Hero.
+                                    House number on the porch column blurred.
+  assets/lawn-paver-edge.jpg        striped-lawn-paver-edge.jpg — striped corner lawn with paver edging.
+  assets/commercial-pine-straw.jpg  commercial-pine-straw.jpg — fresh pine straw beds along a walkway.
+                                    Top cropped to remove the commercial client's sign; client not named.
+  assets/commercial-palms.jpg       commercial-palms.jpg — trimmed palm, pine straw beds. Tiny distant logo blurred.
+  assets/og.jpg                     1200x630 link-preview image made from lawn-blue-house.jpg with the business name set on it.
+
+STOCK: none used. Logo mark and stripe patterns are drawn in CSS/SVG for this preview (the business has no logo on file).

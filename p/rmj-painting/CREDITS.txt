@@ -1,0 +1,19 @@
+RMJ Painting preview — image credits
+
+REAL (RMJ Painting Facebook page, facebook.com/profile.php?id=100091549935572, saved 2026-11-29) — owner's photos; confirm use with Roger before launch:
+  assets/room-fresh-paint.jpg  Freshly painted cream room, white baseboard. Facebook UI cropped off the top; handwritten name on the door painted out.
+                               Used in hero snapshot, gallery, og.jpg.
+  assets/wall-fresh-paint.jpg  Freshly rolled cream wall, white trim. Right 13% cropped (door with handwritten name). Services card + gallery.
+  assets/window-trim.jpg       Freshly painted window trim and sill. Services card + gallery.
+  assets/baseboard-trim.jpg    White baseboard over dark hardwood. Facebook UI cropped off the top. Gallery.
+  assets/avatar.jpg            Roger's cartoon avatar, cropped from his business card (business-card.jpg). Phone/email on the card not used.
+  assets/og.jpg                1200x630 share image built from room-fresh-paint.jpg + business name (HTML render).
+  Logo mark: simple "RMJ" tile in their card colors, drawn in SVG (they have no logo file).
+
+STOCK (Unsplash License, https://unsplash.com/license) — mood only, outside the gallery, NOT RMJ's work:
+  assets/hero-mood.jpg     Hero background: bedroom with dark green walls — Clay Banks
+                           https://unsplash.com/photos/a-cozy-bedroom-with-a-neatly-made-bed-UvVHCAz9mFY  (images.unsplash.com/photo-1757417983938-2c2a931d41aa)
+  assets/roller-mood.jpg   Ceilings card: paint roller in a tray — Callum Hill
+                           https://unsplash.com/photos/a-close-up-of-a-paint-roller-on-a-paint-roller-jo4CWjIw4Wc  (photo-1652829069862-87874e119527)
+  assets/ceiling-mood.jpg  Holiday band background (dimmed): bedroom with tray ceiling — Elias Storm
+                           https://unsplash.com/photos/a-well-decorated-bedroom-with-a-large-window-lhCZDbbP7Hw  (photo-1772563214602-3c6434766700)

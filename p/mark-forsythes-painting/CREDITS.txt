@@ -1,0 +1,17 @@
+Mark Forsythe's Painting preview — image credits
+
+ALL PHOTOS ARE THE BUSINESS'S OWN, saved from the Mark Forsythe Painting Facebook Page
+(https://www.facebook.com/profile.php?id=100063834948136) on 2026-11-28, from
+~/revenue-fuel/website-ads/desk/photos/mark-forsythes-painting/. Confirm use with Mark before launch.
+
+  assets/crew-van-job.jpg         Their lettered white van + pickup at a large stucco home, ladders up.
+                                  Cropped 30–948 x 0–598 to remove Facebook carousel arrows and a car hood. 918x598.
+  assets/stucco-iron-rails.jpg    Stucco home with freshly painted black iron railings/stairs. Uncropped, 988x674.
+  assets/cedar-stone-stain.jpg    Dark-stained cedar siding over stone. Cropped to 808x532 to remove a trash can and a truck mirror.
+  assets/painted-white-brick.jpg  Ranch house with brick painted white. Cropped to 912x674 to remove the neighbor's red-brick house.
+  assets/og.jpg                   1200x630 share image built from crew-van-job.jpg with the business name set over it.
+
+STOCK: none. No Unsplash or other third-party images are used.
+
+Logo mark: a simple brush-stroke icon and wordmark drawn in SVG/CSS for this preview (they have no logo
+we could find beyond the van lettering). Fonts: Archivo, Inter, Playfair Display (Google Fonts, OFL).

@@ -1,0 +1,17 @@
+Country Boys Hauling & Home Services preview — image credits
+
+REAL (Country Boy Hauling & Home Services LLC Facebook page, facebook.com/profile.php?id=100070656335347, saved 2026-11-29) — owner's photos; confirm use with David before launch:
+  assets/trailer.jpg    Black dump trailer loaded with a tarped haul-off under cedars (from loaded-dump-trailer.jpg; cropped to remove
+                        Facebook viewer icons along the top and a neighbouring trailer's lettering on the left). Used: hero, hauling card, og.jpg.
+  assets/mulch.jpg      Fresh black mulch bed with new plants and a river-stone border along a house (mulch-bed-stone.jpg, uncropped).
+                        Used: mulch & yard cleanups card.
+  assets/lakefront.jpg  Timber garden bed cleaned out on a lakefront lawn, lake behind (lakefront-bed.jpg, bottom 40% with the
+                        photographer's shadow cropped off). Used: leaf & yard waste card, service-area section.
+  assets/og.jpg         1200x630 share image made from trailer.jpg with the business name set on it.
+
+NOT USED ON THE PAGE:
+  services-flyer.jpg (their Facebook flyer) — reference only for wording, colours (black, lime green, forest green) and the
+  mountain/pines badge idea. The badge on the page is a new simple SVG, not their logo file.
+
+STOCK: none. No Unsplash or other third-party images are used.
+Fonts: Big Shoulders Display, Inter, Permanent Marker (Google Fonts, SIL Open Font License).

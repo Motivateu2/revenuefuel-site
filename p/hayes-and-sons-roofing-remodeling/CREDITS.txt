@@ -1,0 +1,19 @@
+Hayes and Sons Roofing/Remodeling preview — image credits
+
+REAL (Hayes and Sons Facebook Page, https://www.facebook.com/Hayesandsonsroofing/, saved 2026-11-29) — the business's own photos; confirm use with the owner before launch.
+Each was cropped to remove the Facebook viewer controls along the top edge and saved at 1236-1237 px wide.
+  assets/roof-addition.jpg   New charcoal shingle hip roof on a home addition, fall oaks (from roof-addition-shingled.jpg). Hero, Roofing card, layer 03, gallery, og.jpg.
+  assets/underlayment.jpg    Roof dried in with underlayment, blue sky (from roof-underlayment.jpg). Layer 02, gallery.
+  assets/shingle-edge.jpg    New shingles meeting a new eave and soffit (from new-shingle-edge.jpg). Repairs card, layer 01, gallery.
+  assets/porch-rails.jpg     Porch remodel with new black metal stair rails and deck boards (from porch-railing-rebuild.jpg).
+                             The house number on the door trim is BLURRED. Remodeling card, gallery.
+  assets/porch-lumber.jpg    Treated lumber staged on the lawn for the porch rebuild (from porch-lumber-staged.jpg).
+                             Door-trim number area blurred as a precaution. Construction card, gallery.
+  assets/og.jpg              1200x630 share image built from roof-addition.jpg with the business name, town and phone set in Arial Black/Bold.
+
+NOT USED: the family/team photo (has a child in it).
+
+LOGO: none used. The small house-and-roof mark in the nav, footer and favicon is a simple SVG drawn for this preview
+in their red/charcoal colors; it is NOT their actual logo (their truck/shirt logo was not available as a file).
+
+STOCK: none. Every photo on the page is the business's own.

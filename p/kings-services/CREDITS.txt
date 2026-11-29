@@ -1,0 +1,15 @@
+King's Services preview: image credits
+
+THEIR OWN PHOTOS (saved from the King's Services Facebook Page, https://www.facebook.com/profile.php?id=61589089380084)
+- assets/closet.jpg        <- desk/photos/kings-services/closet-painted.jpg (re-saved, unchanged size)
+- assets/bedroom-prep.jpg  <- desk/photos/kings-services/bedroom-shutters-prep.jpg (re-saved, unchanged size)
+- assets/landing.jpg       <- desk/photos/kings-services/stair-landing-drywall.jpg (top 72px cropped to remove Facebook viewer buttons)
+- assets/upstairs.jpg      <- desk/photos/kings-services/upstairs-crown-drywall.jpg (top 72px cropped to remove Facebook viewer buttons)
+- assets/og.jpg            1200x630 share image built from assets/closet.jpg + their name, set with Impact/Arial (system fonts)
+
+DRAWN FOR THIS PREVIEW (no third-party images)
+- Crown-with-paint-drips mark: inline SVG drawn for this page, inspired by their purple crown brand. Not their logo file.
+- Concrete service card: CSS-only slab illustration (no photo).
+
+STOCK: none used.
+Fonts: Archivo, Inter, Playfair Display via Google Fonts (SIL Open Font License).

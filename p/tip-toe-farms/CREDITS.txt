@@ -1,0 +1,19 @@
+Tip Toe Farms preview — image credits
+
+REAL (Tip Toe Farms Facebook Page, facebook.com/TipToeExpressandFarms, saved 2026-11-29) — the business's own photos; confirm use before launch.
+Originals were 415x558; upscaled 2x (Lanczos + light sharpen) for crisp phone display.
+  assets/clearing.jpg   Orange mini-excavator clearing brush and small trees along a road under pines
+                        (from excavator-lot-clearing.jpg) — hero, Lot clearing card, gallery, desktop hero inset
+  assets/pad.jpg        Leveled red-dirt pad with formwork and plumbing stubs, pine tree line
+                        (from pad-forms-pines.jpg) — Trailer pads card, gallery, desktop hero card
+  assets/graded.jpg     Freshly graded dirt lot with track marks at sunset
+                        (from graded-lot.jpg) — Dirt work card, gallery, contact section
+  assets/og.jpg         1200x630 share image built from the three real photos above, name set in Anton
+
+STOCK (Unsplash License, https://unsplash.com/license) — NOT Tip Toe Farms' work; darkened mood background of the
+job-request section only, never in the gallery or service cards. No company names, logos, vehicles or uniforms in frame.
+  assets/pines-mood.jpg Sunlit stand of tall pine trunks in morning mist
+                        images.unsplash.com/photo-1425913397330-cf8af2ff40a1 (1600px); photographer page not fetched (Unsplash blocks automated fetches)
+
+Logo mark: simple orange square with a pine tree, drawn in SVG for this preview (no logo of theirs on file).
+Fonts: Anton, Inter, Permanent Marker (Google Fonts, OFL/Apache).

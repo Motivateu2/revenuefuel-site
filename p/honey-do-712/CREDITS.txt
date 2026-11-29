@@ -1,0 +1,13 @@
+Honey Do 712 preview — image credits
+
+ALL PHOTOS ARE THE BUSINESS'S OWN (Honey Do 712 Facebook Page, https://www.facebook.com/p/Honey-Do-712-61551811529242/, saved 2026-11-28 to ~/revenue-fuel/website-ads/desk/photos/honey-do-712/). Confirm use with the owner before launch.
+  assets/hero-fireplace.jpg     TV mounted over a painted-brick fireplace with new mantel (from tv-over-fireplace.jpg, upscaled to 1600px)
+  assets/tv-fireplace-wide.jpg  Same photo, cropped above the ladder/boxes (services card + gallery)
+  assets/entry-steps.jpg        New wood entry stairs with rails (from new-entry-steps.jpg, cropped to remove the car)
+  assets/step-detail.jpg        Close-up of fresh treads and stringer (from step-detail.jpg)
+  assets/tv-mounting-menu.jpg   Their "TV Mounting Services" price card (from tv-mounting-prices.jpg), shown in a dialog
+  assets/og.jpg                 1200x630 share image: crop of tv-over-fireplace.jpg + name set in Arial Black on navy
+
+Logo mark: rebuilt in SVG (check-mark house, navy/sky blue) from the description of their Facebook logo; not a copy of the file.
+Icons: hand-drawn inline SVG. Fonts: Outfit, DM Sans, Caveat (Google Fonts, OFL).
+STOCK: none used.

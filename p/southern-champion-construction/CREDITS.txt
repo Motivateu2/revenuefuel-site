@@ -1,0 +1,20 @@
+Southern Champion Construction preview: image credits
+
+REAL (Southern Champion Construction LLC Facebook Page,
+https://www.facebook.com/p/Southern-Champion-Construction-LLC-61565188844773/, saved 2026-11-29 into
+~/revenue-fuel/website-ads/desk/photos/southern-champion-construction/). The owner's own photos; confirm use before launch.
+Copied unchanged (718x930 / 712x930, already under 1600px):
+  assets/great-room.jpg    <- condo-living-kitchen.jpg  Finished condo great room (granite island, white cabinets, tile, balcony).
+                              Hero (mobile, cropped), desktop hero frame + blurred backdrop, "The work" gallery, og.jpg.
+  assets/hallway.jpg       <- condo-hallway.jpg         Finished hallway (louvered closet doors, tile, recessed lights). Gallery.
+  assets/kitchen-demo.jpg  <- kitchen-demo-before.jpg   Kitchen mid-remodel (cabinets out, soffit opened). Gallery.
+  assets/og.jpg            1200x630 share image built from great-room.jpg with the business name set on a maroon panel.
+  Logo mark: a simple SVG roofline + star in maroon/cream/gold, drawn after the description of their logo
+             (maroon house-roof + star). Not a copy of their original file.
+  Not used: their AI holiday graphic (college mascots).
+
+STOCK (Unsplash License, https://unsplash.com/license). NOT Southern Champion's work; darkened mood background of the
+"Serving the Florida Panhandle" section only, never in the gallery. No company names, logos, vehicles or uniforms in frame.
+  assets/coast.jpg  "seashore during golden hour", Sean Oulashin. https://unsplash.com/photos/KMn4VEeEPR8
+                    (images.unsplash.com/photo-1507525428034-b723cf961d3e, w=1600). Shot on Oahu, not the Panhandle;
+                    the page does not caption it as a place.

@@ -1,0 +1,16 @@
+Yost Outdoor Services preview — image credits
+
+ALL PHOTOS ARE THEIR OWN: saved from the Yost Outdoor Services Facebook Page
+(https://www.facebook.com/profile.php?id=100092245266195) on 2026-11-29. Confirm use with the owner before launch.
+
+  assets/mulch-bed-lamp.jpg     Black-mulch bed, plantings, lamp post (from mulch-bed-lamp.jpg; top 64px cropped to remove the Facebook viewer icons)
+  assets/paver-walkway.jpg      Herringbone paver walkway with charcoal border (from paver-walkway.jpg; unchanged)
+  assets/block-wall-steps.jpg   Block retaining wall + steps by a garage (from block-wall-steps.jpg; right 20% cropped so the house number on the garage trim does not show)
+  assets/capped-block-wall.jpg  Capped multi-tone block wall beside a driveway (from capped-block-wall.jpg; unchanged)
+  assets/skid-steer-stone.jpg   Their mini track loader carrying river stone, truck + trailer behind (from skid-steer-stone.jpg; bottom 20% cropped to remove the photographer's shadow)
+  assets/og.jpg                 1200x630 link preview made from mulch-bed-lamp.jpg with their name set in Archivo Expanded Black
+
+STOCK: none used.
+
+Logo mark: a simple stacked-block icon drawn in SVG for this preview (they have no logo on file). Not their trademark.
+Fonts: Archivo, Inter, Playfair Display (Google Fonts, SIL Open Font License).

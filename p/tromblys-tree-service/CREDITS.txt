@@ -1,0 +1,14 @@
+Trombly's Tree Service preview: image credits
+
+All photos on this page are the business's own, saved from the Trombly's Tree Service Facebook Page
+(https://www.facebook.com/profile.php?id=100072250057922) on 2026-11-28 and supplied in
+~/revenue-fuel/website-ads/desk/photos/tromblys-tree-service/.
+
+assets/crew-yard-job.jpg      Trombly's Tree Service Facebook Page (limbed pine, chipper, dump trailer, tracked loader, crew). Hero, "On the job".
+assets/climber-tall-tree.jpg  Trombly's Tree Service Facebook Page (climber at top of trunk). Services card, "On the job".
+assets/dead-pine-before.jpg   Trombly's Tree Service Facebook Page (dead pine near house and power lines, November). Season section, "On the job".
+assets/og.jpg                 Built for this preview from crew-yard-job.jpg with the business name set on it.
+
+Not used on the page: best-of-flyer.jpg (their own award flyer; reference only for colors and wording).
+No stock photos used. Tree-ring and logo-mark graphics are inline SVG drawn for this preview (not their logo).
+Fonts: Big Shoulders Display and Manrope via Google Fonts (SIL Open Font License).

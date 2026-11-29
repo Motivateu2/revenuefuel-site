@@ -1,0 +1,20 @@
+T+E Landscaping preview — image credits
+
+ALL images are T+E Landscaping's own photos, saved from their Facebook Page
+(https://www.facebook.com/p/TE-lawncare-landscaping-100092174143582/) on 2026-11-29.
+Confirm use with the owner before launch. No stock photos are used.
+
+  assets/hero.jpg      Finished flagpole bed (from flagpole-bed-after.jpg), cropped to remove the
+                       photographer's shadow at the bottom; upscaled to 1040px wide.
+  assets/after.jpg     Same finished bed, cropped to match the before frame (slider "after").
+  assets/before.jpg    Old river-rock flagpole bed with the new outline painted in orange
+                       (from flagpole-bed-before.jpg; Facebook viewer icons cropped off the top).
+  assets/leveling.jpg  Same bed during the job, laser level on a tripod (from flagpole-bed-before-2.jpg;
+                       Facebook viewer icons cropped off the top).
+  assets/mailbox.jpg   Stained wood mailbox post with solar light and planter box (from mailbox-planter.jpg).
+                       The house number on the post was retouched out (wood boards cloned over it) so
+                       no address is shown.
+  assets/og.jpg        1200x630 share image: hero photo + "T+E Landscaping" set in Big Shoulders Display
+                       and DM Sans (Google Fonts, OFL).
+
+Icons: hand-drawn inline SVG. Fonts: Big Shoulders Display, DM Sans, Playfair Display (Google Fonts).

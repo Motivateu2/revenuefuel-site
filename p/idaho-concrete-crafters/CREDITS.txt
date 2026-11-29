@@ -1,0 +1,19 @@
+Idaho Concrete Crafters preview: image credits
+
+ALL page photos are the business's own, saved from their Facebook Page
+(https://www.facebook.com/p/Idaho-Concrete-Crafters-61579242532162/) on 2026-11-29.
+Source files: ~/revenue-fuel/website-ads/desk/photos/idaho-concrete-crafters/
+
+assets/garage-floor.jpg   <- garage-floor-flake.jpg (their promo graphic). Cropped to the photo only: their text box,
+                             their logo and the graphic's border are cut out. Upscaled 2x (Lanczos) for the hero.
+assets/stamped-patio.jpg  <- stamped-patio-stain.jpg. Facebook viewer icons cropped off (top strip and right edge).
+assets/sport-court.jpg    <- sport-court.jpg. Facebook viewer icons cropped off (top strip).
+assets/pool-deck.jpg      <- pool-deck-coating.jpg (unchanged).
+assets/sw-flake.jpg       <- close-up crop of garage-floor-flake.jpg (floor/apron area).
+assets/sw-stamped.jpg     <- close-up crop of stamped-patio-stain.jpg.
+assets/sw-court.jpg       <- close-up crop of sport-court.jpg.
+assets/sw-pool.jpg        <- close-up crop of pool-deck-coating.jpg.
+assets/og.jpg             <- 1200x630 share image made from garage-floor.jpg with their name set in HTML type.
+
+No stock photos are used. The logo is rebuilt in type (Yellowtail + Archivo, Google Fonts); their logo file is not used.
+Icons are inline SVG drawn for this page.

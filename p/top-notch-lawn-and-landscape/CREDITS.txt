@@ -1,0 +1,12 @@
+Images — all are Top Notch Lawn and Landscape's own photos, saved from their Facebook Page
+(https://www.facebook.com/profile.php?id=100063585012816) on 2026-11-29. Cropped to remove Facebook viewer UI; no stock images used.
+
+assets/retaining-wall-driveway.jpg  — capped block retaining wall along a driveway (their Facebook Page)
+assets/retaining-wall-curve.jpg     — curved capped block wall with lantern pillars (their Facebook Page)
+assets/flagstone-patio.jpg          — flagstone-pattern paver patio under a log-home deck (their Facebook Page)
+assets/lighting-deck-night.jpg      — deck/gazebo uplighting at dusk (their Facebook Page)
+assets/lighting-porch-night.jpg     — porch and walkway path lighting at dusk (their Facebook Page)
+assets/og.jpg                       — share image built from retaining-wall-curve.jpg with the business name set on it
+
+Fonts: Archivo and Playfair Display (Google Fonts, SIL Open Font License).
+Logo mark: simple stacked-block icon drawn for this preview (the business has no published logo).

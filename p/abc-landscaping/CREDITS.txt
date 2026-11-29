@@ -1,0 +1,22 @@
+ABC Landscaping (Casper, WY) preview — image credits
+
+REAL — ABC Landscaping's own Facebook Page (https://www.facebook.com/p/ABC-Landscaping-100078629770605/),
+saved 2026-11-28 into desk/photos/abc-landscaping/. The owner's job photos; confirm use with the owner before launch.
+  assets/rock-bed-shrubs.jpg     Front rock bed with trimmed shrubs, block edging, white porch columns, brick house (gallery, first/large)
+  assets/retaining-wall-bed.jpg  Curved block wall with rock bed, blue spruce and birdbath (gallery)
+  assets/rock-bed-side-yard.jpg  Side yard: rock bed along white siding, white vinyl fence, fresh lawn edge (gallery)
+  assets/og.jpg                  1200x630 link-share image built from rock-bed-shrubs.jpg + their name, services and phone set in Archivo/Manrope
+  All three are their native size (554x744); not upscaled.
+
+NOT USED: services-flyer.jpg (their AI-made services flyer) — used only as a text and color reference (blue + green). Never shown.
+
+STOCK — Unsplash License (https://unsplash.com/license). NOT ABC Landscaping's work; used only as darkened mood backgrounds,
+never in the "Our work" gallery. No company names, logos, vehicle lettering or uniforms visible.
+  assets/snow-driveway.jpg     Hero background. "Person shoveling snow" — Filip Mroz (Muskoka, Canada)
+                               https://unsplash.com/photos/person-shoveling-snow-TDiWmXb9-qk
+  assets/snow-brick-house.jpg  Background of the "Snow removal" card. "Person using snow blower in front of brick house" — Nellie Adamyan
+                               https://unsplash.com/photos/person-using-snow-blower-in-front-of-brick-house-QpuckrL3QmM
+  (both copied from earlier Revenue Fuel previews, groomes-landscaping/assets/work-1.jpg and exquisite-groundskeeping/assets/svc-snow.jpg)
+
+DRAWN FOR THIS PAGE: the round mountain-and-grass mark, the mountain ridge in the hero, all icons (inline SVG), and the snowfall (CSS/JS).
+The mark is NOT their logo; they have no logo beyond the flyer's text treatment.

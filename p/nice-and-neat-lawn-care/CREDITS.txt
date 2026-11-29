@@ -1,0 +1,13 @@
+Images used on the Nice & Neat Lawn Care preview
+All photos belong to Nice & Neat Lawn Care, LLC, saved from the business's own Facebook Page
+(https://www.facebook.com/profile.php?id=100063451786746) on 2026-11-28. No stock photos are used.
+
+assets/leaf-vac-trailers.jpg    their photo: leaf vacuum units on trailers with LEAF REMOVAL sign (hero, gallery). Cropped to remove Facebook carousel arrows.
+assets/cleared-walkway.jpg      their photo: front walk and lawn cleared of leaves (gallery, final call-to-action background). Cropped to remove carousel arrows.
+assets/cleared-backyard-shed.jpg their photo: backyard cleared, red shed (gallery). Cropped to remove carousel arrows.
+assets/cleared-yard.jpg         their photo: side yard cleared (gallery). Right ~20% cropped to remove the photographer's shadow and carousel arrows.
+assets/crew.jpg                 their photo: crew in matching pink shirts by a truck (crew section). Cropped from a phone screenshot to the photo area only.
+assets/og.jpg                   1200x630 share image made from their leaf-vac-trailers.jpg with the business name set on it.
+
+Icons and the service-area map are hand-drawn inline SVG (no third-party images).
+Fonts: Archivo, Inter, Playfair Display (Google Fonts, SIL Open Font License).

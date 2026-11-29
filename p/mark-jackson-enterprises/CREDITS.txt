@@ -1,0 +1,10 @@
+All photos are the business's own, saved from the Mark Jackson Enterprise Inc. Facebook Page
+(https://www.facebook.com/Markjacksonenterprise/) on 2026-11-29, cropped to remove Facebook viewer UI:
+- assets/vinyl-privacy-backyard.jpg  white vinyl privacy fence around a backyard (hero, gallery, og.jpg background)
+- assets/vinyl-privacy-street.jpg    white woodgrain vinyl privacy fence along a sidewalk (feature, gallery, contact band background)
+- assets/wood-lattice-gate.jpg       wood privacy fence with lattice top and double gate (fencing card, feature, gallery)
+- assets/kitchen-remodel.jpg         kitchen remodel, brightened (remodeling card, gallery)
+- assets/og.jpg                      1200x630 share image built from vinyl-privacy-backyard.jpg with their name set in Archivo
+
+No stock photos used. The flooring card art is drawn in CSS (no image).
+Fonts: Archivo and Inter (Google Fonts, SIL OFL).

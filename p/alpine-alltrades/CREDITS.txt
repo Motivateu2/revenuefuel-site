@@ -1,0 +1,11 @@
+Alpine Alltrades Inc. preview — image credits
+
+Business's own photos (saved from their Facebook Page, https://www.facebook.com/Alpinealltrades, 2026-11-29; Facebook viewer UI cropped off):
+- assets/walk-in-shower.jpg — curbless walk-in shower with sliding glass doors (their post)
+- assets/bathroom-vanity.jpg — same bathroom: frosted glass door, shaker vanity (cropped to leave out the homeowner's toiletries)
+- assets/bypass-mirror-doors.jpg — mirrored bypass closet doors replacing metal bifolds (their post)
+- assets/siding-repair.jpg — lap siding repair (their photo)
+- assets/og.jpg — link-preview card made from assets/walk-in-shower.jpg with their name and phone
+
+Logo mark on the page is a simplified SVG redraw of the mountain mark on their Facebook logo card.
+No stock photos used.

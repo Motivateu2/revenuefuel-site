@@ -949,3 +949,13 @@ footer .brand-sub { display: block; margin-top: 9px; font-family: var(--sans); f
 }
 .back { white-space: nowrap; }
 .pay-methods { display: block; }
+
+/* real proof: Booksy rating */
+.proof { display: inline-flex; align-items: center; gap: 8px; min-height: 36px; margin-top: 6px; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--bone-2); }
+.proof span { color: var(--gold); letter-spacing: 0; }
+.proof:hover { color: var(--gold); }
+.f-social { margin-top: 14px !important; }
+.f-social a { color: var(--bone-2); font-size: 14px; letter-spacing: .04em; }
+.f-social a:hover { color: var(--gold); }
+@media (max-width: 600px) and (max-height: 700px) { .proof { display: none; } }
+html, body { overflow-x: clip; }

@@ -14,6 +14,7 @@
   var DAYS_LONG = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
   var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   var MONTHS_LONG = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  var BRAND = (window.TF_BRAND && window.TF_BRAND.name) || 'Thomas Fugate';
   var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var store = {
     get: function (k) { try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch (e) { return null; } },
@@ -113,9 +114,14 @@
     f.textContent = fo ? longDay(fo) + '.' : 'by waitlist.';
   }
 
+  function renderProof() {
+    $$('[data-rating]').forEach(function (el) { el.innerHTML = '<span aria-hidden="true">★</span> ' + esc(C.rating.score) + ' on ' + esc(C.rating.source) + ' · ' + C.rating.count + ' reviews'; el.href = C.booksy; });
+    $$('[data-instagram]').forEach(function (el) { el.href = C.instagram; });
+  }
+
   /* ---------------- page rendering ---------------- */
   function renderMenu() {
-    var cols = [[C.categories[0], C.categories[1]], [C.categories[2], C.categories[3]]];
+    var half = Math.ceil(C.categories.length / 2), cols = [C.categories.slice(0, half), C.categories.slice(half)];
     $('#menuCols').innerHTML = cols.map(function (cats) {
       return '<div>' + cats.map(function (cat) {
         return '<div class="menu-group"><h3>' + esc(cat) + '</h3>' + C.services.filter(function (s) { return s.cat === cat; }).map(function (s) {
@@ -124,6 +130,7 @@
         }).join('') + '</div>';
       }).join('') + '</div>';
     }).join('');
+    var ag = $('.addons-group'); if (ag) ag.hidden = !C.addons.length;
     $('#addonList').innerHTML = C.addons.map(function (a) { return '<span><em>' + esc(a.name) + '</em><b>+' + money(a.price) + '</b></span>'; }).join('');
   }
   var TERM = 'charter', tiersShown = false, ROMAN = ['I', 'II', 'III', 'IV'];
@@ -395,6 +402,7 @@
       html += '</div>';
     });
     $('#svcOptions').innerHTML = html;
+    $('#addonOptions').parentElement.hidden = !C.addons.length;
     $('#addonOptions').innerHTML = C.addons.map(function (a) {
       var on = S.addons.indexOf(a.id) > -1;
       return '<label class="opt check' + (on ? ' on' : '') + '" data-addon="' + a.id + '"><input type="checkbox"' + (on ? ' checked' : '') + '><span class="tick"></span>' +
@@ -473,7 +481,7 @@
 
   /* ---- step: waitlist ---- */
   function renderWaitlist() {
-    var pick = ['signature', 'fade', 'locs', 'cutbeard', 'lineup', 'executive'];
+    var pick = ['signature', 'cutbeard', 'shavebeard', 'quick', 'beard', 'plusone'];
     $('#wSvc').innerHTML = pick.map(function (id) { var s = svcById(id); return '<button type="button" class="tip' + (S.wSvc === id ? ' on' : '') + '" aria-pressed="' + (S.wSvc === id) + '" data-wsvc="' + id + '">' + esc(bare(s.name)) + '</button>'; }).join('');
     var open = [2, 3, 4, 5, 6].filter(function (d) { return C.hours[d]; });
     var wd = $('#wDays'); wd.style.gridTemplateColumns = 'repeat(' + open.length + ',1fr)';
@@ -552,7 +560,7 @@
         '<p class="sum-empty" style="margin-top:22px">Nothing is charged to join. When a matching time opens, Tom texts you; reply to claim it.</p>';
     } else if (S.flow === 'gift') {
       $('#sumTitle').textContent = 'Your gift';
-      body = '<div class="sum-lines"><div class="sum-line"><span>Thomas Fugate gift card</span><span>' + money(S.giftAmt) + '</span></div><div class="sum-line muted"><span>Delivery</span><span>By email</span></div></div>';
+      body = '<div class="sum-lines"><div class="sum-line"><span>' + esc(BRAND) + ' gift card</span><span>' + money(S.giftAmt) + '</span></div><div class="sum-line muted"><span>Delivery</span><span>By email</span></div></div>';
       tot = '<div class="row big"><span>Due today</span><span>' + money(S.giftAmt) + '</span></div>';
     } else {
       $('#sumTitle').textContent = T.charter ? C.charter.name : 'Your standing';
@@ -702,7 +710,7 @@
     var ics = $('#icsBtn'); if (ics) ics.addEventListener('click', downloadIcs);
   }
   function ticket(rows) {
-    return '<div class="ticket"><div class="ticket-brand"><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><use href="#tf"/></svg><span>Thomas Fugate</span></div>' +
+    return '<div class="ticket"><div class="ticket-brand"><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><use href="#tf"/></svg><span>' + esc(BRAND) + '</span></div>' +
       rows.map(function (r) { return '<div class="ticket-row"><span>' + r[0] + '</span><span>' + r[1] + '</span></div>'; }).join('') + '</div>';
   }
   function downloadIcs() {
@@ -712,8 +720,8 @@
     var f = function (x) { return x.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, ''); };
     var ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Thomas Fugate//Reservations//EN', 'BEGIN:VEVENT',
       'UID:' + S.code + '@thomasfugate', 'DTSTAMP:' + f(new Date()), 'DTSTART:' + f(start), 'DTEND:' + f(end),
-      'SUMMARY:' + svc.name + ' with Thomas Fugate', 'DESCRIPTION:Confirmation ' + S.code + '. The suite address arrives by text the day before.',
-      'LOCATION:Cincinnati\\, Ohio', 'BEGIN:VALARM', 'TRIGGER:-PT2H', 'ACTION:DISPLAY', 'DESCRIPTION:Thomas Fugate in 2 hours', 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
+      'SUMMARY:' + svc.name + ' with ' + BRAND, 'DESCRIPTION:Confirmation ' + S.code + '. The suite address arrives by text the day before.',
+      'LOCATION:Cincinnati\\, Ohio', 'BEGIN:VALARM', 'TRIGGER:-PT2H', 'ACTION:DISPLAY', 'DESCRIPTION:' + BRAND + ' in 2 hours', 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
     var a = document.createElement('a'), url = URL.createObjectURL(new Blob([ics], { type: 'text/calendar' }));
     a.href = url; a.download = 'thomas-fugate-' + S.date + '.ics';
     document.body.appendChild(a); a.click(); a.remove();
@@ -815,7 +823,7 @@
 
   /* ---------------- boot ---------------- */
   try {
-    renderMenu(); renderTiers(); renderHours(); renderWeek(); renderNextOpening();
+    renderMenu(); renderTiers(); renderHours(); renderWeek(); renderNextOpening(); renderProof();
     wire(); navBehaviour(); reveal(); lightbox(); intro();
     window.__tfBooted = true;
     if (location.hash && document.querySelector(location.hash)) setTimeout(function () { document.querySelector(location.hash).scrollIntoView(); }, 60);

@@ -1,0 +1,72 @@
+/* =====================================================================
+   TOMMY TAPERZ — version 3: barber red, white and blue
+   Loaded after ../assets/styles.css and ../taperz/taperz.css.
+   Red replaces gold as the accent (a brighter red for text, so it passes
+   contrast on black); navy is the second colour; a slow-moving barber-pole
+   stripe ties it together.
+   ===================================================================== */
+:root {
+  --red: #c4262d;          /* fills, stripes */
+  --red-text: #e8494f;     /* text-safe red on black (~5:1) */
+  --navy: #22407a;
+  --blue: #3a66c2;
+  --gold: var(--red-text);
+  --gold-2: #f07c80;
+  --gold-3: #8e1d22;
+  --hair: rgba(232,73,79,.36);
+  --pole: repeating-linear-gradient(-45deg, #d4343a 0 12px, #f3f0ea 12px 22px, #3a66c2 22px 34px, #f3f0ea 34px 44px);
+}
+
+/* ---------- the moving pole stripe ---------- */
+.pole-strip { height: 8px; background: var(--pole); background-size: 62.2px 100%; animation: poleSpin 2.6s linear infinite; }
+@keyframes poleSpin { to { background-position: 62.2px 0; } }
+.hero-pole { position: absolute; left: 0; right: 0; bottom: 0; z-index: 3; }
+.receipt-pole { position: absolute; left: 0; right: 0; top: 0; height: 7px; }
+.tz-receipt { padding-top: 34px !important; }
+footer .pole-strip { margin-top: -80px; margin-bottom: 72px; }
+.tz .preloader .pl-line { background: var(--pole); height: 4px; }
+@media (prefers-reduced-motion: reduce) { .pole-strip { animation: none; } }
+
+/* ---------- accents ---------- */
+.tz .btn::before { background: var(--red); }
+.tz .btn:hover { color: #fff; border-color: var(--red); }
+.tz .btn.ghost::before { background: var(--bone); }
+.tz .btn.ghost:hover { color: var(--onyx); border-color: var(--bone); }
+.tz-sticker { background: var(--red); color: #fff; }
+.tz .wd.booked .dn { text-decoration-color: rgba(232,73,79,.75); }
+.tz .proof span { color: var(--red-text); }
+
+/* the hero taper bars go red, white, blue, red */
+.tz-bars b:nth-child(1) { background: var(--red); }
+.tz-bars b:nth-child(2) { background: var(--bone); }
+.tz-bars b:nth-child(3) { background: var(--blue); }
+.tz-bars b:nth-child(4) { background: var(--red); }
+
+/* marquee separators alternate red and blue */
+.tz-marquee span::after { background: var(--red); }
+.tz-marquee span:nth-child(even)::after { background: var(--blue); }
+
+/* receipt section headings in deep red, prices stay black */
+.tz-receipt .menu-group h3 { color: #a11d23; }
+.tz-receipt .svc-book:hover { color: #a11d23; }
+
+/* reviews: first in red, second in light blue (large type only) */
+.tz-review:first-child p { color: var(--red-text); }
+.tz-review:nth-child(2) { border-color: rgba(58,102,194,.45); }
+
+/* members: the featured card goes navy */
+.tz .tier.feature { background: linear-gradient(145deg, #172647 0%, #0b0e17 55%, #14213f 100%); border-color: var(--blue); }
+.tz .tier.feature::after { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 5px; background: var(--pole); border-radius: 14px 14px 0 0; }
+.tz .tier { position: relative; overflow: hidden; }
+.tz .term-toggle button.on { background: var(--bone); color: var(--onyx); }
+
+/* gift card: pole edge, navy sheen */
+.tz .tz-card { background: repeating-linear-gradient(135deg, rgba(255,255,255,.018) 0 2px, transparent 2px 6px), linear-gradient(150deg, #1b2034 0%, #0a0a0d 55%, #171a28 100%); }
+.tz .tz-card::before { background: var(--pole); height: 8px; }
+.tz .tz-card .gcard-amt { color: var(--red-text); }
+
+/* drawer + footer */
+.tz .opt.on { border-color: var(--red-text); }
+.tz .f-word { -webkit-text-stroke: 1.5px rgba(232,73,79,.42); }
+.tz .f-grid h4 { color: var(--red-text); }
+.tz footer .brand-sub { color: var(--blue); }

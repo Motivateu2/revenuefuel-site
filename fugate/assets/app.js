@@ -115,7 +115,7 @@
   }
 
   function renderProof() {
-    $$('[data-rating]').forEach(function (el) { el.innerHTML = '<span aria-hidden="true">★</span> ' + esc(C.rating.score) + ' on ' + esc(C.rating.source) + ' · ' + C.rating.count + ' reviews'; el.href = C.booksy; });
+    $$('[data-rating]').forEach(function (el) { el.innerHTML = '<span aria-hidden="true">★</span> ' + esc(C.rating.score) + ' · ' + C.rating.count + ' five-star reviews'; });
     $$('[data-instagram]').forEach(function (el) { el.href = C.instagram; });
   }
 
@@ -814,6 +814,10 @@
     $$('#giftAmounts .amt').forEach(function (b) {
       b.addEventListener('click', function () { $$('#giftAmounts .amt').forEach(function (x) { var on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on); }); S.giftAmt = +b.dataset.amt; });
     });
+    var onAmt = $('#giftAmounts .amt.on'); if (onAmt) S.giftAmt = +onAmt.dataset.amt;
+    var showAmt = function () { $$('[data-gift-amt]').forEach(function (el) { el.textContent = money(S.giftAmt); }); };
+    showAmt();
+    $$('#giftAmounts .amt').forEach(function (b) { b.addEventListener('click', showAmt); });
     $('#giftBtn').addEventListener('click', function () { openRsv('gift', { amt: S.giftAmt }); });
 
     // returning from Stripe Checkout

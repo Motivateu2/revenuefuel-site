@@ -168,3 +168,14 @@ html, body { overflow-x: clip; }
 .tz-bars { display: flex; margin: .14em 0 0; width: .7em; }
 @media (min-width: 601px) { .tz-word { font-size: clamp(5rem, min(16vw, 19vh), 13rem); } .tz-hero-copy { padding-bottom: 32px; } }
 @media (min-width: 601px) { .tz-word { font-size: clamp(5rem, min(15vw, 16vh), 12rem); } .tz-hero-copy { padding-top: 112px; } }
+
+/* ---------- gift card visual (Tommy Taperz) ---------- */
+.tz .tz-card { border-radius: 16px; transform: rotate(-5deg); border: 1px solid rgba(243,240,234,.14);
+  background: repeating-linear-gradient(135deg, rgba(255,255,255,.018) 0 2px, transparent 2px 6px), linear-gradient(150deg, #202020 0%, #0a0a0a 55%, #181818 100%); }
+.tz .tz-card::before { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 6px; background: var(--gold); }
+.tz-card-top { display: flex; justify-content: space-between; align-items: center; }
+.tz .tz-card .gcard-mark { width: 16%; }
+.tz-card-no { font-family: var(--mono); font-size: clamp(8px, 2.2vw, 10px); letter-spacing: .1em; color: var(--smoke); }
+.tz .tz-card .gcard-name { font-family: var(--display); font-stretch: 100%; font-weight: 900; font-size: clamp(30px, 8.5vw, 46px); line-height: .86; letter-spacing: .01em; color: var(--bone); background: none; -webkit-background-clip: border-box; background-clip: border-box; }
+.tz .tz-card .gcard-kind { font-family: var(--mono); letter-spacing: .1em; color: var(--smoke); }
+.tz .tz-card .gcard-amt { font-family: var(--display); font-weight: 800; color: var(--gold); font-size: clamp(24px, 6.5vw, 34px); }

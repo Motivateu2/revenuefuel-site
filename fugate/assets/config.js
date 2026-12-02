@@ -39,10 +39,9 @@ window.TF_CONFIG = {
   bookedOutDays: 15,
   demand: 0.6,
 
-  // Real menu: matches Tom's Booksy profile (checked Dec 2, 2026). Keep these in step with Booksy.
-  booksy: 'https://booksy.com/en-us/1002507_thomas-fugate-barber_barber-shop_134590_cincinnati',
+  // Tom's current menu and prices (Dec 2, 2026).
   instagram: 'https://www.instagram.com/tommy.taperz/',
-  rating: { score: '5.0', count: 21, source: 'Booksy' },
+  rating: { score: '5.0', count: 21 },
 
   categories: ['Cuts', 'Beard & Shave', 'Bring Someone'],
 

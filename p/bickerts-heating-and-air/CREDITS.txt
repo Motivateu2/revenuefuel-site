@@ -1,0 +1,19 @@
+Bickert's Heating & Air Conditioning preview: image credits
+All photos are Bickert's own, downloaded from their current website (http://bickertshvac.com/). Resized only. Base URL: http://bickertshvac.com/uploads/3/4/2/3/34239767/
+assets/rooftop-unit.jpg        <- outside-unit-2_orig.jpg (Services page)
+assets/crew-and-trucks.jpg     <- published/crew-trucks-2017_5.jpeg (Experience page)
+assets/attic-air-handler.jpg   <- attic_orig.jpg (About/home page)
+assets/boiler-piping.jpg       <- basement-2_orig.jpg (About/home page)
+assets/boiler-green.jpg        <- basement.jpg (Experience page)
+assets/wall-hung-boiler.jpg    <- basement-3_orig.jpg (Experience page gallery)
+assets/furnace-install.jpg     <- basement-unit-2_orig.jpg (Experience page gallery)
+assets/boiler-stone-cellar.jpg <- basement-unit_orig.jpg (Experience page gallery)
+assets/tech-boiler.jpg         <- dylan_orig.jpg (Services page)
+assets/tech-mini-split.jpg     <- dylan-mini-split_orig.jpg (Experience page gallery)
+assets/mini-split-outdoor.jpg  <- mini-split_orig.jpg (Experience page gallery)
+assets/wall-units.jpg          <- outside-wall_orig.jpg (Services page)
+assets/ac-condenser-snow.jpg   <- img-14321_1.jpg (Brands page)
+assets/logo.png                <- 9715310_orig.png (Brands page), background whitened
+assets/og.jpg                  <- built from rooftop-unit.jpg with text overlay
+Sun-and-snowflake nav mark: inline SVG drawn for this page after their logo.
+No stock photos used.

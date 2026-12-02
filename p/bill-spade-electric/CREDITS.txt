@@ -1,0 +1,19 @@
+Bill Spade Electric, Heating & Cooling · preview image credits
+
+All photos are the business's own, from the picture gallery on https://billspade.com/testimonials___picture_gallery
+(files served from https://billspade.com/i/u/6142719/i/pdir/76/). Captions follow their gallery captions.
+- assets/drill-rig.jpg          <- img_4234.jpg  "Geothermal Drilling Installation In Tight Area #1"
+- assets/loop-trench.jpg        <- geothermal_pictures_020.jpg  "Geothermal Ground Loop Installation"
+- assets/radiant-truck-bay.jpg  <- 2007_020.jpg  "Radiant Floor Loops in Green Township Fire Department's Truck Bay"
+- assets/geo-unit-hotwater.jpg  <- tomdeish.jpg  "Geothermal Installation With Supplemental Domestic Hot Water"
+- assets/customer-system.jpg    <- sims.jpg  "J. Sims Oxford Ohio"
+- assets/hot-fusion.jpg         <- geothermal_pictures_004.jpg  "Geothermal Hot Fusion Connection"
+- assets/geo-under-stairs.jpg   <- img_4242.jpg  "2.5 Ton Geothermal Installation Under Basement Stairs"
+Not used: img_4226.jpg (drill rig shows the rig maker's "REICHdrill" name).
+
+Logo: assets/logo.png is their header logo (https://billspade.com/zirw/164/i/u/6142719/i/menu/title.png);
+assets/mark.png is the swirl icon cropped from it.
+assets/og.jpg: composed for this preview from their logo mark and drill-rig.jpg.
+Loop cross-section and icons: drawn in inline SVG for this page.
+No stock photos used.
+Fonts: Sora, IBM Plex Sans, IBM Plex Mono (Google Fonts, OFL).

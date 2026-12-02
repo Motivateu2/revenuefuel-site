@@ -1,0 +1,15 @@
+Images in assets/ (all from their own site, https://nevesplumbing.com/; no stock photos used)
+
+  neves-logo.png     their logo                                   https://nevesplumbing.com/assets/images/Neves_Plumbing_Logo-Vector_2.36562520_logo.png
+  neves-shop.jpg     their Danbury building (home page photo)     https://nevesplumbing.com/assets/images/Neves_Building.27974132_std.gif (native 296x241, shown small)
+  bath-1.jpg         showcase "Bathroom Renovation"               https://nevesplumbing.com/assets/images/247781_504815236214069_53238126_n.26080359_large.jpg
+  bath-2.jpg         showcase "Bathroom Renovation"               https://nevesplumbing.com/assets/images/381007_504815266214066_1609714419_n.26081103_large.jpg
+  kitchen-1.jpg      showcase "Kitchen Renovation"                https://nevesplumbing.com/assets/images/316871_504815326214060_1562841144_n.26081133_large.jpg
+  kitchen-2.jpg      showcase "Kitchen Renovation"                https://nevesplumbing.com/assets/images/546291_504814179547508_1823816301_n.26081154_large.jpg
+  (Their showcase page presents these four as "representing some of our work and collaboration with our builders". They look like builder/magazine photos; Jason may want to confirm they're OK to reuse.)
+
+GENERATED
+  og.jpg             1200x630 share card from the page's type, logo and neves-shop.jpg.
+  Pipe line-art in the hero and icons are inline SVG drawn for this page.
+
+Fonts: Kanit, Instrument Sans (Google Fonts, OFL).

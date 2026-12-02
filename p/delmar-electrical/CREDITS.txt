@@ -1,0 +1,14 @@
+Delmar Electrical Contractors · preview image credits
+
+All photos come from the business's own website, https://delmarelectrical.com/ (the Word-exported image files).
+The beveled Word picture frames were cropped off. Photos are small originals and are used at small sizes.
+- assets/shop.jpg           <- CONTACT%20US5522_files/image005.png (Contact page: the Delmar Electric shop).
+                               The street number on the door awning was painted out so no street address shows.
+- assets/switchgear.jpg     <- Projects_files/image003.png (Projects page: switchgear)
+- assets/control-parts.jpg  <- Services_files/image004.png (Services page: control components)
+- assets/og.jpg: composed for this preview from control-parts.jpg.
+
+The site has no logo, so the "DELMAR" wordmark and the ladder-logic contact mark are set in type and inline SVG
+for this page and are not their trademark. Icons and the ladder-logic graphics are drawn in inline SVG.
+No stock photos used.
+Fonts: Chakra Petch, Inter Tight, JetBrains Mono (Google Fonts, OFL).

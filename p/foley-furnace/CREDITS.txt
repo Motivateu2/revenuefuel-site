@@ -1,0 +1,18 @@
+Images in assets/
+
+THEIRS
+  foley-logo.png, foley-logo-white.png   their logo, from http://foleyfurnace.com/images/Foley_Logo.gif (585x252), background removed; white version recolored for the dark page.
+
+They have no photos anywhere online that I could find, so there is no gallery.
+
+STOCK (Unsplash License, https://unsplash.com/license). Mood/background only, never shown as their work:
+  winter-house.jpg    "brown and white house near trees during night time", Yassine Khalfalli
+                      https://unsplash.com/photos/brown-and-white-house-near-trees-during-night-time-8uoxttsn3kg (images.unsplash.com/photo-1606879247964-21fce6c7031e). Hero arch window + og image.
+  chimney-smoke.jpg   "smoke coming out of a chimney on top of a house", Julian Hochgesang
+                      https://unsplash.com/photos/smoke-coming-out-of-a-chimney-on-top-of-a-house-mk9kC-klh5o (images.unsplash.com/photo-1671438137297-b28c6927c274). Contact section background at 35% opacity.
+
+GENERATED
+  og.jpg              1200x630 share card from the page's type, logo and winter-house.jpg.
+  Flame mark and service icons are inline SVG drawn for this page.
+
+Fonts: Big Shoulders Display, Figtree (Google Fonts, OFL).

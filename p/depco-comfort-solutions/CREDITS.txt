@@ -1,0 +1,14 @@
+Images in assets/
+
+THEIRS: none. Every photo on depcocomfort.com is a stock image, so none are shown as their work. The wordmark is rebuilt in SVG type from their logo (http://depcocomfort.com/images/stories/depco-comfort-logo-top-left.png).
+
+STOCK (Unsplash License, https://unsplash.com/license). Mood/background only, never shown as their work:
+  colonial-house.jpg   "A colonial-style white house with dark shutters", Brett Wharton
+                       https://unsplash.com/photos/DBbSEEwIFU0 (images.unsplash.com/photo-1776794613474-5dad28ddd7de). Hero photo panel + og image.
+  fan-grille.jpg       "Close-up of a black circular grate with horizontal slats", Mike Hindle
+                       https://unsplash.com/photos/close-up-of-a-black-circular-grate-with-horizontal-slats-rUbFviNKT_w (images.unsplash.com/photo-1756482681036-73b894513086). "Why DEPCO" background at 18% opacity.
+
+GENERATED
+  og.jpg               1200x630 share card from the page's type and colonial-house.jpg.
+
+Fonts: Archivo, Manrope (Google Fonts, OFL).

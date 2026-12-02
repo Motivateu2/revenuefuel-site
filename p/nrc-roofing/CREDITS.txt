@@ -1,0 +1,18 @@
+NRC Roofing Inc. preview: image credits
+All photos below are NRC Roofing's own photos, downloaded from their current website (http://www.nrcroofinginc.com/). Resized only.
+assets/hero-flat-roof.jpg      <- http://www.nrcroofinginc.com/20180822_075415.jpg (Photo Gallery page)
+assets/resheeting.jpg          <- http://www.nrcroofinginc.com/654_bowles_002.jpg (Services page, captioned "Re-sheeting")
+assets/recoating.jpg           <- http://www.nrcroofinginc.com/autozone_006.jpg (Services page, captioned "Recoating")
+assets/sleeper-system.jpg      <- http://www.nrcroofinginc.com/Matlavage_004.jpg (Services page, captioned "Sleeper System")
+assets/metal-roof-1.jpg        <- http://www.nrcroofinginc.com/2500_arrowhead_002.jpg (Photo Gallery)
+assets/metal-roof-2.jpg        <- http://www.nrcroofinginc.com/2500_arrowhead_012.jpg (Photo Gallery)
+assets/job-minden.jpg          <- http://www.nrcroofinginc.com/LDS__Minden_002.jpg (Photo Gallery)
+assets/job-house.jpg           <- http://www.nrcroofinginc.com/anderson_004.jpg (Photo Gallery)
+assets/job-commercial-1.jpg    <- http://www.nrcroofinginc.com/autozone_001.jpg (Photo Gallery)
+assets/job-commercial-2.jpg    <- http://www.nrcroofinginc.com/autozone_005.jpg (Photo Gallery)
+assets/job-commercial-3.jpg    <- http://www.nrcroofinginc.com/executive_inn_001.jpg (Photo Gallery)
+assets/crew-membrane.jpg       <- http://www.nrcroofinginc.com/executive_inn_024.jpg (Photo Gallery)
+assets/og.jpg                  <- built from hero-flat-roof.jpg with text overlay
+Logo mark: inline SVG redrawn from their logo (Nevada outline with "NRC"), http://www.nrcroofinginc.com/publishImages/index~~element31.jpg
+Mountain illustration on the "Snow, ice & airflow" card and the Nevada map: inline SVG drawn for this page.
+No stock photos used.

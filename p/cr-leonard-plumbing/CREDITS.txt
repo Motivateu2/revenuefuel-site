@@ -1,0 +1,16 @@
+C.R. Leonard Plumbing & Heating, Inc. · preview image credits
+
+All photos come from the business's own website (http://crleonardplumbing.com/images/). None of them are the
+"shutterstock_*" stock files their site also uses; those were left out.
+- assets/office.jpg          <- images/crl_building.jpg (their office/shop building, home page). The street number
+                                on the door glass was retouched out so no street address shows.
+- assets/pipe-labels.jpg     <- images/terms.jpg (same scene as images/service3.jpg: labeled domestic water lines)
+- assets/rooftop-piping.jpg  <- images/service2.jpg (Services page)
+- assets/sink.jpg            <- images/privacy.jpg (same scene as images/service1.jpg, Services page)
+- assets/logo.png            <- images/crlogo.png
+- assets/og.jpg: composed for this preview from their logo and office.jpg.
+
+Icons, pipe-marker labels and backgrounds: drawn in CSS/inline SVG for this page.
+Union and association logos on their About page were not used (names given as text only).
+No stock photos used.
+Fonts: Saira Condensed, Public Sans (Google Fonts, OFL).

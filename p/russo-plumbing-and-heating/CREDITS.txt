@@ -1,0 +1,17 @@
+Images in assets/
+
+THEIRS (from their current site, http://rdrussoplumbing.com/)
+  russo-team.jpg       group photo of the Russo family/team    http://rdrussoplumbing.com/Home_Page/GroupPic.JPG (resized to 1600px)
+  boiler-install.jpg   boiler room with wall-hung boiler      http://rdrussoplumbing.com/Home_Page/imag006.GIF (native 228x269, shown small)
+  logo.png             their logo (kept for reference; the page sets the wordmark in type)  http://rdrussoplumbing.com/Home_Page/imag003.gif
+
+STOCK (Unsplash License, https://unsplash.com/license). Mood/background only, never shown as their work:
+  copper-pipes.jpg     "Copper pipes forming a cross shape on blue background", Zach M
+                       https://unsplash.com/photos/copper-pipes-forming-a-cross-shape-on-blue-background-h5If_bg7898 (images.unsplash.com/photo-1769376695235-d3253548a5d7). Hero + og background, darkened.
+  radiator-valve.jpg   "A vintage cast iron radiator with an ornate metal valve handle", Yuanzheng Xiang
+                       https://unsplash.com/photos/vintage-cast-iron-radiator-valve-AGq9nhgaMRQ (images.unsplash.com/photo-1788469161958-60a29310c780). High-efficiency band background, darkened.
+
+GENERATED
+  og.jpg               1200x630 share card rendered from the page's own type and the copper-pipes background.
+
+Fonts: DM Serif Display, Public Sans, IBM Plex Mono (Google Fonts, OFL).

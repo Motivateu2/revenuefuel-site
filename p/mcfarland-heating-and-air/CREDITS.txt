@@ -1,0 +1,10 @@
+McFarland Heating & Air preview: image credits
+McFarland's current site (http://mcfarlandhvac.com/) has no photos of their own work, crew or trucks (only a stock thermostat shot, coupon graphics and a PUD badge), so no photos are presented as their work.
+
+STOCK (Unsplash License, https://unsplash.com/license), used ONLY as darkened background texture, never as McFarland's work, crew or equipment:
+assets/bg-forest.jpg   Misty evergreen forest with light rays: images.unsplash.com/photo-1448375240586-882707db888b  (hero background; also the base of assets/og.jpg)
+assets/bg-pines.jpg    Stand of tall pine trunks in morning light: images.unsplash.com/photo-1425913397330-cf8af2ff40a1  (background of the "Ductless heat pumps" card)
+
+assets/og.jpg          built from bg-forest.jpg with text overlay
+Flame-and-snowflake mark: inline SVG drawn for this page after their logo (red flame + blue snowflake), http://mcfarlandhvac.com/uploads/3/4/4/1/34411054/6438384_orig.jpg
+Initial avatars (H, J, A) and all icons: drawn in CSS/SVG for this page.

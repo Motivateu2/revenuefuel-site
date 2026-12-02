@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>Thomas Fugate — Private Barber · Cincinnati</title>
+<meta name="description" content="Thomas Fugate, private barber in Cincinnati. Razor-straight line-ups, skin fades, loc work, beard sculpting and hot towel shaves. By appointment only.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b0a09">
+<meta property="og:title" content="Thomas Fugate — Private Barber, Cincinnati">
+<meta property="og:description" content="Private barber in Cincinnati. Razor line-ups, fades and loc work, by appointment.">
+<meta property="og:image" content="assets/img/shave-ritual.jpg">
+<link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<style>html,body{background:#0b0a09;color:#ede6da}</style>
+<script>
+  /* reveal animations and the loading screen only run when the app boots; if a script fails, the page still shows */
+  document.documentElement.classList.add('js');
+  setTimeout(function () { if (!window.__tfBooted) document.documentElement.classList.remove('js'); }, 4000);
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,200..400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<script src="/rf-track.js" defer></script>
+<link rel="stylesheet" href="assets/styles.css?v=17">
+</head>
+<body>
+<a class="skip" href="#top">Skip to content</a>
+
+<!-- monogram symbol, reused everywhere -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="tf" viewBox="0 0 120 120">
+    <g fill="currentColor">
+      <rect x="59.6" y="0" width="0.8" height="31"/><rect x="59.6" y="90" width="0.8" height="30"/>
+      <circle cx="60" cy="60" r="53" fill="none" stroke="currentColor" stroke-width="1"/>
+      <rect x="31" y="31" width="58" height="2.4"/><rect x="31" y="31" width="2.2" height="11"/><rect x="86.8" y="31" width="2.2" height="11"/>
+      <rect x="55.4" y="31" width="9.2" height="58"/>
+      <rect x="64.6" y="57" width="16" height="2.4"/><rect x="78.6" y="52.5" width="2" height="11.5"/>
+      <rect x="47" y="87.4" width="26" height="2.2"/>
+    </g>
+  </symbol>
+</svg>
+
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="pl-line"></div>
+  <svg class="pl-mark brand-mark" viewBox="0 0 120 120" focusable="false"><use href="#tf"/></svg>
+  <span class="pl-name">Thomas Fugate</span>
+</div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a href="#top" class="brand" aria-label="Thomas Fugate, home">
+      <svg class="brand-mark" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><use href="#tf"/></svg>
+      <span class="brand-name">Thomas Fugate</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#craft">The Craft</a></li>
+      <li><a href="#work">The Work</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#standing">Standing</a></li>
+      <li><a href="#gift">Gift</a></li>
+    </ul>
+    <div class="nav-cta">
+      <button class="btn sm" data-book>Reserve <span class="arrow"></span></button>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-menu" id="mobileMenu" aria-label="Menu">
+  <ol>
+    <li><a href="#craft">The Craft</a></li>
+    <li><a href="#work">The Work</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#standing">The Standing</a></li>
+    <li><a href="#gift">Gift the Chair</a></li>
+    <li><a href="#faq">The Fine Print</a></li>
+  </ol>
+  <div class="mm-foot">
+    <button class="btn" data-book>Reserve <span class="arrow"></span></button>
+    <button class="link-line" type="button" data-waitlist>Join the waitlist</button>
+    <span class="small-caps">By appointment · Cincinnati, Ohio</span>
+  </div>
+</nav>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="brand-line"></div>
+  <div class="hero-copy">
+    <span class="eyebrow">Private Barber · Cincinnati, Ohio</span>
+    <h1>
+      <span class="row"><span>Known by</span></span>
+      <span class="row"><span><em>the line.</em></span></span>
+    </h1>
+    <p class="lede">Thomas Fugate cuts razor-straight line-ups, fades and loc work for one client at a time, in a private Cincinnati suite. His calendar runs weeks ahead.</p>
+    <div class="hero-ctas">
+      <button class="btn" data-book>Reserve Your Chair <span class="arrow"></span></button>
+      <a class="hero-link" href="#work">View the work</a>
+    </div>
+    <div class="week" id="week">
+      <div class="week-head"><span class="small-caps">The week ahead</span><button class="link-line" type="button" data-waitlist>Join the waitlist</button></div>
+      <div class="week-days" id="weekDays"></div>
+      <p class="week-next"><span class="small-caps">Now reserving</span><button type="button" class="next-open" id="nextOpening">—</button></p>
+    </div>
+  </div>
+  <div class="hero-media">
+    <picture>
+      <source type="image/avif" srcset="assets/img/shave-ritual.avif">
+      <img src="assets/img/shave-ritual.jpg" width="1294" height="1600" alt="Thomas Fugate finishing a straight razor shave" fetchpriority="high">
+    </picture>
+    <div class="frame"></div>
+    <div class="hero-caption">
+      <span class="small-caps">N° 01</span>
+      <b>The hot towel shave</b>
+    </div>
+  </div>
+  <a href="#craft" class="scroll-cue" aria-label="Scroll to The Craft"><i></i></a>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Razor Line-Ups</span><span>Part Lines</span><span>Skin Fades</span><span>Loc Maintenance</span><span>Beard Sculpting</span><span>Hot Towel Shaves</span><span>Tapers</span>
+    <span>Razor Line-Ups</span><span>Part Lines</span><span>Skin Fades</span><span>Loc Maintenance</span><span>Beard Sculpting</span><span>Hot Towel Shaves</span><span>Tapers</span>
+  </div>
+</div>
+
+<!-- ============ CRAFT ============ -->
+<section class="sec" id="craft">
+  <div class="wrap craft-grid">
+    <div class="craft-media clip">
+      <picture>
+        <source type="image/avif" srcset="assets/img/locs-detail-tight.avif">
+        <img src="assets/img/locs-detail-tight.jpg" width="584" height="730" alt="Thomas Fugate edging a hairline on a client with locs" data-parallax loading="lazy" decoding="async">
+      </picture>
+      <div class="craft-stamp"><svg class="brand-mark" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><use href="#tf"/></svg><span class="small-caps">The hand behind<br>the line</span></div>
+    </div>
+    <div>
+      <span class="eyebrow rv">The Craft</span>
+      <p class="statement rv rv-d1">Every cut is built to <em>the line.</em></p>
+      <p class="lede rv rv-d2">A hairline set square to the brow. A part you can read across the room. A beard edge that still holds at two weeks. The straight line is Tom’s specialty, and textured hair is where he does his best work: a crooked edge has nowhere to hide on a tight curl.</p>
+      <div class="tenets">
+        <div class="tenet rv"><span class="num">I.</span><h3>The Line</h3><p>Every edge finished by straight razor. Geometry you can set a level to.</p></div>
+        <div class="tenet rv rv-d1"><span class="num">II.</span><h3>The Hour</h3><p>One client in the suite at a time. Never double-booked.</p></div>
+        <div class="tenet rv rv-d2"><span class="num">III.</span><h3>The Discretion</h3><p>A private suite. Your appointment is nobody else’s business.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WORK ============ -->
+<section class="sec work" id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow rv">The Work</span>
+        <h2 class="h2 rv rv-d1">From <em>the chair.</em></h2>
+      </div>
+      <p class="rv rv-d2">Every photograph here is a client in Tom’s chair.</p>
+    </div>
+    <div class="gallery" id="gallery">
+      <figure class="g-item rv" data-i="0" tabindex="0" role="button" aria-label="View larger: Locs, taper and razor line">
+        <picture><source type="image/avif" srcset="assets/img/locs-lineup-tight.avif"><img src="assets/img/locs-lineup-tight.jpg" width="998" height="1250" alt="Locs pulled up with a taper, razor line-up and full sculpted beard" loading="lazy" decoding="async"></picture>
+        <figcaption><div><span class="small-caps">N° 01</span><b>Locs, taper &amp; razor line</b></div><span class="plus"></span></figcaption>
+      </figure>
+      <figure class="g-item rv rv-d1" data-i="1" tabindex="0" role="button" aria-label="View larger: Skin fade and sculpted beard">
+        <picture><source type="image/avif" srcset="assets/img/fade-beard-tight.avif"><img src="assets/img/fade-beard-tight.jpg" width="1112" height="1390" alt="Textured crop with a skin fade and a full, shaped beard" loading="lazy" decoding="async"></picture>
+        <figcaption><div><span class="small-caps">N° 02</span><b>Skin fade &amp; sculpted beard</b></div><span class="plus"></span></figcaption>
+      </figure>
+      <figure class="g-item rv rv-d2" data-i="2" tabindex="0" role="button" aria-label="View larger: Straight-razor detail">
+        <picture><source type="image/avif" srcset="assets/img/shave-detail.avif"><img src="assets/img/shave-detail.jpg" width="880" height="1100" alt="Straight razor detail work on a client’s moustache" loading="lazy" decoding="async"></picture>
+        <figcaption><div><span class="small-caps">N° 03</span><b>Straight-razor detail</b></div><span class="plus"></span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow rv">Services</span>
+        <h2 class="h2 rv rv-d1">The <em>menu.</em></h2>
+      </div>
+      <p class="rv rv-d2">Every appointment opens with a consultation and closes with a hot towel. Prices are for the chair; enhancements can be added when you reserve.</p>
+    </div>
+    <p class="founding-note" id="foundingNote" hidden></p>
+    <div class="menu-card rv">
+      <div class="menu-cols" id="menuCols"></div>
+      <div class="menu-group addons-group">
+        <h3>Enhancements</h3>
+        <div class="addons" id="addonList"></div>
+      </div>
+      <p class="menu-note">Gratuity is at your discretion.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RITUAL ============ -->
+<section class="sec ritual">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow rv">The Hour</span>
+        <h2 class="h2 rv rv-d1">What happens in <em>the chair.</em></h2>
+      </div>
+      <p class="rv rv-d2">The Signature appointment, step by step.</p>
+    </div>
+    <div class="ritual-steps">
+      <div class="r-step rv"><span class="dot">i</span><div><h3>Consult</h3><p>Your shape, your schedule, how you want to look on day ten, not just day one.</p></div></div>
+      <div class="r-step rv rv-d1"><span class="dot">ii</span><div><h3>Cut</h3><p>Clipper and shear work, built from the guard down. Fades blended to nothing.</p></div></div>
+      <div class="r-step rv rv-d2"><span class="dot">iii</span><div><h3>The Line</h3><p>Hairline, temples, part and beard set by straight razor. Tom’s calling card.</p></div></div>
+      <div class="r-step rv rv-d3"><span class="dot">iv</span><div><h3>Hot Towel</h3><p>Steamed towel and a cold finish to close the skin and calm the razor.</p></div></div>
+      <div class="r-step rv rv-d3"><span class="dot">v</span><div><h3>Finish</h3><p>Product chosen for your hair, styled, and checked in the mirror twice.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STANDING / MEMBERSHIP ============ -->
+<section class="sec" id="standing">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow rv">The Standing Appointment</span>
+        <h2 class="h2 rv rv-d1">Your hour, <em>held.</em></h2>
+      </div>
+      <p class="rv rv-d2">A standing appointment keeps the same day and hour for you, every week or every other week. Six months at once through the Charter, or month to month.</p>
+    </div>
+    <div class="term-toggle" id="termToggle" role="group" aria-label="Membership term"></div>
+    <p class="charter-note" id="charterNote"></p>
+    <div class="tiers" id="tiers"></div>
+  </div>
+</section>
+
+<!-- ============ GIFT ============ -->
+<section class="gift" id="gift">
+  <div class="wrap">
+    <div class="gift-inner">
+      <span class="eyebrow rv">Gift the Chair</span>
+      <h2 class="h2 rv rv-d1">Give <em>the hour.</em></h2>
+      <p class="lede rv rv-d2">For a groom, a father, a birthday, a thank-you. The card arrives by email on the day you choose, with your note, and can be used toward any service.</p>
+      <div class="gift-amounts rv rv-d2" id="giftAmounts" role="group" aria-label="Gift amount">
+        <button class="amt" data-amt="75" aria-pressed="false">$75</button>
+        <button class="amt on" data-amt="150" aria-pressed="true">$150</button>
+        <button class="amt" data-amt="250" aria-pressed="false">$250</button>
+        <button class="amt" data-amt="500" aria-pressed="false">$500</button>
+      </div>
+      <button class="btn rv rv-d3" id="giftBtn">Send a gift card <span class="arrow"></span></button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="sec" id="faq">
+  <div class="wrap faq-grid">
+    <div>
+      <span class="eyebrow rv">The Fine Print</span>
+      <h2 class="h2 rv rv-d1">Before you <em>sit.</em></h2>
+    </div>
+    <div class="rv rv-d1">
+      <details><summary>Where is the suite?<i></i></summary><p>Tom works from a private suite in Cincinnati. The address and entry details arrive by text the day before your appointment.</p></details>
+      <details><summary>Does Tom specialize in textured hair?<i></i></summary><p>It’s the heart of the work. Razor line-ups, tapers, part lines and loc work on textured hair are what Tom is known for, along with classic cuts and beard work for every hair type.</p></details>
+      <details><summary>Why do you need a card to book?<i></i></summary><p>Because the hour is held for you alone. Nothing is charged until your appointment; the card only covers a late cancellation. You can also prepay in full, gratuity included.</p></details>
+      <details><summary>What is the cancellation policy?<i></i></summary><p>Reschedule or cancel free of charge up to 12 hours ahead. Inside 12 hours, half the service is charged to the card on file; a no-show is charged in full. Running more than 15 minutes late may mean a shortened service or a new time.</p></details>
+      <details><summary>Do you take walk-ins?<i></i></summary><p>No, by appointment only. If your day is full, join the waitlist: cancellations go there before they open online.</p></details>
+      <details><summary>Weddings, events and house calls?<i></i></summary><p>Yes, by private request. Groom and groomsmen sessions, event grooming and house calls. Reserve “The House Call” and Tom will reach out personally.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="final" id="final">
+  <div class="wrap">
+    <span class="eyebrow plain rv">By appointment only</span>
+    <h2 class="rv rv-d1">The next opening is <em id="finalDate">soon.</em></h2>
+    <button class="btn rv rv-d2" data-book>Reserve <span class="arrow"></span></button>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <a href="#top" class="brand" aria-label="Thomas Fugate, back to top">
+          <svg class="brand-mark" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><use href="#tf"/></svg>
+          <span><span class="brand-name">Thomas Fugate</span><span class="brand-sub">Private Barber · Cincinnati</span></span>
+        </a>
+        <p class="f-about">Razor line-ups, fades, loc work and hot towel shaves, by appointment only.</p>
+      </div>
+      <div>
+        <h4>The Chair</h4>
+        <ul><li>Private suite, Cincinnati</li><li>Address sent the day before</li><li>By appointment only</li></ul>
+      </div>
+      <div>
+        <h4>Hours</h4>
+        <ul id="hoursList"></ul>
+      </div>
+      <div>
+        <h4>Reserve</h4>
+        <ul>
+          <li><a href="#" data-book>Book an appointment</a></li>
+          <li><a href="#standing">Standing appointments</a></li>
+          <li><a href="#gift">Gift cards</a></li>
+          <li><a href="#faq">Policies &amp; FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-word" aria-hidden="true">FUGATE</div>
+    <div class="f-bottom">
+      <span>© <span id="yr"></span> Thomas Fugate · Cincinnati, Ohio</span>
+      <a href="https://revenuefuel.ai" target="_blank" rel="noopener">Powered by revenuefuel.ai</a>
+    </div>
+  </div>
+</footer>
+
+<!-- mobile reserve bar -->
+<div class="m-bar" id="mBar">
+  <div><span class="small-caps">Now reserving</span><button type="button" class="next-open" id="nextOpeningM">—</button></div>
+  <button class="btn sm" data-book>Reserve</button>
+</div>
+
+<!-- lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo">
+  <button class="lb-close" aria-label="Close">×</button>
+  <button class="lb-nav lb-prev" aria-label="Previous photo">‹</button>
+  <button class="lb-nav lb-next" aria-label="Next photo">›</button>
+  <div><img alt=""><p></p></div>
+</div>
+
+<!-- ============ RESERVATION DRAWER ============ -->
+<div class="rsv" id="rsv" role="dialog" aria-modal="true" aria-label="Reserve your chair">
+  <div class="rsv-scrim" data-close></div>
+  <div class="rsv-panel">
+    <div class="rsv-main">
+      <div class="rsv-head">
+        <div class="steps"><ol id="stepList"></ol></div>
+        <button class="rsv-close" data-close aria-label="Close">×</button>
+      </div>
+      <div class="rsv-body" id="rsvBody">
+
+        <!-- service -->
+        <div class="pane" data-pane="service">
+          <span class="eyebrow">Step one</span>
+          <h2>Choose your <em>service.</em></h2>
+          <p class="sub">Every service includes a consultation and a hot towel. Razor work is part of every cut except the Clean Cut.</p>
+          <div id="svcOptions"></div>
+          <div class="opt-group">
+            <span class="small-caps">Enhancements</span>
+            <div id="addonOptions"></div>
+          </div>
+        </div>
+
+        <!-- time -->
+        <div class="pane" data-pane="time">
+          <span class="eyebrow">Step two</span>
+          <h2>Choose your <em>hour.</em></h2>
+          <p class="sub" id="timeSub">Tom books weeks ahead, so the first opening may be a few weeks out.</p>
+          <div class="month-label"><span id="monthLabel"></span><span class="small-caps">Eastern Time</span></div>
+          <div class="dates" id="dates"></div>
+          <div id="slotsWrap"></div>
+        </div>
+
+        <!-- details -->
+        <div class="pane" data-pane="details">
+          <span class="eyebrow">Step three</span>
+          <h2>A few <em>details.</em></h2>
+          <p class="sub" id="detailsSub">Your confirmation and the suite address go to this number and email.</p>
+          <form class="fields" id="detailsForm" novalidate autocomplete="on">
+            <div class="field"><label for="fName">First name</label><input id="fName" name="given-name" autocomplete="given-name" autocapitalize="words" enterkeyhint="next" required><span class="msg" id="fName-msg"></span></div>
+            <div class="field"><label for="lName">Last name</label><input id="lName" name="family-name" autocomplete="family-name" autocapitalize="words" enterkeyhint="next" required><span class="msg" id="lName-msg"></span></div>
+            <div class="field"><label for="phone">Mobile</label><input id="phone" name="tel" type="tel" autocomplete="tel" inputmode="tel" enterkeyhint="next" placeholder="(513) 000-0000" required><span class="msg" id="phone-msg"></span></div>
+            <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" autocapitalize="off" spellcheck="false" enterkeyhint="go" placeholder="you@example.com" required><span class="msg" id="email-msg"></span></div>
+            <div class="field full"><label for="notes">Anything Tom should know</label><textarea id="notes" placeholder="Reference photos, how you wear it, an event you’re cutting for…"></textarea></div>
+            <div class="field full checks">
+              <label class="checkline"><input type="checkbox" id="firstVisit"> This is my first time in Tom’s chair</label>
+              <label class="checkline"><input type="checkbox" id="smsOk" checked> Text me my confirmation and a reminder the day before</label>
+              <label class="checkline"><input type="checkbox" id="rememberMe" checked> Remember me on this phone</label>
+            </div>
+            <button type="submit" class="sr-submit" tabindex="-1" aria-hidden="true"></button>
+          </form>
+        </div>
+
+        <!-- gift details -->
+        <div class="pane" data-pane="gift">
+          <span class="eyebrow">Gift the Chair</span>
+          <h2>Who’s it <em>for?</em></h2>
+          <p class="sub">The card is delivered by email on the date you choose, with your note.</p>
+          <div class="opt-group">
+            <span class="small-caps" id="giftAmtLbl">Amount</span>
+            <div class="tips" id="giftAmtOpts" role="group" aria-labelledby="giftAmtLbl"></div>
+          </div>
+          <form class="fields" id="giftForm" novalidate>
+            <div class="field"><label for="gTo">Recipient’s name</label><input id="gTo" autocomplete="off" autocapitalize="words" enterkeyhint="next" required><span class="msg" id="gTo-msg"></span></div>
+            <div class="field"><label for="gToEmail">Recipient’s email</label><input id="gToEmail" type="email" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="next" required><span class="msg" id="gToEmail-msg"></span></div>
+            <div class="field"><label for="gFrom">Your name</label><input id="gFrom" autocomplete="name" autocapitalize="words" enterkeyhint="next" required><span class="msg" id="gFrom-msg"></span></div>
+            <div class="field"><label for="gFromEmail">Your email</label><input id="gFromEmail" type="email" autocomplete="email" autocapitalize="off" spellcheck="false" enterkeyhint="next" required><span class="msg" id="gFromEmail-msg"></span></div>
+            <div class="field"><label for="gDate">Deliver on</label><input id="gDate" type="date"></div>
+            <div class="field full"><label for="gNote">Note</label><textarea id="gNote" maxlength="240" placeholder="Happy birthday. You’ve earned the good chair."></textarea></div>
+            <button type="submit" class="sr-submit" tabindex="-1" aria-hidden="true"></button>
+          </form>
+        </div>
+
+        <!-- membership -->
+        <div class="pane" data-pane="member">
+          <span class="eyebrow">The Standing Appointment</span>
+          <h2>Choose your <em>standing.</em></h2>
+          <p class="sub">Tom will confirm your standing day and hour by text within one business day.</p>
+          <div class="opt-group">
+            <span class="small-caps" id="mTermLbl">Term</span>
+            <div class="tips" id="mTerm" style="grid-template-columns:1fr 1fr" role="group" aria-labelledby="mTermLbl"></div>
+          </div>
+          <div id="memberOptions"></div>
+          <div class="opt-group" style="margin-top:28px">
+            <span class="small-caps" id="prefDayLbl">Preferred day</span>
+            <div class="tips" id="prefDay" role="group" aria-labelledby="prefDayLbl"></div>
+            <span class="msg form-msg" id="memberMsg" role="status" aria-live="polite"></span>
+          </div>
+          <form class="fields" id="memberForm" novalidate>
+            <div class="field"><label for="mName">Full name</label><input id="mName" autocomplete="name" autocapitalize="words" enterkeyhint="next" required><span class="msg" id="mName-msg"></span></div>
+            <div class="field"><label for="mPhone">Mobile</label><input id="mPhone" type="tel" inputmode="tel" autocomplete="tel" enterkeyhint="next" required><span class="msg" id="mPhone-msg"></span></div>
+            <div class="field full"><label for="mEmail">Email</label><input id="mEmail" type="email" autocomplete="email" autocapitalize="off" spellcheck="false" enterkeyhint="go" required><span class="msg" id="mEmail-msg"></span></div>
+            <button type="submit" class="sr-submit" tabindex="-1" aria-hidden="true"></button>
+          </form>
+        </div>
+
+        <!-- waitlist -->
+        <div class="pane" data-pane="waitlist">
+          <span class="eyebrow">The Waitlist</span>
+          <h2>First to know when <em>the chair opens.</em></h2>
+          <p class="sub">Cancellations go to the waitlist before they’re released online. Tell Tom what works; when a matching time opens, he’ll text you. Reply first and it’s yours.</p>
+          <div class="opt-group">
+            <span class="small-caps" id="wSvcLbl">Service</span>
+            <div class="tips" id="wSvc" style="grid-template-columns:repeat(auto-fill,minmax(150px,1fr))" role="group" aria-labelledby="wSvcLbl"></div>
+          </div>
+          <div class="opt-group">
+            <span class="small-caps" id="wDaysLbl">Days that work · choose any</span>
+            <div class="tips" id="wDays" role="group" aria-labelledby="wDaysLbl"></div>
+          </div>
+          <div class="opt-group">
+            <span class="small-caps" id="wTimesLbl">Times that work · choose any</span>
+            <div class="tips" id="wTimes" style="grid-template-columns:repeat(3,1fr)" role="group" aria-labelledby="wTimesLbl"></div>
+          </div>
+          <form class="fields" id="waitForm" novalidate>
+            <div class="field"><label for="wName">Name</label><input id="wName" autocomplete="name" autocapitalize="words" enterkeyhint="next" required><span class="msg" id="wName-msg"></span></div>
+            <div class="field"><label for="wPhone">Mobile</label><input id="wPhone" type="tel" inputmode="tel" autocomplete="tel" enterkeyhint="go" placeholder="(513) 000-0000" required><span class="msg" id="wPhone-msg"></span></div>
+            <button type="submit" class="sr-submit" tabindex="-1" aria-hidden="true"></button>
+          </form>
+        </div>
+
+        <!-- pay -->
+        <div class="pane" data-pane="pay">
+          <span class="eyebrow" id="payEyebrow">Step four</span>
+          <h2 id="payTitle">Hold your <em>hour.</em></h2>
+          <p class="sub" id="paySub">Hold with a card, or settle everything now. Payments are handled by Stripe; your card never touches this site.</p>
+          <div id="payPlan" class="opt-group" role="radiogroup" aria-label="Payment">
+            <span class="small-caps">Payment</span>
+            <label class="opt on" data-plan="deposit"><input type="radio" name="plan" checked><span class="tick"></span><span><b>Hold with a card</b><span class="desc">Nothing is charged today.</span></span><span class="meta"><span class="p">$0 today</span></span></label>
+            <label class="opt" data-plan="full"><input type="radio" name="plan"><span class="tick"></span><span><b>Prepay in full</b><span class="desc">Settle everything now, gratuity included. Walk out when you’re done.</span></span><span class="meta"><span class="p" id="fullPrice">—</span></span></label>
+          </div>
+          <div class="opt-group" id="tipGroup" hidden>
+            <span class="small-caps" id="tipLbl">Gratuity for Tom</span>
+            <div class="tips" id="tipOpts" role="group" aria-labelledby="tipLbl"></div>
+          </div>
+          <div class="pay-box">
+            <p class="pay-methods">Apple Pay, Google Pay and all major cards</p>
+            <button class="btn block" id="payBtn">Hold my chair <span class="arrow"></span></button>
+            <div class="secure"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="1"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Payments handled by Stripe</div>
+          </div>
+          <p class="policy" id="policyText"><b>Cancellation:</b> free up to 12 hours before your appointment.</p>
+        </div>
+
+        <!-- done -->
+        <div class="pane" data-pane="done">
+          <div class="confirm" id="confirmBox"></div>
+        </div>
+
+      </div>
+      <div class="rsv-foot" id="rsvFoot">
+        <button class="back" id="backBtn">← Back</button>
+        <div class="foot-right">
+          <div class="m-total"><small>Total</small><b id="mTotal">—</b></div>
+          <button class="btn" id="nextBtn">Continue <span class="arrow"></span></button>
+        </div>
+      </div>
+      <div class="processing" id="processing"><div style="text-align:center"><svg class="brand-mark" viewBox="0 0 120 120" style="width:64px;margin:0 auto" aria-hidden="true" focusable="false"><use href="#tf"/></svg><div class="bar"></div><p class="small-caps" style="margin-top:18px">Holding your hour</p></div></div>
+    </div>
+
+    <aside class="rsv-aside">
+      <div class="brand"><svg class="brand-mark" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><use href="#tf"/></svg><span class="brand-name">Thomas Fugate</span></div>
+      <div class="sum-title" id="sumTitle">Your reservation</div>
+      <div id="sumBody"></div>
+      <div class="sum-total" id="sumTotal"></div>
+    </aside>
+  </div>
+</div>
+
+<script src="assets/config.js?v=14"></script>
+<script src="assets/app.js?v=16"></script>
+</body>
+</html>

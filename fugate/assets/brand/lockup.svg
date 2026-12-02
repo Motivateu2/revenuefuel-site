@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-label="Thomas Fugate">
+  <title>Thomas Fugate — primary lockup</title>
+  <rect width="640" height="220" fill="#0B0A09"/>
+  <g transform="translate(40 50) scale(1)" fill="#C8A96A">
+    <rect x="59.6" y="0" width="0.8" height="31"/>
+    <rect x="59.6" y="90" width="0.8" height="30"/>
+    <circle cx="60" cy="60" r="53" fill="none" stroke="#C8A96A" stroke-width="1"/>
+    <rect x="31" y="31" width="58" height="2.4"/>
+    <rect x="31" y="31" width="2.2" height="11"/>
+    <rect x="86.8" y="31" width="2.2" height="11"/>
+    <rect x="55.4" y="31" width="9.2" height="58"/>
+    <rect x="64.6" y="57" width="16" height="2.4"/>
+    <rect x="78.6" y="52.5" width="2" height="11.5"/>
+    <rect x="47" y="87.4" width="26" height="2.2"/>
+  </g>
+  <rect x="196" y="50" width="0.8" height="120" fill="#C8A96A" opacity=".5"/>
+    <text x="222" y="140" fill="#EDE6DA" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-stretch="expanded" font-weight="300" font-size="30" letter-spacing="8">THOMAS FUGATE</text>
+  <text x="226" y="168" fill="#C8A96A" font-family="Jost, Futura, 'Helvetica Neue', sans-serif" font-size="10.5" letter-spacing="4.6">PRIVATE BARBER · CINCINNATI</text>
+</svg>

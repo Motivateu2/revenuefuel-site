@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fugate Brand Guide</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/brand/monogram.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,200..700&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css?v=17">
+<style>
+  body::after { display: none; }
+  .bg-sec { padding: 110px 0; border-bottom: 1px solid var(--hair-soft); }
+  .bg-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .tile { border: 1px solid var(--hair-soft); min-height: 340px; display: grid; place-items: center; position: relative; padding: 40px; }
+  .tile .small-caps { position: absolute; left: 22px; top: 18px; }
+  .tile.bone { background: var(--bone); color: var(--onyx); }
+  .tile.gold { background: var(--gold); color: var(--onyx); }
+  .tile.ink { background: var(--ink); }
+  .lock { display: flex; align-items: center; gap: 26px; }
+  .lock svg { width: 110px; height: 110px; }
+  .lock .rule { width: 1px; align-self: stretch; background: currentColor; opacity: .35; }
+  .lock .t small { display: block; font-size: 12px; letter-spacing: .5em; opacity: .65; margin-bottom: 8px; }
+  .lock .t b { font-family: var(--display); font-stretch: 125%; font-weight: 400; font-size: 30px; letter-spacing: .28em; line-height: 1; display: block; }
+  .lock .t i { display: block; font-style: normal; font-size: 10px; letter-spacing: .42em; margin-top: 12px; color: var(--gold); }
+  .tile.bone .lock .t i, .tile.gold .lock .t i { color: inherit; opacity: .7; }
+  .swatches { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; border: 1px solid var(--hair-soft); }
+  .sw { aspect-ratio: 3/4; display: flex; flex-direction: column; justify-content: flex-end; padding: 18px; font-size: 13px; }
+  .sw b { font-family: var(--display); font-weight: 400; font-size: 1.4rem; display: block; }
+  .type-row { display: grid; grid-template-columns: 220px 1fr; gap: 30px; padding: 34px 0; border-top: 1px solid var(--hair-soft); align-items: baseline; }
+  .voice { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .voice div { border: 1px solid var(--hair-soft); padding: 30px; }
+  .voice ul { margin: 14px 0 0; padding-left: 18px; color: var(--bone-2); }
+  .voice li { margin-bottom: 8px; }
+  .apps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .card-biz { aspect-ratio: 3.5/2; background: var(--onyx); border: 1px solid var(--hair); display: flex; flex-direction: column; justify-content: space-between; padding: 26px; box-shadow: 0 30px 60px -30px rgba(0,0,0,.8); }
+  .card-biz.back { background: var(--gold); color: var(--onyx); align-items: center; justify-content: center; }
+  .cape { aspect-ratio: 1; background: #050505; display: grid; place-items: center; border: 1px solid var(--hair-soft); }
+  @media (max-width: 800px) { .bg-grid, .voice, .apps { grid-template-columns: 1fr; } .swatches { grid-template-columns: repeat(2, 1fr); } .type-row { grid-template-columns: 1fr; gap: 10px; } .lock svg { width: 60px; height: 60px; } .lock .t b { font-size: 15px; } }
+</style>
+</head>
+<body class="ready">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="tf" viewBox="0 0 120 120"><g fill="currentColor"><rect x="59.6" y="0" width="0.8" height="31"/><rect x="59.6" y="90" width="0.8" height="30"/><circle cx="60" cy="60" r="53" fill="none" stroke="currentColor" stroke-width="1"/><rect x="31" y="31" width="58" height="2.4"/><rect x="31" y="31" width="2.2" height="11"/><rect x="86.8" y="31" width="2.2" height="11"/><rect x="55.4" y="31" width="9.2" height="58"/><rect x="64.6" y="57" width="16" height="2.4"/><rect x="78.6" y="52.5" width="2" height="11.5"/><rect x="47" y="87.4" width="26" height="2.2"/></g></symbol>
+</svg>
+
+<section class="bg-sec" style="padding-top:140px">
+  <div class="wrap">
+    <span class="eyebrow">Brand Guidelines · v1.0</span>
+    <h1 class="display" style="margin:26px 0 24px">Thomas <em class="gold">Fugate.</em></h1>
+    <p class="lede">A private barber brand built on one line: <em>&ldquo;They'll ask who cut it.&rdquo;</em> The best compliment a haircut gets is a question, and Tom's clients hear it all week. His craft is the razor-straight edge, so the identity is built from a single straight line that runs through everything: the monogram, the layouts, the rules between sections.</p>
+  </div>
+</section>
+
+<section class="bg-sec">
+  <div class="wrap">
+    <span class="eyebrow">01 — The Mark</span>
+    <h2 class="h2" style="margin:20px 0 14px">The TF <em>ligature.</em></h2>
+    <p class="lede" style="margin-bottom:46px">A T and an F share one heavy stem. The T's hairline crossbar doubles as the F's top arm; the F's middle arm hangs off the right. A vertical hairline, the razor line, passes straight through the stem and breaks the circle at top and bottom. Thick stem, hairline strokes: the contrast of a straight razor against skin.</p>
+    <div class="bg-grid">
+      <div class="tile"><span class="small-caps">Primary · on Onyx</span><div class="lock" style="color:var(--gold)"><svg viewBox="0 0 120 120"><use href="#tf"/></svg><span class="rule"></span><span class="t" style="color:var(--bone)"><b>THOMAS FUGATE</b><i>PRIVATE BARBER · CINCINNATI</i></span></div></div>
+      <div class="tile bone"><span class="small-caps" style="color:#6f685e">Reverse · on Bone</span><div class="lock"><svg viewBox="0 0 120 120" style="color:#8f7443"><use href="#tf"/></svg><span class="rule"></span><span class="t"><b>THOMAS FUGATE</b><i>PRIVATE BARBER · CINCINNATI</i></span></div></div>
+      <div class="tile gold"><span class="small-caps" style="color:#0b0a09;opacity:.6">Monogram · on Gold</span><svg viewBox="0 0 120 120" style="width:170px;color:var(--onyx)"><use href="#tf"/></svg></div>
+      <div class="tile ink"><span class="small-caps">Monogram · Gold on Ink</span><svg viewBox="0 0 120 120" style="width:170px;color:var(--gold)"><use href="#tf"/></svg></div>
+    </div>
+    <p class="small-caps" style="margin-top:26px">Files: assets/brand/monogram.svg · assets/brand/lockup.svg · Clear space = the height of the F's middle arm × 4 · Minimum size: 24px monogram</p>
+  </div>
+</section>
+
+<section class="bg-sec">
+  <div class="wrap">
+    <span class="eyebrow">02 — Colour</span>
+    <h2 class="h2" style="margin:20px 0 46px">Onyx, bone &amp; <em>champagne.</em></h2>
+    <div class="swatches">
+      <div class="sw" style="background:#0b0a09"><b>Onyx</b>#0B0A09 · Ground</div>
+      <div class="sw" style="background:#191613"><b>Char</b>#191613 · Surfaces</div>
+      <div class="sw" style="background:#ede6da;color:#0b0a09"><b>Bone</b>#EDE6DA · Text</div>
+      <div class="sw" style="background:#c8a96a;color:#0b0a09"><b>Champagne</b>#C8A96A · Signature</div>
+      <div class="sw" style="background:#8f7443;color:#0b0a09"><b>Brass</b>#8F7443 · On light</div>
+    </div>
+    <p class="lede" style="margin-top:30px">Ninety percent onyx and bone. Gold is the razor: used sparingly, only for the line, the mark and the one thing you want touched.</p>
+  </div>
+</section>
+
+<section class="bg-sec">
+  <div class="wrap">
+    <span class="eyebrow">03 — Type</span>
+    <h2 class="h2" style="margin:20px 0 46px">Two voices, <em>one standard.</em></h2>
+    <div class="type-row"><span class="small-caps">Display · Archivo Expanded, Light</span><span style="font-family:var(--display);font-size:clamp(2.4rem,5vw,4.4rem);line-height:1">They'll ask <em class="gold">who cut it.</em></span></div>
+    <div class="type-row"><span class="small-caps">Text · Jost Light</span><span style="font-size:1.2rem;color:var(--bone-2);max-width:36em">Razor-straight line-ups, immaculate fades and loc work drawn by hand, one client at a time.</span></div>
+    <div class="type-row"><span class="small-caps">Labels · Jost, tracked 0.3em</span><span class="eyebrow plain" style="font-size:13px">Private Barber · Cincinnati, Ohio</span></div>
+  </div>
+</section>
+
+<section class="bg-sec">
+  <div class="wrap">
+    <span class="eyebrow">04 — Voice</span>
+    <h2 class="h2" style="margin:20px 0 46px">Speak like the <em>chair.</em></h2>
+    <div class="voice">
+      <div><span class="small-caps gold">We say</span><ul><li>"Reserve your chair."</li><li>"One chair. One client. Your hour."</li><li>"The hot towel ritual."</li><li>"Standing appointment."</li><li>"Tom will text you personally."</li></ul></div>
+      <div><span class="small-caps" style="color:var(--danger)">We never say</span><ul><li>"Book now! Limited time!"</li><li>"Cheap", "deal", "discount", "% off" headlines</li><li>"Walk-ins welcome"</li><li>Emoji in client-facing copy</li><li>Exclamation points</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-sec">
+  <div class="wrap">
+    <span class="eyebrow">05 — Applications</span>
+    <h2 class="h2" style="margin:20px 0 46px">On the <em>table.</em></h2>
+    <div class="apps">
+      <div class="card-biz"><svg viewBox="0 0 120 120" style="width:46px;color:var(--gold)"><use href="#tf"/></svg><div><div style="font-family:var(--display);font-size:1.5rem;letter-spacing:.2em">THOMAS FUGATE</div><div class="small-caps" style="margin-top:8px;font-size:9px">Private Barber · By Appointment</div></div></div>
+      <div class="card-biz back"><svg viewBox="0 0 120 120" style="width:84px;color:var(--onyx)"><use href="#tf"/></svg></div>
+      <div class="cape"><div style="text-align:center;color:var(--gold)"><svg viewBox="0 0 120 120" style="width:90px;margin:0 auto"><use href="#tf"/></svg><div class="small-caps" style="margin-top:16px;color:var(--gold)">Cape · embroidered gold thread</div></div></div>
+    </div>
+  </div>
+</section>
+
+<footer style="padding:40px 0">
+  <div class="wrap f-bottom" style="border:0"><span>Thomas Fugate brand guidelines</span><a href="https://revenuefuel.ai" target="_blank" rel="noopener">Powered by revenuefuel.ai</a></div>
+</footer>
+</body>
+</html>

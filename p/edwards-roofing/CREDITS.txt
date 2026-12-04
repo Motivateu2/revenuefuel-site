@@ -1,0 +1,13 @@
+Edwards Roofing & Painting preview: image credits
+
+REAL (their own photos, saved from the Edwards Roofing & Painting Facebook Page, facebook.com/CALLONTHEBEST, on 2026-12-04;
+source files in ~/revenue-fuel/website-ads/desk/photos/edwards-roofing/). Confirm use with the owner before launch.
+  assets/commercial-roof.jpg     White-coated commercial flat roof, two rooftop units, blue sky   (from commercial-roof-coated.jpg, 568x762)
+  assets/low-slope-coated.jpg    Low-slope roof section freshly coated white beside shingles      (from flat-roof-coated-white.jpg, 568x762)
+  assets/worn-low-slope.jpg      Worn, stained low-slope roof (NOT confirmed as the same roof as the coated one; shown alone, no before/after)
+                                                                                                   (from flat-roof-worn.jpg, 568x762)
+  assets/porch-home.jpg          White metal-roof home with wraparound porch, Feb 17 2026 post     (from metal-roof-home-porch.jpg; Facebook viewer bar cropped off, 987x558)
+  assets/og.jpg                  1200x630 share image: commercial-roof.jpg + their name set in Archivo / Playfair Display (OFL, Google Fonts)
+
+STOCK: none. Every photo on the page is theirs.
+ICONS / LOGO MARK: drawn in inline SVG for this preview (they have no logo); not their trademark.

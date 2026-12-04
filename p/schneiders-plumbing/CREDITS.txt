@@ -1,0 +1,12 @@
+Schneider's Plumbing Service preview — image credits
+
+All photos are the business's own, saved from their Facebook Page
+(https://www.facebook.com/people/Schneiders-Plumbing-service/61552198604049/) on 2026-12-04:
+- assets/rough-in-dig.jpg      (Facebook: slab-rough-in-dig.jpg) plumber laying PVC fittings in a trench, mini excavator behind
+- assets/rough-in-slab.jpg     (Facebook: slab-rough-in.jpg) under-slab drain rough-in in gravel; screen cursor removed
+- assets/jetter-truck.jpg      (Facebook: jetter-truck.jpg) sewer jetter/vac truck; bottom 25% cropped (finger blur), screen cursor removed
+- assets/sewer-line-repair.jpg (Facebook: sewer-line-repair.jpg) sewer connection at a stone foundation; bottom 50px cropped (screen cursor)
+- assets/sewer-trench.jpg      (Facebook: sewer-trench.jpg) deep trench exposing a sewer line
+- assets/og.jpg                1200x630 share image made from rough-in-dig.jpg with the business name set in DIN Condensed (macOS system font)
+
+No stock photos used. Icons are hand-drawn inline SVG. Fonts: Barlow Condensed and Barlow (Google Fonts, OFL).

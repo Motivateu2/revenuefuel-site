@@ -1,0 +1,18 @@
+Mr. B's Heating and Air preview: image credits
+
+All photos are the business's own, saved from the Mr. B's Heating and Air Facebook Page
+(https://www.facebook.com/MrBsheatingandair) and gathered into
+~/revenue-fuel/website-ads/desk/photos/mr-bs-heating-and-air/ on 2026-12-04.
+
+assets/condenser-frost.jpg      Mr. B's Facebook Page: outdoor unit frosted over in winter (hero, quick-check panel)
+assets/crew-new-condenser.jpg   Mr. B's Facebook Page: two techs with a new condenser they set (veteran section, og.jpg).
+                                A mouse-cursor arrow captured in the saved image was retouched out (siding patch).
+assets/mini-split-install.jpg   Mr. B's Facebook Page: new ductless mini-split outdoor unit (Installation card).
+                                A mouse-cursor arrow captured in the saved image was retouched out (siding patch).
+assets/dirty-coil.jpg           Mr. B's Facebook Page: clogged condenser coil close-up (Maintenance card)
+assets/gauges-readout.jpg       Mr. B's Facebook Page: digital manifold gauge readout (Servicing card)
+assets/og.jpg                   Built by Revenue Fuel from crew-new-condenser.jpg + set type (1200x630 link preview)
+
+No stock photography used. Logo mark on the page is a simple flame/ice "B" drawn in SVG after the colors
+described in their logo (flame orange, ice blue, navy); it is not their actual logo file.
+Fonts: Archivo and Inter (Google Fonts, SIL Open Font License).

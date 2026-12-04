@@ -1,0 +1,15 @@
+LeBlanc's Affordable A/C & Heating preview — image credits
+
+ALL PHOTOS ARE THE BUSINESS'S OWN, saved from their Facebook Page (https://www.facebook.com/leblancsac/) on 2026-12-04
+(source copies in ~/revenue-fuel/website-ads/desk/photos/leblancs-affordable-ac/). Light sharpening only; plaque and condenser
+cropped a few px at the bottom to remove a screen-capture cursor mark. Confirm use with the owner before launch.
+  assets/maytag-condenser.jpg     Maytag condenser they installed (hero card, service card, gallery, og image)
+  assets/dealer-award-plaque.jpg  Coburn's Platinum Elite Dealer plaque, 2018 (hero card, recognition section)
+  assets/award-team.jpg           Three men holding the plaque at the dealer event (recognition, gallery; nobody named)
+  assets/job-home-pool.jpg        White home with pool, one of their jobs (gallery; no claim about what was installed)
+  assets/job-outdoor-living.jpg   Covered outdoor living room, same home (gallery)
+  assets/og.jpg                   1200x630 share image: maytag-condenser.jpg + their name set in Lobster Two / Archivo
+
+NO STOCK PHOTOS USED.
+Logo: rebuilt in HTML/CSS/SVG (Lobster Two bold italic + Archivo, navy/gold, lightning streak) from the logo described on their Page.
+Icons: hand-drawn inline SVG. Fonts: Google Fonts (Archivo, Inter, Lobster Two), SIL Open Font License.

@@ -1,0 +1,15 @@
+CJ Electric preview: image credits
+
+All photos on the page are the business's own, saved from the CJ Electric Facebook Page
+(https://www.facebook.com/profile.php?id=61554949580995) on 2026-12-04 and supplied in
+~/revenue-fuel/website-ads/desk/photos/cj-electric/.
+
+assets/holiday-lights-rgb.jpg   CJ Electric Facebook (posted Dec 5, 2025). Cropped to remove the Facebook viewer bar; upscaled to 1600px wide.
+assets/holiday-lights-house.jpg CJ Electric Facebook (posted Dec 5, 2025).
+assets/gym-lift-job.jpg         CJ Electric Facebook. School name and scoreboard sponsor blurred; bottom row of sponsor banners cropped off; screen-capture cursor blurred out.
+assets/commercial-panels.jpg    CJ Electric Facebook. Screen-capture cursor removed.
+assets/og.jpg                   Made for this preview from holiday-lights-rgb.jpg with the business name set on it.
+
+Logo: redrawn in SVG for this preview from the badge on their Facebook Page (white circle, red bolt, black C J ELECTRIC lettering). Not their original artwork file.
+Stock photos: none.
+Fonts: Archivo, Inter, JetBrains Mono (Google Fonts, SIL Open Font License).

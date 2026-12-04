@@ -1,0 +1,15 @@
+Champion Roofing & Restoration preview: image credits
+
+REAL (Champion Roofing & Restoration Facebook Page, facebook.com/profile.php?id=61561004673506, saved 2026-12-04 into desk/photos/champion-roofing-and-restoration/). These are the owner's photos; confirm use before launch.
+  assets/roof-brick-aerial.jpg  from drone-brick-home.jpg: aerial of a brick home with a new shingle roof (hero, gallery, OG image)
+  assets/roof-brick-front.jpg   from drone-brick-home-front.jpg: same home from the front (gallery, "Local roofer" card)
+  assets/roof-cape-cod.jpg      from drone-cape-cod.jpg: brick Cape Cod with three dormers (gallery). Cropped to remove the Facebook photo-viewer bar at the top.
+  assets/roof-hip.jpg           from drone-hip-roof.jpg: hip roof with vents (gallery)
+  assets/roof-ridge.jpg         from shingle-ridge-closeup.jpg: ridge cap close-up (Craftsmanship section)
+  All originals were 834-991px wide; upscaled to 1600px (Lanczos plus a light sharpen). Ask the owner for full-size originals before launch.
+  assets/og.jpg                 1200x630, built from roof-brick-aerial.jpg with the business name, tagline and phone set in Archivo.
+
+LOGO: the red badge with a white roofline is an SVG approximation drawn from the description of their Facebook logo. It is not their logo file; swap in the real one at launch.
+
+STOCK: none used.
+The couple photo on their Page (likely the owners) is NOT used.

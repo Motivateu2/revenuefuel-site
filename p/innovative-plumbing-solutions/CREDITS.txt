@@ -1,0 +1,24 @@
+Innovative Plumbing Solutions preview — image credits
+
+ALL PHOTOS ARE THE BUSINESS'S OWN (Innovative Plumbing Solutions Facebook Page,
+https://www.facebook.com/people/Innovative-Plumbing-Solutions/100075512544307/, saved 2026-12-04
+to ~/revenue-fuel/website-ads/desk/photos/innovative-plumbing-solutions/). Confirm use with the owner before launch.
+
+  assets/tub.jpg                   Freestanding tub + floor-mount filler under a window (from freestanding-tub.jpg;
+                                   cropped y 40-1160 to remove the paint bucket in the foreground)
+  assets/hero-m.jpg                Tighter crop of tub.jpg (y 250-1120) for the phone hero; no paint bucket
+  assets/glass-shower.jpg          Frameless glass walk-in shower from the door (from glass-shower.jpg;
+                                   cropped to x 0-648 to remove the paint bucket at the right edge)
+  assets/walk-in-shower.jpg        Marble walk-in shower, hand shower, niches (walk-in-shower.jpg, uncropped, 306px source)
+  assets/shower-valves-niches.jpg  Polished-nickel shower valves + niches (uncropped, 306px source)
+  assets/powder-room.jpg           Console sink with brass legs in a wallpapered powder room (from powder-room.jpg;
+                                   cropped y 118-494 to remove the Facebook viewer bar and mouse cursor)
+  assets/commercial-sinks.jpg      Commercial 3-compartment + hand sinks, pre-rinse sprayer (uncropped, 306px source).
+                                   Client brand is NOT named on the page.
+  assets/og.jpg                    1200x630 share image: tub.jpg + business name set in Archivo (rendered from HTML)
+
+Logo: the "IPS" pipe mark is a simplified rebuild in SVG, in their logo blues, based on the description of their
+Facebook badge (blue square, interlocking pipe-style "IPS"). Not their original artwork; swap in the real logo file.
+
+STOCK: none used.
+Fonts: Google Fonts (Archivo, Inter, Playfair Display), OFL.

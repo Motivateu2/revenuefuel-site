@@ -1,0 +1,17 @@
+Image credits: R&L Cooling and Heating preview
+
+All photos on this page belong to R&L Cooling and Heating. They were saved from the business's own Facebook Page
+(https://www.facebook.com/profile.php?id=100057294946860) into
+~/revenue-fuel/website-ads/desk/photos/randl-cooling-and-heating/ and upscaled 2x (Lanczos + light sharpen) for display.
+
+assets/goodman-furnace.jpg      R&L Facebook Page: new Goodman gas furnace + venting, stone-wall basement (hero, gallery)
+assets/basement-furnace.jpg     R&L Facebook Page: furnace install with new plenum/flue (services photo, gallery)
+assets/air-handler-install.jpg  R&L Facebook Page: new air handler in utility closet (gallery)
+assets/air-handler-closet.jpg   R&L Facebook Page: same air handler job, second angle (gallery)
+assets/goodman-condenser.jpg    R&L Facebook Page: new Goodman condenser on pad (gallery)
+assets/hero-blur.jpg            Blurred copy of goodman-furnace.jpg (desktop hero backdrop)
+assets/og.jpg                   1200x630 share image made from goodman-furnace.jpg + business name/phone
+
+No stock photography used.
+Fonts: Barlow + Barlow Condensed (Google Fonts, SIL OFL). og.jpg set in the same fonts.
+Icons: inline SVG drawn for this page.

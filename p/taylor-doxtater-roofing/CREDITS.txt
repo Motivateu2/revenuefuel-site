@@ -1,0 +1,17 @@
+Taylor Doxtater Roofing preview: image credits
+
+All photos are Taylor Doxtater Roofing LLC's own, saved from its Facebook Page
+(https://www.facebook.com/profile.php?id=100076758004227) on 2026-12-04:
+- assets/roof-aerial-metal-panels.jpg   aerial, blue steel panels going on (hero, metal roofing card, OG image)
+- assets/roof-aerial-underlayment.jpg   same roof earlier, framing + underlayment (gallery)
+- assets/metal-building-garage-doors.jpg  finished post-frame building, two roll-up doors (service card, gallery)
+- assets/metal-building-side.jpg        same building, other side (gallery)
+- assets/building-interior.jpg          finished commercial interior (service card, gallery)
+- assets/roof-before.jpg / roof-after.jpg  derived from the two aerial photos above: underlayment shot
+  perspective-aligned to the finished shot and both cropped to the same frame for the before/after slider.
+  No content added; the "before" is entirely the underlayment photo.
+- assets/og.jpg  1200x630 share image: roof-aerial-metal-panels.jpg + their name set in type.
+
+Stock photos: none.
+Shingle card texture: drawn in CSS/SVG (no photo).
+Fonts: Archivo, IBM Plex Mono (Google Fonts, OFL).

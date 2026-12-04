@@ -1,0 +1,20 @@
+Marrio's Garage Doors preview — image credits
+
+ALL PHOTOS ARE MARRIO'S OWN (their Facebook Page, https://www.facebook.com/people/Marrios-Garage-Doors-LLC/61568557570694/,
+saved to ~/revenue-fuel/website-ads/desk/photos/marrios-garage-doors/ on 2026-12-04). Confirm use with Marrio before launch.
+Edits made: the screen-capture mouse pointer visible in all three originals was painted out; crops/resizes only, no other retouching.
+
+  assets/before.jpg       from door-before-broken.jpg — cropped to the garage opening (4:3, 1000x750) to line up with after.jpg
+  assets/after.jpg        from door-after-white.jpg  — cropped to the garage opening (4:3, 1000x750); also removes a blurred finger at top-left
+  assets/broken-door.jpg  door-before-broken.jpg, full frame (991x706)
+  assets/white-door.jpg   door-after-white.jpg, top 40px trimmed (finger blur) (991x666)
+  assets/black-doors.jpg  black-doors.jpg, full frame (991x706) — hero, gallery, og image
+  assets/og.jpg           1200x630 share image: black-doors.jpg + "MARRIO'S GARAGE DOORS" + phone, made for this preview
+
+NOT USED: the two wood-grain modern door photos on their Page (Google Lens icon = saved from the web, not their work).
+
+STOCK: none. No Unsplash or other third-party images are used.
+
+Logo: rebuilt in HTML/CSS/SVG (Archivo block letters + simple garage icon, charcoal/white/red) from the badge on their Facebook Page.
+      The worker figure from their logo is not reproduced.
+Fonts: Archivo, Inter, Playfair Display (Google Fonts, SIL Open Font License).

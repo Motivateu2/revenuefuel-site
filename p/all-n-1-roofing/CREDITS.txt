@@ -1,0 +1,17 @@
+All N 1 Roofing and Home Repairs preview — image credits
+
+REAL (All N 1 Roofing and Home Repairs Facebook Page, https://www.facebook.com/ALLN1ROOFING, saved 2026-12-04 to desk/photos/all-n-1-roofing/) — the business's own photos; confirm use with the owner before launch. All are small phone shots (about 350–420px wide), used at original size, never stretched:
+  assets/roof-porch-aerial.jpg      New gray shingle roof over a ranch home and porch (hero polaroid + gallery)
+  assets/crew-on-roof.jpg           Crew member laying red-blend shingles (hero polaroid + gallery)
+  assets/skylight-roof-home.jpg     Brick/siding home with skylights, dark shingle roof (hero polaroid + gallery)
+  assets/ranch-new-roof-crop.jpg    Long ranch home with a new roof (from ranch-new-roof.jpg, cropped to the top 300px to cut lawn)
+  assets/victorian-roof-siding.jpg  Two-story home with new roof + gray siding, from the Facebook recommendation post (quote section)
+
+DERIVED from their real photos (made for this preview):
+  assets/hero-texture.jpg   Pink/black duotone of roof-porch-aerial.jpg, used as the hero background texture
+  assets/og.jpg             1200x630 link preview: roof-porch-aerial.jpg + business name, "1 CALL 4 ALL", phone (Impact/Avenir Next, rendered with Pillow)
+
+Logo: rebuilt in HTML/CSS/SVG (Anton wordmark "ALL~N~1", roof chevron + crossed tools icon) after the pink/black logo on their Facebook Page. Not their original file.
+
+STOCK: none.
+Fonts: Anton, Manrope (Google Fonts, SIL Open Font License).

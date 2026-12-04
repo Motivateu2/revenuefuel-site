@@ -1,0 +1,19 @@
+Hilner and Sons preview: image credits
+
+ALL PHOTOS ARE THE BUSINESS'S OWN (Hilner and Sons LLC Facebook Page,
+https://www.facebook.com/p/hilner-and-sons-llc-61579580505877/, saved 2026-12-04 into
+~/revenue-fuel/website-ads/desk/photos/hilner-and-sons/). Confirm use with the owner before launch.
+Each was a screen grab with a mouse pointer in it; the pointer was retouched out (small patch from adjacent pixels).
+  assets/bath-after.jpg     from bathroom-after.jpg  (867x612)  finished bathroom: recessed lights + lighted exhaust fan over walk-in shower
+  assets/bath-before.jpg    from bathroom-before.jpg (497x666)  same bathroom mid-job (ceiling holes, wires, ladder)
+  assets/panel.jpg          from panel-install.jpg   (497x666)  new main breaker panel
+  assets/closet-lights.jpg  from closet-lights.jpg   (497x666)  recessed lights in a small room
+  assets/niches.jpg         from lit-niches.jpg      (497x666)  LED-lit herringbone shower niches
+  assets/og.jpg             1200x630 share image built from bath-after.jpg + rebuilt logo badge
+
+LOGO: rebuilt in inline SVG (navy badge, gold ring, "HILNER AND SONS" / "EST. 2005", H with lightning bolt)
+from their own graphic wiring-graphic-logo.jpg (reference only; the graphic itself is not used on the page).
+Simplified: the plug cord from their logo is not drawn.
+
+NOT USED: wiring-graphic-logo.jpg as a photo; the "Powered by faith" banner (stock photo of a man at a panel); hiring post.
+STOCK: none. No Unsplash or other stock images on this page.

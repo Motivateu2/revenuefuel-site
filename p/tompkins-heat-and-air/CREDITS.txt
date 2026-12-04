@@ -1,0 +1,18 @@
+Tompkins Heat and Air: image credits
+
+THE BUSINESS'S OWN PHOTOS (saved from the Tompkins Heat and Air Facebook Page,
+https://www.facebook.com/profile.php?id=100063512622668, gathered 2026-12-04):
+  assets/truck-door.jpg   Their truck door sign "TOMPKINS HEAT & AIR · 870.243.1870". Hero photo; also the base of assets/og.jpg.
+  assets/filter.jpg       A clogged filter and dirty return grille pulled out on a service call. "From the job" section.
+  assets/og.jpg           1200x630 share image made from truck-door.jpg, with their name and number set in Barlow Condensed (SIL Open Font License).
+
+STOCK (Unsplash License, https://unsplash.com/license). Mood only, never shown as Tompkins' work; no other company's name, logo, vehicle or uniform visible:
+  assets/thermostat.jpg   HUUM (@huumsauna), "Hand adjusting a digital thermostat display" (unbranded wall controller, no logo visible)
+                          https://unsplash.com/photos/hand-adjusting-a-digital-thermostat-display-mi95KiB9934  (images.unsplash.com/photo-1759216853052-883040267c8c)
+                          Used in the "Set to 71. Stuck at 63?" heat section.
+  assets/snow-house.jpg   Den Ho (@ddennis_h), "a house is lit up at night in the snow"
+                          https://unsplash.com/photos/aKuWBsO4meY  (images.unsplash.com/photo-1677935975731-fda0963ee3e9)
+                          Darkened background of the closing "Get the heat back on" band.
+
+Logo mark: a simple red brick house drawn in SVG after the red house shape on their truck magnet (not their original artwork file).
+Fonts: Barlow Condensed and Inter via Google Fonts.

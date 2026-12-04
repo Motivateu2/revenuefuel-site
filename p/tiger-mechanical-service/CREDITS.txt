@@ -1,0 +1,16 @@
+Tiger Mechanical Service preview: image credits
+
+All job photos are Tiger Mechanical Service's own, saved from their Facebook Page
+(https://www.facebook.com/profile.php?id=61552503035757) on 2026-12-04:
+- assets/rooftop-condensing-unit.jpg  refrigeration condensing unit on a commercial roof
+- assets/walk-in-cooler.jpg           walk-in cooler evaporator install
+- assets/rooftop-crew.jpg             their crew setting a rooftop curb
+- assets/mini-split-indoor.jpg        ductless mini-split head, renovated room
+- assets/mini-split-indoor-2.jpg      ductless mini-split head (cropped on the right to remove a sign visible through the window)
+- assets/mini-split-outdoor.jpg       Mitsubishi Electric mini-split outdoor unit (manufacturer badge on the equipment they installed)
+- assets/logo.png                     their logo, cut out of their "logo on frost" Facebook image
+- assets/og.jpg                       share image made from rooftop-condensing-unit.jpg + their logo
+
+No stock photos are used. Icons (flame, snowflake, fan, phone, pin) are simple inline SVGs drawn for this page.
+Not used: their duct-cleaning BEFORE/AFTER graphic (may be a stock marketing image, not their job).
+Fonts: Saira and Inter from Google Fonts (SIL Open Font License).

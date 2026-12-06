@@ -1,0 +1,13 @@
+G & N Heating and Cooling preview: image credits
+
+All photos are the business's own, saved from their Facebook Page (facebook.com/gandnheatingandcooling) and supplied in
+~/revenue-fuel/website-ads/desk/photos/g-and-n-heating-and-cooling/ (see facebook-notes.md there).
+
+assets/goodman-condenser.jpg  - G & N job photo: Goodman condenser on a pad against a brick house (hero, services, gallery)
+assets/air-handler.jpg        - G & N job photo: new air handler in a closet, line set and condensate pump (story, services, gallery)
+assets/daikin-minisplit.jpg   - G & N job photo: Daikin mini-split outdoor unit on a new pad (hero stack, services, gallery)
+assets/senville-minisplit.jpg - G & N job photo: Senville mini-split outdoor unit wall-mounted on brick (gallery, call band background)
+assets/og.jpg                 - made for this preview from goodman-condenser.jpg (theirs) + text set in Archivo (Google Fonts, OFL)
+
+No stock photos are used.
+Fonts: Archivo, Inter, Playfair Display (Google Fonts, SIL Open Font License).

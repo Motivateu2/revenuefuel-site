@@ -1,0 +1,22 @@
+Cenla Roofing and Construction preview: image credits
+
+REAL (all from the Cenla Roofing and Construction Facebook Page, facebook.com/profile.php?id=61594478080723,
+saved to ~/revenue-fuel/website-ads/desk/photos/cenla-roofing/ on 2026-12-05). The business's own job photos;
+confirm use with the owner before launch. Re-saved as JPG at original size (568x762); not upscaled.
+  assets/chimney-flashing.jpg     Chimney re-flashing on a green metal roof, plywood decking going in (hero, in progress)
+  assets/chimney-flashing-2.jpg   Same chimney job, other angle (service card 04)
+  assets/metal-roof-patch.jpg     Green metal roof with a new replacement panel section patched in (service card 01)
+  assets/metal-roof-ridge.jpg     Same metal roof repair, along the ridge (winter section)
+  assets/tree-damage-eave.jpg     Brick house eave/rafter tails torn open by a fallen limb (service card 02)
+  assets/shingle-damage.jpg       Shingle roof punctured by a limb, inspection find (service card 03)
+  assets/wood-walkway.jpg         New curved wooden walkway at a yellow house (construction section)
+  assets/og.jpg                   1200x630 share image made from chimney-flashing.jpg + name set in Big Shoulders Display
+
+NOT USED: winter-graphic-REFERENCE-ONLY.jpg (their promo graphic). Used only as the source of their wording,
+colors and logo description; its three inner photos look like stock/AI and appear nowhere on the page.
+
+LOGO: rebuilt in HTML/CSS/SVG (yellow roofline house + "CENLA" wordmark, navy/yellow/black) after the logo on their
+winter graphic. Simplified: no Louisiana state outline. The fleur-de-lis in the slogan band is an original SVG drawing.
+
+STOCK: none.
+Icons: drawn inline as SVG for this page. Fonts: Google Fonts (Big Shoulders Display, Instrument Sans, Playfair Display), OFL.

@@ -1,0 +1,16 @@
+Ala-Air Heating & Cooling Services preview: image credits
+
+REAL (Ala-Air Heating & Cooling Services LLC Facebook Page, facebook.com/people/Ala-Air-Heating-Cooling-Services-LLC/100088520450162,
+saved to ~/revenue-fuel/website-ads/desk/photos/ala-air/ on 2026-12-05). The business's own photos; confirm use with the owner before launch.
+  assets/furnace-wiring.jpg           Inside a furnace: control board, blower motor, thermostat wires (Y1/Y2/R). Hero, "Controls" card, picker, OG image.
+  assets/swollen-capacitor.jpg        Dual-run capacitor with a swollen, leaking top. Hero inset, "Capacitors" card, picker.
+  assets/frozen-evap-coil.jpg         Iced-over evaporator coil. "Coils" card, picker.
+  assets/new-condenser-delivered.jpg  New condenser on its shipping pallet. "New units" card, picker, final call section background.
+  (All four are 497x666 as saved from Facebook; not upscaled.)
+
+GENERATED
+  assets/og.jpg       1200x630 share image built with Pillow from furnace-wiring.jpg + text (Archivo / JetBrains Mono, Google Fonts, OFL).
+  Logo mark           Simple half-orange / half-ice-blue circle drawn in SVG for this preview. Ala-Air has no published logo that we found.
+
+STOCK
+  None. No stock photos are used.

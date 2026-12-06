@@ -1,0 +1,22 @@
+Hook Plumbing & General Construction preview: image credits
+
+REAL (Hook Plumbing & General Construction LLC Facebook Page, facebook.com/hookplumbingandgeneralconstruction/,
+saved 2026-12-04 into desk/photos/hook-plumbing/). The owner's own photos; confirm use with the owner before launch:
+  assets/truck-door.jpg          Red service truck door with their logo, "24/7 SERVICE 417-680-6103" (from truck-door-logo.jpg, 706x710)
+  assets/water-line-trench.jpg   Crew member laying blue water line in a fresh trench (from water-line-trench.jpg, 528x710). Hero + gallery
+  assets/water-line-crew.jpg     Same job, crew member waving beside the trench (from water-line-crew.jpg, 528x710)
+  assets/mini-excavator.jpg      Crew member on a yellow mini excavator (from mini-excavator.jpg, 528x710)
+  assets/og.jpg                  1200x630 share image composed from water-line-trench.jpg + truck-door.jpg with their name and phone
+
+NOT USED: business-card-logo.jpg (logo reference only; it shows the street address and surname).
+
+Logo: not reproduced. The source photos are too low-resolution to cut out the cartoon plumber cleanly, so the
+site uses a typographic wordmark ("Hook Plumbing" in Lilita One, decal sky blue on truck red) plus a wrench icon
+(hand-drawn SVG). Their real logo appears on the page only inside the truck-door photo.
+
+STOCK: none. Icons are inline SVG drawn for this page. The frost/star texture is CSS.
+
+LIVE DATA: the "Freeze watch" panel fetches overnight lows for Joplin (37.0842, -94.5133) from the free Open-Meteo
+forecast API (https://open-meteo.com, CC BY 4.0, no key). If the request fails, the panel stays hidden.
+
+Fonts: Google Fonts (Archivo, Figtree, Lilita One), SIL Open Font License.

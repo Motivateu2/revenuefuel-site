@@ -1,0 +1,16 @@
+Image credits — Air Source 1 preview
+
+All photos are Air Source 1's own, saved from their Facebook Page (facebook.com/airsource1hvac) and supplied in
+~/revenue-fuel/website-ads/desk/photos/air-source-1/. No stock photos are used.
+
+assets/tractor-lift.jpg           Air Source 1 Facebook Page — new commercial unit lifted over the fence on tractor forks (hero, step 01, OG)
+assets/new-ruud-rtu-setting.jpg   Air Source 1 Facebook Page — crew member setting the new Ruud Commercial unit (step 02)
+assets/new-ruud-rtu.jpg           Air Source 1 Facebook Page — finished new Ruud Commercial unit, same building (AFTER in slider, desktop hero, OG)
+assets/new-ruud-rtu-side.jpg      Air Source 1 Facebook Page — finished unit behind chain-link fence (step 03)
+assets/old-rooftop-unit.jpg       Air Source 1 Facebook Page — old worn packaged unit, same building (BEFORE in slider)
+assets/minisplit-head-wood.jpg    Air Source 1 Facebook Page — ductless head on knotty-pine wall (mini-split section)
+assets/daikin-outdoor-metal.jpg   Air Source 1 Facebook Page — Daikin mini-split outdoor unit beside steel building (mini-split section)
+assets/og.jpg                     Composite made for this preview from tractor-lift.jpg + new-ruud-rtu.jpg, text set in Arial Black / DIN Condensed
+
+Logo mark in the header/footer is a simple inline SVG drawn in their sign's colors (red swoosh over blue arc), not a copy of their logo file.
+Fonts: Archivo, Inter, JetBrains Mono (Google Fonts, OFL).

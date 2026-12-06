@@ -1,0 +1,16 @@
+Littrell's Plumbing and Septic preview: image credits
+
+All photos are the business's own, saved from their Facebook Page
+(https://www.facebook.com/profile.php?id=61565542268547) into
+~/revenue-fuel/website-ads/desk/photos/littrells-plumbing/ on Dec 5, 2026.
+No stock photos are used anywhere on the page.
+
+assets/excavator-trench.jpg      Their Facebook Page. Drain-field trench seen from a mini excavator at a new farmhouse build. Used: hero, septic card.
+assets/line-trench.jpg           Their Facebook Page. Sewer/water line trench across a lawn. Used: sewer & water lines card, final call band background.
+assets/slab-rough-in.jpg         Their Facebook Page. Under-slab rough-in at a new build. Cropped 44px off the top to remove Facebook viewer controls. Used: rough-in card, og.jpg.
+assets/water-heater-install.jpg  Their Facebook Page. A.O. Smith ProLine water heater install with Littrell's sticker. Used: water heaters card.
+assets/water-heater-piping.jpg   Their Facebook Page. Copper connections and flue on the same install. Used: December water-heater band.
+assets/og.jpg                    Made for this preview (1200x630) from slab-rough-in.jpg with the business name set in Avenir Next.
+
+Badge/seal artwork: simple drop-and-L mark drawn in SVG for this preview (not their actual logo, which is a round navy badge with a water splash and pipes).
+Fonts: Archivo, Inter, IBM Plex Mono, Playfair Display (Google Fonts, SIL OFL).

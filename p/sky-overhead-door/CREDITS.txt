@@ -1,0 +1,11 @@
+S.K.Y. Overhead Door preview: image credits
+
+All photos are the business's own, saved from their Facebook Page (facebook.com/SKYOVERHEADDOOR) on Dec 5, 2026 into desk/photos/sky-overhead-door/:
+- assets/hero-shop.jpg: shop-three-doors.jpg (top 50px cropped to remove Facebook viewer buttons)
+- assets/barn-door-side.jpg: barn-door-side.jpg
+- assets/barn-door-transom.jpg: barn-door-transom.jpg (a small manufacturer sticker is visible on the glass, as in the original)
+- assets/shop-raised-panel-doors.jpg: shop-raised-panel-doors.jpg
+- assets/og.jpg: made from hero-shop.jpg with the business name added (Pillow)
+
+No stock photos used. Door-type drawings (sectional, roll-up, grille gate) and the S.K.Y. wordmark are inline SVG/HTML drawn for this preview.
+Fonts: Archivo and Inter (Google Fonts, SIL Open Font License).

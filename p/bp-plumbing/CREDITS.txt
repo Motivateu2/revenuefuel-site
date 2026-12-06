@@ -1,0 +1,11 @@
+BP Plumbing preview: image credits
+
+REAL (BP Plumbing's own Facebook Page, facebook.com/BPPlumbing3817, saved Dec 5 2026 to ~/revenue-fuel/website-ads/desk/photos/bp-plumbing/). Owner's photos; confirm use with the owner before launch:
+  assets/tank-crane.jpg   Crane truck lowering a new concrete septic tank, crew member at the controls, green riser lids (from septic-tank-crane.jpg, 568x762). Used in the hero, the gallery and the cross-section panel.
+  assets/tanks-truck.jpg  Two new concrete tanks strapped on a knuckle-boom crane truck at a wooded job site (from septic-tanks-truck.jpg, 568x762). Gallery.
+  assets/sewer-line.jpg   Two crew members laying new PVC sewer line in a trench beside a metal building (from sewer-line-crew.jpg, 568x762). Gallery and cross-section panel.
+  assets/og.jpg           1200x630 share image built from tank-crane.jpg with the name, services, town and phone set on it.
+
+STOCK: none. No Unsplash or other stock images are used.
+
+DRAWN: the drop mark/wordmark, service icons and the septic/aerobic cross-section are inline SVG made for this preview (not their logo).

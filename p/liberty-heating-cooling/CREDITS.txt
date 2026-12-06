@@ -1,0 +1,16 @@
+Image credits — Liberty Heating & Cooling preview
+
+All photos are the business's own, saved from their Facebook Page
+(facebook.com/profile.php?id=61594127407002) into
+~/revenue-fuel/website-ads/desk/photos/liberty-heating-cooling/. No stock photos are used.
+
+assets/coil-before-after.jpg  — their before/after condenser coil photo (condenser-clean-before-after.jpg), unchanged
+assets/coil-before.jpg        — left half of the same photo (cropped, x 0-378)
+assets/coil-after.jpg         — right half of the same photo (cropped, x 381-758); hero + slider
+assets/dirty-evap-coil.jpg    — their photo, dirty/rusted evaporator coil
+assets/dirty-duct.jpg         — their photo, buildup inside ductwork
+assets/leaking-line.jpg       — their photo, corroded refrigerant line in an attic
+assets/tuneup-55-graphic.jpg  — their own $55 tune-up promo graphic (shown as "the tune-up flyer from our Facebook page")
+assets/og.jpg                 — 1200x630 share image made by Revenue Fuel from coil-before-after.jpg, text set in Arial Black/Arial Bold
+
+Icons: hand-drawn inline SVG. Fonts: Google Fonts (Archivo, Inter, Playfair Display, Zilla Slab), SIL Open Font License.

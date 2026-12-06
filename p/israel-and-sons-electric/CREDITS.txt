@@ -1,0 +1,16 @@
+Israel & Sons Electric preview: image credits
+
+REAL (Israel & Sons Electric Facebook Page, facebook.com/IsraelsElect, saved by Jason 2026-12-04 into
+~/revenue-fuel/website-ads/desk/photos/israel-and-sons-electric/). Owner's own job photos; confirm use before launch.
+Each was upscaled 2x (Lanczos + light sharpen) because the saved originals are small (528-706px):
+  assets/panel-brick-2x.jpg        from outdoor-panel-brick.jpg       Hero, "Our work" feature, OG image
+  assets/two-meter-service-2x.jpg  from two-meter-service-siding.jpg  "Our work", contact card
+  assets/twin-panels-2x.jpg        from twin-subpanels-basement.jpg   "Our work", family section
+  assets/panel-install-2x.jpg      from new-panel-wiring.jpg          "Our work"
+  assets/og.jpg                    1200x630 share image built from panel-brick-2x.jpg + their name in HTML type
+
+Logo: rebuilt in inline SVG (gold triangle + lightning bolt) and type (Playfair Display + Archivo) from the description
+of their black-and-gold logo. Not their original file; swap in their real logo before launch.
+
+STOCK: none. No Unsplash or other stock images are used.
+Fonts: Google Fonts (Archivo, Inter, Playfair Display, Permanent Marker), SIL Open Font License.

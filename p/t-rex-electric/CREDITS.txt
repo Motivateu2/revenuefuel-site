@@ -1,0 +1,14 @@
+T-Rex Electric preview: image credits
+
+All photos are the business's own, saved from the T-Rex Electric Facebook Page
+(facebook.com/profile.php?id=100089347852536), gathered in
+~/revenue-fuel/website-ads/desk/photos/t-rex-electric/. Facebook viewer icons cropped off the top edge.
+
+assets/patio-room-lighting.jpg  - their job: covered outdoor room, recessed lights, ceiling fan, wall TV, outlets
+assets/patio-hot-tub-room.jpg   - their job: hot-tub nook with recessed lighting and dedicated outlet
+assets/panel-work-1.jpg         - their job: opened breaker panel with brittle old cable
+assets/panel-work-2.jpg         - their job: opened older panel, wall cut open around it
+assets/cornhole-boards.jpg      - their T-REX ELECTRIC branded cornhole boards (brand shot)
+assets/og.jpg                   - made from assets/patio-room-lighting.jpg with the business name set on it
+
+No stock photos used. The T-Rex footprint graphic is a simple inline SVG drawn for this page.

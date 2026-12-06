@@ -1,0 +1,14 @@
+Burroughs Electric preview — image credits
+
+All photos on this page are Burroughs Electric's own, saved from their Facebook Page
+(https://www.facebook.com/BURROUGHSELECTRIC/) on 2026-12-04. No stock images are used.
+
+assets/truck-trailer-commercial-job.jpg  — their lettered pickup + trailer at a new commercial building (hero)
+assets/commercial-job-wide.jpg           — same commercial job, wide (work section, December band background)
+assets/framing-rough-in.jpg              — new commercial build at framing / rough-in stage (work section)
+assets/finished-hallway-lighting.jpg     — finished commercial hallway, lay-in LED panels (work section)
+assets/new-building-finished.jpg         — finished new building, exterior lights, meter/panel (work + area sections)
+assets/og.jpg                            — 1200x630 share image built from truck-trailer-commercial-job.jpg with their name set on it
+
+Logo: redrawn in SVG (navy square, white lightning bolt) to match the logo on their truck and trailer.
+Fonts: Barlow Condensed, Inter, JetBrains Mono (Google Fonts, SIL OFL).

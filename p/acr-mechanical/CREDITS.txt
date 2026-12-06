@@ -1,0 +1,13 @@
+Images in assets/ (every photo is ACR Mechanical's own, saved from their Facebook Page
+https://www.facebook.com/p/acr-mechanical-61560132837273/ on 2026-12-04). No stock images used.
+
+condenser-after-new.jpg   new outdoor condenser on a new pad (hero, gallery, og.jpg)
+condenser-before-old.jpg  the old condenser at the same house (gallery)
+ba-before.jpg             crop of condenser-before-old.jpg, aligned on the window unit for the before/after slider
+ba-after.jpg              crop of condenser-after-new.jpg, aligned on the window unit for the before/after slider
+new-air-handler.jpg       new air handler installed in a closet (gallery)
+coil-install-open.jpg     new evaporator coil going in, cabinet open (gallery)
+old-furnace-before.jpg    old furnace in a closet before replacement (gallery)
+og.jpg                    1200x630 share image: condenser-after-new.jpg + name/phone set in Archivo and Inter
+
+Fonts: Archivo and Inter, Google Fonts (SIL Open Font License). Icons: hand-drawn inline SVG.

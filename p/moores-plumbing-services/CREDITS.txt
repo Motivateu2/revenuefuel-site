@@ -1,0 +1,17 @@
+Moore's Plumbing Services preview: image credits
+
+All photos on this page are Moore's Plumbing Services' own, saved from their Facebook Page
+(https://www.facebook.com/profile.php?id=61577983252951) on Dec 5, 2026. Each was upscaled 2x
+(Lanczos + light sharpen) for sharper display; no other edits.
+
+- assets/water-heater-service-2x.jpg: tech in a Moore's hoodie servicing a tank water heater (hero, tank water heater card, og image)
+- assets/water-line-trench-2x.jpg: water line trench across a lawn (water lines card)
+- assets/petwash-install-2x.jpg: commercial pet-wash wet/dry system install (commercial card + commercial section)
+- assets/petwash-install-2-2x.jpg: same install, second angle (commercial section)
+- assets/bike-promo-2x.jpg: their own "Gas prices got you down? We'll still plumb for you!" promo (hero collage on desktop, "The Moore's way" section)
+- assets/og.jpg: 1200x630 share image built from water-heater-service.jpg with the business name set on it
+
+Not used: family/kids photos, holiday graphics.
+No stock photos used.
+The round "M" flag badge, ECG line, stars, stripes and map are drawn in inline SVG/CSS for this page; they are not Moore's actual logo (the logo file was not available).
+Fonts: Big Shoulders Display, Figtree, Permanent Marker (Google Fonts, SIL Open Font License).

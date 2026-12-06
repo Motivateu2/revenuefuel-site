@@ -1,0 +1,19 @@
+Nordic Air Heating and Cooling preview: image credits
+
+REAL: Nordic Air Heating and Cooling's own photos, saved from their Facebook Page
+(facebook.com/profile.php?id=61595161677907) on Dec 5, 2026, via desk/photos/nordic-air/.
+Confirm use with the owner before launch.
+  assets/hero-tech.jpg       Tech in a navy Nordic Air shirt wiring a condenser against a brick wall (from tech-wiring-condenser.jpg). Hero, gallery, og.jpg.
+  assets/startup-gauges.jpg  Tech kneeling at a new condenser with gauges and a nitrogen tank (from new-condenser-gauges.jpg). Service card 02, gallery.
+  assets/new-condenser.jpg   Crew member in a gray Nordic Air shirt wiring a new condenser on a fresh pad (from new-condenser-hookup.jpg). Service card 01, gallery.
+  assets/attic-carry.jpg     Two crew members handling equipment in an attic (from attic-equipment-carry.jpg). Gallery.
+  assets/attic-duct.jpg      Crew member connecting insulated duct in an attic (from attic-duct-work.jpg). Service card 03, gallery.
+  assets/r454b-plate.jpg     Crop of the R-454B section of a new unit's data plate (from r454b-data-plate.jpg; model and serial numbers cropped out). R-454B section.
+  assets/og.jpg              1200x630 share image built from hero-tech.jpg with the business name set in Archivo (Google Fonts, OFL).
+
+LOGO: not reproduced. The compass "N" mark in the nav, footer and favicon is a simple SVG stand-in drawn for this preview,
+inspired by their navy/steel-blue compass-knot "N". Swap in their real logo file before launch.
+
+STOCK: none used.
+
+FONTS: Archivo and Manrope (Google Fonts, SIL Open Font License).

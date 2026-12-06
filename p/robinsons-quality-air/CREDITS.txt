@@ -1,0 +1,11 @@
+Robinson's Quality Air Solutions — preview image credits
+
+All photos are the business's own, saved from their Facebook Page (facebook.com/robinsonsqualityair) on Dec 5, 2026. No stock photos are used.
+
+assets/minisplit-head-tall.jpg  — wall-mounted mini-split head in a sewing/craft studio (hero, gallery). Source: their Facebook Page photos.
+assets/minisplit-head-wide.jpg  — same photo, landscape crop (mini-split service card, og.jpg). Source: their Facebook Page photos.
+assets/daikin-outdoor-tall.jpg  — Daikin inverter mini-split outdoor unit on a pad beside a block house (gallery). Source: their Facebook Page photos.
+assets/og.jpg                   — 1200x630 share image built from minisplit-head-wide.jpg with the business name set in Avenir Next.
+
+Icons: hand-drawn inline SVG. Fonts: Archivo, Inter, JetBrains Mono (Google Fonts, OFL).
+Deliberately not used: truck-door graphics (owner name and email printed on them), disconnect box with battery-charger box in frame, dirty drain-pan photo, logo graphics.

@@ -1008,7 +1008,7 @@ dialog .fcard h3{padding-right:52px}
 document.documentElement.classList.add('js');
 (function(){
 'use strict';
-var CFG={endpoint:'',to:'jason@revenuefuel.ai'};
+var CFG={endpoint:'https://formspree.io/f/xppqjkrl',to:'jason@revenuefuel.ai'};
 var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
 var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -1151,7 +1151,7 @@ function submit(f){
   ['name','email','site'].forEach(function(n){var el=f.elements[n];var v=(d.get(n)||'').trim();var ok=v&&(n!=='email'||/^\S+@\S+\.\S+$/.test(v));el.setAttribute('aria-invalid',String(!ok));if(!ok&&!bad)bad=el});
   if(bad){status.className='status on';status.style.background='#F7E3DD';status.style.color='#6B2A1C';status.textContent='Please fill in your name, a valid email and your firm’s website.';bad.focus();return}
   status.style.background='';status.style.color='';
-  var payload={name:d.get('name'),email:d.get('email'),phone:d.get('phone'),site:d.get('site'),concept:touched?summary():'',page:'advisors-v2',when:new Date().toISOString()};
+  var payload={name:d.get('name'),email:d.get('email'),phone:d.get('phone'),site:d.get('site'),concept:touched?summary():'',page:'advisors-v2',when:new Date().toISOString(),_subject:'Advisor homepage request: '+(d.get('site')||'')};
   if(CFG.endpoint){
     status.className='status on';status.textContent='Sending…';
     fetch(CFG.endpoint,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload)}).then(function(r){if(!r.ok)throw 0;status.textContent='Received. We’ll reply within one business day and send three versions of your homepage within 5 working days.';f.reset()}).catch(function(){status.textContent='That didn’t send. Please text or call (614) 955-8698 instead.'});

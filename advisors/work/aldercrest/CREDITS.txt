@@ -1,0 +1,90 @@
+ALDERCREST PRIVATE WEALTH: CONCEPT SITE
+An invented firm. Design by Revenue Fuel (https://revenuefuel.ai/advisors/). Not a real adviser; offers no advice.
+Ported on 6 December 2026 from outreach/landing-page/work/aldercrest/ (built 30 November 2026) into this published tree.
+
+PHOTOGRAPHS
+All from Unsplash, used under the Unsplash License (https://unsplash.com/license): free to use, modify and
+publish, no permission required. No Unsplash+ images. No people, no faces. Each was resized (some cropped and
+colour-graded when first built) and exported as responsive WebP at the widths listed.
+
+1. assets/allee-{480,800,1200,1600,2000}.webp
+   Hero arch. Tree-lined allee.
+   Author: Van Williams
+   Source: https://unsplash.com/photos/landscape-photo-of-walk-pathway-lined-with-trees-YW4ks7z2--w
+   Licence: Unsplash License.
+
+2. assets/oak-fog-{480,800,1200,1600,1720}.webp
+   "The long view". Oak in a foggy meadow (cropped; small water trough retouched out).
+   Author: Ries Bosch
+   Source: https://unsplash.com/photos/a-foggy-field-with-trees-qhWiq9V2kMY
+   Licence: Unsplash License.
+
+3. assets/library-green-{480,747}.webp
+   Services. Carved library with green walls (cropped to remove a painted portrait).
+   Author: Julia Taubitz
+   Source: https://unsplash.com/photos/library-room-with-wooden-furniture-in-copenhagen-q8TrBF9UzEM
+   Licence: Unsplash License.
+
+4. assets/gilt-volumes-{480,800,1200,1400}.webp
+   Approach. Green leather encyclopedias with gilt lettering.
+   Author: Erbol Zhakenov
+   Source: https://unsplash.com/photos/antique-leather-encyclopedias-in-cabinet-dP7N13zYfdQ
+   Licence: Unsplash License.
+
+5. assets/stone-door-{480,800,1200}.webp
+   Families. Fieldstone house with navy door.
+   Author: Austin
+   Source: https://unsplash.com/photos/a-large-stone-building-with-a-blue-door-0js8XJXFdtk
+   Licence: Unsplash License.
+
+6. assets/limestone-{480,788}.webp
+   Founders & executives. Limestone facade.
+   Author: Xnm Wu
+   Source: https://unsplash.com/photos/stone-building-facade-with-tall-windows-and-rocks-JdR-Xj_rRNs
+   Licence: Unsplash License.
+
+7. assets/library-shelves-{480,800,933}.webp
+   Foundations & endowments. Antique leather-bound books on shelves.
+   Author: Reza Madani
+   Source: https://unsplash.com/photos/antique-leather-bound-books-on-shelves-LZ5rfKFVFos
+   Licence: Unsplash License.
+
+8. assets/pen-{480,800,1200,1400}.webp
+   Insight card 1. Gold fountain pen.
+   Author: Art Lasovsky
+   Source: https://unsplash.com/photos/gold-fountain-pen-on-white-8XddFc6NkBY
+   Licence: Unsplash License.
+
+9. assets/leather-spines-{480,800,1200,1400}.webp
+   Insight card 2. Row of antique leather-bound books.
+   Author: Daniel
+   Source: https://unsplash.com/photos/row-of-antique-leather-bound-books-on-a-shelf-wmOlnHoFezI
+   Licence: Unsplash License.
+
+10. assets/stair-dusk-{480,800,935}.webp
+   Insight card 3. Stone staircase with urns at dusk.
+   Author: Franco Debartolo
+   Source: https://unsplash.com/photos/stone-staircase-with-urns-and-lamp-post-at-dusk-bCBS1XgvdlQ
+   Licence: Unsplash License.
+
+11. assets/stone-house-sound-{480,800,1200,1400}.webp
+   Contact. Large stone house on the water's edge.
+   Author: Sebastian Enrique
+   Source: https://unsplash.com/photos/large-stone-house-on-the-waters-edge-5cCGsUjxy8o
+   Licence: Unsplash License.
+
+FONTS (self-hosted in fonts/, latin subset; no third-party font host)
+- Cormorant Garamond, variable, weights 300-500 roman and 300-400 italic.
+  fonts/cormorant-garamond-normal-300-500-latin.woff2, fonts/cormorant-garamond-italic-300-400-latin.woff2
+  Christian Thalmann (Catharsis Fonts). SIL Open Font License 1.1. https://fonts.google.com/specimen/Cormorant+Garamond
+- Jost, variable, weights 300-500.
+  fonts/jost-normal-300-500-latin.woff2
+  Owen Earl (indestructible type*). SIL Open Font License 1.1. https://fonts.google.com/specimen/Jost
+
+DRAWN ELEMENTS
+The arch monogram, the arch frame and the favicon are inline SVG made for this concept.
+
+FACTS
+The firm, its people, offices, minimums, fees and phone numbers (555-01xx range) are invented. No street addresses,
+no testimonials, no performance figures, no awards, no guarantees, no email domain. The contact form sends nothing
+you type; Form ADV, Form CRS, Privacy, Client login and the article links open a short note saying what they would do.

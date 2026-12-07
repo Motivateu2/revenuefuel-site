@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Limestone Lane Planning · Columbus, Ohio (concept site)</title>
+<meta name="description" content="Concept site for an invented firm. Limestone Lane Planning: fee-only financial planning in Columbus, Ohio.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f4efe6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23f4efe6'/%3E%3Cpath d='M12 9l8-2 5 5-1 8-7 3-6-5z' fill='none' stroke='%23231f1a' stroke-width='1.4'/%3E%3Cpath d='M30 5C16 4 7 9 9 17s-3 8-3 15' fill='none' stroke='%23a8401c' stroke-width='2.4'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/newsreader-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Newsreader";font-style:normal;font-weight:300 500;font-display:swap;src:url(fonts/newsreader-normal-latin.woff2) format("woff2")}
+@font-face{font-family:"Newsreader";font-style:italic;font-weight:300 500;font-display:swap;src:url(fonts/newsreader-italic-latin.woff2) format("woff2")}
+@font-face{font-family:"Newsreader fallback";src:local("Georgia");size-adjust:91%;ascent-override:94%;descent-override:27%;line-gap-override:0%}
+
+:root{
+  --paper:#f4efe6; --paper-2:#ebe4d6; --ink:#231f1a; --ink-2:#5c5448; --hair:#d2c8b6; --rust:#a8401c;
+  --m:clamp(20px,4.17vw,60px); --g:24px; --sec:clamp(56px,10vw,152px);
+  --t-display:clamp(2.75rem,5.6vw,6.5rem); --t-h2:clamp(2rem,3.34vw,3.5rem); --t-lead:clamp(1.375rem,1.95vw,1.875rem);
+  --t-mid:1.375rem; --t-body:1.0625rem; --t-small:.9375rem; --t-fine:.8125rem;
+  --lx:0px; --pad:28px; --off:var(--pad); --c1:4; --pn:9; --pd:7; --stair:var(--ink); --sw:1.5px;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Newsreader","Newsreader fallback",Georgia,"Times New Roman",serif;font-size:var(--t-body);line-height:1.5;font-weight:400;font-optical-sizing:auto;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}
+@supports (overflow:clip){body{overflow-x:clip}}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:inherit}
+svg{display:block}
+.defs{position:absolute}
+:focus-visible{outline:2px solid var(--rust);outline-offset:3px;border-radius:1px}
+::selection{background:#e2d3bd}
+
+.wrap{width:min(1320px,100% - 2*var(--m));margin-inline:auto;position:relative}
+.cap{font-size:var(--t-fine);letter-spacing:.1em;text-transform:uppercase;font-weight:500;line-height:1.4}
+.it{font-style:italic;font-size:var(--t-small);line-height:1.45;color:var(--ink-2)}
+.u{text-decoration:underline;text-decoration-color:var(--rust);text-decoration-thickness:1px;text-underline-offset:.22em;transition:text-decoration-color .2s ease,color .2s ease}
+.u:hover{color:var(--rust)}
+.skip{position:absolute;left:var(--m);top:-70px;background:var(--ink);color:var(--paper);padding:0 16px;min-height:44px;display:flex;align-items:center;z-index:10;font-size:var(--t-small)}
+.skip:focus{top:8px}
+
+/* ---- concept line ---- */
+.concept{border-bottom:1px solid var(--hair);color:var(--ink-2)}
+.concept p{display:flex;gap:.9em;align-items:center;min-height:40px;padding:6px 0}
+.concept i{font-style:normal;color:var(--rust)}
+@media (max-width:699px){.concept p{flex-wrap:wrap;gap:0 .55em;text-transform:none;letter-spacing:0;font-style:italic;font-weight:400;line-height:1.5}}
+
+/* ---- header ---- */
+.head{display:flex;align-items:center;justify-content:space-between;gap:24px;height:84px}
+.mark{display:inline-flex;align-items:center;gap:11px;font-size:var(--t-mid);line-height:1;letter-spacing:-.012em;min-height:44px;white-space:nowrap}
+.mark i{display:block;flex:none;width:2px;height:22px;background:var(--rust)}
+.mark small{font-size:var(--t-fine);letter-spacing:.1em;text-transform:uppercase;font-weight:500;color:var(--ink-2);padding-top:.12em}
+.nav{display:none}
+.menu-btn{font-style:italic;font-size:var(--t-body);min-height:44px;min-width:44px;padding:0 2px;display:inline-flex;align-items:center;gap:10px}
+.menu-btn::after{content:"";width:22px;height:8px;border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink)}
+
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:.6em;height:54px;padding:0 30px;border-radius:999px;background:var(--ink);color:var(--paper);font-size:var(--t-body);line-height:1;white-space:nowrap;transition:background-color .2s ease,color .2s ease}
+.pill:hover{background:var(--rust)}
+.pill.sm{height:42px;padding:0 20px;font-size:var(--t-small);background:none;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.pill.sm:hover{background:var(--ink);color:var(--paper)}
+
+/* ---- phone menu (popover; works without scripts) ---- */
+.menu{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:0 var(--m) 32px;background:var(--paper);color:var(--ink);overflow:auto}
+.menu::backdrop{background:var(--paper)}
+.menu .head{height:84px;margin-top:41px}
+.menu ul{margin-top:12px;border-top:1px solid var(--hair)}
+.menu li a,.menu li button{display:flex;align-items:center;min-height:64px;width:100%;border-bottom:1px solid var(--hair);font-size:var(--t-lead);font-weight:300;letter-spacing:-.01em}
+.menu li.q a,.menu li.q button{font-size:var(--t-body);font-weight:400;color:var(--ink-2);min-height:56px;letter-spacing:0}
+.menu .close{font-style:italic;min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:flex-end}
+
+/* ---- the lane ---- */
+.ln{position:relative}
+.ln::before,.fee::before{content:"";position:absolute;top:0;bottom:0;left:var(--lx);width:2px;margin-left:-1px;background:var(--rust);pointer-events:none}
+.map{width:100%;height:auto;overflow:visible}
+.map path{fill:none;stroke:var(--ink);stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.map .r{stroke-width:.75}.map .i{stroke-width:1.25}
+.map .o1{opacity:.2}.map .o2{opacity:.42}.map .o3{opacity:.74}
+.map .w{stroke-width:.6}.map .b{stroke-width:1.3;opacity:.9}
+.map .tk{stroke-width:.7;opacity:.62}.map .br{stroke-width:1.3;opacity:.9}
+.map .hs rect{fill:var(--ink)}
+.map .lane{stroke:var(--rust);stroke-width:2;stroke-linecap:butt}
+.map .end{fill:var(--paper);stroke:var(--rust);stroke-width:2;vector-effect:non-scaling-stroke}
+
+/* ---- hero ---- */
+main{overflow:hidden}
+@supports (overflow:clip){main{overflow:visible;overflow-x:clip}}
+.hero-in{display:grid;grid-template-columns:minmax(0,1fr)}
+.hero-text{order:1}.hero-map{order:2}.hero-fig{order:3}
+.hero-text{padding:clamp(36px,6vw,84px) 0 0;position:relative;z-index:1}
+.hero-text .cap{color:var(--ink-2)}
+.eye i{font-style:normal}
+@media (max-width:479px){.eye i{display:none}.eye span{display:block}}
+h1{font-size:var(--t-display);font-weight:300;line-height:1.04;letter-spacing:-.022em;margin-top:.42em;max-width:8.7em;text-wrap:balance}
+.hero-act{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px;margin-top:clamp(32px,3.6vw,52px)}
+.hero-map{position:relative;--S:146vw;width:var(--S);margin-left:calc(var(--lx) - .1*var(--S));margin-top:-34px}
+.hero-map .lbl{position:absolute;white-space:nowrap;display:none}
+.l1{left:90.75%;top:67.8%;transform:translate(-50%,-50%) rotate(-63deg)}
+.l2{left:62.33%;top:70.66%;transform:translate(-50%,-50%)}
+.l3{left:63.4%;top:8.6%}
+.hero-map .l3{color:var(--rust)}
+.hero-fig{padding:6px 0 0 var(--pad);position:relative}
+.hero-fig span{display:block;max-width:26em;text-wrap:balance}
+
+/* ---- sections ---- */
+.sec{padding-bottom:var(--sec);padding-left:var(--pad)}
+#serve{padding-top:clamp(44px,7vw,112px)}
+.lab{position:relative;margin:0 0 22px;color:var(--ink)}
+.lab::before{content:"";position:absolute;left:calc(-1*var(--pad) - 5px);top:.28em;width:10px;height:10px;border:2px solid var(--rust);border-radius:50%;background:var(--paper)}
+.stmt{font-size:var(--t-h2);font-weight:300;line-height:1.08;letter-spacing:-.018em;text-wrap:balance;max-width:17em}
+.lead{font-size:var(--t-lead);font-weight:300;line-height:1.27;letter-spacing:-.008em;max-width:23.5em;text-wrap:pretty}
+.body p{max-width:30em;text-wrap:pretty}
+.body .stmt{max-width:17em;text-wrap:balance}.body .lead{max-width:23.5em}
+.body p+p{margin-top:1em}
+.body .sub{margin:clamp(32px,5vw,72px) 0 14px;color:var(--ink-2)}
+.aside{margin-top:36px}
+.aside .cap{color:var(--ink-2);margin-bottom:12px}
+.aside p:not(.cap){max-width:30em}
+.toc{counter-reset:t;max-width:22em}
+.toc li{counter-increment:t;display:grid;grid-template-columns:1.9em 1fr;padding:7px 0 6px;border-top:1px solid var(--hair);font-size:var(--t-small);line-height:1.4}
+.toc li:last-child{border-bottom:1px solid var(--hair)}
+.toc li::before{content:counter(t);font-style:italic;color:var(--rust)}
+
+.table li{padding:12px 0 11px;border-top:1px solid var(--hair);max-width:34em}
+.table li:last-child{border-bottom:1px solid var(--hair)}
+
+.index{margin-top:0;counter-reset:n}
+.index li{counter-increment:n;border-top:1px solid var(--hair);padding:12px 0 13px;display:grid;grid-template-columns:2.4em 1fr;align-content:start;max-width:34em}
+.index li::before{content:counter(n);font-style:italic;font-size:var(--t-small);color:var(--rust);padding-top:.34em}
+.index h3{font-size:var(--t-mid);font-weight:400;line-height:1.2;letter-spacing:-.008em}
+.index p{grid-column:2;color:var(--ink-2);margin-top:4px}
+
+/* how we work: stops on the lane */
+.steps{margin-top:clamp(40px,5vw,72px)}
+.step{position:relative;padding-bottom:clamp(28px,4vw,56px)}
+.step:last-child{padding-bottom:0}
+.step .when{display:block;color:var(--rust);font-style:italic;font-size:var(--t-small);margin-bottom:6px}
+.step h3{font-size:var(--t-lead);font-weight:300;line-height:1.15;letter-spacing:-.012em;position:relative}
+.step h3::before,.fact::before{content:"";position:absolute;left:calc(-1*var(--off) - 4px);top:.42em;width:8px;height:8px;border-radius:50%;background:var(--rust)}
+.step p{margin-top:10px;max-width:30em}
+
+/* fees: the section through the benches */
+.fee{position:relative}
+.fee-bot{padding-bottom:var(--sec);padding-top:28px}
+.fee-top,.fee-bot,.benches{padding-left:var(--pad)}
+.fee-top .body p+p{margin-top:1em}
+.fee-top .body .gap,.body .lead+p{margin-top:1.45em}
+.benches{position:relative;margin-top:40px}
+.bench{--i:0;margin-left:calc(var(--i)*22px);margin-bottom:6px}
+.bench:nth-child(2){--i:1}.bench:nth-child(3){--i:2}
+.bench-top{padding:18px 0 14px;border-bottom:1.5px solid var(--ink)}
+.bench .n{font-size:var(--t-h2);font-weight:300;line-height:1;letter-spacing:-.02em}
+.bench .c{font-size:var(--t-small);line-height:1.4;color:var(--ink-2);margin-top:8px;max-width:17em}
+.rock{width:100%;height:26px;-webkit-mask-image:linear-gradient(#000,transparent);mask-image:linear-gradient(#000,transparent)}
+.rock rect{fill:url(#hatch)}
+.figcap{max-width:30em;margin-top:22px}
+
+/* the firm */
+.facts{margin-top:32px}
+.fact::before{display:none}
+.fact{position:relative;padding:12px 0 13px;border-top:1px solid var(--hair);display:grid;grid-template-columns:5.2em 1fr;align-items:baseline;gap:0 12px}
+.fact dt{font-size:var(--t-lead);font-weight:300;line-height:1.1;letter-spacing:-.012em}
+.fact dd{font-size:var(--t-small);line-height:1.4;color:var(--ink-2)}
+.asof{margin-top:14px}
+
+/* writing */
+.posts{margin-top:8px}
+.post{position:relative;border-top:1px solid var(--hair);padding:17px 0 19px}
+.post:last-child{border-bottom:1px solid var(--hair)}
+.post time{display:block;color:var(--ink-2);font-style:italic;font-size:var(--t-small);margin-bottom:8px}
+.post h3{font-size:var(--t-lead);font-weight:300;line-height:1.18;letter-spacing:-.012em;max-width:19em}
+.post h3 button{display:inline;text-align:left;transition:color .2s ease;min-height:44px}
+.post h3 button:hover{color:var(--rust)}
+.post .k{margin-top:10px;color:var(--ink-2);font-size:var(--t-small)}
+
+/* contact: the lane runs to the last drawing and stops there */
+.contact{position:relative;padding-bottom:0}
+.contact::before{content:"";position:absolute;top:0;bottom:0;left:var(--lx);width:2px;margin-left:-1px;background:var(--rust)}
+.contact>.side{position:relative;overflow:hidden;background:var(--paper);margin:36px calc(-1*var(--m)) 0 calc(-1*var(--pad) - 2px);padding:0 var(--m) 44px calc(var(--pad) + 2px)}
+.fig3{position:relative;width:440px;max-width:none;margin-left:calc(-1*var(--pad) - 44px);margin-bottom:8px}
+.contact .place{display:grid;gap:2px;margin-top:26px}
+.contact .place a{font-size:var(--t-lead);font-weight:300;letter-spacing:-.012em;line-height:1.2;min-height:44px;display:inline-flex;align-items:center}
+form{margin-top:clamp(32px,4vw,52px);max-width:34em}
+.f{display:block;margin-bottom:18px}
+.f span{display:block;color:var(--ink-2);margin-bottom:6px}
+.f input,.f textarea{display:block;width:100%;font:inherit;color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--ink);border-radius:0;padding:8px 0 10px;min-height:48px;transition:border-color .2s ease,background-color .2s ease}
+.f textarea{min-height:92px;resize:vertical;line-height:1.45}
+.f input:hover,.f textarea:hover{border-bottom-color:var(--rust)}
+.f input:focus-visible,.f textarea:focus-visible{outline:0;border-bottom:2px solid var(--rust);padding-bottom:9px;background:rgba(235,228,214,.55)}
+.nojs{margin-top:14px}
+.form-act{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:34px}
+
+/* notes (popover; no script needed) */
+.note{position:fixed;inset:auto auto 20px 20px;margin:0;width:min(360px,calc(100vw - 40px));background:var(--paper-2);color:var(--ink);border:1px solid var(--ink);padding:18px 20px 16px;font-size:var(--t-small);line-height:1.45}
+.note::backdrop{background:transparent}
+.note .cap{color:var(--rust);margin-bottom:6px}
+.note button{margin-top:6px;font-style:italic;min-height:44px;display:inline-flex;align-items:center}
+.note:popover-open{animation:rise .3s var(--ease)}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}}
+
+/* ---- footer ---- */
+.foot{border-top:1px solid var(--hair);padding:44px 0 28px;color:var(--ink-2);font-size:var(--t-fine);line-height:1.62}
+.foot .mark{color:var(--ink)}
+.foot-id p{margin-top:14px;font-size:var(--t-small);line-height:1.5}
+.foot-legal{margin-top:28px;max-width:46em}
+.foot-legal p+p{margin-top:.9em}
+.foot-legal strong{font-weight:500;color:var(--ink)}
+.foot-links{margin-top:18px;display:flex;flex-wrap:wrap;gap:0 28px}
+.foot-links button,.foot-links a{min-height:44px;display:inline-flex;align-items:center;font-size:var(--t-small);color:var(--ink)}
+.foot-end{margin-top:22px;padding-top:14px;border-top:1px solid var(--hair);display:flex;flex-wrap:wrap;gap:6px 32px;justify-content:space-between;align-items:center}
+.foot-end a{color:var(--ink);min-height:44px;display:inline-flex;align-items:center}
+
+/* ================= 700 and up: the benches are drawn as a stair ================= */
+@media (min-width:700px){
+  .benches{display:grid;grid-template-columns:repeat(3,1fr);align-items:start;--rise:64px;--bh:112px}
+  .bench{position:relative;margin:calc(var(--i)*var(--rise)) 0 0}
+  .bench::before{content:"";position:absolute;left:calc(var(--sw)/-2);width:var(--sw);background:var(--stair);top:calc(var(--bh) - var(--rise) - var(--sw));height:calc(var(--rise) + var(--sw))}
+  .bench:first-child::before{display:none}
+  .bench-top{height:var(--bh);padding:0 12px 14px 20px;display:flex;flex-direction:column;justify-content:flex-end;border-bottom:var(--sw) solid var(--stair)}
+  .bench:first-child .bench-top{padding-left:0}
+  .rock{height:calc((2 - var(--i))*var(--rise) + 60px);-webkit-mask-image:linear-gradient(#000 calc(100% - 60px),transparent);mask-image:linear-gradient(#000 calc(100% - 60px),transparent)}
+}
+
+/* ================= 700 to 899: tablet. The lane keeps the left edge; notes move to a right-hand column ================= */
+@media (min-width:700px) and (max-width:899px){
+  :root{--pad:32px;--t-body:1.125rem;--t-display:clamp(3.4rem,7.8vw,4.4rem)}
+  .hero-map{--S:calc((100vw - var(--m))/.9);margin-top:-6px}
+  .g12{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);column-gap:40px}
+  .g12>.body{grid-column:1;min-width:0}
+  .g12>.lab,.g12>.body.span,.g12>.posts,.fee-top>.body,.contact>.body,.contact>.side{grid-column:1/-1}
+  .g12>.aside,.g12>.side{grid-column:2;margin-top:0;align-self:start;min-width:0}
+  .g12>.aside{padding-top:.3em}
+  .g12>.aside.row2{padding-top:clamp(36px,5vw,72px)}
+  .aside p:not(.cap){font-size:var(--t-small);line-height:1.5}
+  .index{display:grid;grid-template-columns:1fr 1fr;column-gap:40px}
+  .index li:nth-last-child(-n+2){border-bottom:1px solid var(--hair)}
+  .facts{margin-top:0}
+  .fact{grid-template-columns:1fr;gap:3px}
+  .fact:first-child{border-top:0;padding-top:.2em}
+  .post{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);column-gap:40px;align-items:start}
+  .post>div{grid-column:1;grid-row:1}
+  .post time{grid-column:2;grid-row:1;margin:0;padding-top:.5em}
+  .benches{margin-top:48px}
+  .g12.contact>.side{grid-column:1/-1;margin-top:44px}
+}
+
+/* ================= 900 and up: the full survey sheet ================= */
+@media (min-width:900px){
+  :root{--lx:calc(25% - 6px);--pad:36px;--off:calc(var(--pad) + 12px);--t-body:1.1875rem;--stair:var(--rust);--sw:2px}
+  .menu-btn{display:none}
+  .head{height:92px}
+  .mark{flex:none;width:256px}
+  .nav{display:flex;align-items:center;flex:1;margin-left:max(0px,calc(var(--lx) + 12px + var(--pad) - 280px));gap:clamp(14px,2vw,34px);font-size:var(--t-small)}
+  .nav a:not(.pill),.nav button{padding:12px 0;transition:color .2s ease;white-space:nowrap}
+  .nav a:not(.pill):hover,.nav button:hover{color:var(--rust)}
+  .nav .sp{flex:1}
+  .nav .login{color:var(--ink-2)}
+
+  .hero-in>*{grid-area:1/1}
+  .hero-text{padding:clamp(56px,5.4vw,96px) 0 150px;align-self:start}
+  .hero-map{--S:min(calc((50vw + 50% - var(--lx))/.9),1900px);margin-top:0;justify-self:start;align-self:end}
+  .hero-map .lbl{display:block}
+  .hero-fig{align-self:end;justify-self:start;width:calc(var(--lx) - 36px);margin:0;padding:0 0 34px;text-align:right;z-index:1}
+  .hero-fig::before{display:none}
+
+  .g12{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g)}
+  .sec,.fee-top,.fee-bot{padding-left:0}
+  .g12>.lab{grid-column:1/var(--c1);grid-row:1;align-self:start;margin:0;padding:.55em 24px 0 0;text-align:right}
+  .sec>.lab{position:sticky;top:28px}
+  .sec.still>.lab,.sec.r>.lab{position:relative;top:0}
+  .g12>.lab::before{left:auto;right:-17px;top:calc(.55em + .2em)}
+  .g12>.body{grid-column:var(--c1)/10;grid-row:1;padding-left:var(--pad);min-width:0}
+  .g12>.aside,.g12>.side{grid-column:10/13;grid-row:1;margin-top:0;padding-left:var(--pad);align-self:start;min-width:0}
+  .g12>.aside{padding-top:.55em}
+  .g12>.row2{grid-row:2}
+  .g12>.aside.row2{padding-top:clamp(36px,5vw,72px)}
+  .aside p:not(.cap){font-size:var(--t-small);line-height:1.5}
+  .table li{padding:15px 0 14px}
+  .table{display:grid;grid-template-columns:1fr 1fr;column-gap:calc(var(--g) + var(--pad))}
+  .table li:nth-last-child(2){border-bottom:1px solid var(--hair)}
+  .index li{padding:16px 0 17px}
+
+  /* right-hand lane: label and notes hang off its other side */
+  .ln.r::before,.lnd.r::before{left:calc(75% + 6px)}
+  .lnd{position:relative}
+  .lnd::before{content:"";position:absolute;top:0;bottom:0;left:var(--lx);width:2px;margin-left:-1px;background:var(--rust);pointer-events:none}
+  .g12.r>.lab{grid-column:10/13;padding:.55em 0 0 var(--pad);text-align:left}
+  .g12.r>.lab::before{right:auto;left:-17px}
+  .g12.r>.side{margin-top:4.6em}
+
+  .step .when{position:absolute;right:calc(100% + var(--pad) + 36px);width:14em;text-align:right;top:.5em;margin:0}
+
+  /* fees: here the stair is the lane itself */
+  .fee::before{display:none}
+  .benches{padding-left:0;margin:0 0 0 var(--lx);padding-top:56px;width:calc(75% + 6px - var(--lx));--rise:84px;--bh:132px}
+  .benches::after{content:"";position:absolute;right:-1px;width:2px;background:var(--rust);top:calc(56px + 2*var(--rise) + var(--bh) - 2px);bottom:0}
+  .bench:first-child::before{display:block;top:-56px;height:calc(var(--bh) + 56px)}
+  .bench-top,.bench:first-child .bench-top{padding:0 12px 16px var(--off)}
+  .rock{height:calc((2 - var(--i))*var(--rise) + 76px);-webkit-mask-image:linear-gradient(#000 calc(100% - 76px),transparent);mask-image:linear-gradient(#000 calc(100% - 76px),transparent)}
+  .fee-bot{padding-top:36px}
+
+  .facts{margin-top:0}
+  .fact{grid-template-columns:1fr;gap:4px;padding:16px 0 18px}
+  .f{margin-bottom:26px}.f textarea{min-height:112px}
+  .foot{padding:56px 0 40px}.foot-end{padding-top:20px}
+  .fact::before{display:block;top:calc(16px + .62em)}
+
+  .g12>.posts{grid-column:var(--c1)/13;grid-row:1;margin-top:4.6em}
+  .post{display:grid;grid-template-columns:repeat(var(--pn),minmax(0,1fr));column-gap:var(--g);border:0!important;padding:0}
+  .post>div{grid-column:1/var(--pd);grid-row:1;border-top:1px solid var(--hair);margin-left:var(--pad);padding:26px 0 32px}
+  .post:last-child>div{border-bottom:1px solid var(--hair)}
+  .post time{grid-column:var(--pd)/-1;grid-row:1;position:relative;margin:0;padding:calc(26px + .55em) 0 0 var(--pad)}
+  .post time::before{content:"";position:absolute;left:-16px;top:calc(26px + .55em + .42em);width:8px;height:8px;border-radius:50%;background:var(--rust)}
+
+  .contact{padding-bottom:var(--sec)}
+  .contact::before{left:calc(75% + 6px);bottom:auto;height:4.6em}
+  .contact>.side{background:none;overflow:visible;margin:4.6em 0 0;padding:0 0 0 var(--pad)}
+  .fig3{width:calc(100% + 150px);margin-left:calc(-12px - var(--pad) - .1*(100% + 150px))}
+  .contact>.body{grid-column:var(--c1)/9}
+
+  .foot .wrap{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g)}
+  .foot-id{grid-column:1/var(--c1)}
+  .foot-legal{grid-column:var(--c1)/10;margin-top:0;padding-left:var(--pad)}
+  .foot-links{grid-column:10/13;margin-top:-10px;padding-left:var(--pad);display:block}
+  .foot-end{grid-column:1/-1;margin-top:64px}
+}
+
+/* ================= 900 to 1099: small laptop. Same sheet, a narrower label column ================= */
+@media (min-width:900px) and (max-width:1099px){
+  :root{--lx:calc(100%/6 - 8px);--c1:3;--pn:10;--pd:8;--pad:28px;--t-body:1.0625rem;--t-display:clamp(3.25rem,5.9vw,4.1rem)}
+  .mark{width:auto}
+  .mark small,.mark i{display:none}
+  .nav{margin-left:8px}
+  .hero-text{padding-bottom:48px}
+  .hero-act{flex-direction:column;align-items:flex-start;gap:14px}
+  .hero-map .l2{display:none}
+  .hero-fig{grid-area:2/1;align-self:start;justify-self:stretch;width:auto;text-align:left;padding:10px 0 0 calc(var(--lx) + 12px + var(--pad))}
+  .hero-fig::before{display:block}
+  .hero-fig span{max-width:none}
+  .g12>.lab{padding-right:22px}
+  .table{display:block}
+  .table li:nth-last-child(2){border-bottom:0}
+  .foot-id .mark small,.foot-id .mark i{display:none}
+  .fig3{width:calc(100% + 110px);margin-left:calc(-12px - var(--pad) - .1*(100% + 110px))}
+}
+@media (min-width:900px) and (max-width:959px){
+  .nav{display:none}
+  .menu-btn{display:inline-flex}
+}
+/* ================= 1100 and up ================= */
+@media (min-width:1100px){
+  .index li{grid-template-columns:2.4em 10.5em 1fr;max-width:none;align-items:baseline}
+  .index p{grid-column:3;margin-top:0}
+  .index li:last-child{border-bottom:1px solid var(--hair)}
+}
+@media (max-width:1099px){
+  .index li:last-child{border-bottom:1px solid var(--hair)}
+}
+@media (min-width:1100px) and (max-width:1239px){
+  .hero-map .l2{display:none}
+}
+@media (min-width:1100px) and (max-height:760px){
+  .hero-text{padding-top:40px}
+  .hero-fig{padding-bottom:82px}
+}
+@media (max-width:699px){
+  .toc{max-width:none;font-size:var(--t-small);line-height:1.5;color:var(--ink)}
+  .toc li{display:inline;padding:0;border:0!important}
+  .toc li::before{content:none}
+  .toc li:not(:last-child)::after{content:" \00b7 ";color:var(--rust)}
+  .aside{margin-top:28px}
+  .hero-map{--S:138vw}
+  .contact>.side{padding-bottom:32px}
+  .foot{padding-top:36px}
+}
+@media (max-width:380px){
+  :root{--t-display:2.5rem;--pad:24px}
+  .mark small,.mark i{display:none}
+}
+
+/* ---- arrival ---- */
+@media (prefers-reduced-motion:no-preference){
+  .js .hero-text>*{animation:arrive .7s var(--ease) both}
+  .js .hero-text>h1{animation-delay:.06s}
+  .js .hero-text>.hero-act{animation-delay:.14s}
+  @keyframes arrive{from{opacity:0;transform:translateY(10px)}}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+@media print{.concept,.menu-btn,.note{display:none}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+<script src="/rf-track.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+
+<header>
+<div class="concept"><p class="wrap cap"><span>Concept</span><i aria-hidden="true">·</i><span>An invented firm</span><i aria-hidden="true">·</i><span>Design by Revenue Fuel</span></p></div>
+
+<div class="wrap head">
+  <a class="mark" href="#top"><span>Limestone Lane</span> <i></i> <small>Planning</small></a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#serve">Who we serve</a>
+    <a href="#work">What we do</a>
+    <a href="#how">How we work</a>
+    <a href="#fees">Fees</a>
+    <a href="#writing" class="hide-m">Writing</a>
+    <span class="sp"></span>
+    <button type="button" class="login" popovertarget="n-login">Client login</button>
+    <a class="pill sm" href="#contact">Arrange a conversation</a>
+  </nav>
+  <button type="button" class="menu-btn" popovertarget="menu">Menu</button>
+</div>
+</header>
+
+<div id="menu" class="menu" popover role="dialog" aria-label="Menu">
+  <div class="head">
+    <span class="mark"><span>Limestone Lane</span> <i></i> <small>Planning</small></span>
+    <button type="button" class="close" popovertarget="menu" popovertargetaction="hide">Close</button>
+  </div>
+  <ul>
+    <li><a href="#serve">Who we serve</a></li>
+    <li><a href="#work">What we do</a></li>
+    <li><a href="#how">How we work</a></li>
+    <li><a href="#fees">Fees</a></li>
+    <li><a href="#writing">Writing</a></li>
+    <li><a href="#contact">Arrange a conversation</a></li>
+    <li class="q"><button type="button" popovertarget="n-login">Client login</button></li>
+  </ul>
+</div>
+
+<main id="main">
+<section class="hero" id="top" aria-labelledby="h1">
+  <div class="wrap hero-in">
+    <div class="hero-map" aria-hidden="true">
+      <svg class="map" viewBox="0 0 1200 760" width="1200" height="760" focusable="false"><g class="ct"><path class="r o1" d="M1078.3 -4Q1080.6 16 1080.9 26T1081.3 36M953.8 704Q953.3 724 953.8 734T954.3 744M1071.9 4Q1073.4 20 1073.6 30T1073.7 40M945.4 700Q944.6 720 944.9 728T945.2 736M1115.9 720Q1116 736 1117.3 750T1118.5 764M1059.4 -4Q1061.6 16 1061.8 26T1062 36M931.8 708Q931.4 728 932.4 738T933.3 748M703.3 376Q698 372 697.9 370T704.2 336M1049.5 -4Q1051.6 16 1051.8 24T1052 32M921 708Q920.1 728 921.3 740T922.5 752M679.1 316Q680 307.2 682.7 293.6T688 259.4M914.9 728Q915.7 740 917.4 752T919.1 764M676.5 312Q682.9 268 686 256T689.1 244M1041.3 8Q1042.4 24 1042.3 32T1042.2 40M912 702.4Q910.2 720 910.2 728T910.2 736M674.2 304Q678.5 272 680.3 264T684.4 248T687.4 239.4T692 237.7M1034.8 -4Q1037.1 16 1037.3 24T1037.6 32M906.2 712Q905 732 906 742T906.9 752M1182.5 696Q1180 698.1 1178.2 701.1T1175.5 708T1174.8 718T1177.6 740M688 439.9Q680.8 436 672.3 430T663.7 424M651.4 288Q652 276.1 653.2 268T655.2 256.7T659.1 246.7T663.7 230T667 218T674.5 213.9T688 210M894.9 736Q895.7 748 896.9 756T898.1 764M696 449.8Q680 442.7 674.6 439.3T669.2 436M651.8 248Q656.1 236 658 223.9T670 208.6T700 200.8M1017.7 -4Q1019.9 8 1020.5 16T1021 24M890.7 720Q889.6 740 890.9 752T892.3 764M680 467.7Q672 464.1 660 457.2T648 450.2M626.7 268Q628 241.5 629.1 236.8T631.1 223.9T634.4 203.9T638.4 190.5T641.6 188.5T651.6 187.2T680 181.9M743 -4Q734.6 4 733.6 6T731.2 28M688 115.7Q684 115.4 678 113.6T670 113.5T668.2 117.6T672.2 126.8T678 135.8T697.2 144M708 172.6Q656 183.9 652 184.2T648 184.6M664 462.7Q676 469.5 684.2 472.7T692.4 476M832 28Q832.8 20 834.6 16T840.2 8.3T855.8 -4M883.9 732Q884 748 884.9 756T885.8 764M432.1 764Q433.6 760 434.8 758.8T438 756.6T442 755.2T446 755.6T450 758.2T454 760.8T459.4 756.7T465.4 751.6T470.2 751.6T475.3 754T479.2 758T479.3 764M556 758.9Q576 748.2 584 747.2T598 743.5T606 740.6T612 740.6T622 743.7T631.5 749.2T637.2 756M800.5 704Q788 718.8 786 720.6T762 721.3T734 719T708 711.8M664 66Q675.2 64 679.7 62T688.2 57.2T693.4 51.2T694.8 46T694.1 40T691.5 32T685.5 22T676.7 -4M251.4 736Q265.3 720 267.8 716T270.3 712M671 504Q671.2 500 670.4 494T670.3 480T671.7 472T674.1 473.3T680 475.2T692 479.2M878.2 716Q876.5 736 877.1 748T877.6 760M388.7 764Q391 756 396.8 748T407.3 732M692.9 736Q693.7 748 694.6 752T696.7 758T702 764M807 700Q788 723.2 786 724.5T782 725.9T770.2 725T748.2 723.5T732 722.3T726.4 720.8T716.4 717.8T702 715T688 714.4T672 711.7T659.7 704M376 683.4Q364 685.9 360 686.2T354 685.9T342.2 680M460 641.2Q444 642.2 436 644.3T422 646.8T408 649.9T392 654"/><path class="r o2" d="M958.5 672Q955.5 688 954.6 696T953.8 704M1097.9 692Q1095.7 712 1095.5 720T1095.3 728M951.6 664Q947.5 684 946.4 692T945.4 700M1110.7 688Q1108 704 1107.2 716T1106.5 728M939.9 688Q938.1 704 937.9 714T937.6 724M1122.6 680Q1117.7 700 1116.8 710T1115.9 720M724 385.1Q707.7 376 705.1 374T701.7 370T703.4 356T707.6 328T710.2 306T715.2 288M936.9 672Q933.3 692 932.5 700T931.8 708M1128 692.2Q1124.7 712 1124.5 722T1124.3 732M728 390.1Q716 384.6 709.6 380.3T703.3 376M704.2 336Q706.6 308 709.6 298T716 270.9M1146 692Q1141.8 712 1141.6 718T1142.2 736M688 259.4Q692 244 702 241T718.9 237T736 235.5M1046.5 12Q1047.2 28 1046.9 38T1046.6 48M918.2 692Q915.6 712 915.3 720T914.9 728M1160 680.9Q1152.1 704 1151.4 710T1151 728M689.1 244Q692 241.2 702 237.9T740 232.6M1172 682.1Q1164.8 696 1163.4 700T1161.3 710T1161.4 728M692 237.7Q704 233.3 710 232T748 228.8M1200 698.3Q1188 694.1 1186 694.5T1182.5 696M716 453.1Q704 446.4 696 443.1T688 439.9M688 210Q693.9 208 704.1 206T740 203.5M760 174.5Q748 176.6 740.8 176.3T740.8 175.6T750 173.6T756 171.1M725.9 468Q716 460 712.8 458T696 449.8M700 200.8Q716 197.6 732 196.8T760 192.8M784 688Q776 698.7 768 698.5T744 695.4M712 483Q696 473.9 688 470.8T680 467.7M680 181.9Q716 174.1 722 173.3T728 172.5M812 684.7Q801.2 696 798.6 699.8T790 710.3T782 717.2T758 716.8T734 715.2T727 713.1T719 710.7T712 708.7T706 707.2T688.5 705.2T670.5 702.8T667.2 700.8T665.2 697.3T663.4 684M731.2 28Q728.7 44 729.8 52T730.8 66T730.3 74T728.5 78T725 82T716.2 88T707.3 94T703.6 98T700.8 104T697.7 110.3T694 113.6T688 115.7M697.2 144Q704 148.8 706 150.9T711.4 158.5T722 166T722.6 168.6T713.6 170.6T708 172.6M692.4 476Q712 486.6 720 492.3T728 497.9M841.1 60Q834.7 44 833.4 36T832 28M828 672.9Q822.5 680 816.5 686T800.5 704M708 711.8Q696 710.1 688 709.6T674 707.8T666 705.5T662.8 702.3T653.6 660M646 596Q645.4 588 646.7 586T668 582M893.2 -4Q884 6.4 880.5 11.2T875.2 20T872 29M1007.4 40Q1004 12 1002.6 6T1001.2 0M692 479.2Q709.5 488 718.8 494.3T728 500.7M407.3 732Q413.2 724 416.4 722T421.8 719.3T438 716.7T462 714.1T482 710.8T500 706.9T510 704.9T520 698.7M564 692.7Q576 697.6 582 702.1T592 708.3T610 712.4T632 715.2T650 717.5T666.8 719.7T676.8 720.7T682 722.3T686 725.1T689.7 729.5T692.9 736M836 669.1Q822.9 684 815 692T807 700M659.7 704Q658.1 700 657.2 692T653.7 674T650.1 656M643.3 600Q642.2 588 643.1 586T646 582.6T658 580.1T684.8 576M578.3 600Q579.9 604 580 606T579.5 610T575.9 616T568.5 623.4T560 628.6T546 630.7T532 632.2T520 637.1T495.6 652M432 670.9Q412 672.7 404 675.5T376 683.4"/><path class="r o3" d="M1080 66.3Q1069 168 1068 186T1067.6 220T1071.5 272T1076.3 328T1077.5 364T1075.5 394T1069.5 424T1057.4 460T1041.4 496T1016.6 540.7T992 584.6T976 619.1T965.7 645.2T958.5 672M1204 210.6Q1201.5 244 1201.5 272T1200.4 326T1197.8 372T1194.2 406.2T1189 432.2T1181.4 458T1161.6 506T1136.7 564T1116.4 620T1097.9 692M1072 69.6Q1060.4 172 1059.5 188T1058.9 216T1062.8 268T1068 330T1069.4 366T1067.4 394T1061.2 424T1049 460T1033 496T1010.4 536.5T986 580T968 618T951.6 664M1204 414.2Q1198.7 440 1193.4 457.5T1177.7 499.5T1157.4 550T1138.7 602T1124.6 642T1110.7 688M1067.1 52Q1063.5 92 1058.4 134T1052.5 190T1052 216T1055.7 266T1061.1 330T1062.6 368T1060.7 394T1054.4 424T1041.2 462T1025.1 498T1004.9 533.9T986 566.9T974.4 589T964.4 609.9T954 636.1T945.9 660.1T939.9 688M1204 455.3Q1194 488 1187.6 504T1176 534T1162.5 574T1143 626T1122.6 680M793 260Q800 258.9 802 259.4T808 263.3T822.2 277.3T829.6 306T826.3 336T824.9 352.2T820 369.3T814.5 383.1T808.5 385T788.3 395T768.3 405.5T762 406.9T752 401T740 392.8T724 385.1M715.2 288Q718.9 272 719.5 271.5T738 269.8T762 267.5T771.2 265.2T781.2 262.9T793 260M1060.8 64Q1054.8 120 1051.1 148T1046.5 192T1045.8 218T1049.7 266T1055 332T1056.4 372T1054.5 396T1048.3 424T1035.8 460T1020.8 494T998.9 533.7T974 578.6T955 618.9T936.9 672M1204 488.6Q1200.8 500 1192.3 524T1181.3 558T1173.6 584T1166.6 604T1160.4 615.8T1148.9 637.8T1128 692.2M779.9 260Q800 256.1 802 256.5T810 261.8T824.2 275.4T833.7 286T833.1 300T830.2 330T824.5 366T817.9 385.2T812 387.4T804 389.9T788 398.5T770 408.1T762 410.6T752 404.8T728 390.1M716 270.9Q719.6 268 721.8 267.5T742 266.1T779.9 260M1051 60Q1047.5 100 1041.8 140T1035.2 194T1034.4 216T1036.7 242T1040.4 280T1043.6 332T1044.9 376T1043.2 398T1037.6 422T1022.9 462T1007.2 498T981.1 546T953.4 598T940.4 628T925.7 676M1204 564.5Q1198.5 584 1197.1 592T1194.3 604T1176.2 632T1157.5 660T1146 692M781.3 228Q800 227.3 806 226.6T816.2 228.9T824.8 236T839.6 252T856.3 270T863.2 278T861.2 290T857.9 322T853.6 364T849.5 396T848.5 408.6T845.3 410.6T825.3 416.7T793.5 428.7T773.8 438T764.3 440.9T758 441.5T726.7 424M736 235.5Q752 234.1 755.7 233.1T781.3 228M1046.6 48Q1044.4 88 1041.6 110T1034.8 156T1029.9 194T1029.1 216T1032.4 252T1037.5 322T1039.6 374T1038.3 394T1033.2 418T1017.9 460T980.8 536T948.3 598T936.9 624T929.4 644T924.2 662T918.2 692M1204 639.5Q1196 637 1194 637.7T1186 643.5T1176 652.8T1170 659.7T1166 666.2T1160 680.9M799.1 224Q812 222.3 814 223.4T825.1 232.3T843.1 250.3T860.1 268.3T865.2 288T861.5 320T857.9 356T853.7 382T852.2 400T851 410T849 412.5T842 415.1T824 420.4T798 430.4T778 439.5T766 443.4T758 444.8T727.5 428M740 232.6Q752 230.8 764 228.1T799.1 224M1041.4 68Q1040 88 1037.7 106T1030.6 152T1024.8 194T1023.9 216T1027.3 252T1031.2 304T1032.9 344T1033.9 372T1032.7 394T1027.5 418T1013 458T998.8 492T968.5 550T933.9 620T918.7 664M1204 669.6Q1196 667.7 1192 667.6T1184 669.7T1178 673.9T1172 682.1M809.6 220Q812 219.2 814 219.8T826 228.7T844 246T860.8 263.5T870.9 274T870.1 282.6T866.9 294.6T864.6 322T862.9 348T861.1 356T858 372.4T855.2 398.4T853.2 413.3T848 416.4T828 422.8T802 432.5T788 439.2T776 443.5T764 447T758 447.6T754 446.6T728 431.5M748 228.8Q776 221.8 792.8 220.9T809.6 220M1037.1 60Q1035.1 92 1032.4 112T1025.3 156T1019.7 194T1018.8 216T1020.8 238T1024.1 268T1025.8 304T1027.2 344T1028.2 376T1027.3 394T1022 416T1006.3 460T984 510T958 560T938.4 598T926.6 626T911.2 676M816.7 192Q824 190.8 830 196.5T842.4 207.1T854.4 217.5T866.9 231.5T887.1 252T900.7 266T900.5 271.2T896.6 287.2T892.6 314.1T891 338.1T887.6 362T883.1 384T879.7 408T877.4 428T858.4 440T834.1 449.1T822 452.1T809.9 457T798.2 462T780.2 467.1T762 473.6T754 477.2T750.4 476.6T716 453.1M740 203.5Q748 202.6 760.2 199.3T788.2 195.5T808 194.4T816.7 192M1027.7 44Q1026.3 88 1023.1 112T1015.1 158T1009.2 194T1008.3 218T1010.1 240T1013.2 270T1014.3 304T1014.9 342T1015.7 376T1014.8 394T1009.3 416T994.2 458.5T974 506.7T946.6 562.2T920.5 616T907 652T898 696M808.6 160Q820 157.8 824 157.8T832 158.5T836.5 159.6T836.5 161.1T834 161.4T828 161.5T812 166.4T788 170.9T760 174.5M756 171.1Q768 167.4 784 164.9T808.6 160M821.3 184Q824 182.8 826 183.7T835.5 192.3T849.5 205.4T867 223.4T889 246T903.6 260T906.4 270T902.5 288T898.2 322T895.3 356T890.4 380T886.4 406T884.3 426T881.6 434.4T871.5 440.4T857.5 447.1T848 451.7T836.9 454.6T823.5 458T810.6 463T798 468T780.4 473.1T762.4 479.8T754 484T750 483.6T744 480.5T725.9 468M760 192.8Q772 190 788 189.4T821.3 184M769.2 584Q784 581.6 785.3 582.8T789.3 589.7T796 601.7T809.1 618T820.7 632T823.8 638T818.2 646.1T807.9 658.1T784 688M744 695.4Q718.4 688 713.2 687.5T696 686.9T682.3 685.4T679 678T676.7 653.8T673.2 619.8T671.2 603.2T678.6 601.2T696.6 596.5T728 591.6T769.2 584M1022.3 52Q1021.7 84 1019.8 100T1016 128T1009.4 160T1003.4 194T1002.1 216T1003.7 236T1006.8 268T1007.7 306T1007.9 354T1007.7 392T1001.5 417.6T986 461.2T968 505.7T940.9 562T913.8 618T901.4 650T893.4 688M762.2 108Q772 105.9 782 105.1T794 104.3T798 105.7T802 110.3T805.9 118.7T812.6 134T815.6 146T810.6 150T809.7 152.7T822 153.1T834 153.5T837.2 155T845.2 163T859.7 179T887.6 208T919.5 242T931.6 258T931.8 262T929.1 278T926.5 302T924.6 332T918.3 370T911.2 410T906.6 442T902.3 453.8T890 459.2T871.2 467.4T847.2 475T826 480T810 487.2T795 494.2T785 497T774 500T762.6 505.1T754.6 508.6T749.5 508.6T712 483M728 172.5Q748 168.8 758 165.5T774.9 161.1T776.9 158.6T764 156.2T752 151.8T744.2 144.3T739.2 138T737.4 134T736.9 130T738.6 124T742.2 118.1T746 115T762.2 108M790.1 564Q793 564 795 566T798.5 570.2T803.4 580.2T809.8 592T824.4 606.4T844 626.5T852.3 638.1T852.3 641.2T838.8 655.2T822.8 672.3T812 684.7M663.4 684Q662.2 676 661.1 674.1T658.4 660.1T656.7 640T654.4 618T652.1 597.3T654 589.6T664 587.9T688 583.6T716 578.8T738 576.1T790.1 564M728 497.9Q748 512.5 750 512.8T764 508.2T788 499.8T810 491.2T824 484.4T834 481T848 478T860 475.9T872 470.7T892 462.1T906 454.8T911 436T915 410.8T917.5 396.8T919.5 386.8T920.9 382.8T922.3 388T923.4 393.3T926 393.8T930 391.5T933.7 387T935.6 382T935.1 374T934.9 366T938.6 358T942.3 350T942.7 346T941.3 341.2T938 337T934 338.7T931.3 339T930.5 314T930.6 288T933.1 274T934.9 260T933.4 254T926.6 246T914.9 232T888.5 204T863.4 178T851.2 164T844.3 152T842.6 142T839.7 132T839.1 124T840.9 110T842.7 84T841.1 60M1016 44.2Q1016.6 76 1016.3 82T1012.3 114T1004.7 154T999 176T996 198T994.8 218T996.7 236T999.4 262T998.9 304T998.8 358T999.4 390T997.4 401.9T992 420.4T978.5 458.5T960.9 504T946.4 537.8T926.8 577.8T905.4 622T895.1 646T891.3 658T886.5 696M928 348Q930.1 352 930.1 358T927.1 370.9T923.6 374.9T923.6 368.1T925.6 362.1T928 348M785.1 560Q792 558.6 794 558.9T798 560.7T802.1 565.1T809.2 578T815.6 590T830.7 606T848.2 624.9T853.9 632.9T855.9 638.9T855.7 642.9T853.8 646T828 672.9M653.6 660Q652 647.4 651.6 639.7T649.3 622T646 596M668 582Q700 575.5 716 573.4T785.1 560M872 29Q871 44 872.1 60T872.7 80T869.2 92T865.6 104T865.3 114T868.2 130T873.2 144T884 155.9T904 172.2T924 184.9T936 193.1T942.2 200.6T945.8 208T947.2 214T946.6 218T944.9 221.1T940 225.1T932 232.8T927.7 238.8T933.2 248T938.9 262T938.4 272T936.9 277.8T936 282.9T938 285.7T946 286.5T960 291.1T974 295.9T982 296T986 290.9T989.2 281.5T990 264T987.1 238T984.5 218T987.3 196T996 160T1005.6 116T1009.6 84T1007.4 40M728 500.7Q744 512.8 746 514T750 515.5T754 515.3T764 511.2T784 504.3T800 499.6T813.6 493T828 486T842.5 482T860.1 479.3T870 477.2T874 475.7T876.5 475.8T874.3 480T870 490T868.6 498T870.5 503T874 507.6T878 509.3T882 508.6T890.5 504T898.7 498T899.8 484T897.7 470.8T894 469.4T891.5 468.5T893.5 467.8T897.8 465.8T901.8 463.6T907.7 459.6T911.7 454.6T913.1 452.6T915.1 450T918 447.6T922 445.6T926 443.5T932 443.2T938 443.8T942.9 446.1T947.1 450T950.2 458.8T952.7 472.8T952.7 485.5T948 504.2T938.6 532.7T907.6 600T881.2 656T879 684M520 698.7Q528 693.9 536 690.8T548 687.7T564 692.7M776.1 560Q792 556.3 794 556.3T798 557.4T803.7 563.2T811.3 576T817.6 587.6T824 595.6T836.4 608T851.3 624T858.7 636T859.3 642T858.1 646T836 669.1M650.1 656Q648.6 632 645.9 616T643.3 600M684.8 576Q728 569.3 742 566.2T776.1 560M495.6 652Q464 669.8 460 670.5T432 670.9"/><path class="i o1" d="M971.8 724Q972 745.4 972.9 748.7T975.2 764M1070.4 736Q1072 741.2 1072.4 752.6T1072.8 764M925.6 724Q926.5 740 928.1 752T929.7 764M1134.9 700Q1132.7 716 1133 726T1133.2 736M708 382.8Q694 372 697.1 358T702.8 312M696 446.3Q681.6 440 675.3 436T669 432M652 256.3Q659.5 236 660.9 226T663.1 215.1T672 211.5T700 203.6M323.4 764Q329.7 760 328.7 752T329.5 738T331.2 728M596 573.1Q604 575.9 612 577.1T624 578T630 576.9T636 573.9T646 566.9T658 558.6T670 550.2T685.1 540.7T700 531.8M373.2 724Q356 740.8 350 747.9T340.8 757.5T335.7 764M807.6 752Q803.5 736 800.4 730T797.6 722T798.8 718T806 708"/><path class="i o2" d="M1096 15.6Q1098.5 24 1098.8 38T1099.1 52M975.5 688Q974.4 700 973.2 704.3T971.8 724M1193.4 0Q1196 6.1 1196.7 23.1T1197.5 40M1069 704Q1069.2 724 1069.8 730T1070.4 736M928.5 688Q926.2 708 925.9 716T925.6 724M1151.2 652Q1139.5 684 1137.2 692T1134.9 700M732 395.4Q720 390 714 386.4T708 382.8M702.8 312Q705.8 300 707.3 296T711.2 280T714.7 266.8T728 263.5M1029.5 -4Q1032 16 1032.3 28T1032.6 40M902.7 700Q900.2 728 900.4 736T900.6 744M724 462.6Q712 454.1 704 450.2T696 446.3M700 203.6Q716 201 730 200.4T756 197.1M799.9 664Q785.4 680 780.7 686.7T774 694.4T766 695.1T752.3 693.4T732.3 688.5T712 684.4T694 683.7T682 676.1T679.5 652M331.2 728Q329.5 724 324.1 716T318.7 708M700 531.8Q704 527.2 705.2 523.6T706.1 514T704.2 500T705.3 491.8T722.3 500M676 574.1Q667.8 576 657.9 576.6T646 578T641 583.4T638.6 592M648.5 676Q648 681.4 647.2 682.7T643.5 686T638.3 688.6T629.7 688.6T617.7 686.2T603.2 680M484 685.4Q472 690.9 468 692.2T460 693.7T444 693.1T416 696.4T396.1 702.3T389.5 706T373.2 724M806 708Q808 704.3 812 700.1T820 693.3T826 690.4T846 694.8T865 701.8T867.4 712M964.6 16Q980 12.5 982 12.4T986 13.4T990 18.5T994 36M913.3 32Q916 27.6 918.9 25.8T924.9 23.5T936 23.4T950 20.7T964.6 16"/><path class="i o3" d="M1099.1 52Q1098.3 64 1097.1 68T1095.5 88T1094.5 106T1093.1 110T1091.6 124T1090.4 140T1088.9 145.6T1087.1 175.6T1087.1 237.5T1089.1 273.5T1090.6 278T1091.5 294.9T1093.2 312.9T1094.9 324T1095.4 360T1094.7 392T1093 397.6T1091.5 407.6T1089.5 418.1T1087.5 426.1T1085.5 433.7T1083.6 439.7T1081.6 445.9T1079.4 451.9T1077.4 457.5T1075.7 461.5T1073.7 466.2T1071.8 470.2T1071 474T1069.1 477.1T1067.4 481.1T1065.4 485.4T1063.4 489.4T1061.4 493.4T1059.4 497.4T1057.4 501.4T1055.2 505.4T1053.2 509.2T1050 513.8T1047.8 518.6T1045.8 521.9T1043.7 525.9T1041.7 529.7T1039.5 533.7T1037.5 537.5T1033.8 543.5T1029.8 549.9T1027.7 553.9T1025.7 557.7T1023.5 561.7T1021.5 565.5T1019.2 569.5T1017.2 573.2T1014.8 577.2T1012.8 580.8T1011.8 582.8T1009.8 586.4T1007.8 590.4T1005.8 594.3T1003.8 598.3T1001.8 602.6T999.1 608.6T997.1 613.1T995.5 617.1T993.5 621.6T991.7 625.6T990.7 630T988.9 632.9T987.7 636.9T985.7 642.6T983.2 650.6T981.2 657.4T979.3 665.4T977.3 674T975.5 688M1197.5 40Q1196 94.9 1194.6 99.5T1192.6 113.9T1191 125.9T1189.6 130T1188.6 140.9T1186.8 152.9T1184.8 166.9T1182.6 182.9T1180.6 204.4T1178.9 228.4T1177.6 254T1178.7 293.3T1180 327.7T1178.6 352.3T1176.6 378.1T1174.9 394.1T1173.4 398T1172.5 406.6T1171 414.6T1169 422.5T1166.8 430.5T1164.8 437T1163 443T1161.4 446T1160.3 450.7T1158.8 454.7T1156.8 460.1T1154.5 466.1T1152.5 470.7T1150.8 474.7T1148.8 479.3T1146.3 485.3T1144.3 490T1142.4 494T1140.4 498.1T1138.4 502.1T1136.4 506.2T1134.4 510.2T1132.4 514.2T1130.4 518.2T1128.4 522.1T1126.4 526.1T1124.4 530.1T1122.4 534.1T1120.4 538T1118.4 542T1116.4 546T1114.4 550T1112.4 554T1110.4 558T1108.4 562T1106.4 566T1104.4 570.2T1102.5 574.2T1100.5 578.4T1098.6 582.4T1096.6 586.9T1094.9 590.9T1092.9 596T1090.5 602T1088.5 607T1087.1 611T1085.1 616.8T1083 622.8T1081.5 626T1080.4 631.6T1078.7 637.6T1076.7 645.9T1074.9 653.9T1072.9 666.6T1070.8 682.6T1069 704M1056.2 52Q1053.1 92 1047.3 136T1040.6 194T1040.1 218T1044 266T1049.3 334T1050.5 376T1048.6 398T1042.5 424T1028 464T1011.9 500T986.6 546T958 600T944.5 630T938.3 647.2T928.5 688M1204 523.9Q1196.2 548 1188.2 576T1151.2 652M787.4 256Q796 253.8 800 253.6T810.6 258.7T826.5 274T837.1 286T836.3 300T833.9 328T831.7 352T826.7 372T822.5 386T820.8 388.6T813.5 390.6T802.7 394T787.3 402.7T770 411.8T762 414.5T750.2 407.4T732 395.4M728 263.5Q760 261.7 764 261T772 258.9T787.4 256M1032.6 40Q1032.1 72 1031.6 80T1028.1 110T1020.5 156T1014.6 194T1013.7 218T1015.7 240T1018.8 268T1020.2 302T1021.2 342T1022.1 376T1021.2 394T1015.9 416T1000.1 460T978.4 510T951 564T925.8 616T912.5 652T902.7 700M819.2 188Q824 186.5 825.1 187.3T832.2 194T845.1 205.5T856.5 215.5T868.5 229T890 251T902.8 272T898.9 290T894.9 324T891.4 360T886.5 384T882.6 410T881 428T878.1 433.6T862 441.8T836 451.5T810 460.1T784 468.8T768 473.7T760 478T754 480.7T748 478.9T724 462.6M756 197.1Q772 193.4 780 192.7T796 192T819.2 188M766.8 588Q780 585.9 782 586.1T786.4 591.2T793.6 604T805.2 619.4T815.2 631.4T818.9 638T815.4 644T799.9 664M679.5 652Q678.8 632 676.7 620T675.3 606.9T692.8 600.9T728.8 594.8T766.8 588M722.3 500Q748 518.8 752 518.6T762.5 515.2T776.4 510T789.9 507.2T800 505.4T806 505.4T809.5 509.2T811.5 514T812.3 522T814.1 532T829.8 554.2T846 574.2T850 576.7T856 576.7T862 576T870 577.7T882 579.9T890 581.7T892.8 585.5T893.7 590T892.9 594.1T890 597T886 597.5T878 595.3T868 593.1T860 592.1T854 591.3T850 592.8T845.8 597.1T841.8 601.3T838 602T832 598.3T824 590.4T816.7 578.8T809.7 566T803 557.2T798 553.9T794 553.4T782 555.7T758 560T731.4 565T676 574.1M638.6 592Q645 628 645.5 640T647 658.5T648.5 676M603.2 680Q568 657.8 564 656.3T556 654.6T546 655.6T530 660T510 670T484 685.4M994 36Q1000 64.1 1000.8 70.1T1001.6 80T999.8 98T995 128.1T990 149.1T984 161.9T978 171.6T968 170.9T956 165.9T944 155.4T931.2 143.7T922.1 134T915 125.8T910 121.2T907.6 117.4T907.9 114T916.3 108.4T928.9 100.4T934.8 94T936.1 90T936.2 82T936.5 74T939.7 68T942.7 62T942.5 58T939.6 54T932.7 50.1T922 47.9T914 46.3T911.4 42.5T913.3 32M895.9 560Q900 560.1 901.9 562T903 566T899.1 570.8T894 572.9T891.4 570.1T891.2 566T895.9 560"/></g><g class="wt"><path class="w o1" d="M1009.1 718.1Q1009.1 724.1 1009.1 727.1T1009.3 733.1T1009.5 739.1T1009.8 745.1T1010.2 751.1T1010.9 760.1M1141.1 5.6Q1141.8 11.6 1142.2 14.6T1142.5 17.6M1017 725.8Q1017.2 731.8 1017.4 734.8T1017.7 740.8T1018.1 746.8T1018.5 752.8T1019.3 761.8M1025.6 724.8Q1025.8 730.8 1026 733.8T1026.4 739.8T1026.8 745.8T1027.3 751.8T1028.2 760.8M1033.5 724Q1033.8 730 1033.9 733T1034.4 739T1034.8 745T1035.4 751T1036.3 760"/><path class="w o2" d="M1134.1 16.8Q1134.6 22.8 1134.7 25.8T1135 31.8T1135.2 37.8T1135.3 43.8T1135.2 52.8M1142.5 17.6Q1143 23.6 1143.1 26.6T1143.5 32.6T1143.6 38.6T1143.7 47.6M1151 13.1Q1151.6 19.1 1151.9 22.1T1152.3 28.1T1152.6 34.1T1152.8 40.1T1152.9 49.1M1026.6 688.8Q1026.1 694.8 1025.9 697.8T1025.7 703.8T1025.5 709.8T1025.5 715.8T1025.6 724.8M1160.9 31.2Q1161.1 37.2 1161.2 40.2T1161.3 49.2M1033.2 712Q1033.3 718 1033.4 721T1033.5 724M735.4 675H771.9"/><path class="w o3" d="M1132.7 89.5Q1132.1 95.5 1131.7 98.5T1131 104.5T1130.3 110.5T1129.6 116.5T1128.8 122.5T1128.1 128.5T1127.3 134.5T1126.6 140.5T1125.9 146.5T1125.2 152.5T1124.6 158.5T1124 164.5T1123.4 170.5T1122.7 179.5M1121.7 196Q1121.5 202 1121.4 205T1121.3 211T1121.3 217T1121.3 223T1121.4 229T1121.5 235T1121.8 241T1122 247T1122.4 253T1122.8 259T1123.2 265T1123.6 271T1124.1 277T1124.6 283T1125.1 289T1125.6 295T1126.2 301T1126.6 307T1127.1 313T1127.8 322M1128.9 359.8Q1128.8 365.8 1128.6 368.8T1128.3 374.8T1127.9 380.8T1127.3 386.8T1126.6 392.8T1125.8 398.8T1124.8 404.8T1123.7 410.8T1122.4 416.8T1121 422.8T1119.4 428.8T1117.7 434.8T1115.8 440.8T1113.8 446.8T1110.6 455.8M1041.8 591Q1038.9 597 1037.5 600T1034.8 606T1032.1 612T1029.7 618T1027.3 624T1025.1 630T1023 636T1021 642T1019.3 648T1017.6 654T1016.1 660T1014.8 666T1013.6 672T1012.5 678T1011.2 687M1143.7 47.6Q1143.6 53.6 1143.5 56.6T1143.4 59.6M1142.7 71.9Q1142.3 77.9 1142 80.9T1141.4 86.9T1140.8 92.9T1140.1 98.9T1139.4 104.9T1138.6 110.9T1137.8 116.9T1137.1 122.9T1136.3 128.9T1135.5 134.9T1134.7 140.9T1133.9 146.9T1132.8 155.9M1130.3 180.9Q1129.9 186.9 1129.7 189.9T1129.3 195.9T1129 201.9T1128.8 207.9T1128.6 213.9T1128.5 219.9T1128.5 225.9T1128.5 231.9T1128.6 237.9T1128.8 243.9T1129 249.9T1129.3 255.9T1129.6 261.9T1129.9 267.9T1130.3 273.9T1130.7 279.9T1131.1 285.9T1131.6 291.9T1132 297.9T1132.4 303.9T1132.8 309.9T1133.2 315.9T1133.7 324.9M1134.3 339.8Q1134.4 345.8 1134.4 348.8T1134.4 354.8T1134.2 360.8T1134 366.8T1133.7 372.8T1133.2 378.8T1132.7 384.8T1132 390.8T1131.1 396.8T1129.7 405.8M1124.6 428Q1122.9 434 1122 437T1120.1 443T1118 449T1114.7 458M1057 572.6Q1053.9 578.6 1052.4 581.6T1049.5 587.6T1046.7 593.6T1043.9 599.6T1041.3 605.6T1038.7 611.6T1036.3 617.6T1034 623.6T1031.9 629.6T1029.9 635.6T1028 641.6T1026.3 647.6T1024.7 653.6T1023.3 659.6T1022 665.6T1020.9 671.6T1019.9 677.6T1019.1 683.6T1018.1 692.6M1152.9 49.1Q1152.7 55.1 1152.6 58.1T1152.4 64.1T1152 70.1T1151.3 79.1M1148.2 107.2Q1147.4 113.2 1147 116.2T1146.1 122.2T1145.3 128.2T1144.5 134.2T1143.6 140.2T1142.8 146.2T1142 152.2T1141.3 158.2T1140.5 164.2T1139.5 173.2M1136.9 205.9Q1136.6 211.9 1136.5 214.9T1136.3 220.9T1136.2 226.9T1136.2 232.9T1136.2 238.9T1136.3 244.9T1136.4 250.9T1136.6 256.9T1136.8 262.9T1137.1 268.9T1137.4 274.9T1137.7 280.9T1138.2 289.9M1139.8 321Q1140 327 1140.1 330T1140.2 336T1140.3 342T1140.3 348T1140.2 354T1140.1 360T1139.8 366T1139.4 372T1138.9 378T1138.3 384T1137.6 390T1136.8 396T1135.8 402T1134.7 408T1133.4 414T1131.3 423M1061.2 576.9Q1058.3 582.9 1056.8 585.9T1054 591.9T1051.4 597.9T1048.8 603.9T1045.1 612.9M1039.3 628.8Q1037.4 634.8 1036.5 637.8T1034.8 643.8T1033.2 649.8T1031.8 655.8T1030.5 661.8T1029.4 667.8T1028.4 673.8T1027.6 679.8T1026.6 688.8M1161.3 49.2Q1161.2 55.2 1161.1 58.2T1160.8 64.2T1160.5 70.2T1160 76.2T1159.5 82.2T1158.9 88.2T1158.2 94.2T1157.5 100.2T1156.7 106.2T1155.9 112.2T1154.6 121.2M1149.5 156.2Q1148.7 162.2 1148.3 165.2T1147.6 171.2T1146.9 177.2T1146.2 183.2T1145.7 189.2T1145.1 195.2T1144.7 201.2T1144.3 207.2T1143.9 213.2T1143.6 219.2T1143.3 228.2M1143.2 250.9Q1143.3 256.9 1143.4 259.9T1143.5 265.9T1143.7 271.9T1143.9 277.9T1144.2 283.9T1144.4 289.9T1144.7 295.9T1144.9 301.9T1145.2 307.9T1145.5 316.9M1145.8 347.9Q1145.7 353.9 1145.6 356.9T1145.3 362.9T1144.9 368.9T1144.5 374.9T1143.9 380.9T1143.2 386.9T1142.3 392.9T1141.4 398.9T1140.3 404.9T1139.1 410.9T1137.7 416.9T1136.3 422.9T1134.7 428.9T1132.9 434.9T1131 440.9T1129 446.9T1125.8 455.9M1052.8 609.4Q1050.5 615.4 1049.5 618.4T1047.4 624.4T1045.4 630.4T1043.6 636.4T1042 642.4T1040.5 648.4T1039.1 654.4T1037.9 660.4T1036.8 666.4T1035.9 672.4T1034.7 681.4M765.1 280H803.8M734.6 285H803.2M731.5 290H811.3M736.4 295H817.6M731 300H815.6M736 305H809.9M731.3 310H809.5M733.5 315H813.4M726.8 320H808.4M728.9 325H807.2M733.6 330H805.9M727.9 335H807.5M729.4 340H805.1M723.7 345H810.7M731.7 350H809.3M729.6 355H799.3M721 360H798.4M718.7 365H801.2M734.9 370H795.6M740.9 375H796M755.9 380H782.6M763.9 385H777.3M765.3 605H776.1M719.6 610H780.4M697.5 615H782.3M692.6 620H786.1M696.5 625H782.3M697.8 630H791.8M698.3 635H798.3M694.1 640H794.2M701 645H797.6M700.7 650H793.1M702.6 655H784.4M700.4 660H780M704.7 665H778.9M696.7 670H777.5"/><path class="b o1" d="M998.7 718Q998.9 742 999.6 754T1000.4 766"/><path class="b o2" d="M1122.9 16Q1123.9 34 1123.9 43T1123.9 52M1001.1 688Q999.7 700 999.2 709T998.7 718M1169.2 10Q1171.2 28 1171.5 37T1171.9 46"/><path class="b o3" d="M1123.9 52Q1121.6 88 1117.7 124T1112.7 178T1111.6 208T1112.2 232T1116.4 283T1120.9 337T1121.3 367T1119.9 391T1117.8 406T1115.4 418T1111.5 433T1105.6 451T1098.5 469T1087.1 493T1057.9 547T1031.7 595T1023.3 613T1016 631T1009.9 649T1005.7 664T1001.1 688M1171.9 46Q1171.4 64 1170.5 76T1163.4 130T1155.2 193T1152.3 235T1152.3 289T1152.7 337T1151.4 367T1148.3 394T1142.6 421T1135.7 445T1129.1 463T1118.7 487T1093.8 538T1070.5 586T1061.8 607T1055.6 625T1050.5 643T1046.8 661T1043.2 694"/></g><path class="tk" d="M702 172.7L703.2 177.6M719.2 169.7L719.8 174.7M735.7 168L736.1 173M749.8 165L750.8 169.9M765 161.1L766.2 165.9M783.4 159.4L783.6 164.4M797.5 157.2L798.4 162.1M810.3 153L812 157.7M831.3 149.7L831.3 154.7M851.9 164.4L848.3 167.8M864.1 176.9L860.1 179.9M874.2 186.3L870.7 189.9M887.1 197.3L883.4 200.7M897.7 208.2L894.2 211.8M908.8 219.9L905.3 223.5M919.1 232.6L915.5 236.1M929.5 245L925.9 248.5M938.9 269.9L933.9 269.3M934.3 287.4L929.4 286.1M933.5 300.6L928.5 300.3M932.4 317.5L927.4 316.9M930.3 332.7L925.3 332.3M928 348.3L923 348M924 366.4L919.1 365.3M919.9 382L915 380.8M917.5 397.2L912.6 396.2M917.4 410.7L912.4 410.6M915.5 427.6L910.5 427.2M912.8 445L907.9 444M893.8 466L892.1 461.3M880.6 471L878.4 466.6M867 478.2L864.6 473.8M845.9 482.2L845.1 477.2M832.3 486.6L830.9 481.8M819.8 493.1L817.7 488.6M805.6 501L803.6 496.4M788.1 507.3L786.9 502.4M776 510.6L773.7 506.1M760.6 516.4L758.4 511.9M734.1 509.1L736.9 505M721.1 499.3L724 495.2M707.4 490.3L710.4 486.3M694.8 483.2L697.3 478.9M662.6 575.2L663.1 579.7M677.4 572.6L678.3 577M692.8 570.1L693.9 574.4M710 567.9L710.5 572.4M726.1 565.5L726.5 570M740.7 561.4L741.5 565.8M755 558.7L756.2 563M772 557.1L773 561.5M787.9 553.6L788.7 558M813.5 571.2L809.4 573.1M820.1 583.8L816.3 586.2M827.9 594.8L824.6 597.9M838.6 606.8L835.3 609.8M850.2 619.7L846.6 622.4M854 652.4L851.1 649M844.2 663.5L841.1 660.3M834.6 674.1L831 671.3M824 686.4L820.5 683.6M812.3 697.9L808.9 695M802.2 710.1L798.7 707.3M732.9 723.4L734 719.1M716.6 718.8L718.1 714.6M703.2 715.9L703.8 711.5M688.4 714.5L688.6 710M671.3 712.2L672 707.7M654.9 692.4L659.4 691.5M651.5 677L655.9 676.1M647.7 660.7L652.1 660M646 643.3L650.5 643.1M644.4 629.3L648.8 628.4M640.9 613.4L645.4 612.6M638.9 596L643.4 595.8"/><g class="hs"><rect x="594" y="147" width="8" height="6" transform="rotate(-28 598 150)"/><rect x="568" y="195" width="8" height="6" transform="rotate(-62 572 198)"/><rect x="528" y="297" width="8" height="6" transform="rotate(84 532 300)"/><rect x="580" y="467" width="8" height="6" transform="rotate(64 584 470)"/><rect x="442" y="587" width="8" height="6" transform="rotate(10 446 590)"/><rect x="380" y="619" width="8" height="6" transform="rotate(6 384 622)"/><rect x="318" y="597" width="8" height="6" transform="rotate(16 322 600)"/><rect x="212" y="651" width="8" height="6" transform="rotate(-34 216 654)"/><rect x="964" y="85" width="8" height="6" transform="rotate(6 968 88)"/><rect x="930" y="113" width="8" height="6" transform="rotate(4 934 116)"/></g><path class="br" d="M1180.9 123.1L1174.1 118.1L1117.5 126.8L1112.5 133.6M1177 97.4L1172 104.2L1115.4 112.9L1108.5 107.9"/><path class="lane" id="lane1" d="M1206 88C1190 92 1180 104 1166 110C1110 131 1010 104 944 100C842 94 712 104 628 152C552 196 544 290 556 372C568 452 590 520 536 572C484 622 340 590 250 624C162 657 120 694 120 760"/></svg>
+      <span class="lbl l1 it">Scioto River</span>
+      <span class="lbl l2 it">old quarries</span>
+      <span class="lbl l3 it">the lane</span>
+    </div>
+    <div class="hero-text">
+      <p class="cap eye"><span>Fee-only financial planning</span><i aria-hidden="true"> · </i><span>Columbus, Ohio</span></p>
+      <h1 id="h1">A plan for the twenty years when everything happens at once.</h1>
+      <div class="hero-act">
+        <a class="pill" href="#contact">Arrange a conversation</a>
+        <span class="it">One hour. Nothing to prepare.</span>
+      </div>
+    </div>
+    <p class="hero-fig ln it"><span>Fig. 1, plan. Old quarry ground on the Scioto, upriver from downtown Columbus. Not to scale.</span></p>
+  </div>
+</section>
+
+<section class="wrap sec g12 ln" id="serve" aria-labelledby="l-serve">
+  <h2 class="lab cap" id="l-serve">Who we serve</h2>
+  <div class="body">
+    <p class="lead">Most of our clients are in their forties and fifties and still at work: physicians, engineers, attorneys, professors, people who run a department or a small company. They earn well and save steadily. Each year there is more to decide and less time to decide it in.</p>
+    <p class="cap sub">Usually on the table at a first meeting</p>
+    <ul class="table">
+      <li>A mortgage with ten or fifteen years left on it</li>
+      <li>College for two or three children, the first of them soon</li>
+      <li>Stock, options or a pension from an employer</li>
+      <li>Parents who are starting to need help</li>
+      <li>A will signed before the youngest was born</li>
+      <li>A retirement date that nobody has written down</li>
+    </ul>
+  </div>
+  <div class="aside">
+    <p class="cap">Where clients start</p>
+    <p>Household income above $250,000, or about $500,000 saved and invested. Neither figure is a rule. If planning would be worth its fee to you we will say so, and if it would not be yet we will say that.</p>
+  </div>
+</section>
+
+<section class="wrap sec g12 ln" id="work" aria-labelledby="l-work">
+  <h2 class="lab cap" id="l-work">What we do</h2>
+  <div class="body span">
+    <p class="stmt">The plan comes first. The portfolio is one page of it.</p>
+    <p class="cap sub">First, the planning</p>
+    <ol class="index">
+      <li><h3>Cash flow and saving</h3><p>What comes in, what goes out, and the rate of saving everything else depends on.</p></li>
+      <li><h3>College</h3><p>529 plans, Ohio’s among them, and an honest figure for what you intend to pay.</p></li>
+      <li><h3>Employer stock and benefits</h3><p>Restricted stock, options, deferred pay, and the elections made each November.</p></li>
+      <li><h3>Taxes</h3><p>A projection each spring and each fall, worked through with your accountant.</p></li>
+      <li><h3>Insurance</h3><p>A review of what you hold and what it is for. We sell none of it.</p></li>
+      <li><h3>Estate documents</h3><p>What exists, what is out of date, and an agenda to take to your attorney.</p></li>
+      <li><h3>Parents</h3><p>Their care, their money, and what both may ask of yours.</p></li>
+      <li><h3>Retirement</h3><p>A date, a spending figure, pensions such as OPERS and STRS, and the order accounts are drawn on.</p></li>
+    </ol>
+  </div>
+  <div class="body row2">
+    <p class="cap sub">Second, the investing</p>
+    <p>Once the plan is written, the investing is usually the plainer part. We build portfolios from low-cost, broadly diversified funds and rebalance them to the plan. The firm has no funds of its own to sell and publishes no market forecasts.</p>
+  </div>
+  <div class="aside row2">
+    <p class="cap">Where the money is held</p>
+    <p>Accounts stay in your name at an independent custodian, which sends you its own statements. The firm never holds client money.</p>
+  </div>
+</section>
+
+<section class="wrap sec g12 ln still" id="how" aria-labelledby="l-how">
+  <h2 class="lab cap" id="l-how">How we work with a family</h2>
+  <div class="body">
+    <p class="stmt">Five stops, taken in order.</p>
+    <ol class="steps">
+      <li class="step"><span class="when">One hour</span><h3>A first conversation</h3><p>At our office or by video. You talk and we ask questions. There is no charge, and by the end we will tell you plainly whether we think we can help.</p></li>
+      <li class="step"><span class="when">Weeks one to six</span><h3>The survey</h3><p>We gather everything: statements, tax returns, benefits booklets, the mortgage, the wills. Two working sessions follow, with both of you in the room where there are two.</p></li>
+      <li class="step"><span class="when">Week eight</span><h3>The written plan</h3><p>About twenty pages in plain English. A one-page summary sits at the front, then a list of decisions in the order we would take them.</p></li>
+      <li class="step"><span class="when">The first year</span><h3>The work</h3><p>We go down the list with you: accounts retitled, elections changed, documents signed. A lead planner and an associate share each household, so two people always know your file.</p></li>
+      <li class="step"><span class="when">Every year after</span><h3>Spring and fall</h3><p>Two reviews a year. Spring follows the tax return. Fall comes before benefits enrollment and the year’s end. In between, call when something changes.</p></li>
+    </ol>
+  </div>
+  <div class="aside">
+    <p class="cap">In the written plan</p>
+    <ol class="toc">
+      <li>A one-page summary</li>
+      <li>Where you stand today</li>
+      <li>Cash flow and saving</li>
+      <li>Taxes, this year and next</li>
+      <li>College</li>
+      <li>Insurance and estate documents</li>
+      <li>Retirement, with dates</li>
+      <li>Decisions, in order</li>
+    </ol>
+  </div>
+</section>
+
+<section class="wrap fee" id="fees" aria-labelledby="l-fees">
+  <div class="fee-top lnd g12">
+    <h2 class="lab cap" id="l-fees">How we are paid</h2>
+    <div class="body">
+      <p class="stmt">Paid by our clients, and by no one else.</p>
+      <p class="gap">Limestone Lane is a fee-only firm. The fees below are its whole income. It takes no commissions, no referral payments and nothing from any fund company or insurer.</p>
+      <p>Planning is a fixed annual fee, agreed in writing before any work begins. For most households it falls between $5,400 and $9,600 a year, billed quarterly.</p>
+      <p>If you ask us to manage investments as well, that is a second fee: a yearly percentage of what we manage, which steps down as the account grows.</p>
+    </div>
+  </div>
+  <div class="benches" role="group" aria-label="Investment management fee, by size of account">
+    <div class="bench"><div class="bench-top"><p class="n">0.80%</p><p class="c">first $1 million</p></div><svg class="rock" aria-hidden="true" focusable="false"><rect width="100%" height="100%"/></svg></div>
+    <div class="bench"><div class="bench-top"><p class="n">0.60%</p><p class="c">next $2 million</p></div><svg class="rock" aria-hidden="true" focusable="false"><rect width="100%" height="100%"/></svg></div>
+    <div class="bench"><div class="bench-top"><p class="n">0.40%</p><p class="c">above $3 million</p></div><svg class="rock" aria-hidden="true" focusable="false"><rect width="100%" height="100%"/></svg></div>
+  </div>
+  <div class="fee-bot lnd r g12">
+    <div class="body">
+      <p class="it figcap">Fig. 2, section. Both fees are set out in full in the firm’s Form ADV, Part 2A.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap sec g12 ln r" id="firm" aria-labelledby="l-firm">
+  <h2 class="lab cap" id="l-firm">The firm</h2>
+  <div class="body">
+    <p class="lead">Limestone Lane was founded in Columbus in 2008. Its founder still leads it, and it is owned by people who work here.</p>
+    <p>The name is local. The Statehouse downtown was built of limestone quarried on the west bank of the Scioto, a few miles upriver, and some of the old quarry ground along the river is now a park. We liked the idea of a firm named for what the city stands on.</p>
+    <p>Twelve people work here. Six are lead planners; the rest are associate planners and the people who keep the paperwork, the trading and the calendar in order. Nobody is paid a commission, or a bonus for bringing in assets.</p>
+  </div>
+  <div class="side">
+    <dl class="facts">
+      <div class="fact"><dt>2008</dt><dd>Founded in Columbus</dd></div>
+      <div class="fact"><dt>12</dt><dd>People, six of them lead planners</dd></div>
+      <div class="fact"><dt>212</dt><dd>Client households</dd></div>
+      <div class="fact"><dt>40</dt><dd>Households per lead planner, at most</dd></div>
+    </dl>
+    <p class="it asof">As of September 30, 2026.</p>
+  </div>
+</section>
+
+<section class="wrap sec g12 ln r" id="writing" aria-labelledby="l-writing">
+  <h2 class="lab cap" id="l-writing">From the firm</h2>
+  <ol class="posts">
+    <li class="post"><time datetime="2026-11-12">November 12, 2026</time><div><h3><button type="button" popovertarget="n-post">The 529 is full. What comes after it?</button></h3><p class="k cap">College</p></div></li>
+    <li class="post"><time datetime="2026-10-08">October 8, 2026</time><div><h3><button type="button" popovertarget="n-post">Reading an OPERS pension beside a 401(k)</button></h3><p class="k cap">Retirement</p></div></li>
+    <li class="post"><time datetime="2026-09-17">September 17, 2026</time><div><h3><button type="button" popovertarget="n-post">Open enrollment in one evening: a working list</button></h3><p class="k cap">Benefits</p></div></li>
+  </ol>
+</section>
+
+<section class="wrap sec g12 r contact" id="contact" aria-labelledby="l-contact">
+  <h2 class="lab cap" id="l-contact">Contact</h2>
+  <div class="body">
+    <p class="stmt">It starts with an hour of conversation.</p>
+    <form id="hello" method="dialog" novalidate>
+      <label class="f"><span class="cap">Your name</span><input type="text" name="name" autocomplete="name"></label>
+      <label class="f"><span class="cap">Email or phone</span><input type="text" name="reach" autocomplete="email"></label>
+      <label class="f"><span class="cap">What is on your mind</span><textarea name="note" rows="3"></textarea></label>
+      <div class="form-act">
+        <button type="submit" class="pill">Arrange a conversation</button>
+        <span class="it">A planner replies within two business days.</span>
+      </div>
+      <noscript><p class="it nojs">This is a concept site. The form sends nothing.</p></noscript>
+    </form>
+  </div>
+  <div class="side">
+    <div class="fig3" aria-hidden="true"><svg class="map" viewBox="0 0 520 440" width="520" height="440" focusable="false"><g class="ct"><path class="r o1" d="M449.5 368Q448.8 376 446.3 382T444 392.9M466.8 384Q470.2 376 475.1 371T480 365.9M116 365.4Q112 367.9 110 367.3T106.9 365.3T105.3 362T105.2 358T107.9 352M312 234Q320 235.5 324 236.9T328 238.2"/><path class="r o2" d="M325.5 52Q323.8 56 321.9 57.6T314 62.2T304 66.3T288 68.9M193.5 108Q189.3 104 187.9 102T185 96M108.3 224Q109.9 232 110.8 234T116 238.1M122.4 256Q108 268.3 100.9 278.2T75.9 300M288 422.1Q295.7 428 296.4 430T296.4 434T291.9 440M369.9 84Q366.3 76 366.1 72T366.8 64M144 409.3Q160 400.5 164 398.9T178 396.5T190 394.9T193 393.1T193.7 388M451.1 344Q449.3 348 448.9 352T449.5 368M108 352Q112 351.1 113.9 351.6T117.4 354T118.8 358T116 365.4"/><path class="r o3" d="M288 68.9Q284 70.4 282 72.1T275.3 84.9T267.3 100.4T260 108T252 113.2T246 115.9T236 116.7M208 113.9Q200 111.8 196.7 109.9T193.5 108M141.2 112Q144.3 120 144.2 124.5T141.6 134.5T131.4 150T122.5 164T120.8 178T118.8 192T113.6 204T108.8 216T108.3 224M116 238.1Q124 239.9 125.7 241.9T127.6 246T126.9 250T122.4 256M244.3 432Q245.6 424 246.8 422.5T250 419.5T254.8 417.1T260.8 415.6T268 415.4T276 416.8T288 422.1M384 88.6Q380 90 378 89.7T369.9 84M524 252Q510.3 228 507 224T501 218T494.4 214T479.2 208.4T463.9 202.4T458.2 198T456 194T454.1 182T451.7 168T449.2 162T446 157.5T434.2 145.5T419 132T410.9 126.6T404 124.1T396 123.8T384 127.3T372 130.2T350 127T320 120.6T304 117.2T296 116.8T288 118.1T270 126.5T252 135.2T244 137T228 136.7T210 137.4T199.5 141.4T187.5 149.3T176 158.2T169.5 164.9T164.7 172T159.4 186T155.4 204T155.7 222T156.9 236T155.4 246T150.5 262T144.3 276T135.9 286T129.1 294T125.7 302T121.7 310.3T118 313.9T114 315.8T96 318.7M193.7 388Q187 376 186.7 374T186.7 370T188.5 366T191 363.4T194 362.2T198 361.9T202 363T206 365.4T212 371.5T220 378.9T227.1 382.9T233.1 384.5T244 385T256 385.5T274 390.3T306 401.4T330.7 412.1T344.7 421.1T354 427.2T360 429.1T365.5 429T367.5 424T369.8 416T373.3 410T378 406T384.5 402.9T396 402T408 402.9T416 406M524 295.8Q512 302.6 508 305.7T499.6 314.4T489.6 328.1T482 337.6T470 338.7T457.7 339.2T451.1 344M290.5 136Q300 135.3 314 138.1T338 141.7T358 144.7T378 148.2T392 150.8T400 155T406.6 160.9T417.5 180T428.2 200T435.4 208.8T450 221.3T462 231.5T465.1 237T466.6 250T470.3 276T473.1 296T471.4 302T467.1 306.2T452 313.9T434 323.5T421.3 333.8T405.3 351.6T392 366.7T374 377.7T354 387.3T346 389.5T340 389.4T320 383.4T292 375.4T270 369.7T250 364.5T236 360.9T224 353.6T200.7 334T180.5 314T174.2 304T170.6 280T170.7 248T172.9 220T174.3 200T177.7 192.4T184 184.4T194 175.6T205.4 165.6T213.4 157.9T222 154.2T238 151.7T252 150.1T290.5 136M285.3 152Q292 150.5 296 150.4T316 152.6T342 155.9T366 160.2T384 165.4T392 171.6T403 187.9T423.8 218T439.9 240T443.6 248T446.7 260T449.1 274T449.1 284T447.5 290T444.9 294T435.6 302.2T420 315.9T394 338.5T370 357.5T356 365.2T346 369.2T340 369.8T322 366.6T294 361.8T262 355.1T240 348.4T230 342.8T218.6 333.4T204.1 316T192.6 298T187.5 280T184.4 262T186.5 236T190.2 212T192.4 206T195.4 202T204.6 194.4T218 182.2T228 172.4T236 167.6T250 163.6T285.3 152M286.3 176Q292 174.3 296 173.8T310 173.9T338 178.1T363.9 184.8T375.9 191.6T391.2 209.6T406 230T412.3 242T415.9 252T417.3 260T417 270T413.9 282T407.3 294T397.2 306T383.6 317.6T370 326.8T352 335.7T336 342.2T328 343.4T306 342.5T280 339.9T262 334.9T246 328.2T235.5 320.4T224.4 306T215.2 290T211.3 278T210.5 266T213.4 246T217.4 228T220.7 220T227.4 210.6T236 202.2T286.3 176M296.4 184Q308 183.2 316 183.9T338 187.9T357.5 193.5T367.5 199.6T382 215.1T394.9 231.4T400 242T402.6 252T403 260T401.8 270T398.1 282T391.6 294T381.8 305.5T370 314.8T358 321.3T340 327.8T318 332.4T298.5 332.6T280.5 329.9T262 324T248 317.6T238.9 309.5T230.2 298T224.1 286T221.4 274T221.9 262T225.7 244T230.3 228T233.9 220.7T238.6 214.7T244.6 209.7T256 203.6T274.5 193.9T296.4 184M291.7 196Q304 192.7 310 192.7T322 193.7T338 197.3T352 201.9T360 206.6T369.1 214.8T378.7 226T385.5 236T388.7 244T389.9 252T389.1 262T385 276T378.4 290T371.4 300T363.8 306.7T354 312.1T334 318.2T312 322.5T298 322.8T282 319.8T264 313.6T250 305.7T240.5 296.6T234.6 286T231.7 274T231.8 264T234.9 250T239.7 234T245 224T250.5 218T291.7 196M297.4 204Q304 202.2 310 202T322 202.7T336 206T348 210.2T356 215.2T364 222.6T371.1 231.5T375.9 240T378.1 248T378.3 256T376.8 264T373.1 274T367.2 285.4T361.7 293.4T355.7 298.9T348 303.4T332 308T314 311.9T302 312.7T288 310.8T272 305.7T258.8 299.2T250 292T245.1 285.9T242.9 279.9T241.8 270T244.1 254T249 238T253.8 229.4T260 223.8T297.4 204M298.3 224Q304 222 308 221.6T319.8 222.6T331.8 225.4T340 229T348 234.9T353.5 241.3T355.5 246T356.3 250T355.7 256T352.2 266T346.7 275.3T342 280.2T338 283T332 285.3T322 287.3T310 288T293.4 286T279.4 282.3T273.7 278.3T270.3 272T269.1 264T270 256T272.3 248T277.1 240T282.6 234T298.3 224M332.1 240Q337.9 244 339.4 246T341.5 250T342.1 254T340.5 260T337.4 266T332 270.5T324 273.8T316 274.6T308 273.6T302 271.5T298 268.8T293.9 263.6T291.3 256T291.4 249.5T294.2 243.5T302.2 236"/><path class="i o1" d="M43.2 228Q53.3 240 54.3 242T55.6 246T55.5 250T53.5 253.9T50 256.2T44 256.2T36 253.7"/><path class="i o3" d="M286.5 164Q292 162.8 296 162.6T310 163.4T338 167.5T364 172.8T376 176.9T384 182.6T393.5 195.2T406.9 214T420.6 234T428.7 250T432 262T432.8 274T430.8 284T425.9 292T415.1 304T399.7 318.4T378 334.6T358 347.6T348 352.6T338 354.9T320 353.9T296 351.4T278 349.3T258 343.5T238 335.2T226.6 325.8T213.6 308T203.7 290T199.8 276T198.2 262T200.7 240T204.9 220T207.8 214T218.6 202.4T232 189.5T240 183.9T286.5 164M303 212Q312 210.9 316 211.3T326 213T338 216.4T348 221.1T354 225.4T358.1 229.6T362.7 236T366.5 244T367.9 250T367.5 256T365.7 264T362.2 272T357.3 280T351.2 287.2T346 291.7T338 295T322 298.9T306 301.1T296 300.9T286 298.9T274 294.8T264 289.3T257.6 283.2T254.1 276T253.4 266T255.9 252T260.3 240T265.3 233.4T273.1 227.4T285.4 220T303 212"/></g><g class="hs"><rect x="80" y="93" width="8" height="6" transform="rotate(62 84 96)"/><rect x="146" y="147" width="8" height="6" transform="rotate(22 150 150)"/><rect x="222" y="159" width="8" height="6" transform="rotate(-6 226 162)"/><rect x="330" y="235" width="8" height="6" transform="rotate(0 334 238)"/></g><path class="lane" d="M52 0C52 70 60 120 118 150C176 180 244 162 284 198C304 216 312 234 316 250"/><circle class="end" cx="316" cy="250" r="5.5"/></svg></div>
+    <p class="it">Fig. 3, detail. Where the lane ends.</p>
+    <p class="place"><a href="tel:+16145550142">(614)&nbsp;555&#8209;0142</a><span>Columbus, Ohio</span></p>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-id">
+      <span class="mark"><span>Limestone Lane</span> <i></i> <small>Planning</small></span>
+      <p>Fee-only financial planning<br>Columbus, Ohio<br>(614) 555-0142</p>
+    </div>
+    <div class="foot-legal">
+      <p><strong>This is a concept site for an invented firm. It is not a real adviser and offers no advice.</strong></p>
+      <p>Limestone Lane Planning, LLC is a registered investment adviser. Registration does not imply a certain level of skill or training. The firm’s Form ADV Part 2A and Form CRS describe its services, fees and conflicts of interest, and are available on request.</p>
+      <p>Nothing here is personal financial, tax or legal advice, or an offer to buy or sell any security. Advice is given only under a written agreement with a client. Investing involves risk, including the loss of principal, and no plan or portfolio can guarantee a result. The firm does not sell insurance or investment products and receives no commissions.</p>
+    </div>
+    <ul class="foot-links">
+      <li><button type="button" class="u" popovertarget="n-adv">Form ADV</button></li>
+      <li><button type="button" class="u" popovertarget="n-crs">Form CRS</button></li>
+      <li><button type="button" class="u" popovertarget="n-priv">Privacy</button></li>
+      <li><button type="button" class="u" popovertarget="n-login">Client login</button></li>
+    </ul>
+    <div class="foot-end">
+      <span>© 2026 Limestone Lane Planning, an invented firm.</span>
+      <a class="u" href="https://revenuefuel.ai/advisors/">Powered by revenuefuel.ai</a>
+    </div>
+  </div>
+</footer>
+
+<div id="n-login" class="note" popover><p class="cap">Concept site</p><p>This would open the client portal, where households see their plan, documents and accounts.</p><button type="button" popovertarget="n-login" popovertargetaction="hide">Close</button></div>
+<div id="n-adv" class="note" popover><p class="cap">Concept site</p><p>This would link to the firm’s Form ADV Part 2A, its plain-language brochure of services, fees and conflicts.</p><button type="button" popovertarget="n-adv" popovertargetaction="hide">Close</button></div>
+<div id="n-crs" class="note" popover><p class="cap">Concept site</p><p>This would link to the firm’s Form CRS, the two-page relationship summary given to every retail client.</p><button type="button" popovertarget="n-crs" popovertargetaction="hide">Close</button></div>
+<div id="n-priv" class="note" popover><p class="cap">Concept site</p><p>This would link to the firm’s privacy notice. This is a concept site. The form sends nothing.</p><button type="button" popovertarget="n-priv" popovertargetaction="hide">Close</button></div>
+<div id="n-post" class="note" popover><p class="cap">Concept site</p><p>This would open the article. The firm is invented, so only the titles were written.</p><button type="button" popovertarget="n-post" popovertargetaction="hide">Close</button></div>
+<div id="n-form" class="note" popover role="status"><p class="cap">Concept site</p><p>This is a concept site. Nothing was sent, and nothing you typed has left this page.</p><button type="button" popovertarget="n-form" popovertargetaction="hide">Close</button></div>
+
+<svg class="defs" width="0" height="0" aria-hidden="true" focusable="false"><defs>
+  <pattern id="hatch" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(-52)">
+    <path d="M0 3.5H22M2 11H15M18 11H22M0 18.5H9M12 18.5H20" stroke="#231f1a" stroke-width=".8" opacity=".5" fill="none"/>
+  </pattern>
+</defs></svg>
+
+<script>
+(function(){
+  var d=document, menu=d.getElementById('menu');
+  /* close the phone menu when one of its links is followed */
+  if(menu&&menu.hidePopover){menu.addEventListener('click',function(e){var a=e.target.closest('a');if(a){try{menu.hidePopover()}catch(_){}}});}
+  /* nothing is ever submitted */
+  var f=d.getElementById('hello');if(f){f.addEventListener('submit',function(e){e.preventDefault();var n=d.getElementById('n-form');if(n&&n.showPopover){try{n.showPopover()}catch(_){}}});}
+  /* the one signature moment: the lane is drawn in on arrival */
+  var lane=d.getElementById('lane1');
+  if(lane&&lane.getTotalLength&&lane.animate&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var svg=lane.ownerSVGElement, L=Math.ceil(lane.getTotalLength()*svg.getBoundingClientRect().width/1200)+4;
+    lane.style.strokeDasharray=L;
+    var an=lane.animate([{strokeDashoffset:L},{strokeDashoffset:0}],{duration:1900,delay:250,easing:'cubic-bezier(.45,.05,.2,1)',fill:'backwards'});
+    an.onfinish=function(){lane.style.strokeDasharray=''};
+  }
+})();
+</script>
+</body>
+</html>

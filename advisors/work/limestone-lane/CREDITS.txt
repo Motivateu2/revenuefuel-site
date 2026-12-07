@@ -1,0 +1,44 @@
+One rust line, the lane, is drawn unbroken from a contour survey of old quarry ground at the top of the page to a last small drawing at the foot, and everything the firm says is a stop along it.
+
+LIMESTONE LANE PLANNING
+A concept site for an invented firm. Design by Revenue Fuel (https://revenuefuel.ai/advisors/).
+It is not a real adviser and offers no advice. No real firm, person or client is depicted.
+
+NAME CHECK (1 December 2026)
+The working name "Quarry Lane Planning" was dropped. The SEC adviser search
+(api.adviserinfo.sec.gov/search/firm) returns "Quarry Lakes Financial Group" for it, and a web
+search finds "The Quarry Lake Group" and "Quarry Hill Advisors". "Limestone Lane" returned no
+firm in the SEC search and none in a web search. Other firms use the single word "Limestone"
+(for example Limestone Wealth Management); none uses "Limestone Lane".
+
+IMAGES
+There are no photographs and no outside image files. Every drawing is inline SVG made for this page.
+
+Fig. 1, plan (hero): contour drawing of quarry ground beside a river.
+  Source: generated for this piece from an invented height field (marching squares over a
+  synthetic surface; script kept in the studio's working folder). Not traced from any map.
+  Author: Revenue Fuel. Licence: original work, all rights reserved by Revenue Fuel.
+Fig. 2, section (fees): the stepped line and rock hatching, drawn in CSS and one inline SVG pattern.
+  Author: Revenue Fuel. Licence: original work.
+Fig. 3, detail (contact): small contour drawing where the lane ends. Same method as Fig. 1.
+  Author: Revenue Fuel. Licence: original work.
+Browser-tab icon: inline SVG. Author: Revenue Fuel. Licence: original work.
+
+The drawings are an invention in the manner of a survey sheet. The place names on them
+(Scioto River, the old quarries west of the river) are real places in Columbus, Ohio; the
+ground shown is not a survey of them.
+
+FONTS (self-hosted in fonts/)
+Newsreader, roman and italic, variable (optical size 6 to 72, weight 300 to 500), Latin subset.
+  Designed by Production Type. Source: https://fonts.google.com/specimen/Newsreader
+  Licence: SIL Open Font License 1.1 (https://openfontlicense.org).
+  Files: newsreader-normal-latin.woff2, newsreader-italic-latin.woff2
+
+FACTS OF PLACE USED IN THE COPY
+The Ohio Statehouse is "built of Columbus limestone that was quarried on the west banks of the
+Scioto River" (https://en.wikipedia.org/wiki/Ohio_Statehouse, read 1 December 2026). Part of the
+former Marble Cliff quarry ground on the Scioto is now Quarry Trails Metro Park, opened 2021
+(https://www.metroparks.net/parks-and-trails/quarry-trails/ and
+https://en.wikipedia.org/wiki/Marble_Cliff_Quarry_Co., found by search 1 December 2026).
+Everything about the firm itself (founding year, head count, households, fees, telephone number,
+article titles) is invented. The telephone number uses the reserved 555-01xx range.

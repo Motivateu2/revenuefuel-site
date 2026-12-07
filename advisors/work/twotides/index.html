@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two Tides Retirement Income · Savannah, Georgia · Concept site</title>
+<meta name="description" content="Concept site for an invented firm. Two Tides Retirement Income, Savannah, Georgia: one service, turning savings into a monthly paycheck for people near or in retirement.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#23453a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2323453a'/%3E%3Cpath d='M0 22C5 22 7 11 12 11S19 22 24 22 30 15 32 15V32H0Z' fill='%23f5f3ea'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/archivo-112-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/literata-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/literata-600.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Archivo;font-style:normal;font-weight:800;font-stretch:112%;font-display:swap;src:url(fonts/archivo-112-800.woff2) format("woff2")}
+@font-face{font-family:Literata;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/literata-400.woff2) format("woff2")}
+@font-face{font-family:Literata;font-style:normal;font-weight:600;font-display:swap;src:url(fonts/literata-600.woff2) format("woff2")}
+@font-face{font-family:"Archivo Fallback";src:local("Arial Black"),local("Arial-Black");size-adjust:92%;ascent-override:95%;descent-override:23%;line-gap-override:0%}
+@font-face{font-family:"Literata Fallback";src:local("Georgia");size-adjust:103%;ascent-override:96%;descent-override:26%;line-gap-override:0%}
+
+:root{
+  /* tidal green: the one plane. Paper on it is 9.5:1; ink on paper is 17:1 */
+  --sea:#23453a; --ink:#15160f; --paper:#f5f3ea; --mute:#4a4b41; --soft:#8f8e84; --on-rule:rgba(245,243,234,.5);
+  --strip:34px;
+  --plane:clamp(300px,25vw,480px);
+  --gut:clamp(20px,4.4vw,80px);
+  --sec:clamp(56px,6.7vw,104px);
+  --sans:Archivo,"Archivo Fallback","Arial Black","Helvetica Neue",Arial,sans-serif;
+  --serif:Literata,"Literata Fallback",Georgia,"Times New Roman",serif;
+  --h1:clamp(2.25rem,10.4vw,4.25rem);
+  --h2:clamp(1.75rem,6.4vw,2.375rem);
+  --lead:1.3125rem;
+  --body:1.1875rem;
+  --ui:1.1875rem;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+@media (min-width:960px){:root{--h1:clamp(3rem,5.3vw,6.25rem);--h2:clamp(2.125rem,2.9vw,2.75rem);--lead:clamp(1.3125rem,1.67vw,1.625rem);--body:1.25rem;--ui:1.125rem}}
+@media (min-width:960px) and (max-width:1199px){:root{--plane:clamp(256px,25vw,292px)}}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 var(--body)/1.5 var(--serif);text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,p,ol,ul,dl,dd,figure,table{margin:0}
+p,li,dd,figcaption{text-wrap:pretty}
+ol,ul{padding:0;list-style:none}
+img{display:block;max-width:100%}
+a{color:inherit}
+abbr{text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;border-radius:0}
+strong{font-weight:600}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.plane :focus-visible,.concept :focus-visible{outline-color:var(--paper)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:12px;top:8px;z-index:60;display:flex;align-items:center;min-height:48px;padding:0 18px;background:var(--ink);color:var(--paper);font:600 var(--ui)/1 var(--serif);transform:translateY(-250%)}
+.skip:focus{transform:none}
+
+/* type: one heavy signature (headline, firm name, prices); everything else in Literata */
+h1,.sans{font-family:var(--sans);font-weight:800;font-stretch:112%}
+h1{font-size:var(--h1);line-height:1;letter-spacing:-.025em;text-wrap:balance}
+h2{font:400 var(--h2)/1.12 var(--serif);letter-spacing:-.012em;text-wrap:balance}
+h3{font:600 var(--lead)/1.25 var(--serif)}
+.t3{font:400 var(--lead)/1.3 var(--serif)}
+.lead{font-size:var(--lead);line-height:1.42}
+.small{font-size:.875rem;line-height:1.5}
+.label{font:600 .8125rem/1.25 var(--serif);letter-spacing:.1em;text-transform:uppercase}
+.label span{display:inline-block;min-width:1.7em}
+.num{font-variant-numeric:tabular-nums lining-nums}
+
+/* concept line */
+.concept{min-height:var(--strip);display:flex;align-items:center;padding:7px 16px 7px 20px;background:var(--ink);color:var(--paper);font-size:.8125rem;line-height:1.4;letter-spacing:.01em}
+.concept b{font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin-right:.2em}
+.concept a{text-underline-offset:3px}
+@media (min-width:960px){.concept{padding-left:32px}}
+
+/* the plane */
+.plane{background:var(--sea);color:var(--paper);position:relative;z-index:30}
+.brand{display:inline-flex;flex-direction:column;justify-content:center;min-height:48px;text-decoration:none}
+.brand-name{font:800 1.625rem/1 var(--sans);font-stretch:112%;letter-spacing:-.025em}
+.brand-sub{font-size:.875rem;line-height:1.2;margin-top:3px}
+.brand-row{display:flex;align-items:center;justify-content:space-between;min-height:68px;padding:0 20px}
+.menu-btn{display:none;align-items:center;gap:10px;min-height:48px;padding:0 0 0 16px;font:600 var(--ui)/1 var(--serif)}
+.menu-btn i{width:22px;height:12px;border-top:2px solid var(--paper);border-bottom:2px solid var(--paper);transition:height .2s var(--ease)}
+.menu-btn[aria-expanded=true] i{height:2px;border-bottom:0}
+.nav-list a{display:flex;align-items:baseline;gap:10px;padding:13px 10px 12px;border-top:1px solid var(--on-rule);font:600 1.25rem/1.2 var(--serif);text-decoration:none;transition:background-color .18s,color .18s}
+.nav-list li:last-child a{border-bottom:1px solid var(--on-rule)}
+.nav-list a span{font-size:.875rem;min-width:1.1em;opacity:.8}
+.nav-list a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.nav-list a[aria-current]{background:var(--paper);color:var(--sea);border-top-color:var(--paper)}
+.nav-list a[aria-current] span{opacity:1}
+.login{margin-top:6px}
+.login button,.linkish{min-height:48px;min-width:48px;font-size:var(--ui);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;text-align:left}
+.login button:hover,.linkish:hover{text-decoration-thickness:2px}
+.btn{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:60px;padding:10px 16px 10px 18px;background:var(--ink);color:var(--paper);font:600 var(--ui)/1.2 var(--serif);text-decoration:none;text-align:left;transition:background-color .2s}
+.btn svg{flex:none;transition:transform .25s var(--ease)}
+.btn:hover{background:#000}
+.btn:hover svg{transform:translateX(5px)}
+.btn:focus-visible{box-shadow:0 0 0 3px var(--paper),0 0 0 6px var(--ink);outline:0}
+.btn-on{background:var(--paper);color:var(--ink)}
+.btn-on:hover{background:#fff}
+.btn-on:focus-visible{box-shadow:0 0 0 3px var(--sea),0 0 0 6px var(--paper)}
+.call{margin-top:16px;font-size:var(--ui);line-height:1.2}
+.call a{display:block;margin-top:4px;font:600 var(--lead)/1.1 var(--serif);font-variant-numeric:lining-nums;letter-spacing:.01em;text-decoration:none}
+.call a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.hours{margin-top:10px;font-size:1rem;line-height:1.45}
+.end-note{display:none}
+.end-note .label{margin-bottom:10px}
+.end-note p+p{margin-top:12px}
+
+@media (max-width:959px){
+  .js .plane{position:sticky;top:0}
+  .js .menu-btn{display:inline-flex}
+  .js .plane:not(.open) .nav,.js .plane:not(.open) .invite{display:none}
+  .js .plane.open .plane-in{max-height:100vh;max-height:100dvh;overflow-y:auto;overscroll-behavior:contain;border-bottom:2px solid var(--ink)}
+  .nav,.invite{padding:0 20px}
+  .nav{padding-top:4px}
+  .invite{padding-top:22px;padding-bottom:28px}
+  section[id]{scroll-margin-top:68px}
+}
+@media (min-width:960px){
+  .frame{display:grid;grid-template-columns:var(--plane) minmax(0,1fr)}
+  .plane-in{position:sticky;top:0;height:calc(100vh - var(--strip));height:calc(100dvh - var(--strip));min-height:500px;display:flex;flex-direction:column;padding:34px 28px 30px 32px;overflow-y:auto;scrollbar-width:none}
+  .brand-row{padding:0;min-height:0;display:block}
+  .brand-name{font-size:clamp(2rem,3.4vw,3.5rem);line-height:.92;letter-spacing:-.035em}
+  .brand-sub{font-size:1.25rem;margin-top:10px}
+  .nav{margin-top:clamp(28px,6vh,64px)}
+  .invite{margin-top:auto;padding-top:28px}
+  .hero-invite{display:none}
+  .js .plane.at-end .invite>.btn,.js .plane.at-end .invite>.call,.js .plane.at-end .invite>.hours{display:none}
+  .js .plane.at-end .end-note{display:block}
+}
+@media (min-width:960px) and (max-width:1199px){
+  .plane-in{padding:28px 20px 24px 24px}
+  .nav-list a{font-size:1.125rem}
+  .plane .btn{font-size:.9375rem;padding-inline:12px;white-space:nowrap}
+  .plane .btn svg{display:none}
+}
+@media (min-width:960px) and (max-height:760px){
+  .plane-in{padding-top:22px;padding-bottom:18px}
+  .nav{margin-top:20px}
+  .nav-list a{padding-top:9px;padding-bottom:8px}
+  .btn{min-height:54px}
+  .invite{padding-top:14px}
+  .hours{display:none}
+}
+
+/* page */
+.wrap{padding-inline:var(--gut);max-width:calc(1160px + 2*var(--gut))}
+@media (min-width:1800px){.wrap{max-width:calc(1280px + 2*var(--gut))}}
+.sec{padding-top:var(--sec)}
+.rule{height:7px;border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);margin-bottom:16px;transform-origin:0 50%}
+.sec-head{display:grid;gap:clamp(14px,1.6vw,22px)}
+.sec-head h2{max-width:20em}
+.sec-head .lead{max-width:min(29em,700px)}
+.block{margin-top:clamp(30px,3vw,44px)}
+
+/* hero: the headline, then the day's tide drawn across the page */
+.hero .wrap{padding-top:clamp(26px,4.3vw,62px);padding-bottom:clamp(26px,2.6vw,40px)}
+.hero .label{margin-bottom:clamp(16px,1.8vw,24px)}
+.hero .label span{display:block;min-width:0}
+@media (min-width:560px){.hero .label span{display:inline}.hero .label span+span::before{content:"· "}}
+.hero .lead{margin-top:clamp(18px,1.8vw,26px);max-width:min(29em,700px)}
+.hero-invite{margin-top:28px}
+.hero-invite .btn{max-width:420px}
+@media (max-width:959px){.hero .wrap{background:var(--sea);color:var(--paper)}html:not(.js) .hero-invite{display:none}}
+
+/* the tide curve */
+.tide-plot{position:relative;height:clamp(270px,26vw,440px);margin-top:clamp(8px,1vw,16px);background:var(--paper);overflow:hidden}
+.tide-plot svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.tide-marks li{position:absolute;transform:translateX(calc(-1*var(--ax,50%)));padding-bottom:14px;font-size:.875rem;line-height:1.3;white-space:nowrap;text-align:center;font-variant-numeric:lining-nums}
+.tide-marks li::after{content:"";position:absolute;left:var(--ax,50%);bottom:-8px;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:var(--ink);border:2px solid var(--paper);box-shadow:0 0 0 1px var(--ink)}
+.tide-marks li.lo::after{background:var(--paper);border-color:var(--ink);box-shadow:none}
+.tide-marks .t1{left:6.6%;bottom:70.27%;--ax:22%}.tide-marks .t2{left:31.87%;bottom:18.36%}.tide-marks .t3x{left:57.71%;bottom:73.19%}.tide-marks .t4{left:84.24%;bottom:18.07%}
+.tide-marks b{display:block;font:600 .8125rem/1.3 var(--serif);letter-spacing:.1em;text-transform:uppercase}
+.tide-marks .tm{display:block;font-weight:600}
+.tide-marks .ht{display:block;color:var(--mute)}
+.tide-hours{position:absolute;left:0;right:0;bottom:0;height:32px;color:var(--paper);font:600 .8125rem/1 var(--serif);letter-spacing:.1em;text-transform:uppercase}
+.tide-hours span{position:absolute;bottom:12px;transform:translateX(-50%);white-space:nowrap}
+.tide-hours .h0{transform:none;left:0;padding-left:8px}.tide-hours .h6{left:25%}.tide-hours .h12{left:50%}.tide-hours .h18{left:75%}
+.tide-hours .h24{transform:none;right:0;padding-right:8px}
+.tide-hours .q{display:none}
+@media (min-width:700px){.tide-hours .q{display:inline}}
+@media (min-width:1200px){.tide-marks li{font-size:1rem;padding-bottom:16px}}
+.cap{position:relative;padding:11px max(var(--gut),calc(100% - 48em - var(--gut))) 0 calc(var(--gut) + 32px);font-size:.875rem;line-height:1.45;color:var(--mute)}
+.cap::before{content:"";position:absolute;left:var(--gut);top:calc(11px + .66em);width:22px;height:1px;background:var(--ink)}
+
+/* photographs: flush to the plane and the right-hand edge, never rounded */
+.shot{position:relative;background:var(--soft)}
+.shot img{width:100%;height:auto;object-fit:cover}
+.shot figcaption{background:var(--paper)}
+.shot-creek img{aspect-ratio:4/3}
+.shot-close{border-top:1px solid var(--ink)}
+.shot-close img{aspect-ratio:1/1}
+@media (min-width:560px) and (max-width:959px){.shot-close img{aspect-ratio:4/3;object-position:50% 80%}}
+@media (min-width:960px){
+  .shot-creek img{aspect-ratio:2.4/1;max-height:76vh}
+  .shot-close img{aspect-ratio:2.4/1;max-height:78vh}
+}
+
+/* who */
+.who-grid{display:grid;gap:36px 56px}
+.qs h3{padding-bottom:12px}
+.qs li{padding:12px 0 13px;border-top:1px solid var(--ink)}
+.qs li:last-child{border-bottom:1px solid var(--ink)}
+.start{display:grid;gap:8px 56px;padding-block:16px 18px;border-top:2px solid var(--ink);border-bottom:1px solid var(--ink)}
+.start p{max-width:33em}
+@media (min-width:700px){.who-grid{grid-template-columns:1fr 1fr}}
+@media (min-width:1100px){.start{grid-template-columns:minmax(0,4fr) minmax(0,4fr) minmax(0,7fr);gap:10px 40px;align-items:baseline}.start p{grid-column:2/4}}
+
+/* the calendar */
+.cal-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px 32px;padding-bottom:14px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:1rem;line-height:1.4}
+.legend li{display:flex;align-items:center;gap:8px}
+.m{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;flex:none;font:600 .8125rem/1 var(--serif);font-variant-numeric:tabular-nums lining-nums;position:relative;z-index:2}
+.m-in{border-radius:50%;background:var(--sea);color:var(--paper)}
+.m-out{background:var(--ink);color:var(--paper)}
+.m-meet{border-radius:50%;border:2px solid var(--ink);background:var(--paper)}
+.m-win{color:var(--paper)}
+.legend .m{width:18px;height:18px}
+.legend .m-win{width:26px;height:8px;background:var(--ink)}
+table{width:100%;border-collapse:collapse;border-top:2px solid var(--ink)}
+th,td{padding:0;text-align:left;font-weight:400;vertical-align:middle}
+thead th{font:600 .8125rem/1 var(--serif);letter-spacing:.08em;text-transform:uppercase;text-align:center;padding:11px 0 10px;border-bottom:1px solid var(--ink)}
+thead th:first-child{text-align:left}
+thead .i{display:none}
+tbody tr{border-bottom:1px solid var(--ink)}
+tbody th{padding:8px 18px 9px 0}
+tbody th b{display:block;font-weight:600;line-height:1.2}
+tbody th small{display:block;margin-top:3px;font-size:1rem;line-height:1.35;color:var(--mute)}
+tbody td{text-align:center;width:5.5%;border-left:1px solid rgba(21,22,15,.14)}
+td.w-a{position:relative}
+td.w-a::after{content:"";position:absolute;z-index:1;left:calc(50% - 15px);top:50%;width:calc(200% + 32px);height:30px;margin-top:-15px;background:var(--ink)}
+.cal-note{margin-top:12px;max-width:48em;color:var(--mute)}
+@media (max-width:1119px){
+  table,thead,tbody,thead tr,tbody tr{display:block}
+  thead tr,tbody tr{display:grid;grid-template-columns:repeat(12,minmax(0,1fr))}
+  thead th:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  tbody th{grid-column:1/-1;padding:12px 0 8px}
+  tbody td{width:auto;display:flex;align-items:center;justify-content:center;min-height:44px;border-left:0;border-right:1px solid rgba(21,22,15,.14)}
+  tbody td:last-of-type{border-right:0}
+  td.w-a::after{top:50%}
+}
+@media (max-width:559px){
+  thead th{font-size:.8125rem;letter-spacing:0;padding:10px 0 9px}
+  thead th .mo{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  thead th .i{display:inline}
+  tbody th{padding:11px 0 6px}
+  tbody td{min-height:36px;border-right:0}
+  .m{width:24px;height:24px;font-size:.75rem}
+  td.w-a::after{left:calc(50% - 12px);width:calc(200% + 24px);height:24px;margin-top:-12px}
+}
+@media (max-width:359px){
+  .m{width:22px;height:22px}
+  td.w-a::after{left:calc(50% - 11px);width:calc(200% + 22px);height:22px;margin-top:-11px}
+}
+
+/* what the plan decides */
+.decide{display:grid;gap:0 44px;counter-reset:d;border-bottom:1px solid var(--ink)}
+.decide li{display:grid;grid-template-columns:2em 1fr;align-content:start;gap:4px 0;padding:14px 0 16px;border-top:1px solid var(--ink);counter-increment:d}
+.decide li::before{content:counter(d);font:600 .875rem/1.75 var(--serif);color:var(--mute)}
+.decide h4{font:600 var(--body)/1.5 var(--serif)}
+.decide p{grid-column:2}
+@media (min-width:700px){.decide{grid-template-columns:1fr 1fr}}
+@media (min-width:1400px){.decide{display:block}.decide li{grid-template-columns:1.5em 330px minmax(0,1fr);align-items:baseline;gap:0 14px;padding:11px 0 12px}.decide li::before{line-height:1.2}.decide p{grid-column:3}}
+.sub{padding-bottom:14px}
+
+/* why two tides: no rule, a photograph */
+.why-head{display:grid;gap:14px 56px;padding-bottom:clamp(24px,2.6vw,36px)}
+.why-head p{max-width:33em}
+@media (min-width:1100px){.why-head{grid-template-columns:auto minmax(0,1fr);gap:10px clamp(48px,5vw,96px);align-items:baseline}.why-head h2{min-width:7.2em}}
+
+/* how */
+.steps{display:grid;gap:0 56px;counter-reset:s;border-bottom:1px solid var(--ink)}
+.steps li{display:grid;grid-template-columns:clamp(40px,3.9vw,56px) 1fr;align-content:start;gap:6px 0;padding:18px 0 22px;border-top:1px solid var(--ink);counter-increment:s}
+.steps li::before{content:counter(s);font:400 var(--h2)/.95 var(--serif);font-variant-numeric:lining-nums;grid-row:span 2}
+.steps h3 small{display:block;margin-top:5px;font:400 .875rem/1.3 var(--serif);color:var(--mute)}
+.steps p{grid-column:2;max-width:31em}
+@media (min-width:1100px){.steps{grid-template-columns:1fr 1fr}}
+
+/* glossary */
+.gloss-top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 32px;margin-bottom:16px}
+.gloss-top .small{color:var(--mute)}
+.gloss{border-top:2px solid var(--ink)}
+.g{border-bottom:1px solid var(--ink)}
+.g-term{padding:16px 0 6px;font:600 var(--body)/1.3 var(--serif)}
+.g-def{padding:0 0 20px;max-width:35em}
+.g-def p+p{margin-top:.7em}
+.g-term button{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;min-height:56px;padding:12px 14px 12px 0;font:inherit;text-align:left;transition:background-color .18s}
+.g-term button::after{content:"";flex:none;width:11px;height:11px;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:rotate(45deg) translate(-3px,-3px);transition:transform .25s var(--ease)}
+.g-term button[aria-expanded=true]::after{transform:rotate(-135deg) translate(-3px,-3px)}
+.js .g-term{padding:0}
+.js .g:not(.on) .g-def{display:none}
+@media (min-width:1200px){
+  .js .gloss{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:48px;grid-template-rows:repeat(5,auto);border-bottom:1px solid var(--ink)}
+  .js .g{display:contents}
+  .js .g-term{grid-column:1;border-bottom:1px solid var(--ink)}
+  .js .g:last-child .g-term{border-bottom:0}
+  .js .g-def{grid-column:2;grid-row:1/-1;padding:20px 0 24px;max-width:31em}
+  .js .g-def p:first-child{font-size:var(--lead);line-height:1.4}
+  .js .g-term button{padding-left:12px}
+  .js .g-term button::after{transform:rotate(-45deg);opacity:0}
+  .js .g-term button:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+  .js .g-term button[aria-expanded=true]{background:var(--ink);color:var(--paper)}
+  .js .g-term button[aria-expanded=true]::after{border-color:var(--paper);opacity:1;transform:rotate(-45deg)}
+}
+
+/* fees: three figures in a row */
+.fees{display:grid;gap:0 48px;border-top:2px solid var(--ink)}
+.fee{display:grid;align-content:start;gap:4px;padding:18px 0 22px;border-bottom:1px solid rgba(21,22,15,.25)}
+.fee h3{font:600 var(--body)/1.4 var(--serif)}
+.price{font:800 clamp(1.75rem,2.6vw,2.5rem)/1.1 var(--sans);font-stretch:112%;letter-spacing:-.025em;white-space:nowrap;margin-bottom:8px}
+.price small{margin-left:.35em;font:400 var(--body)/1.3 var(--serif);letter-spacing:0;color:var(--mute)}
+.fee p:last-child{max-width:24em}
+@media (min-width:860px){.fees{grid-template-columns:repeat(3,minmax(0,1fr))}.fee{border-bottom:0;padding-top:22px}}
+
+/* notes */
+.notes{border-top:2px solid var(--ink)}
+.notes li{border-bottom:1px solid var(--ink)}
+.notes button{display:grid;gap:4px 40px;width:100%;min-height:56px;padding:15px 0 17px;text-align:left;align-items:baseline}
+.notes button:hover .t3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.notes time{color:var(--mute);font-size:.875rem;line-height:1.5}
+@media (min-width:860px){.notes button{grid-template-columns:minmax(0,3fr) minmax(0,12fr)}}
+
+/* the ending */
+.ending{margin-top:var(--sec)}
+.contact{padding-block:clamp(40px,4.4vw,64px) var(--sec)}
+.contact .rule{margin-bottom:clamp(22px,2.4vw,34px)}
+.contact-grid{display:grid;gap:36px 64px}
+.contact .lead{margin-top:clamp(14px,1.6vw,22px);max-width:22em}
+.contact .call{margin-top:24px}
+form{display:grid;gap:18px 20px}
+.f label,.f legend{display:block;margin-bottom:6px;font-weight:600;line-height:1.3;padding:0}
+.f input[type=text],.f input[type=tel]{display:block;width:100%;height:58px;padding:0 16px;border:2px solid var(--ink);border-radius:0;background:#fffdf4;color:var(--ink);font:400 var(--body)/1 var(--serif);-webkit-appearance:none;appearance:none}
+fieldset{margin:0;padding:0;border:0;min-width:0}
+.f legend small{font-weight:400;color:var(--mute)}
+.seg{display:flex;flex-wrap:wrap;gap:4px 36px}
+.seg label{display:flex;align-items:center;gap:3px;min-height:52px;margin:0;font-weight:400;line-height:1.2;cursor:pointer}
+.seg input{flex:none;width:44px;height:44px;margin:0 0 0 -9px;border:0;border-radius:50%;background:none;-webkit-appearance:none;appearance:none;cursor:pointer;display:grid;place-content:center}
+.seg input::before{content:"";width:26px;height:26px;box-sizing:border-box;border:2px solid var(--ink);border-radius:50%;background:#fffdf4}
+.seg input:checked::before{background:radial-gradient(circle,var(--ink) 0 6px,#fffdf4 6.5px)}
+.seg input:focus-visible{outline-offset:-4px}
+.sent{display:none;padding:16px 18px;background:var(--paper);border:2px solid var(--ink);font-weight:600}
+.sent:target,.sent.on{display:block}
+@media (min-width:700px){form{grid-template-columns:1fr 1fr}.f .wide{grid-column:1/-1}}
+@media (min-width:1240px){.contact-grid{grid-template-columns:minmax(0,5fr) minmax(0,8fr)}}
+
+/* footer */
+.foot{border-top:2px solid var(--ink);color:var(--ink);padding:clamp(36px,3.6vw,52px) 0 clamp(26px,2.5vw,36px)}
+.foot-top{display:grid;gap:28px 64px}
+.foot .brand-name{font-size:var(--lead);letter-spacing:-.025em;line-height:1}
+.foot address{font-style:normal;margin-top:12px;line-height:1.5;font-size:var(--ui)}
+.disc{display:grid;gap:.8em;max-width:46em;color:var(--mute)}
+.foot-links{display:grid;grid-template-columns:1fr 1fr;gap:0 34px;margin-top:clamp(20px,2vw,28px);padding-top:8px;border-top:1px solid var(--ink)}
+.foot-end{display:grid;gap:8px;margin-top:14px;color:var(--mute)}
+@media (min-width:560px){.foot-links{display:flex;flex-wrap:wrap}}
+.foot-is{margin-bottom:clamp(22px,2.4vw,34px);padding-bottom:14px;border-bottom:1px solid var(--ink);font-weight:600}
+.foot-end a{color:var(--ink);text-underline-offset:3px}
+@media (min-width:1100px){.foot-top{grid-template-columns:minmax(0,3fr) minmax(0,9fr)}}
+
+/* in-page notes */
+[popover]{inset:0;margin:auto;width:min(460px,calc(100vw - 40px));max-height:calc(100vh - 40px);padding:26px 26px 22px;border:2px solid var(--ink);background:var(--paper);color:var(--ink);font:400 var(--body)/1.45 var(--serif)}
+[popover]::backdrop{background:rgba(21,22,15,.5)}
+[popover] .label{margin-bottom:12px}
+[popover] button{margin-top:16px;min-height:48px;padding:0 20px;background:var(--ink);color:var(--paper);font:600 var(--ui)/1 var(--serif)}
+
+/* arrival: only once the reader has begun to scroll, so nothing is ever hidden from a page that is simply opened */
+@media (prefers-reduced-motion:no-preference){
+  .go .rv{opacity:0;transform:translateY(16px)}
+  .go .rv.in{opacity:1;transform:none;transition:opacity .7s var(--ease),transform .7s var(--ease)}
+  .go .rule.rv{opacity:1;transform:scaleX(0)}
+  .go .rule.rv.in{transform:scaleX(1);transition:transform .8s var(--ease)}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
+</style>
+<script>document.documentElement.className='js'</script>
+<script src="/rf-track.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main text</a>
+<aside class="concept" aria-label="About this page"><p><b>Concept</b> · An invented firm · Design by <a href="https://revenuefuel.ai/advisors/">Revenue Fuel</a></p></aside>
+
+<div class="frame">
+<header class="plane" id="top">
+  <div class="plane-in">
+    <div class="brand-row">
+      <a class="brand" href="#top" aria-label="Two Tides Retirement Income, top of page">
+        <span class="brand-name">Two Tides</span>
+        <span class="brand-sub">Retirement Income</span>
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span>Menu</span><i aria-hidden="true"></i></button>
+    </div>
+    <nav class="nav" id="nav" aria-label="Sections">
+      <ol class="nav-list">
+        <li><a href="#who"><span>1</span>Who we serve</a></li>
+        <li><a href="#plan"><span>2</span>What we do</a></li>
+        <li><a href="#how"><span>3</span>How we work</a></li>
+        <li><a href="#fees"><span>4</span>How we are paid</a></li>
+        <li><a href="#notes"><span>5</span>From the firm</a></li>
+      </ol>
+      <p class="login"><button type="button" popovertarget="note-login">Client login</button></p>
+    </nav>
+    <div class="invite">
+      <a class="btn btn-on" href="#contact">Request an introduction <svg width="22" height="14" viewBox="0 0 22 14" aria-hidden="true"><path d="M0 7h19M13 1l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+      <p class="call">or call <a href="tel:+19125550163">912&nbsp;555&nbsp;0163</a></p>
+      <p class="hours">Savannah, Georgia<br>Monday to Friday, 9 to 5</p>
+      <div class="end-note">
+        <p class="label">The first conversation</p>
+        <p>One hour, no charge, at our office or at your kitchen table. Leave a name and a number, and a planner will call you back.</p>
+        <p class="hours">Savannah, Georgia<br>Monday to Friday, 9 to 5</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="page">
+<main id="main">
+
+<section class="hero" aria-labelledby="h-hero">
+  <div class="wrap">
+    <p class="label"><span>Retirement income planning</span> <span>Savannah, Georgia</span></p>
+    <h1 id="h-hero">A tide table for your retirement income.</h1>
+    <p class="lead">On this coast the water rises and falls twice a day, and the times are printed a year ahead. We plan retirement income the same way: what arrives, on which date and from which account, written on one page.</p>
+    <div class="hero-invite">
+      <a class="btn btn-on" href="#contact">Request an introduction <svg width="22" height="14" viewBox="0 0 22 14" aria-hidden="true"><path d="M0 7h19M13 1l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+      <p class="call">or call <a href="tel:+19125550163">912&nbsp;555&nbsp;0163</a></p>
+    </div>
+  </div>
+  <figure class="tide" aria-labelledby="tide-cap">
+    <div class="tide-plot">
+      <svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><path d="M125 0V100M250 0V100M375 0V100M500 0V100M625 0V100M750 0V100M875 0V100" stroke="#15160f" stroke-opacity=".13" stroke-width="1" vector-effect="non-scaling-stroke" fill="none"/><path fill="#23453a" d="M0 100V36.8C3.5 36.2 13.9 34.1 20.8 33.1C27.8 32.1 34.7 31.3 41.7 30.7C48.6 30.2 55.6 29.8 62.5 29.8C69.4 29.7 76.4 29.9 83.3 30.3C90.3 30.7 97.2 31.4 104.2 32.4C111.1 33.3 118.1 34.5 125.0 35.9C131.9 37.2 138.9 38.8 145.8 40.6C152.8 42.3 159.7 44.2 166.7 46.2C173.6 48.2 180.6 50.3 187.5 52.4C194.4 54.5 201.4 56.8 208.3 58.9C215.3 61.1 222.2 63.3 229.2 65.4C236.1 67.5 243.1 69.6 250.0 71.4C256.9 73.2 263.9 75.0 270.8 76.4C277.8 77.8 284.7 79.0 291.7 79.9C298.6 80.8 305.6 81.3 312.5 81.5C319.4 81.7 326.4 81.6 333.3 81.1C340.3 80.7 347.2 79.8 354.2 78.7C361.1 77.7 368.1 76.3 375.0 74.7C381.9 73.1 388.9 71.2 395.8 69.3C402.8 67.3 409.7 65.2 416.7 63.0C423.6 60.8 430.6 58.5 437.5 56.2C444.4 54.0 451.4 51.6 458.3 49.4C465.3 47.2 472.2 45.0 479.2 42.9C486.1 40.9 493.1 38.9 500.0 37.2C506.9 35.4 513.9 33.8 520.8 32.5C527.8 31.1 534.7 30.0 541.7 29.1C548.6 28.2 555.6 27.6 562.5 27.2C569.4 26.8 576.4 26.7 583.3 26.9C590.3 27.1 597.2 27.5 604.2 28.2C611.1 28.9 618.1 29.9 625.0 31.0C631.9 32.2 638.9 33.6 645.8 35.2C652.8 36.7 659.7 38.5 666.7 40.4C673.6 42.2 680.6 44.3 687.5 46.3C694.4 48.3 701.4 50.5 708.3 52.7C715.3 54.8 722.2 57.0 729.2 59.2C736.1 61.3 743.1 63.5 750.0 65.6C756.9 67.6 763.9 69.7 770.8 71.5C777.8 73.3 784.7 75.0 791.7 76.4C798.6 77.8 805.6 79.1 812.5 79.9C819.4 80.8 826.4 81.5 833.3 81.7C840.3 82.0 847.2 82.0 854.2 81.6C861.1 81.3 868.1 80.6 875.0 79.7C881.9 78.8 888.9 77.6 895.8 76.2C902.8 74.8 909.7 73.2 916.7 71.5C923.6 69.7 930.6 67.8 937.5 65.8C944.4 63.8 951.4 61.6 958.3 59.5C965.3 57.4 972.2 55.2 979.2 53.0C986.1 50.9 996.5 47.7 1000.0 46.7V100Z"/></svg>
+      <ol class="tide-marks" aria-label="High and low water at Fort Pulaski on December 1, 2026">
+        <li class="t1"><b>High</b><span class="tm">1:35 am</span><span class="ht">6.9 ft</span></li>
+        <li class="lo t2"><b>Low</b><span class="tm">7:39 am</span><span class="ht">0.5 ft</span></li>
+        <li class="t3x"><b>High</b><span class="tm">1:51 pm</span><span class="ht">7.3 ft</span></li>
+        <li class="lo t4"><b>Low</b><span class="tm">8:13 pm</span><span class="ht">0.5 ft</span></li>
+      </ol>
+      <p class="tide-hours" aria-hidden="true"><span class="h0">Midnight</span><span class="q h6">6 am</span><span class="h12">Noon</span><span class="q h18">6 pm</span><span class="h24">Midnight</span></p>
+    </div>
+    <figcaption class="cap" id="tide-cap">The tide at Fort Pulaski, at the mouth of the Savannah River, on Tuesday, December 1, 2026: two highs and two lows. NOAA station 8670870; heights above mean lower low water.</figcaption>
+  </figure>
+</section>
+
+<section class="sec" id="who" aria-labelledby="h-who">
+  <div class="wrap">
+    <div class="rule rv"></div>
+    <div class="sec-head rv">
+      <p class="label"><span>1</span>Who we serve</p>
+      <h2 id="h-who">People within ten years of retiring, and people already there.</h2>
+      <p class="lead">Most of the households we work with are between 55 and 80. Nearly all have savings spread across an old 401(k), a few IRAs and a brokerage account. Some have a pension from the port, a mill, a hospital or a school district.</p>
+    </div>
+    <div class="who-grid block">
+      <div class="qs rv">
+        <h3>Still working, you ask</h3>
+        <ul>
+          <li>When can I stop, and what will the monthly figure be?</li>
+          <li>Which of us claims Social Security first, and when?</li>
+          <li>Do I take the pension as a monthly check or a lump sum?</li>
+        </ul>
+      </div>
+      <div class="qs rv">
+        <h3>Already retired, you ask</h3>
+        <ul>
+          <li>Which account should this month’s money come from?</li>
+          <li>How much tax should be withheld, and from where?</li>
+          <li>What happens to all this when one of us is on our own?</li>
+        </ul>
+      </div>
+    </div>
+    <div class="start block rv">
+      <h3>Where we start</h3>
+      <p>We are most useful to households with $500,000 or more saved for retirement. With less, a planner who charges by the hour is usually better value, and we keep a short list of good ones. We sell no insurance and prepare no tax returns; we work alongside the accountant you already have.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="plan" aria-labelledby="h-plan">
+  <div class="wrap">
+    <div class="rule rv"></div>
+    <div class="sec-head rv">
+      <p class="label"><span>2</span>What we do</p>
+      <h2 id="h-plan">One service: the income plan.</h2>
+      <p class="lead">A retirement paycheck has more moving parts than a salary ever did. The plan settles each of them in writing, then sets the result out as a calendar you can read at the kitchen table: which day each payment lands, and which day each bill is due.</p>
+    </div>
+
+    <figure class="cal block rv" aria-labelledby="cal-t">
+      <div class="cal-head">
+        <h3 id="cal-t">The income calendar, page one of every plan</h3>
+        <ul class="legend" aria-label="Key">
+          <li><i class="m m-in"></i>Money in, on the day shown</li>
+          <li><i class="m m-out"></i>Money out, or a deadline</li>
+          <li><i class="m m-win"></i>A window</li>
+          <li><i class="m m-meet"></i>We meet</li>
+        </ul>
+      </div>
+      <table>
+        <thead>
+          <tr><th scope="col">2027</th><th scope="col"><span class="i" aria-hidden="true">J</span><span class="mo"><abbr title="January">Jan</abbr></span></th><th scope="col"><span class="i" aria-hidden="true">F</span><span class="mo"><abbr title="February">Feb</abbr></span></th><th scope="col"><span class="i" aria-hidden="true">M</span><span class="mo"><abbr title="March">Mar</abbr></span></th><th scope="col"><span class="i" aria-hidden="true">A</span><span class="mo"><abbr title="April">Apr</abbr></span></th><th scope="col"><span class="i" aria-hidden="true">M</span><span class="mo">May</span></th><th scope="col"><span class="i" aria-hidden="true">J</span><span class="mo"><abbr title="June">Jun</abbr></span></th><th scope="col"><span class="i" aria-hidden="true">J</span><span class="mo"><abbr title="July">Jul</abbr></span></th><th scope="col"><span class="i" aria-hidden="true">A</span><span class="mo"><abbr title="August">Aug</abbr></span></th><th scope="col"><span class="i" aria-hidden="true">S</span><span class="mo"><abbr title="September">Sep</abbr></span></th><th scope="col"><span class="i" aria-hidden="true">O</span><span class="mo"><abbr title="October">Oct</abbr></span></th><th scope="col"><span class="i" aria-hidden="true">N</span><span class="mo"><abbr title="November">Nov</abbr></span></th><th scope="col"><span class="i" aria-hidden="true">D</span><span class="mo"><abbr title="December">Dec</abbr></span></th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row"><b>Social Security</b><small>The second Wednesday, for a birthday from the 11th to the 20th</small></th><td><span class="vh">paid on the </span><span class="m m-in">13</span></td><td><span class="vh">paid on the </span><span class="m m-in">10</span></td><td><span class="vh">paid on the </span><span class="m m-in">10</span></td><td><span class="vh">paid on the </span><span class="m m-in">14</span></td><td><span class="vh">paid on the </span><span class="m m-in">12</span></td><td><span class="vh">paid on the </span><span class="m m-in">9</span></td><td><span class="vh">paid on the </span><span class="m m-in">14</span></td><td><span class="vh">paid on the </span><span class="m m-in">11</span></td><td><span class="vh">paid on the </span><span class="m m-in">8</span></td><td><span class="vh">paid on the </span><span class="m m-in">13</span></td><td><span class="vh">paid on the </span><span class="m m-in">10</span></td><td><span class="vh">paid on the </span><span class="m m-in">8</span></td></tr>
+          <tr><th scope="row"><b>Pension</b><small>The first business day of the month</small></th><td><span class="vh">paid on the </span><span class="m m-in">4</span></td><td><span class="vh">paid on the </span><span class="m m-in">1</span></td><td><span class="vh">paid on the </span><span class="m m-in">1</span></td><td><span class="vh">paid on the </span><span class="m m-in">1</span></td><td><span class="vh">paid on the </span><span class="m m-in">3</span></td><td><span class="vh">paid on the </span><span class="m m-in">1</span></td><td><span class="vh">paid on the </span><span class="m m-in">1</span></td><td><span class="vh">paid on the </span><span class="m m-in">2</span></td><td><span class="vh">paid on the </span><span class="m m-in">1</span></td><td><span class="vh">paid on the </span><span class="m m-in">1</span></td><td><span class="vh">paid on the </span><span class="m m-in">1</span></td><td><span class="vh">paid on the </span><span class="m m-in">1</span></td></tr>
+          <tr><th scope="row"><b>Paycheck from savings</b><small>A transfer on the 20th, or the business day before</small></th><td><span class="vh">paid on the </span><span class="m m-in">20</span></td><td><span class="vh">paid on the </span><span class="m m-in">19</span></td><td><span class="vh">paid on the </span><span class="m m-in">19</span></td><td><span class="vh">paid on the </span><span class="m m-in">20</span></td><td><span class="vh">paid on the </span><span class="m m-in">20</span></td><td><span class="vh">paid on the </span><span class="m m-in">18</span></td><td><span class="vh">paid on the </span><span class="m m-in">20</span></td><td><span class="vh">paid on the </span><span class="m m-in">20</span></td><td><span class="vh">paid on the </span><span class="m m-in">20</span></td><td><span class="vh">paid on the </span><span class="m m-in">20</span></td><td><span class="vh">paid on the </span><span class="m m-in">19</span></td><td><span class="vh">paid on the </span><span class="m m-in">20</span></td></tr>
+          <tr><th scope="row"><b>Estimated tax</b><small>Due the 15th, unless it is withheld</small></th><td><span class="vh">due on the </span><span class="m m-out">15</span></td><td></td><td></td><td><span class="vh">due on the </span><span class="m m-out">15</span></td><td></td><td><span class="vh">due on the </span><span class="m m-out">15</span></td><td></td><td></td><td><span class="vh">due on the </span><span class="m m-out">15</span></td><td></td><td></td><td></td></tr>
+          <tr><th scope="row"><b>Required withdrawal</b><small>By December 31, from 73 (75 if born 1960 or later)</small></th><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><span class="vh">by the </span><span class="m m-out">31</span></td></tr>
+          <tr><th scope="row"><b>Medicare open enrollment</b><small>October 15 to December 7</small></th><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td class="w-a"><span class="vh">opens on the </span><span class="m m-win">15</span></td><td><span class="vh">open all month</span></td><td><span class="vh">closes on the </span><span class="m m-win">7</span></td></tr>
+          <tr><th scope="row"><b>Your two meetings with us</b><small>January 13 and October 7</small></th><td><span class="vh">meeting on the </span><span class="m m-meet">13</span></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><span class="vh">meeting on the </span><span class="m m-meet">7</span></td><td></td><td></td></tr>
+        </tbody>
+      </table>
+      <figcaption class="small cal-note">An example layout for an invented household, born on the 16th, with a pension and a transfer from savings on the 20th. It shows the day, never the amount. Dates follow the Social Security, IRS and Medicare schedules for 2027, with each payment moved to the business day before where its date falls on a weekend or holiday. Yours is drawn from your own accounts and dates.</figcaption>
+    </figure>
+
+    <div class="block rv">
+      <h3 id="dec-t" class="sub">What the plan decides</h3>
+      <ol class="decide" aria-labelledby="dec-t">
+        <li><h4>Social Security timing</h4><p>When each of you claims, and the monthly difference.</p></li>
+        <li><h4>Pension choices</h4><p>Monthly check or lump sum; one life or a survivor’s share.</p></li>
+        <li><h4>Withdrawal order</h4><p>Which account pays this year: taxable, deferred or Roth.</p></li>
+        <li><h4>Tax and Medicare premiums</h4><p>Withholding set on purpose; conversions sized to fit.</p></li>
+        <li><h4>The reserve</h4><p>Two years of withdrawals, in cash and short&#8209;term bonds.</p></li>
+        <li><h4>Investing the rest</h4><p>Low-cost, diversified funds, held in your own name.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="sec why" aria-labelledby="h-why">
+  <div class="wrap why-head rv">
+    <h2 id="h-why">Why Two Tides</h2>
+    <p class="lead">The name comes from the mouth of the river, where the water turns four times a day. It is also how we work: two planners on every household, so the person who answers knows your file, and two meetings a year, in January and October.</p>
+  </div>
+  <figure class="shot shot-creek">
+    <picture>
+      <source media="(min-width: 960px)" srcset="assets/creek-wide-1000.webp 1000w, assets/creek-wide-1400.webp 1400w, assets/creek-wide-2000.webp 2000w" sizes="75vw" width="2000" height="833">
+      <img src="assets/creek-tall-800.webp" srcset="assets/creek-tall-800.webp 800w, assets/creek-tall-1200.webp 1200w" sizes="100vw" width="800" height="600" loading="lazy" decoding="async" alt="A tidal creek runs straight through tall marsh grass toward a far line of pines and live oaks, under an even overcast sky.">
+    </picture>
+    <figcaption class="cap">A tidal creek through the marsh grass, Savannah, Georgia, with the water coming in.</figcaption>
+  </figure>
+</section>
+
+<section class="sec" id="how" aria-labelledby="h-how">
+  <div class="wrap">
+    <div class="rule rv"></div>
+    <div class="sec-head rv">
+      <p class="label"><span>3</span>How we work</p>
+      <h2 id="h-how">Four steps, the last one every year.</h2>
+      <p class="lead">Founded in Savannah in 2009; four planners, two on every household; 173 households at September&nbsp;30, 2026; fiduciary in writing, and the accounts stay in your name.</p>
+    </div>
+    <ol class="steps block rv">
+      <li><h3>A first conversation <small>One hour, no charge</small></h3><p>At our office or your kitchen table. Bring last year’s tax return and your statements. We ask what a good month looks like.</p></li>
+      <li><h3>The inventory <small>Two to three weeks</small></h3><p>We list every account, benefit, pension and regular bill, then you correct the list. Nothing is recommended until it is right.</p></li>
+      <li><h3>The plan <small>One sitting to read it together</small></h3><p>One document, with the income calendar on page one. We go through it line by line, and you decide what to keep.</p></li>
+      <li><h3>The year <small>January and October, every year</small></h3><p>We set up the transfer and the withholding, and we meet twice. In between, you call and a planner who knows your file answers.</p></li>
+    </ol>
+
+    <div class="block">
+      <div class="gloss-top rv">
+        <h3 id="h-gloss">Five terms you will hear, in plain words</h3>
+        <p class="small" id="gloss-hint" hidden>Choose a term to read what it means.</p>
+      </div>
+      <div class="gloss rv" id="gloss">
+        <div class="g on">
+          <p class="g-term">Required minimum distribution</p>
+          <div class="g-def"><p>The amount the tax code makes you withdraw each year from most retirement accounts, starting at 73 for most people retiring now, and at 75 if you were born in 1960 or later. It is taxed as ordinary income.</p><p class="g-why"><strong>Why it matters to your paycheck:</strong> it sets a floor under your taxable income whether you need the money or not.</p></div>
+        </div>
+        <div class="g">
+          <p class="g-term">Sequence of returns</p>
+          <div class="g-def"><p>The order in which good and bad market years arrive. A poor stretch in the first years of withdrawals does more lasting harm than the same stretch later, because you are selling investments to live on while they are down.</p><p class="g-why"><strong>Why it matters to your paycheck:</strong> it is the reason the plan keeps a reserve outside the stock market.</p></div>
+        </div>
+        <div class="g">
+          <p class="g-term">IRMAA</p>
+          <div class="g-def"><p>The income-related monthly adjustment amount: an extra charge on Medicare Part B and Part D premiums for people with higher incomes. It is worked out from the tax return you filed two years earlier.</p><p class="g-why"><strong>Why it matters to your paycheck:</strong> one large withdrawal this year can raise your premiums two years from now.</p></div>
+        </div>
+        <div class="g">
+          <p class="g-term">Roth conversion</p>
+          <div class="g-def"><p>Moving money from a traditional IRA into a Roth IRA and paying the income tax in the year you move it. Under current law, qualified withdrawals from the Roth are not taxed again.</p><p class="g-why"><strong>Why it matters to your paycheck:</strong> the years between retiring and 73 are often the ones worth looking at, and sometimes the answer is to leave it alone.</p></div>
+        </div>
+        <div class="g">
+          <p class="g-term">Survivor benefit</p>
+          <div class="g-def"><p>What goes on being paid after the first death in a couple. For Social Security, the survivor keeps the larger of the two benefits, not both. For a pension, it is whatever share was chosen on the day the pension began.</p><p class="g-why"><strong>Why it matters to your paycheck:</strong> household income falls, most of the bills do not, and the survivor files taxes as a single person.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="fees" aria-labelledby="h-fees">
+  <div class="wrap">
+    <div class="rule rv"></div>
+    <div class="sec-head rv">
+      <p class="label"><span>4</span>How we are paid</p>
+      <h2 id="h-fees">In plain dollars, quoted before we start.</h2>
+    </div>
+    <div class="fees block rv">
+      <div class="fee"><h3>The plan</h3><p class="price">$4,500 <small>once</small></p><p>From the first conversation to the finished plan, usually six to eight weeks.</p></div>
+      <div class="fee"><h3>The year</h3><p class="price">$300 <small>a month</small></p><p>Both meetings, the monthly transfer, the withholding, and every revision.</p></div>
+      <div class="fee"><h3>Investing</h3><p class="price">0.50% <small>a year</small></p><p>Optional. Charged on the accounts we manage for you, billed each quarter.</p></div>
+    </div>
+    <div class="start block rv">
+      <h3>We do not take</h3>
+      <p>Commissions, sales charges, referral fees, or payments from fund companies and insurers. These fees are for 2027. The full schedule is in our Form ADV, Part 2A, linked at the foot of this page.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="notes" aria-labelledby="h-notes">
+  <div class="wrap">
+    <div class="rule rv"></div>
+    <div class="sec-head rv">
+      <p class="label"><span>5</span>From the firm</p>
+      <h2 id="h-notes">Notes we write for clients.</h2>
+    </div>
+    <ul class="notes block rv">
+      <li><button type="button" popovertarget="note-article"><time datetime="2026-10-20">October 20, 2026</time><span class="t3">Medicare’s premium brackets and the December Roth conversion</span></button></li>
+      <li><button type="button" popovertarget="note-article"><time datetime="2026-06-09">June 9, 2026</time><span class="t3">Hurricane season and the two&#8209;year reserve</span></button></li>
+      <li><button type="button" popovertarget="note-article"><time datetime="2026-01-13">January 13, 2026</time><span class="t3">The first January without a paycheck</span></button></li>
+    </ul>
+  </div>
+</section>
+
+<div class="ending">
+  <figure class="shot shot-close">
+    <picture>
+      <source media="(min-width: 960px)" srcset="assets/oak-wide-1000.webp 1000w, assets/oak-wide-1400.webp 1400w, assets/oak-wide-2000.webp 2000w" sizes="75vw" width="2000" height="833">
+      <img src="assets/oak-tall-700.webp" srcset="assets/oak-tall-700.webp 700w, assets/oak-tall-1100.webp 1100w" sizes="100vw" width="700" height="700" loading="lazy" decoding="async" alt="A live oak limb hung with Spanish moss reaches low over rippled water. Across the creek, a band of marsh grass and a far line of trees.">
+    </picture>
+    <figcaption class="cap">Bradley Creek, Savannah, with the water in.</figcaption>
+  </figure>
+  <section class="contact" id="contact" aria-labelledby="h-contact">
+    <div class="wrap">
+      <div class="rule rv"></div>
+      <div class="contact-grid">
+        <div class="rv">
+          <h2 id="h-contact">Request an introduction.</h2>
+          <p class="lead">The first conversation takes an hour and costs nothing. Bring last year’s tax return; we will bring the questions.</p>
+          <p class="call">Or call <a href="tel:+19125550163">912&nbsp;555&nbsp;0163</a></p>
+        </div>
+        <form class="f rv" action="#sent" method="get" id="intro">
+          <div><label for="f-name">Your name</label><input id="f-name" type="text" autocomplete="name" required></div>
+          <div><label for="f-phone">Phone</label><input id="f-phone" type="tel" autocomplete="tel" inputmode="tel" required></div>
+          <fieldset class="wide"><legend>Where are you now? <small>(optional)</small></legend>
+            <div class="seg"><label><input type="radio" name="stage" value="working">Still working</label><label><input type="radio" name="stage" value="retired">Already retired</label></div>
+          </fieldset>
+          <button class="btn wide" type="submit">Request an introduction <svg width="22" height="14" viewBox="0 0 22 14" aria-hidden="true"><path d="M0 7h19M13 1l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+          <p class="sent wide" id="sent" role="status">This is a concept site. Nothing was sent and nothing was stored.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</div>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-is small">This is a concept site for an invented firm. It is not a real adviser and offers no advice. The disclosure below was written for an invented firm and has not been reviewed by anyone.</p>
+    <div class="foot-top">
+      <div>
+        <p class="brand-name sans">Two Tides</p>
+        <address>Retirement Income<br>Savannah, Georgia</address>
+      </div>
+      <div class="disc small">
+        <p>Two Tides Retirement Income is a registered investment adviser. Registration does not imply a particular level of skill or training. Advisory services are offered only where the firm is registered or exempt from registration, and only under a written agreement.</p>
+        <p>All investing involves risk, including the loss of principal. No plan, reserve or investment approach removes that risk or guarantees an income. Descriptions of Social Security, Medicare and federal tax rules are general, reflect the rules in force for 2027, and may change. Nothing here is tax, legal or investment advice for your circumstances. Please read our Form ADV and Form CRS before you engage us.</p>
+      </div>
+    </div>
+    <ul class="foot-links" aria-label="Disclosures and client access">
+      <li><button type="button" class="linkish" popovertarget="note-adv">Form ADV</button></li>
+      <li><button type="button" class="linkish" popovertarget="note-crs">Form CRS</button></li>
+      <li><button type="button" class="linkish" popovertarget="note-privacy">Privacy</button></li>
+      <li><button type="button" class="linkish" popovertarget="note-login">Client login</button></li>
+    </ul>
+    <div class="foot-end small">
+      <p>Photographs by Nicholas Mullins and Jenrette Fowler. Tide predictions from NOAA.</p>
+      <p><a href="https://revenuefuel.ai/advisors/">Powered by revenuefuel.ai</a></p>
+    </div>
+  </div>
+</footer>
+</div>
+</div>
+
+<div popover id="note-login"><p class="label">Concept site</p><p>This would open the secure client portal, where households see their accounts and their income calendar.</p><button type="button" popovertarget="note-login" popovertargetaction="hide">Close</button></div>
+<div popover id="note-adv"><p class="label">Concept site</p><p>This would link to the firm’s Form ADV Part 2A, the brochure that sets out its services, fees and conflicts of interest.</p><button type="button" popovertarget="note-adv" popovertargetaction="hide">Close</button></div>
+<div popover id="note-crs"><p class="label">Concept site</p><p>This would link to the firm’s Form CRS, the two-page relationship summary written for retail investors.</p><button type="button" popovertarget="note-crs" popovertargetaction="hide">Close</button></div>
+<div popover id="note-privacy"><p class="label">Concept site</p><p>This would link to the firm’s privacy notice. This is a concept site. The form sends nothing.</p><button type="button" popovertarget="note-privacy" popovertargetaction="hide">Close</button></div>
+<div popover id="note-article"><p class="label">Concept site</p><p>This would open the full note. The firm is invented, so only the titles were written.</p><button type="button" popovertarget="note-article" popovertargetaction="hide">Close</button></div>
+
+<script>
+(function(){
+  var d=document,root=d.documentElement,plane=d.getElementById('top'),btn=d.querySelector('.menu-btn');
+  function all(s){return [].slice.call(d.querySelectorAll(s))}
+  // phone menu
+  function setMenu(open){plane.classList.toggle('open',open);btn.setAttribute('aria-expanded',open?'true':'false');btn.firstChild.textContent=open?'Close':'Menu'}
+  btn.addEventListener('click',function(){setMenu(!plane.classList.contains('open'))});
+  plane.addEventListener('click',function(e){if(e.target.closest('.nav a,.invite a,.brand,.login button'))setMenu(false)});
+  d.addEventListener('keydown',function(e){if(e.key==='Escape'&&plane.classList.contains('open')){setMenu(false);btn.focus()}});
+  // the form sends nothing
+  var sent=d.getElementById('sent');
+  d.getElementById('intro').addEventListener('submit',function(e){e.preventDefault();sent.classList.add('on');sent.setAttribute('tabindex','-1');sent.focus()});
+  // glossary: one term open at a time
+  var gs=all('#gloss .g');
+  gs.forEach(function(g,i){
+    var t=g.querySelector('.g-term'),def=g.querySelector('.g-def'),b=d.createElement('button');
+    b.type='button';b.id='g-b'+i;def.id='g-d'+i;b.setAttribute('aria-controls',def.id);b.setAttribute('aria-expanded',i===0?'true':'false');
+    b.textContent=t.textContent;t.textContent='';t.appendChild(b);def.setAttribute('role','region');def.setAttribute('aria-labelledby',b.id);
+    b.addEventListener('click',function(){
+      var wide=window.matchMedia('(min-width:1200px)').matches,was=g.classList.contains('on');
+      gs.forEach(function(o){var on=o===g?(wide?true:!was):false;o.classList.toggle('on',on);o.querySelector('button').setAttribute('aria-expanded',on?'true':'false')});
+    });
+    b.addEventListener('keydown',function(e){var k=e.key,n=k==='ArrowDown'?i+1:k==='ArrowUp'?i-1:-1;if(n>=0&&n<gs.length){e.preventDefault();gs[n].querySelector('button').focus()}});
+  });
+  d.getElementById('gloss-hint').hidden=false;
+  if(!('IntersectionObserver' in window))return;
+  // which section is on screen
+  var links={};all('.nav-list a').forEach(function(a){links[a.getAttribute('href').slice(1)]=a});
+  var spy=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){for(var k in links)links[k].removeAttribute('aria-current');if(links[e.target.id])links[e.target.id].setAttribute('aria-current','true')}})},{rootMargin:'-45% 0px -54% 0px'});
+  all('main section').forEach(function(s){spy.observe(s)});
+  // at the close the contact section carries the action and the number; the plane says what happens next
+  new IntersectionObserver(function(es){plane.classList.toggle('at-end',es[0].isIntersecting)},{rootMargin:'0px 0px -30% 0px'}).observe(d.getElementById('contact'));
+  // arrival: armed by the first scroll, so an unscrolled page shows everything
+  var rv=all('.rv'),io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -6% 0px',threshold:.01});
+  function go(){var h=window.innerHeight;rv.forEach(function(el){if(el.getBoundingClientRect().top<h)el.classList.add('in');else io.observe(el)});root.classList.add('go')}
+  window.addEventListener('scroll',go,{passive:true,once:true});
+})();
+</script>
+</body>
+</html>

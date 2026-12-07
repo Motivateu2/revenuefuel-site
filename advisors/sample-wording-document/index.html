@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sample wording document | Revenue Fuel</title>
+<meta name="description" content="A sample of the wording document a firm’s reviewer receives for each page: 36 rows, the wording today beside the proposed wording, with a note on each change. Written for an invented firm.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#ebe8e0">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/source-serif-4-normal-200-900-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/ibm-plex-mono-normal-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Source Serif 4";font-style:normal;font-weight:200 900;font-display:swap;src:url(../fonts/source-serif-4-normal-200-900-latin.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Mono";font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/ibm-plex-mono-normal-400-latin.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Mono";font-style:normal;font-weight:500;font-display:swap;src:url(../fonts/ibm-plex-mono-normal-500-latin.woff2) format("woff2")}
+@font-face{font-family:"SS4 fallback";src:local("Georgia");size-adjust:101%}
+@font-face{font-family:"Plex fallback";src:local("Menlo"),local("Consolas"),local("Courier New");size-adjust:99.6%}
+:root{
+  --paper:#ebe8e0;--sheet:#f5f3ee;--ink:#17191c;--ink2:#47484a;
+  --rule:rgba(23,25,28,.26);--hair:rgba(23,25,28,.32);--ox:#7a1f2b;--tint:rgba(122,31,43,.07);
+  --m:clamp(20px,4.445vw,64px);--gap:24px;
+  --serif:"Source Serif 4","SS4 fallback",Georgia,"Times New Roman",serif;
+  --mono:"IBM Plex Mono","Plex fallback",ui-monospace,Menlo,Consolas,monospace;
+  --display:100px;--h2:48px;--lead:20px;--body:17px;--note:14px;--label:12px;--sec:152px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;color-scheme:light}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 var(--body)/1.55 var(--serif);font-optical-sizing:auto;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;font-variant-numeric:lining-nums}
+h1,h2,h3,p,ol,ul,dl,dd,figure,table{margin:0;padding:0}
+p,li,dd,td,th{text-wrap:pretty}
+ol,ul{list-style:none}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--ox);text-decoration-thickness:1px;text-underline-offset:.2em;transition:color .2s ease,text-decoration-color .2s ease,background-color .2s ease,border-color .2s ease}
+a:hover{color:var(--ox)}
+:focus-visible{outline:2px solid var(--ox);outline-offset:3px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:var(--m);top:-80px;background:var(--ink);color:var(--paper);padding:12px 16px;z-index:10;text-decoration:none}
+.skip:focus{position:static;display:block;width:max-content;margin:8px var(--m) 0;color:var(--paper)}
+.wrap{max-width:1440px;margin-inline:auto;padding-inline:var(--m)}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap)}
+.label{font:500 var(--label)/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.lead{font-size:var(--lead);line-height:1.45}
+.ox{color:var(--ox)}
+.scotch{height:6px;border-top:2px solid var(--ink);border-bottom:1px solid var(--ink)}
+.rule{border-top:1px solid var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border:1px solid var(--ink);font:500 var(--body)/1.2 var(--serif);text-decoration:none;white-space:nowrap}
+.btn-line:hover{background:var(--ink);color:var(--paper)}
+.mk{display:inline-block;width:9px;height:9px;background:var(--ox);transform:rotate(45deg) translateY(-1px);flex:none}
+
+/* Running head, as on the advisers page; the wordmark leads back to it */
+.head{display:flex;align-items:center;justify-content:space-between;gap:28px;min-height:70px;position:relative}
+.mark{display:flex;align-items:baseline;gap:16px;white-space:nowrap;text-decoration:none;padding:10px 0;min-height:44px}
+.mark:hover{color:var(--ink)}
+.mark:hover .mark-name{color:var(--ox)}
+.mark-name{font:600 var(--lead)/1 var(--serif);letter-spacing:-.01em;transition:color .2s ease}
+.mark-desc{font:400 var(--label)/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;padding-left:16px;border-left:1px solid var(--rule)}
+.head-r{display:flex;align-items:center;gap:32px}
+.toc-wide ol{display:flex;gap:28px}
+.toc-wide a{text-decoration:none;white-space:nowrap;display:inline-flex;align-items:baseline;gap:8px;padding:12px 0}
+.toc-wide a:hover{text-decoration:underline}
+.toc-n{font:500 var(--label)/1 var(--mono);color:var(--ox)}
+.toc-small .toc-a{font:400 var(--body)/1 var(--serif)}
+.toc-a svg{display:inline-block;vertical-align:1px}
+.nw{white-space:nowrap}
+.head .btn{min-height:44px;padding:0 18px}
+.toc-small{display:none}
+.toc-small summary{list-style:none;cursor:pointer;min-height:44px;min-width:44px;display:flex;align-items:center;gap:10px;font:500 var(--label)/1 var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.toc-small summary::-webkit-details-marker{display:none}
+.toc-small summary::after{content:"";width:18px;height:7px;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+.toc-small[open] summary::after{height:0;border-bottom:0}
+.toc-small[open] summary{position:relative;z-index:6}
+.toc-small[open] summary::before{content:"";position:fixed;inset:0;z-index:-1;background:rgba(23,25,28,.2);cursor:default}
+.toc-small ol{position:absolute;left:var(--m);right:var(--m);top:100%;z-index:7;background:var(--paper);border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);box-shadow:0 18px 32px -18px rgba(23,25,28,.45)}
+.toc-small li+li{border-top:1px solid var(--rule)}
+.toc-small a{display:flex;align-items:baseline;gap:12px;min-height:48px;padding:13px 0;text-decoration:none}
+[tabindex="-1"]:focus{outline:none}
+
+/* Title block */
+.cover-label{margin-top:24px}
+h1{font-weight:300;font-size:min(var(--display),calc((100vw - 2*var(--m))/12.6));line-height:1.01;letter-spacing:-.024em;margin-top:14px}
+h1 .l{display:block}
+
+/* Footer */
+.foot{margin-top:var(--sec);padding-bottom:56px}
+.foot-in{padding-top:24px;font-size:var(--note);line-height:1.6;row-gap:16px;color:var(--ink)}
+.foot-id{grid-column:1/4}
+.foot-id .fd{display:block;margin-bottom:10px;color:var(--ink2)}
+.foot-id .fn{font:600 var(--body)/1.3 var(--serif);display:block;margin-bottom:4px}
+.foot-txt{grid-column:5/11;display:grid;row-gap:14px;max-width:46em}
+.foot-links{grid-column:5/13;display:flex;flex-wrap:wrap;gap:0 22px;margin-top:6px;border-top:1px solid var(--rule);padding-top:8px}
+.foot-links a,.foot-links span{display:inline-block;padding:8px 0}
+.foot-links a[aria-current]{text-decoration-thickness:2px}
+
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media (min-width:2200px){body{zoom:1.25}}
+@media screen and (max-width:1380px){
+  .mark{flex-direction:column;align-items:flex-start;gap:5px}
+  .mark-desc{padding-left:0;border-left:0}
+  .toc-wide ol{gap:22px}
+  .head-r{gap:24px}
+}
+@media screen and (max-width:1239px){.toc-wide{display:none}.toc-small{display:block}.head-r{gap:16px}}
+@media screen and (max-width:1100px){
+  :root{--h2:42px;--sec:128px}
+  .foot-id,.foot-txt,.foot-links{grid-column:1/13}
+}
+@media screen and (max-width:799px){.head .btn{display:none}}
+@media screen and (max-width:699px){
+  :root{--h2:30px;--lead:18px;--sec:84px;--gap:16px}
+  .head{min-height:64px;gap:12px}
+  .mark{white-space:normal;align-items:center;justify-content:center}
+  .mark-desc{display:none}
+  .cover-label{margin-top:16px;letter-spacing:.04em}
+  h1{font-size:min(46px,calc((100vw - 2*var(--m))/7.6));line-height:1.04;margin-top:10px;letter-spacing:-.02em}
+  .foot{padding-bottom:40px}
+  .foot-links{flex-direction:column;gap:0}
+  .foot-links a{padding:12px 0}
+  .foot-links span{padding-top:12px}
+}
+
+/* The sample stamp: first thing on the sheet */
+.stamp{margin-top:6px;border-bottom:1px solid var(--ink);padding:16px 0 18px;align-items:baseline}
+.stamp-k{grid-column:1/3;color:var(--ox);display:flex;align-items:baseline;gap:10px}
+.stamp p.lead{grid-column:3/11;max-width:40em;font-size:18.5px;line-height:1.5}
+.doc-h1{margin-top:40px}
+
+/* The document's own header block */
+.meta{margin-top:40px;border-top:2px solid var(--ink);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:var(--gap)}
+.meta div{border-bottom:1px solid var(--rule);padding:11px 0 13px}
+.meta dt{font:500 var(--label)/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink2)}
+.meta dd{margin-top:4px;line-height:1.4;hyphens:none}
+.pr-url{display:none}
+
+/* How to read */
+.read{margin-top:72px;align-items:start}
+.read h2,.rows-h,.sum h2,.sign h2{font:500 var(--label)/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.read h2{grid-column:1/3;padding-top:12px}
+.read ul{grid-column:3/10;border-top:1px solid var(--ink)}
+.read li{border-bottom:1px solid var(--rule);padding:11px 0 12px;max-width:40em}
+.kinds{grid-column:10/13;border-top:1px solid var(--ink);padding-top:11px}
+.kinds h3{font:500 var(--label)/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink2)}
+.kinds ul{margin-top:10px;border:0}
+.kinds li{border:0;padding:2px 0;display:flex;align-items:baseline;gap:10px;font-size:var(--note);line-height:1.45}
+.kinds .kk{min-width:0}
+.mk-q{visibility:hidden}
+/* same words, moved: a hollow diamond, against the solid one for a change of wording */
+.mk-mv{background:none;border:1.5px solid var(--ox)}
+.kinds .key{margin-top:12px;padding-top:9px;border-top:1px solid var(--rule);font-size:var(--note);line-height:1.45}
+.kinds .key p{display:flex;gap:10px;align-items:baseline;padding:2px 0}
+.kinds .key .ask{margin:0 0 0 -1px;flex:none}
+.kinds .key p.key-ask{align-items:center;flex-wrap:wrap;gap:4px 10px;margin-top:4px}
+
+/* The rows */
+.rows-top{margin-top:80px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 32px;align-items:baseline}
+.rows-h span{color:var(--ink2)}
+.wd{width:100%;border-collapse:collapse;margin-top:14px;border-bottom:1px solid var(--ink)}
+.wd thead th{position:sticky;top:0;z-index:2;background:var(--paper);text-align:left;font:500 var(--label)/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:11px 20px 10px 0;vertical-align:bottom;box-shadow:inset 0 2px 0 var(--ink),inset 0 -1px 0 var(--ink)}
+.wd td{vertical-align:top;padding:16px 20px 18px 0;border-bottom:1px solid var(--rule);line-height:1.45}
+.wd tbody tr{scroll-margin-top:60px}
+.wd tbody tr:last-child td{border-bottom:0}
+.wd .c-n{width:58px;font:500 var(--label)/1.9 var(--mono);color:var(--ink2);white-space:nowrap;padding-right:12px}
+.wd thead .c-n{font:500 var(--label)/1.4 var(--mono)}
+.wd .c-w{width:14%;font-size:var(--note);line-height:1.5;padding-top:18px}
+.wd .seg{white-space:nowrap}
+/* the two text columns: same width, same padding, same settings, so the same words wrap the same way */
+.wd .c-a,.wd .c-b{width:20%;padding-left:16px;padding-right:20px}
+.wd .c-b{border-left:1px solid var(--rule)}
+.wd thead .c-a{padding-left:16px}
+/* an address breaks only after a slash or a dot */
+.url{hyphens:none}.url span{white-space:nowrap}
+@media screen and (min-width:1280px){.wd{table-layout:fixed}.wd th.c-n{width:58px}.wd th.c-k{width:202px}}
+.wd thead .c-b{padding-left:16px;box-shadow:inset 0 2px 0 var(--ink),inset 0 -1px 0 var(--ink),inset 1px 0 0 var(--rule)}
+.wd .c-k{width:1%;white-space:nowrap;padding-left:16px;font:500 var(--label)/1.9 var(--mono);letter-spacing:.04em;text-transform:uppercase}
+.wd .c-c{font-size:var(--note);line-height:1.5;padding-right:0;padding-top:18px}
+.wd .none{color:var(--ink2);font-style:italic}
+.wd tr.chg .c-n{color:var(--ox)}
+.wd tr.chg .c-n .mk{margin-left:7px}
+.wd tr.chg .c-b{background:var(--tint)}
+.wd tr.chg .c-k{color:var(--ox)}
+.wd tr.same .c-k{color:var(--ink2);font-weight:400}
+.wd tr.moved .c-n .mk{margin-left:7px}
+.wd tr.moved .c-n,.wd tr.moved .c-k{color:var(--ink)}
+.wd thead th.c-n,.wd thead th.c-w,.wd thead th.c-k,.wd thead th.c-c{font:500 var(--label)/1.4 var(--mono);letter-spacing:.08em;color:var(--ink);padding-top:11px}
+.wd thead th.c-n{color:var(--ink2)}
+.wd tr:target td{background:var(--tint)}
+.wd tr:target .c-b{background:rgba(122,31,43,.11)}
+.wd .kind{display:block;hyphens:none;white-space:nowrap}
+.wd td ul li+li{margin-top:3px}
+@media screen{.tie{white-space:nowrap}}
+.ask{display:inline-block;margin-top:8px;border:1px solid var(--ink);color:var(--ink);padding:1px 6px 2px;font:500 var(--label)/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+
+/* Summary and approval */
+.sum{margin-top:72px;align-items:start}
+.sum h2,.sign h2{grid-column:1/3;padding-top:14px}
+.sum-body{grid-column:3/10;border-top:1px solid var(--ink);padding-top:12px}
+.sum-body p{max-width:34em}
+.sign{margin-top:56px;align-items:start}
+.sign-body{grid-column:3/10;border-top:1px solid var(--ink);padding-top:12px}
+.sign-body>p{max-width:34em}
+.opts{margin-top:20px;border-top:1px solid var(--rule)}
+.opts li{display:flex;align-items:center;gap:14px;border-bottom:1px solid var(--rule);padding:12px 0}
+.box{width:18px;height:18px;border:1px solid var(--ink);flex:none;background:var(--sheet)}
+
+@media screen and (max-width:1100px){
+  .stamp-k{grid-column:1/13}
+  .stamp p.lead{grid-column:1/12;margin-top:6px}
+  .read h2,.sum h2,.sign h2{grid-column:1/13;padding:0 0 10px}
+  .read ul{grid-column:1/9}
+  .kinds{grid-column:9/13}
+  .sum-body,.sign-body{grid-column:1/10}
+  .meta{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+/* Below 1280: every row becomes one block, still a table in the markup (the six-column table
+   leaves the note column under 180px from 1279 down) */
+@media screen and (max-width:1279px){
+  .wd,.wd tbody,.wd tr,.wd td{display:block;width:auto}
+  .wd thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .wd{border-top:2px solid var(--ink)}
+  .wd tbody tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:var(--gap);border-bottom:1px solid var(--ink);padding:14px 0 18px}
+  .wd tbody tr:last-child{border-bottom:0}
+  .wd td,.wd td.c-n,.wd td.c-w,.wd td.c-a,.wd td.c-b,.wd td.c-k,.wd td.c-c{border:0;padding:0;width:auto}
+  .wd td.c-n{grid-column:1/2;grid-row:1;width:auto;line-height:1.5}
+  .wd td.c-k{grid-column:2/3;grid-row:1;justify-self:end;text-align:right;padding:0;width:auto;line-height:1.5}
+  .wd td.c-w{grid-column:1/3;grid-row:2;font:500 var(--lead)/1.3 var(--serif);padding:6px 0 0}
+  .wd td.c-a{grid-column:1/2;grid-row:4;padding:12px 0 0;margin-top:12px;border-top:1px solid var(--rule)}
+  .wd td.c-b{grid-column:2/3;grid-row:4;padding:12px 0 0;margin-top:12px;border-top:1px solid var(--rule);border-left:0}
+  .wd tr.chg td.c-b{padding:12px 10px 10px}
+  .wd td.c-c{grid-column:1/3;grid-row:5;padding-top:12px;margin-top:12px;border-top:1px solid var(--rule)}
+  .wd td[data-h]::before{content:attr(data-h);display:block;font:500 var(--label)/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink2);font-style:normal;margin-bottom:4px}
+  /* the change kind sits on the row line; a decision tag sits under the row title, left-aligned */
+  .wd td.c-k{display:contents}
+  .wd td.c-k .kind{grid-column:2/3;grid-row:1;justify-self:end;text-align:right;line-height:1.5}
+  .wd td.c-k .ask{grid-column:1/3;grid-row:3;justify-self:start;margin:10px 0 0;padding:2px 7px 3px}
+  .wd td.c-n[data-h]::before{display:inline;margin:0 8px 0 0}
+}
+@media screen and (max-width:699px){
+  .stamp{margin-top:16px;padding:12px 0 14px}
+  .stamp p.lead{font-size:17px;line-height:1.5}
+  .doc-h1{margin-top:24px}
+  .meta{margin-top:24px;grid-template-columns:1fr}
+  .meta div{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr);gap:12px;padding:9px 0 10px}
+  .meta dt{padding-top:3px}
+  .meta dd{margin:0}
+}
+@media screen and (max-width:459px){
+  .meta div{display:block}
+  .meta dt{padding-top:0}
+  .meta dd{margin-top:3px}
+  .read{display:block;margin-top:48px}
+  .kinds{margin-top:28px}
+  .rows-top{margin-top:52px}
+  .wd tbody tr{grid-template-columns:minmax(0,1fr) auto}
+  .wd td.c-k{grid-column:2/3}
+  .wd td.c-w{grid-column:1/3}
+  .wd td.c-a,.wd td.c-b,.wd td.c-c{grid-column:1/3}
+  .wd td.c-a{grid-row:4}
+  .wd td.c-b{grid-row:5}
+  .wd td.c-c{grid-row:6}
+  .wd td.c-w{font-size:18px}
+  .sum,.sign{display:block;margin-top:52px}
+  .sum h2,.sign h2{padding-bottom:10px}
+}
+
+@media print{
+  @page{size:letter portrait;margin:.55in .5in .6in;
+    @bottom-left{content:"LLP-HOME-R1 \00B7  December 2, 2026 \00B7  Sample wording document \00B7  Limestone Lane (invented) \00B7  Round 1 of 2";font:7.5pt "IBM Plex Mono",monospace;color:#47484a}
+    @bottom-right{content:"Page " counter(page) " of " counter(pages);font:7.5pt "IBM Plex Mono",monospace;color:#47484a}}
+  .stamp{margin-top:8pt;padding:7pt 0 8pt}
+  .stamp p.lead{font-size:10pt;grid-column:3/13;max-width:none}
+  .stamp-k{grid-column:1/3}
+  .doc-h1{margin-top:14pt}
+  .meta{margin-top:12pt;grid-template-columns:repeat(4,minmax(0,1fr))}
+  .meta div{padding:5pt 0 6pt}
+  .meta dt{letter-spacing:.03em}
+  .meta dd{font-size:9.5pt}
+  .meta dd a::after{content:none!important}
+  .pr-url{display:inline}
+  .read{margin-top:18pt}
+  .read li,.kinds{break-inside:avoid}
+  /* a grid does not break across sheets: in print the reading notes run as one block, the legend under them */
+  .read{display:block}
+  .read h2{padding:0 0 5pt}
+  .kinds{margin-top:10pt;padding-top:6pt}
+  .kinds ul{columns:3;column-gap:14pt;margin-top:5pt}
+  .kinds li{break-inside:avoid}
+  .kinds .key{display:flex;flex-wrap:wrap;gap:2pt 18pt;align-items:center;margin-top:6pt;padding-top:5pt}
+  .read li{padding:5pt 0;font-size:9.5pt}
+  .rows-top{margin-top:20pt}
+  .wd{margin-top:6pt}
+  .wd thead{display:table-header-group}
+  .wd thead th,.wd thead th.c-n,.wd thead th.c-w,.wd thead th.c-k,.wd thead th.c-c{position:static;background:#fff;padding:6pt 7pt 5pt 0;font-size:6.5pt;line-height:1.3;letter-spacing:.06em}
+  .wd thead th.c-b,.wd thead th.c-k{padding-left:7pt}
+  .wd tbody .c-a,.wd tbody .c-b,.wd tbody .c-k,.wd thead th.c-a{padding-left:7pt}
+  .wd tr{break-inside:avoid}
+  .wd td{padding:7pt 7pt 8pt 0;font-size:9pt;line-height:1.4}
+  /* fixed columns in print: the Change column is as wide as its longest label on one line, the note takes the rest */
+  .wd{table-layout:fixed}
+  .wd .c-n{width:28pt;font-size:7.5pt;padding-right:4pt}
+  .wd td.c-w{font-size:8pt;padding-top:8pt}
+  .wd .c-w{width:14%}
+  .wd .c-a,.wd .c-b{width:22.5%}
+  .wd .url{font-size:8pt}
+  .wd .c-k{width:68pt}
+  .wd .c-c{width:auto}
+  /* change labels at 7.5pt, allowed to take two lines */
+  .wd td.c-k{font-size:7.5pt;line-height:1.35;letter-spacing:.02em;white-space:normal;padding-top:8.5pt}
+  .wd .kind{white-space:normal}
+  .wd .c-c{font-size:8pt;padding-top:8pt}
+  .wd tr .c-n .mk{width:5pt;height:5pt;margin-left:3pt}
+  .wd tr .c-n .mk-mv{border-width:1pt}
+  .ask{font-size:6pt;padding:0 3pt;letter-spacing:0}
+  .wd tr:target td{background:none}
+  
+  .sum{margin-top:20pt;break-inside:avoid}
+  .sign{margin-top:16pt;break-inside:avoid}
+  .sum h2,.sign h2{padding-top:7pt}
+  .sum-body,.sign-body{padding-top:6pt}
+  .opts li{padding:7pt 0}
+}
+
+@media print{
+  :root{--m:0;--sec:28px;--gap:14px;--display:30pt;--lead:11pt;--body:10pt;--note:8.5pt;--label:7.5pt}
+  html,body{background:#fff}
+  body{font-size:10pt;line-height:1.45;zoom:1}
+  .wrap{max-width:none;padding:0}
+  .skip,.head-r{display:none!important}
+  main a[href^="../"]::after,.foot-links a::after{font:inherit;color:var(--ink2)}
+  .foot-links a[href="../"]::after{content:" (revenuefuel.ai/advisors/)"}
+  .foot-links{grid-column:5/13;border-top:0;margin-top:0;padding-top:2pt;gap:0 14pt}
+  .foot-links a,.foot-links span{padding:0}
+  .foot-links a[aria-current]{display:none}
+  a[href$="terms/"]::after{content:" (revenuefuel.ai/advisors/terms/)"}
+  a[href$="sample-wording-document/"]::after{content:" (revenuefuel.ai/advisors/sample-wording-document/)"}
+  a[href$="privacy/"]::after{content:" (revenuefuel.ai/advisors/privacy/)"}
+  a[href$="work/limestone-lane/"]::after{content:" (revenuefuel.ai/advisors/work/limestone-lane/)"}
+  .head{min-height:0;padding-bottom:6pt}
+  .mark{flex-direction:row;align-items:baseline;gap:10pt;padding:0;min-height:0}
+  .mark-desc{display:inline;padding-left:10pt;border-left:1px solid var(--rule)}
+  .mark-name{font-size:13pt}
+  h1{font-size:30pt;line-height:1.05;margin-top:10pt}
+  a{text-decoration:none}
+  .foot{break-inside:avoid;margin-top:16pt;padding-bottom:0}
+  .foot-in{padding-top:8pt;font-size:8pt;row-gap:6pt}
+  .foot-id{grid-column:1/5}.foot-txt{grid-column:5/13}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+<script src="/rf-track.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="head wrap">
+  <a class="mark" href="../">
+    <span class="mark-name">Revenue Fuel</span>
+    <span class="mark-desc">Websites for independent advisers</span>
+  </a>
+  <div class="head-r">
+    <nav class="toc-wide" aria-label="Contents">
+      <ol><li><a href="../#work"><span class="toc-n">1</span>Work</a></li><li><a href="../#process"><span class="toc-n">2</span>Process</a></li><li><a href="../#compliance"><span class="toc-n">3</span>Compliance</a></li><li><a href="../#price"><span class="toc-n">4</span>Price</a></li></ol>
+    </nav>
+    <a class="btn btn-line" href="../#start">Get three versions of your homepage</a>
+    <details class="toc-small">
+      <summary>Contents</summary>
+      <nav aria-label="Contents, compact">
+        <ol><li><a href="../#work"><span class="toc-n">1</span>Work</a></li><li><a href="../#process"><span class="toc-n">2</span>Process</a></li><li><a href="../#compliance"><span class="toc-n">3</span>Compliance</a></li><li><a href="../#price"><span class="toc-n">4</span>Price</a></li><li><a href="../#start"><span class="toc-n toc-a" aria-hidden="true"><svg width="15" height="9" viewBox="0 0 15 9" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M0 4.5h13.5M10 1l3.5 3.5L10 8"/></svg></span>Get three versions of your homepage</a></li></ol>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<main id="main">
+<article class="doc wrap" aria-labelledby="h1">
+  <div class="scotch" aria-hidden="true"></div>
+  <div class="stamp grid" role="note" aria-label="About this sample">
+    <p class="stamp-k label"><span class="mk" aria-hidden="true"></span>Sample</p>
+    <p class="lead">A sample, written to show the format. Limestone Lane Planning is an invented firm, and both columns were written for this sample. On a real engagement the “On the site today” column is copied from the firm’s live site, and the document gives the date it was copied. The live concept page also says that it is a concept site for an invented firm (in its title, its search description, the band at the top and the footer), and its footer carries the studio’s credit line. Those words are left out here: a firm’s own page would not carry them.</p>
+  </div>
+  <h1 class="doc-h1" id="h1">Wording document</h1>
+  <dl class="meta"><div><dt>Document</dt><dd>LLP-HOME-R1</dd></div><div><dt>Dated</dt><dd>December 2, 2026</dd></div><div><dt>Firm</dt><dd>Limestone Lane Planning (invented)</dd></div><div><dt>Page</dt><dd>Home</dd></div><div><dt>Address today</dt><dd><span class="url"><span>limestonelane.</span><wbr><span>example/</span><wbr><span>index.</span><wbr><span>html</span></span></dd></div><div><dt>Address proposed</dt><dd>limestonelane.example/</dd></div><div><dt>Copied from the live site</dt><dd>Not copied: written for this sample</dd></div><div><dt>Proposed page as rendered</dt><dd><a href="../work/limestone-lane/">Open the concept page</a><span class="pr-url"> (revenuefuel.ai/<wbr>advisors/<wbr>work/<wbr><span class="nw">limestone-lane/</span>)</span></dd></div><div><dt>Prepared by</dt><dd>Revenue Fuel</dd></div><div><dt>Review round</dt><dd>1 of 2</dd></div><div><dt>Firm’s approver</dt><dd>Named in the agreement</dd></div></dl>
+
+  <section class="read grid" aria-labelledby="h-read">
+    <h2 id="h-read">How to read</h2>
+    <ul><li>On a real engagement every piece of wording on the proposed page has a row, including wording a visitor does not see on the page itself: the browser title, the search description, image descriptions and link labels. This sample shows 36 rows chosen from one page’s document.</li><li>Rows follow the order of the proposed page. Wording and pages that are not carried over are listed at the end.</li><li>“On the site today” is the firm’s wording now. Where a sentence is moved, that column shows the sentence as it stands today, and the note says where it stands.</li><li>“No change”: word for word, in the same place. “Moved”: word for word, in a new place or a new setting, such as text set into a drawing. “Shortened”: words removed, none added or replaced; the note names every word removed. “Label”: navigation, button and link text; where a label is the firm’s own the note says so, and otherwise it is ours. “Title and description”: what search engines show, assembled from the firm’s own words. “Supplied by the firm”: wording the firm’s approver sent. “Describes a drawing”: a caption or label for a drawing we made. “Removed”: wording or a page not carried over.</li><li>We do not <span class="nw">re-word</span> your firm’s statements, and we add no claims. If we think a sentence should change, the note says so and the firm supplies the wording. The words we do write are button and link labels, the title and description, and captions for our drawings; each has a row.</li><li>Only “No change” rows are unmarked. Every marked row is a change put to the firm: approving the document approves it, and any row can be struck. Where we need a specific answer, the note ends with the question.</li><li>The words are only part of the page. Open the proposed page beside this document.</li></ul>
+    <div class="kinds">
+      <h3>Kinds of change</h3>
+      <ul><li><span class="mk mk-q" aria-hidden="true"></span><span class="kk">No change</span></li><li><span class="mk mk-mv" aria-hidden="true"></span><span class="kk">Moved</span></li><li><span class="mk" aria-hidden="true"></span><span class="kk">Shortened</span></li><li><span class="mk" aria-hidden="true"></span><span class="kk">Label</span></li><li><span class="mk" aria-hidden="true"></span><span class="kk">Title and description</span></li><li><span class="mk" aria-hidden="true"></span><span class="kk">Supplied by the firm</span></li><li><span class="mk" aria-hidden="true"></span><span class="kk">Describes a drawing</span></li><li><span class="mk" aria-hidden="true"></span><span class="kk">Removed</span></li></ul>
+      <div class="key">
+        <p><span class="mk" aria-hidden="true"></span><span>A change, put to the firm.</span></p>
+        <p><span class="mk mk-mv" aria-hidden="true"></span><span>Same words, new place. Also put to the&nbsp;firm.</span></p>
+        <p><span class="mk mk-q" aria-hidden="true"></span><span>Unmarked rows are “No change” only.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-rows">
+    <div class="rows-top">
+      <h2 class="rows-h" id="h-rows">Rows <span>&middot; LLP-HOME-R1 &middot; Page: Home &middot; Review round 1 of 2</span></h2>
+    </div>
+    <table class="wd" aria-labelledby="h-rows">
+      <thead>
+        <tr><th class="c-n" scope="col">Row</th><th class="c-w" scope="col">Where</th><th class="c-a" scope="col">On the site today</th><th class="c-b" scope="col">Proposed</th><th class="c-k" scope="col">Change</th><th class="c-c" scope="col">Note</th></tr>
+      </thead>
+      <tbody>
+      <tr class="chg" id="row-1"><td class="c-n" data-h="Row">01<span class="mk" aria-hidden="true"></span></td><td class="c-w">Browser title</td><td class="c-a" data-h="On the site today">Home</td><td class="c-b" data-h="Proposed">Limestone Lane Planning · <span class="tie">Columbus, Ohio</span></td><td class="c-k"><span class="kind">Title and description</span></td><td class="c-c" data-h="Note">The current title is the single word “Home”. The proposed title is the firm’s name (row 3) and “Columbus, Ohio” from the line above the headline (row 7), joined by a <span class="tie">centered dot.</span></td></tr>
+      <tr class="chg" id="row-2"><td class="c-n" data-h="Row">02<span class="mk" aria-hidden="true"></span></td><td class="c-w">Search description</td><td class="c-a none" data-h="On the site today">(none)</td><td class="c-b" data-h="Proposed">Limestone Lane Planning: <span class="nw">fee-only</span> financial planning in <span class="tie">Columbus, Ohio.</span></td><td class="c-k"><span class="kind">Title and description</span></td><td class="c-c" data-h="Note">The current page has no description, so search engines choose their own excerpt. The words are the firm’s name and the line above the headline (row 7), joined into one sentence by a colon and the word “in”, with “<span class="nw">fee-only</span>” in lower case. Listed because it appears in <span class="tie">search results.</span></td></tr>
+      <tr class="chg" id="row-3"><td class="c-n" data-h="Row">03<span class="mk" aria-hidden="true"></span></td><td class="c-w"><span class="seg">Header,</span> <span class="seg">firm name</span></td><td class="c-a" data-h="On the site today">LIMESTONE LANE <span class="tie">PLANNING, LLC</span></td><td class="c-b" data-h="Proposed">Limestone <span class="tie">Lane Planning</span></td><td class="c-k"><span class="kind">Shortened</span></td><td class="c-c" data-h="Note">“, LLC” removed and capitals changed to upper and lower case, in the header only. The full legal name stays in the disclosure at the foot of every page <span class="tie">(row 30).</span></td></tr>
+      <tr class="chg" id="row-4"><td class="c-n" data-h="Row">04<span class="mk" aria-hidden="true"></span></td><td class="c-w">Navigation</td><td class="c-a" data-h="On the site today"><ul><li>Home</li><li>About Us</li><li>Our Services</li><li>Our Process</li><li>Fees</li><li>Blog</li><li>Contact Us</li></ul></td><td class="c-b" data-h="Proposed"><ul><li>Who <span class="tie">we serve</span></li><li>What <span class="tie">we do</span></li><li>How <span class="tie">we work</span></li><li>Fees</li><li>Writing</li></ul></td><td class="c-k"><span class="kind">Label</span></td><td class="c-c" data-h="Note">Seven links become five. The labels are ours, except “Fees”, which is unchanged. “Home” and “Contact Us” are not carried over: the firm’s name links home, and the button in row 6 goes to the contact section. Confirm these labels or supply <span class="tie">your own.</span></td></tr>
+      <tr class="chg" id="row-5"><td class="c-n" data-h="Row">05<span class="mk" aria-hidden="true"></span></td><td class="c-w">Header link</td><td class="c-a" data-h="On the site today">Click here for <span class="tie">client login</span></td><td class="c-b" data-h="Proposed">Client login</td><td class="c-k"><span class="kind">Shortened</span></td><td class="c-c" data-h="Note">“Click here for” removed, and “client” takes a capital. Destination unchanged: the portal provider’s own <span class="nw">sign-in</span> page.</td></tr>
+      <tr class="chg" id="row-6"><td class="c-n" data-h="Row">06<span class="mk" aria-hidden="true"></span></td><td class="c-w">Header button</td><td class="c-a" data-h="On the site today">Contact Us</td><td class="c-b" data-h="Proposed">Arrange <span class="tie">a conversation</span></td><td class="c-k"><span class="kind">Label</span></td><td class="c-c" data-h="Note">A new label for the same destination, the contact section. The label is ours. Confirm it or supply <span class="tie">your own.</span></td></tr>
+      <tr class="same" id="row-7"><td class="c-n" data-h="Row">07</td><td class="c-w">Line above <span class="tie">the headline</span></td><td class="c-a" data-h="On the site today"><span class="nw">Fee-only</span> financial planning · <span class="tie">Columbus, Ohio</span></td><td class="c-b" data-h="Proposed"><span class="nw">Fee-only</span> financial planning · <span class="tie">Columbus, Ohio</span></td><td class="c-k"><span class="kind">No change</span></td><td class="c-c" data-h="Note">Word for word, in the <span class="tie">same place.</span></td></tr>
+      <tr class="moved" id="row-8"><td class="c-n" data-h="Row">08<span class="mk mk-mv" aria-hidden="true"></span></td><td class="c-w">Headline</td><td class="c-a" data-h="On the site today">A plan for the twenty years when everything happens <span class="tie">at once.</span></td><td class="c-b" data-h="Proposed">A plan for the twenty years when everything happens <span class="tie">at once.</span></td><td class="c-k"><span class="kind">Moved</span></td><td class="c-c" data-h="Note">Word for word. Today this sentence opens the second paragraph of the About page. Here it becomes the headline, in place of the greeting (row 33). A statement about the firm’s work, given the most prominent place on the page: please decide whether the firm wants to lead <span class="tie">with it.</span></td></tr>
+      <tr class="chg" id="row-9"><td class="c-n" data-h="Row">09<span class="mk" aria-hidden="true"></span></td><td class="c-w">Hero button</td><td class="c-a" data-h="On the site today">Schedule Your Free <span class="tie">Consultation Today!</span></td><td class="c-b" data-h="Proposed">Arrange <span class="tie">a conversation</span></td><td class="c-k"><span class="kind">Label</span></td><td class="c-c" data-h="Note">Same destination as today. The label is the header button’s (row 6). The current label, and the word “Free” with it, is not carried over; row 19 says there is no charge for the first meeting. Confirm, or tell us to keep “Free” on <span class="tie">the button.</span></td></tr>
+      <tr class="moved" id="row-10"><td class="c-n" data-h="Row">10<span class="mk mk-mv" aria-hidden="true"></span></td><td class="c-w">Beside the <span class="tie">hero button</span></td><td class="c-a" data-h="On the site today">One hour. Nothing <span class="tie">to prepare.</span></td><td class="c-b" data-h="Proposed">One hour. Nothing <span class="tie">to prepare.</span></td><td class="c-k"><span class="kind">Moved</span></td><td class="c-c" data-h="Note">Word for word. Today these two sentences sit under the first step on the <span class="tie">Process page.</span></td></tr>
+      <tr class="chg" id="row-11"><td class="c-n" data-h="Row">11<span class="mk" aria-hidden="true"></span></td><td class="c-w">Drawing caption</td><td class="c-a none" data-h="On the site today">(none)</td><td class="c-b" data-h="Proposed">Fig. 1, plan. Old quarry ground on the Scioto, upriver from downtown Columbus. Not <span class="tie">to scale.</span></td><td class="c-k"><span class="kind">Describes a drawing</span></td><td class="c-c" data-h="Note">Written by us. It captions a drawing of a real place and makes no statement about the firm. Strike it if you prefer the drawing without <span class="tie">a caption.</span></td></tr>
+      <tr class="chg" id="row-12"><td class="c-n" data-h="Row">12<span class="mk" aria-hidden="true"></span></td><td class="c-w">Drawing labels</td><td class="c-a none" data-h="On the site today">(none)</td><td class="c-b" data-h="Proposed"><ul><li>Scioto River</li><li>old quarries</li><li>the lane</li></ul></td><td class="c-k"><span class="kind">Describes a drawing</span></td><td class="c-c" data-h="Note">Three labels on the drawing captioned in row 11. Written <span class="tie">by us.</span></td></tr>
+      <tr class="moved" id="row-13"><td class="c-n" data-h="Row">13<span class="mk mk-mv" aria-hidden="true"></span></td><td class="c-w"><span class="seg">Who we serve,</span> <span class="seg">first paragraph</span></td><td class="c-a" data-h="On the site today">Most of our clients are in their forties and fifties and still at work: physicians, engineers, attorneys, professors, people who run a department or a small company. They earn well and save steadily. Each year there is more to decide and less time to decide <span class="tie">it in.</span></td><td class="c-b" data-h="Proposed">Most of our clients are in their forties and fifties and still at work: physicians, engineers, attorneys, professors, people who run a department or a small company. They earn well and save steadily. Each year there is more to decide and less time to decide <span class="tie">it in.</span></td><td class="c-k"><span class="kind">Moved</span></td><td class="c-c" data-h="Note">Word for word. Today it is the first paragraph of the About page. Here it opens “Who we serve” on the <span class="tie">home page.</span></td></tr>
+      <tr class="moved" id="row-14"><td class="c-n" data-h="Row">14<span class="mk mk-mv" aria-hidden="true"></span></td><td class="c-w"><span class="seg">Who we serve,</span> <span class="seg">where clients start</span></td><td class="c-a" data-h="On the site today">Household income above $250,000, or about $500,000 saved and invested. Neither figure is a rule. If planning would be worth its fee to you we will say so, and if it would not be yet we will <span class="tie">say that.</span></td><td class="c-b" data-h="Proposed">Household income above $250,000, or about $500,000 saved and invested. Neither figure is a rule. If planning would be worth its fee to you we will say so, and if it would not be yet we will <span class="tie">say that.</span></td><td class="c-k"><span class="kind">Moved</span></td><td class="c-c" data-h="Note">Word for word. Today it is the third paragraph of the <span class="tie">About page.</span></td></tr>
+      <tr class="moved" id="row-15"><td class="c-n" data-h="Row">15<span class="mk mk-mv" aria-hidden="true"></span></td><td class="c-w"><span class="seg">What we do,</span> <span class="seg">heading</span></td><td class="c-a" data-h="On the site today">The plan comes first. The portfolio is one page <span class="tie">of it.</span></td><td class="c-b" data-h="Proposed">The plan comes first. The portfolio is one page <span class="tie">of it.</span></td><td class="c-k"><span class="kind">Moved</span></td><td class="c-c" data-h="Note">Word for word. Today these two sentences are in the third paragraph of the Services page. Here they become the heading of “What we do”, in place of “Our Services”. A statement about the firm’s services, made a heading: <span class="tie">please decide.</span></td></tr>
+      <tr class="same" id="row-16"><td class="c-n" data-h="Row">16</td><td class="c-w"><span class="seg">What we do,</span> <span class="seg">insurance</span></td><td class="c-a" data-h="On the site today">A review of what you hold and what it is for. We sell none <span class="tie">of it.</span></td><td class="c-b" data-h="Proposed">A review of what you hold and what it is for. We sell none <span class="tie">of it.</span></td><td class="c-k"><span class="kind">No change</span></td><td class="c-c" data-h="Note">Word for word, in the same place: the services section of the current <span class="tie">home page.</span></td></tr>
+      <tr class="same" id="row-17"><td class="c-n" data-h="Row">17</td><td class="c-w"><span class="seg">What we do,</span> <span class="seg">investing</span></td><td class="c-a" data-h="On the site today">Once the plan is written, the investing is usually the plainer part. We build portfolios from <span class="nw">low-cost</span>, broadly diversified funds and rebalance them to the plan. The firm has no funds of its own to sell and publishes no <span class="tie">market forecasts.</span></td><td class="c-b" data-h="Proposed">Once the plan is written, the investing is usually the plainer part. We build portfolios from <span class="nw">low-cost</span>, broadly diversified funds and rebalance them to the plan. The firm has no funds of its own to sell and publishes no <span class="tie">market forecasts.</span></td><td class="c-k"><span class="kind">No change</span></td><td class="c-c" data-h="Note">Word for word, in the same place: the services section of the current <span class="tie">home page.</span></td></tr>
+      <tr class="same" id="row-18"><td class="c-n" data-h="Row">18</td><td class="c-w"><span class="seg">What we do,</span> <span class="seg">custody</span></td><td class="c-a" data-h="On the site today">Accounts stay in your name at an independent custodian, which sends you its own statements. The firm never holds <span class="tie">client money.</span></td><td class="c-b" data-h="Proposed">Accounts stay in your name at an independent custodian, which sends you its own statements. The firm never holds <span class="tie">client money.</span></td><td class="c-k"><span class="kind">No change</span></td><td class="c-c" data-h="Note">Word for word, in the same place: the services section of the current <span class="tie">home page.</span></td></tr>
+      <tr class="moved" id="row-19"><td class="c-n" data-h="Row">19<span class="mk mk-mv" aria-hidden="true"></span></td><td class="c-w"><span class="seg">How we work,</span> <span class="seg">first step</span></td><td class="c-a" data-h="On the site today">At our office or by video. You talk and we ask questions. There is no charge, and by the end we will tell you plainly whether we think we <span class="tie">can help.</span></td><td class="c-b" data-h="Proposed">At our office or by video. You talk and we ask questions. There is no charge, and by the end we will tell you plainly whether we think we <span class="tie">can help.</span></td><td class="c-k"><span class="kind">Moved</span></td><td class="c-c" data-h="Note">Word for word. Today it is the first step on the <span class="tie">Process page.</span></td></tr>
+      <tr class="moved" id="row-20"><td class="c-n" data-h="Row">20<span class="mk mk-mv" aria-hidden="true"></span></td><td class="c-w"><span class="seg">How we are paid,</span> <span class="seg">heading</span></td><td class="c-a" data-h="On the site today">Paid by our clients, and by no <span class="tie">one else.</span></td><td class="c-b" data-h="Proposed">Paid by our clients, and by no <span class="tie">one else.</span></td><td class="c-k"><span class="kind">Moved</span></td><td class="c-c" data-h="Note">Word for word. Today it is a subheading on the Fees page. Here it becomes the heading of the fees section, in place of “Our Fees”. A statement about how the firm is paid, made a heading: <span class="tie">please decide.</span></td></tr>
+      <tr class="same" id="row-21"><td class="c-n" data-h="Row">21</td><td class="c-w"><span class="seg">How we are paid,</span> <span class="seg">first paragraph</span></td><td class="c-a" data-h="On the site today">Limestone Lane is a <span class="nw">fee-only</span> firm. The fees below are its whole income. It takes no commissions, no referral payments and nothing from any fund company <span class="tie">or insurer.</span></td><td class="c-b" data-h="Proposed">Limestone Lane is a <span class="nw">fee-only</span> firm. The fees below are its whole income. It takes no commissions, no referral payments and nothing from any fund company <span class="tie">or insurer.</span></td><td class="c-k"><span class="kind">No change</span></td><td class="c-c" data-h="Note">Word for word, in the same place: the fees section of the current <span class="tie">home page.</span></td></tr>
+      <tr class="same" id="row-22"><td class="c-n" data-h="Row">22</td><td class="c-w"><span class="seg">How we are paid,</span> <span class="seg">planning fee</span></td><td class="c-a" data-h="On the site today">Planning is a fixed annual fee, agreed in writing before any work begins. For most households it falls between $5,400 and $9,600 a year, <span class="tie">billed quarterly.</span></td><td class="c-b" data-h="Proposed">Planning is a fixed annual fee, agreed in writing before any work begins. For most households it falls between $5,400 and $9,600 a year, <span class="tie">billed quarterly.</span></td><td class="c-k"><span class="kind">No change</span></td><td class="c-c" data-h="Note">Word for word, in the same place: the fees section of the current <span class="tie">home page.</span></td></tr>
+      <tr class="moved" id="row-23"><td class="c-n" data-h="Row">23<span class="mk mk-mv" aria-hidden="true"></span></td><td class="c-w"><span class="seg">How we are paid,</span> <span class="seg">schedule</span></td><td class="c-a" data-h="On the site today"><ul><li>0.80% first <span class="tie">$1 million</span></li><li>0.60% next <span class="tie">$2 million</span></li><li>0.40% above <span class="tie">$3 million</span></li></ul></td><td class="c-b" data-h="Proposed"><ul><li>0.80% first <span class="tie">$1 million</span></li><li>0.60% next <span class="tie">$2 million</span></li><li>0.40% above <span class="tie">$3 million</span></li></ul></td><td class="c-k"><span class="kind">Moved</span></td><td class="c-c" data-h="Note">Word for word. Today the three rates are a line of text in the fees section. Here they are set as the steps of a drawing in the same section (its label is row 24); they remain ordinary text that screen readers and search engines <span class="tie">can read.</span></td></tr>
+      <tr class="chg" id="row-24"><td class="c-n" data-h="Row">24<span class="mk" aria-hidden="true"></span></td><td class="c-w"><span class="seg">How we are paid,</span> <span class="seg">drawing label</span></td><td class="c-a none" data-h="On the site today">(none)</td><td class="c-b" data-h="Proposed">Fig. <span class="tie">2, section.</span></td><td class="c-k"><span class="kind">Describes a drawing</span></td><td class="c-c" data-h="Note">Written by us. It labels the drawing of the fee steps in <span class="tie">row 23.</span></td></tr>
+      <tr class="same" id="row-25"><td class="c-n" data-h="Row">25</td><td class="c-w"><span class="seg">How we are paid,</span> <span class="seg">under the schedule</span></td><td class="c-a" data-h="On the site today">Both fees are set out in full in the firm’s Form ADV, <span class="tie">Part 2A.</span></td><td class="c-b" data-h="Proposed">Both fees are set out in full in the firm’s Form ADV, <span class="tie">Part 2A.</span></td><td class="c-k"><span class="kind">No change</span></td><td class="c-c" data-h="Note">Word for word, in the same place. It follows the drawing’s label <span class="tie">(row 24).</span></td></tr>
+      <tr class="moved" id="row-26"><td class="c-n" data-h="Row">26<span class="mk mk-mv" aria-hidden="true"></span></td><td class="c-w"><span class="seg">The firm,</span> <span class="seg">figures</span></td><td class="c-a" data-h="On the site today"><ul><li>2008 Founded <span class="tie">in Columbus</span></li><li>12 People, six of them <span class="tie">lead planners</span></li><li>212 <span class="tie">Client households</span></li><li>40 Households per lead planner, <span class="tie">at most</span></li></ul></td><td class="c-b" data-h="Proposed"><ul><li>2008 Founded <span class="tie">in Columbus</span></li><li>12 People, six of them <span class="tie">lead planners</span></li><li>212 <span class="tie">Client households</span></li><li>40 Households per lead planner, <span class="tie">at most</span></li></ul></td><td class="c-k"><span class="kind">Moved</span></td><td class="c-c" data-h="Note">Word for word. Today the four figures are on the Team page. Each figure is now set above <span class="tie">its label.</span></td></tr>
+      <tr class="chg" id="row-27"><td class="c-n" data-h="Row">27<span class="mk" aria-hidden="true"></span></td><td class="c-w"><span class="seg">The firm,</span> <span class="seg">date of the figures</span></td><td class="c-a none" data-h="On the site today">(none)</td><td class="c-b" data-h="Proposed">As of September <span class="tie">30, 2026.</span></td><td class="c-k"><span class="kind">Supplied by the firm</span></td><td class="c-c" data-h="Note">Dates the figures in row 26. Supplied by the firm’s approver by email on November 24, 2026. Shown <span class="tie">as supplied.</span></td></tr>
+      <tr class="chg" id="row-28"><td class="c-n" data-h="Row">28<span class="mk" aria-hidden="true"></span></td><td class="c-w"><span class="seg">Contact,</span> <span class="seg">line under the form</span></td><td class="c-a" data-h="On the site today">We will get back to you as soon <span class="tie">as possible!</span></td><td class="c-b" data-h="Proposed">A planner replies within two <span class="tie">business days.</span></td><td class="c-k"><span class="kind">Supplied by the firm</span></td><td class="c-c" data-h="Note">Replaces the current line. Supplied by the firm’s approver by email on November 24, 2026. Shown as supplied. It is a commitment about response time: the firm confirms it will <span class="tie">be kept.</span></td></tr>
+      <tr class="chg" id="row-29"><td class="c-n" data-h="Row">29<span class="mk" aria-hidden="true"></span></td><td class="c-w"><span class="seg">Contact,</span> <span class="seg">drawing caption</span></td><td class="c-a none" data-h="On the site today">(none)</td><td class="c-b" data-h="Proposed">Fig. 3, detail. Where the <span class="tie">lane ends.</span></td><td class="c-k"><span class="kind">Describes a drawing</span></td><td class="c-c" data-h="Note">Written by us. It captions a small drawing beside the contact form, the third on the page. It makes no statement about <span class="tie">the firm.</span></td></tr>
+      <tr class="moved" id="row-30"><td class="c-n" data-h="Row">30<span class="mk mk-mv" aria-hidden="true"></span></td><td class="c-w"><span class="seg">Footer,</span> <span class="seg">disclosure</span></td><td class="c-a" data-h="On the site today">Limestone Lane Planning, LLC is a registered investment adviser. Registration does not imply a certain level of skill or training. The firm’s Form ADV Part 2A and Form CRS describe its services, fees and conflicts of interest, and are available <span class="tie">on request.</span></td><td class="c-b" data-h="Proposed">Limestone Lane Planning, LLC is a registered investment adviser. Registration does not imply a certain level of skill or training. The firm’s Form ADV Part 2A and Form CRS describe its services, fees and conflicts of interest, and are available <span class="tie">on request.</span></td><td class="c-k"><span class="kind">Moved</span></td><td class="c-c" data-h="Note">Word for word. Today it is on a separate Disclosures page (row 36). Here it sits at the foot of every page, in the footer’s ordinary text size, <span class="tie">not smaller.</span></td></tr>
+      <tr class="chg" id="row-31"><td class="c-n" data-h="Row">31<span class="mk" aria-hidden="true"></span></td><td class="c-w"><span class="seg">Footer,</span> <span class="seg">links</span></td><td class="c-a" data-h="On the site today"><ul><li>Form ADV</li><li>Form CRS</li><li>Privacy Policy</li><li>Disclosures</li></ul></td><td class="c-b" data-h="Proposed"><ul><li>Form ADV</li><li>Form CRS</li><li>Privacy</li><li>Client login</li></ul></td><td class="c-k"><span class="kind">Label</span></td><td class="c-c" data-h="Note">“Form ADV” and “Form CRS” are the firm’s labels, unchanged, and all three files keep their addresses. “Privacy Policy” loses the word “Policy”. “Disclosures” is not carried over, because its text now appears at the foot of every page (row 30). “Client login” repeats the header link (row 5). Does the firm want the Disclosures <span class="tie">link kept?</span></td></tr>
+      <tr class="chg" id="row-32"><td class="c-n" data-h="Row">32<span class="mk" aria-hidden="true"></span></td><td class="c-w">Removed from <span class="tie">the page</span></td><td class="c-a" data-h="On the site today">Photograph: two people shaking hands across a desk, with the caption “Your <span class="tie">trusted partner”</span></td><td class="c-b" data-h="Proposed">Not <span class="tie">carried over</span></td><td class="c-k"><span class="kind">Removed</span></td><td class="c-c" data-h="Note">Stock photograph and its caption. Nothing on the proposed page replaces “Your trusted partner”. Confirm, or tell us to keep <span class="tie">the caption.</span></td></tr>
+      <tr class="chg" id="row-33"><td class="c-n" data-h="Row">33<span class="mk" aria-hidden="true"></span></td><td class="c-w">Removed from <span class="tie">the page</span></td><td class="c-a" data-h="On the site today">Welcome to Limestone <span class="tie">Lane Planning</span></td><td class="c-b" data-h="Proposed">Not <span class="tie">carried over</span></td><td class="c-k"><span class="kind">Removed</span></td><td class="c-c" data-h="Note">Greeting. The firm’s name is in the header (row 3); the headline in its place is <span class="tie">row 8.</span></td></tr>
+      <tr class="chg" id="row-34"><td class="c-n" data-h="Row">34<span class="mk" aria-hidden="true"></span></td><td class="c-w">Removed from <span class="tie">the page</span></td><td class="c-a" data-h="On the site today">As Seen In (four <span class="tie">publication logos)</span></td><td class="c-b" data-h="Proposed">Not carried over, pending <span class="tie">your decision</span></td><td class="c-k"><span class="kind">Removed</span></td><td class="c-c" data-h="Note">We do not carry these over on our own judgment. If the firm wants them, they return exactly as they are today, as a row in round 2. Does the firm want them <span class="tie">carried over?</span></td></tr>
+      <tr class="chg" id="row-35"><td class="c-n" data-h="Row">35<span class="mk" aria-hidden="true"></span></td><td class="c-w">Page dropped from <span class="tie">the site</span></td><td class="c-a" data-h="On the site today"><span class="url"><span>limestonelane.</span><wbr><span>example/</span><wbr><span>market-commentary-2019.</span><wbr><span>html</span></span></td><td class="c-b" data-h="Proposed">Not carried over. Address redirects <span class="tie">to /writing/.</span></td><td class="c-k"><span class="kind">Removed</span></td><td class="c-c" data-h="Note">Listed in the agreed page plan as not <span class="tie">carried over.</span></td></tr>
+      <tr class="chg" id="row-36"><td class="c-n" data-h="Row">36<span class="mk" aria-hidden="true"></span></td><td class="c-w">Page dropped from <span class="tie">the site</span></td><td class="c-a" data-h="On the site today"><span class="url"><span>limestonelane.</span><wbr><span>example/</span><wbr><span>disclosures.</span><wbr><span>html</span></span></td><td class="c-b" data-h="Proposed">Not carried over as a separate page. Address redirects to the <span class="tie">home page.</span></td><td class="c-k"><span class="kind">Removed</span></td><td class="c-c" data-h="Note">Its one paragraph is row 30, now at the foot of every page. Confirm, or tell us to keep the page <span class="tie">as well.</span></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="sum grid" aria-labelledby="h-sum">
+    <h2 id="h-sum">Summary</h2>
+    <div class="sum-body"><p class="lead">36 rows. 7 are unchanged. The other 29 are put to the firm: 10 are the firm’s wording moved word for word, 2 are shortened, 4 are labels, 2 are the title and description, 2 were supplied by the firm, 4 describe drawings and 5 are wording or pages not carried over. No sentence of the firm’s is <span class="nw">re-worded</span>.</p></div>
+  </section>
+
+  <section class="sign grid" aria-labelledby="h-sign">
+    <h2 id="h-sign">Approval</h2>
+    <div class="sign-body">
+      <p>Approval is recorded by email from the firm’s named approver, quoting this document’s ID and date: LLP-HOME-R1, December 2, 2026. The email is kept with the dated copy of the published page. Rows marked “No change” carry the firm’s existing wording, figures included, exactly as it stands today.</p>
+      <ul class="opts"><li><span class="box" aria-hidden="true"></span>Approved as shown</li><li><span class="box" aria-hidden="true"></span>Approved, with the changes listed in my reply</li><li><span class="box" aria-hidden="true"></span>Not approved: see my reply</li></ul>
+    </div>
+  </section>
+</article>
+</main>
+
+<footer class="foot wrap">
+  <div class="scotch" aria-hidden="true"></div>
+  <div class="foot-in grid">
+    <p class="foot-id"><span class="fn">Revenue Fuel</span><span class="fd">Websites for independent advisers</span><a data-confirm="email" href="mailto:jason@revenuefuel.ai">jason@revenuefuel.ai</a></p>
+    <div class="foot-txt">
+      <p>Revenue Fuel is a design studio. It is not a law firm or a compliance consultant, and nothing on this page is legal, regulatory or compliance advice.</p>
+    </div>
+    <p class="foot-links"><a href="../terms/">Main terms</a><a href="../sample-wording-document/" aria-current="page">Sample wording document</a><a href="../privacy/">Privacy</a><a href="../">Home</a><span>© 2026 Revenue Fuel</span></p>
+  </div>
+</footer>
+<script>
+(function(){var d=document.querySelector('.toc-small');if(!d)return;var s=d.querySelector('summary');
+function shut(f){if(!d.open)return;d.open=false;if(f)s.focus()}
+d.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)return;shut(false);var h=a.getAttribute('href');
+if(h.charAt(0)==='#'){var t=document.getElementById(h.slice(1));if(t){if(!t.hasAttribute('tabindex'))t.setAttribute('tabindex','-1');t.focus({preventScroll:true})}}});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.open)shut(true)});
+document.addEventListener('click',function(e){if(d.open&&!d.contains(e.target))shut(false)});
+d.addEventListener('focusout',function(e){if(d.open&&e.relatedTarget&&!d.contains(e.relatedTarget))shut(false)});
+})();
+</script>
+</body>
+</html>

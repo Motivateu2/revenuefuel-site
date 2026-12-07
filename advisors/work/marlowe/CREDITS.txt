@@ -1,0 +1,90 @@
+MARLOWE VANCE FAMILY OFFICE: CONCEPT SITE
+An invented firm. Design by Revenue Fuel (https://revenuefuel.ai/advisors/). Not a real adviser; offers no advice.
+Ported on 6 December 2026 from outreach/landing-page/work/marlowe/ (built 30 November 2026) into this published tree.
+
+PHOTOGRAPHS
+All from Unsplash, used under the Unsplash License (https://unsplash.com/license): free to use, modify and
+publish, no permission required. No Unsplash+ images. No people, no faces. Each was resized (some cropped and
+colour-graded when first built) and exported as responsive WebP at the widths listed.
+
+1. assets/hero-sea-{480,800,1200,1600,2000}.webp
+   Hero. Dark sea at dusk.
+   Author: Ryan Parker
+   Source: https://unsplash.com/photos/Gv8goiZTxK0
+   Licence: Unsplash License.
+
+2. assets/founders-concrete-light-{480,800,1100}.webp
+   Founders. Sunlight in a concrete room.
+   Author: Zac Taheriyan
+   Source: https://unsplash.com/photos/sunlight-streams-through-a-window-into-a-stark-concrete-room-1_XOhALA1UE
+   Licence: Unsplash License.
+
+3. assets/executives-tower-fog-{480,800,1050}.webp
+   Executives. Tower in fog.
+   Author: the blowup
+   Source: https://unsplash.com/photos/gray-concrete-building-under-white-sky-8he5gUdzpX0
+   Licence: Unsplash License.
+
+4. assets/families-garden-window-{480,800,1200,1400}.webp
+   Families. Window onto a small garden.
+   Author: Sang Kwak
+   Source: https://unsplash.com/photos/window-framing-small-garden-with-rocks-tYk1ZuxGjt0
+   Licence: Unsplash License.
+
+5. assets/approach-concrete-hall-{480,800,1200,1400}.webp
+   Approach. Concrete hall with benches.
+   Author: adam roye
+   Source: https://unsplash.com/photos/modern-concrete-hallway-with-benches-and-sunlight-patterns-ZdayRryFQj0
+   Licence: Unsplash License.
+
+6. assets/interlude-rocks-{480,800,1200,1600,2000}.webp
+   Interlude. Rocks in misted water.
+   Author: Dave Hoefler
+   Source: https://unsplash.com/photos/9LSZ-L3qgQQ
+   Licence: Unsplash License.
+
+7. assets/office-sf-bridge-fog-{480,800,1200,1400}.webp
+   Offices: San Francisco. Bridge in fog.
+   Author: Maud Bocquillod
+   Source: https://unsplash.com/photos/grayscale-photography-of-bridg-UDhDUsABAq0
+   Licence: Unsplash License.
+
+8. assets/office-ny-bridge-fog-{480,800,1200,1400}.webp
+   Offices: New York. Brooklyn Bridge in fog.
+   Author: Antoine Meillet
+   Source: https://unsplash.com/photos/fog-over-brooklyn-bridge-during-daytime-FSAC8EQEeNE
+   Licence: Unsplash License.
+
+9. assets/insight-pier-fog-{480,800,1200,1400}.webp
+   Insight card 1. Pier posts in fog.
+   Author: William Warby
+   Source: https://unsplash.com/photos/m7E8kdnRL-E
+   Licence: Unsplash License.
+
+10. assets/insight-stairs-{480,800,1200,1400}.webp
+   Insight card 2. Concrete staircases.
+   Author: Dorsa Masghati
+   Source: https://unsplash.com/photos/gx1kMsuonSU
+   Licence: Unsplash License.
+
+11. assets/insight-towers-fog-{480,800,1200,1400}.webp
+   Insight card 3. Towers in low cloud.
+   Author: Maja Guseva
+   Source: https://unsplash.com/photos/skyscrapers-are-shrouded-in-fog-a-gray-city-scene-kTk6HyTdDIc
+   Licence: Unsplash License.
+
+FONTS (self-hosted in fonts/, latin subset; no third-party font host)
+- Inter Tight, variable, weights 200-600.
+  fonts/inter-tight-normal-200-600-latin.woff2
+  Rasmus Andersson / The Inter Tight Project Authors. SIL Open Font License 1.1. https://fonts.google.com/specimen/Inter+Tight
+- Instrument Serif, roman and italic, weight 400.
+  fonts/instrument-serif-normal-400-latin.woff2, fonts/instrument-serif-italic-400-latin.woff2
+  Instrument (Rodrigo Fuenzalida, Jordan Egstad). SIL Open Font License 1.1. https://fonts.google.com/specimen/Instrument+Serif
+
+DRAWN ELEMENTS
+The monogram square, the liquidity timeline and the favicon are HTML, CSS and inline SVG made for this concept.
+
+FACTS
+The firm, its people, offices, minimums, fees and phone numbers (555-01xx range) are invented. No street addresses,
+no testimonials, no performance figures, no awards, no guarantees, no email domain. The contact form sends nothing
+you type; Form ADV, Form CRS, Privacy, Client login and the article links open a short note saying what they would do.

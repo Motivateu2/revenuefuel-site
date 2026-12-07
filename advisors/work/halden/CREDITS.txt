@@ -1,0 +1,70 @@
+HALDEN RIDGE WEALTH COUNSEL: CONCEPT SITE
+An invented firm. Design by Revenue Fuel (https://revenuefuel.ai/advisors/). Not a real adviser; offers no advice.
+Ported on 6 December 2026 from outreach/landing-page/work/halden/ (built 30 November 2026) into this published tree.
+
+PHOTOGRAPHS
+All from Unsplash, used under the Unsplash License (https://unsplash.com/license): free to use, modify and
+publish, no permission required. No Unsplash+ images. No people, no faces. Each was resized (some cropped and
+colour-graded when first built) and exported as responsive WebP at the widths listed.
+
+1. assets/teton-dawn-{480,800,1200,1600,2000}.webp
+   Hero. Grand Teton sunrise.
+   Author: Garrett Butler
+   Source: https://unsplash.com/photos/a-landscape-with-trees-and-mountains-in-the-back-5t3dG91Bb80
+   Licence: Unsplash License.
+
+2. assets/teton-alpenglow-{480,800,1200,1600}.webp
+   Generations band. Grand Teton alpenglow.
+   Author: Toan Chu
+   Source: https://unsplash.com/photos/snow-covered-mountain-during-daytime-pKFCH2t00wA
+   Licence: Unsplash License.
+
+3. assets/ranch-fence-snow-{480,800,1200,1600,2000}.webp
+   Families & landowners. Fence over snowy hills.
+   Author: Greg Sellentin
+   Source: https://unsplash.com/photos/snowy-landscape-with-wooden-fence-and-rolling-hills-vSMGeFtzH0w
+   Licence: Unsplash License.
+
+4. assets/denver-dusk-{480,875}.webp
+   Business owners. Denver from above at sunset.
+   Author: Colin Lloyd
+   Source: https://unsplash.com/photos/aerial-view-of-city-buildings-during-sunset-XnJeDUWSNJ8
+   Licence: Unsplash License.
+
+5. assets/aspen-grove-{480,800,1120}.webp
+   Foundations; Generations note. Aspen grove.
+   Author: Peng Chen
+   Source: https://unsplash.com/photos/aspen-trees-in-autumn-grove-qd-dvtbS45Q
+   Licence: Unsplash License.
+
+6. assets/lodge-hearth-{480,800,1200,1400}.webp
+   Approach. Stone fireplace in a cabin den.
+   Author: Clay Banks
+   Source: https://unsplash.com/photos/Qry84CsaA9o
+   Licence: Unsplash License.
+
+7. assets/fence-line-{480,800,1200,1400}.webp
+   Insights feature. Fence line across a snowy field.
+   Author: Henry Schneider
+   Source: https://unsplash.com/photos/a-row-of-wooden-fences-in-the-snow-hG9CwdafM6Q
+   Licence: Unsplash License.
+
+FONTS (self-hosted in fonts/, latin subset; no third-party font host)
+- Newsreader, roman variable 300-400 with optical size 6-72 (display headings set at weight 300, optical size 72); italic instanced at weight 300 with optical size 6-72; subset to the characters on the page.
+  fonts/newsreader-normal-300-400-latin.woff2, fonts/newsreader-italic-300-latin.woff2
+  Production Type. SIL Open Font License 1.1. https://fonts.google.com/specimen/Newsreader
+- Instrument Sans, variable, weights 400-600.
+  fonts/instrument-sans-normal-400-600-latin.woff2
+  Instrument (Rodrigo Fuenzalida, Jordan Egstad). SIL Open Font License 1.1. https://fonts.google.com/specimen/Instrument+Sans
+  Display face changed from Libre Caslon Display to Newsreader (light, display optical size) on 6 December 2026 under
+  the studio rule against Didone and Didone-like display faces.
+
+DRAWN ELEMENTS
+Hero ridgelines, generation contour glyphs, the contour divider, the two-office contour map and the favicon are
+original SVG made for this concept. Map: stylised terrain with peaks at the real coordinates of Jackson, WY
+(43.48 N, 110.76 W) and Denver, CO (39.74 N, 104.99 W).
+
+FACTS
+The firm, its people, offices, minimums, fees and phone numbers (555-01xx range) are invented. No street addresses,
+no testimonials, no performance figures, no awards, no guarantees, no email domain. The contact form sends nothing
+you type; Form ADV, Form CRS, Privacy, Client login and the article links open a short note saying what they would do.

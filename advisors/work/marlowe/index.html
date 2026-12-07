@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marlowe Vance Family Office · San Francisco &amp; NY (Concept site)</title>
+<meta name="description" content="Concept site for an invented firm. An independent, fee-only family office for founders, executives and families in the years around a liquidity event. San Francisco and New York.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230E0F11'/%3E%3Crect x='4' y='17' width='24' height='2' fill='%23C9B48A'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#0E0F11">
+<script>try{if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.className+=" motion"}catch(e){}</script>
+<link rel="preload" href="fonts/instrument-serif-normal-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/instrument-serif-italic-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-tight-normal-200-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="assets/hero-sea-1200.webp" imagesrcset="assets/hero-sea-480.webp 480w, assets/hero-sea-800.webp 800w, assets/hero-sea-1200.webp 1200w, assets/hero-sea-1600.webp 1600w, assets/hero-sea-2000.webp 2000w" imagesizes="100vw" fetchpriority="high">
+<style>
+@font-face{font-family:"Instrument Serif";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/instrument-serif-normal-400-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Instrument Serif";font-style:italic;font-weight:400;font-display:swap;src:url(fonts/instrument-serif-italic-400-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Inter Tight";font-style:normal;font-weight:200 600;font-display:swap;src:url(fonts/inter-tight-normal-200-600-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{
+  --ink:#0E0F11;
+  --ink-2:#16171A;
+  --ink-3:#1E1F23;
+  --bone:#EEEAE3;
+  --paper:#F5F3EF;
+  --text:#121316;
+  --mute:#5D5E62;
+  --mute-d:#9C9CA0;
+  --champ:#C9B48A;
+  --champ-ink:#7D6A45;
+  --line:rgba(18,19,22,.14);
+  --line-d:rgba(238,234,227,.14);
+  --gut:clamp(20px,4.6vw,72px);
+  --gap:clamp(16px,2.1vw,32px);
+  --max:1440px;
+  --sans:"Inter Tight",ui-sans-serif,system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --serif:"Instrument Serif","Cormorant Garamond",Georgia,serif;
+  --ease:cubic-bezier(.2,.7,.1,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:auto;scroll-padding-top:96px}
+body{margin:0;background:var(--bone);color:var(--text);font-family:var(--sans);font-size:17px;line-height:1.6;font-weight:400;letter-spacing:.003em;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--champ);outline-offset:3px;border-radius:1px}
+.skip{position:absolute;left:12px;top:-60px;z-index:200;background:var(--champ);color:var(--ink);padding:10px 16px;font-size:14px;font-weight:500}
+.skip:focus{top:12px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gut)}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap)}
+.it{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.005em}
+.label{display:inline-flex;align-items:center;gap:14px;font-size:12px;line-height:1;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:var(--mute)}
+.label::before{content:"";width:28px;height:1px;background:currentColor;opacity:.55}
+.dark .label,.on-dark .label{color:var(--mute-d)}
+.label.champ{color:var(--champ-ink)}
+.dark .label.champ{color:var(--champ)}
+.h2{text-wrap:balance;font-weight:300;font-size:clamp(38px,4.9vw,76px);line-height:1.02;letter-spacing:-.035em;margin:0}
+.h2 .it{font-size:1.08em;letter-spacing:-.01em}
+.lede{font-size:clamp(17px,1.35vw,19px);line-height:1.62;color:var(--mute);margin:0}
+.dark .lede{color:var(--mute-d)}
+.dark{background:var(--ink);color:var(--bone)}
+.arrow{display:inline-block;width:18px;height:10px;flex:none}
+.tlink{display:inline-flex;align-items:center;gap:12px;font-size:14px;font-weight:500;letter-spacing:.02em;padding-bottom:6px;border-bottom:1px solid currentColor;transition:gap .35s var(--ease),color .3s}
+.tlink:hover{gap:18px}
+
+/* ribbon + header */
+.site-head{position:fixed;inset:0 0 auto 0;z-index:50;color:var(--bone)}
+.ribbon{height:30px;display:flex;align-items:center;justify-content:center;background:#08090A;color:#B9B5AD;font-size:12px;letter-spacing:0.228em;text-transform:uppercase;font-weight:500}
+.ribbon span{color:var(--champ);margin:0 .7em}
+.bar{transition:background .5s var(--ease),border-color .5s;border-bottom:1px solid transparent}
+.bar .wrap{height:84px;display:flex;align-items:center;justify-content:space-between;gap:24px;transition:height .4s var(--ease)}
+.site-head.solid .bar{background:rgba(14,15,17,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-color:var(--line-d)}
+.site-head.solid .bar .wrap{height:68px}
+.brand{display:flex;align-items:center;gap:14px;white-space:nowrap}
+.brand svg{width:22px;height:22px;flex:none}
+.brand b{font-weight:500;font-size:13px;letter-spacing:.34em;text-transform:uppercase}
+.brand small{display:block;font-size:12px;letter-spacing:0.237em;text-transform:uppercase;color:var(--mute-d);font-weight:400;margin-top:4px}
+.nav{display:flex;align-items:center;gap:clamp(18px,2.3vw,36px)}
+.nav a{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;color:rgba(238,234,227,.82);transition:color .25s;position:relative;padding:6px 0}
+.nav a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;background:var(--champ);transition:right .4s var(--ease)}
+.nav a:hover{color:#fff}.nav a:hover::after{right:0}
+.head-r{display:flex;align-items:center;gap:22px}
+.login{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;color:rgba(238,234,227,.82);display:inline-flex;align-items:center;gap:8px}
+.login:hover{color:#fff}
+.login svg{width:11px;height:13px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:14px;height:48px;padding:0 24px;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;border:1px solid currentColor;background:transparent;cursor:pointer;transition:background .35s var(--ease),color .35s var(--ease),border-color .35s,gap .35s var(--ease);white-space:nowrap}
+.btn:hover{gap:20px}
+.btn-sm{height:42px;padding:0 18px;font-size:12px}
+.site-head .btn{color:var(--bone);border-color:rgba(238,234,227,.5)}
+.site-head .btn:hover{background:var(--bone);color:var(--ink);border-color:var(--bone)}
+.btn-solid{background:var(--bone);color:var(--ink);border-color:var(--bone)}
+.btn-solid:hover{background:var(--champ);border-color:var(--champ);color:var(--ink)}
+.btn-ink{background:var(--ink);color:var(--bone);border-color:var(--ink)}
+.btn-ink:hover{background:transparent;color:var(--ink)}
+.menu-btn{display:none;background:none;border:0;padding:10px 0 10px 10px;cursor:pointer;align-items:center;gap:12px;font-size:12px;letter-spacing:0.202em;text-transform:uppercase;font-weight:500;color:var(--bone)}
+.menu-btn i{display:block;width:24px;height:7px;position:relative}
+.menu-btn i::before,.menu-btn i::after{content:"";position:absolute;left:0;right:0;height:1px;background:currentColor;transition:transform .35s var(--ease),top .35s var(--ease)}
+.menu-btn i::before{top:0}.menu-btn i::after{top:6px}
+.menu-btn[aria-expanded="true"] i::before{top:3px;transform:rotate(35deg)}
+.menu-btn[aria-expanded="true"] i::after{top:3px;transform:rotate(-35deg)}
+.drawer{position:fixed;inset:0;z-index:40;background:var(--ink);color:var(--bone);padding:150px var(--gut) 40px;display:flex;flex-direction:column;justify-content:space-between;opacity:0;visibility:hidden;transition:opacity .45s var(--ease),visibility 0s linear .45s;overflow-y:auto}
+.drawer.open{opacity:1;visibility:visible;transition:opacity .45s var(--ease)}
+.drawer nav a{display:flex;justify-content:space-between;align-items:baseline;font-size:clamp(32px,8.5vw,48px);font-weight:300;letter-spacing:-.03em;line-height:1.15;padding:12px 0;border-bottom:1px solid var(--line-d)}
+.drawer nav a span{font-size:12px;letter-spacing:0.183em;text-transform:uppercase;color:var(--mute-d);font-weight:500}
+.drawer .d-foot{display:flex;flex-direction:column;gap:18px;margin-top:40px}
+.drawer .d-foot .btn{width:100%;height:56px;color:var(--ink);background:var(--bone);border-color:var(--bone)}
+.drawer .d-foot p{margin:0;color:var(--mute-d);font-size:14px}
+
+/* hero */
+.hero{position:relative;height:clamp(660px,100svh,980px);min-height:660px;overflow:hidden;background:var(--ink);color:var(--bone);isolation:isolate}
+.hero-media{position:absolute;inset:0;z-index:-2;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:62% 50%;transform-origin:70% 58%;transform:scale(1.03)}
+.motion .hero-media img{animation:kb 32s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.03) translate3d(0,0,0)}to{transform:scale(1.15) translate3d(-2.2%,-1.2%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:
+  linear-gradient(90deg,rgba(14,15,17,.72) 0%,rgba(14,15,17,.38) 46%,rgba(14,15,17,0) 78%),
+  linear-gradient(180deg,rgba(14,15,17,.55) 0%,rgba(14,15,17,0) 26%,rgba(14,15,17,0) 58%,rgba(14,15,17,.9) 100%)}
+.hero .wrap{height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-top:150px;padding-bottom:clamp(36px,5vh,56px)}
+.hero-eyebrow{color:rgba(238,234,227,.72);margin-bottom:clamp(22px,3vh,34px)}
+.hero h1{margin:0;font-weight:300;font-size:clamp(46px,7.2vw,112px);line-height:.98;letter-spacing:-.045em;max-width:13.5em}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.08em;margin-bottom:-.08em}
+.hero h1 .ln > span{display:block;text-wrap:balance}
+.motion .hero h1 .ln > span{animation:rise 1.25s var(--ease) both;animation-delay:calc(var(--i) * 140ms + 250ms)}
+.hero h1 .it{font-size:1.12em;letter-spacing:-.015em;color:#F4EFE6}
+@keyframes rise{from{transform:translate3d(0,108%,0);opacity:0}to{transform:none;opacity:1}}
+.hero-foot{margin-top:clamp(34px,5.5vh,64px);padding-top:28px;border-top:1px solid rgba(238,234,227,.18);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);align-items:end}
+.hero-foot p{grid-column:1/6;margin:0;font-size:clamp(16px,1.3vw,18px);line-height:1.6;color:rgba(238,234,227,.82);max-width:34em}
+.hero-cta{grid-column:6/11;display:flex;align-items:center;gap:32px;padding-left:clamp(0px,2vw,32px)}
+.hero-cta .tlink{color:rgba(238,234,227,.85);font-size:13px}
+.coords{grid-column:11/13;justify-self:end;text-align:right;font-size:12px;letter-spacing:0.183em;text-transform:uppercase;color:rgba(238,234,227,.55);line-height:2}
+.coords b{color:rgba(238,234,227,.85);font-weight:500}
+.motion .fade-in{animation:fadeup 1.2s var(--ease) both;animation-delay:.9s}
+@keyframes fadeup{from{opacity:0;transform:translate3d(0,14px,0)}to{opacity:1;transform:none}}
+
+/* intro */
+.intro{padding:clamp(96px,12vw,176px) 0 clamp(80px,9vw,140px)}
+.intro .label{grid-column:1/4;align-self:start;margin-top:14px}
+.intro-body{grid-column:4/13}
+.statement{text-wrap:pretty;margin:0;font-weight:300;font-size:clamp(27px,3.05vw,46px);line-height:1.2;letter-spacing:-.022em;color:var(--text);max-width:22em}
+.statement .it{font-size:1.1em}
+.facts{margin:clamp(56px,6vw,88px) 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.facts li{padding:26px 28px 0 0}
+.facts li + li{padding-left:28px;border-left:1px solid var(--line)}
+.facts dt,.facts b{display:block;font-size:12px;letter-spacing:0.202em;text-transform:uppercase;font-weight:500;color:var(--champ-ink);margin-bottom:12px}
+.facts span{display:block;font-size:16px;line-height:1.55;color:var(--mute);max-width:22em}
+
+/* who we serve */
+.serve{padding:0 0 clamp(110px,12vw,180px)}
+.sec-head{align-items:end;margin-bottom:clamp(48px,5.5vw,80px)}
+.sec-head .t{grid-column:1/8}
+.sec-head .t .label{margin-bottom:28px}
+.sec-head .aside{grid-column:9/13}
+.paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap)}
+.path{display:flex;flex-direction:column;color:inherit}
+.path figure{margin:0;overflow:hidden;aspect-ratio:4/5;background:#cfcac1;position:relative}
+.path figure img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease),filter 1s}
+.path:hover figure img{transform:scale(1.045)}
+.path-body .label{margin-bottom:18px}
+.path-body{padding-top:28px;display:flex;flex-direction:column;flex:1}
+.path h3{text-wrap:balance;margin:0 0 14px;font-weight:300;font-size:clamp(28px,2.4vw,38px);line-height:1.05;letter-spacing:-.03em}
+.path h3 .it{font-size:1.08em}
+.path p{margin:0 0 26px;color:var(--mute);font-size:16px;line-height:1.6;max-width:30em}
+.path .tlink{margin-top:auto;align-self:flex-start}
+.minimum{margin-top:clamp(56px,6vw,88px);padding-top:26px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;font-size:14px;color:var(--mute)}
+.minimum b{font-weight:500;color:var(--text)}
+
+/* timeline */
+.life{padding:clamp(100px,11vw,170px) 0 clamp(90px,10vw,150px);overflow:hidden}
+.life .sec-head .t{grid-column:1/9}
+.life .sec-head .aside{grid-column:9/13}
+.life-ctrl{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:28px}
+.life-ctrl .btns{display:flex;gap:10px}
+.icon-btn{width:48px;height:48px;border:1px solid var(--line-d);background:transparent;color:var(--bone);display:grid;place-items:center;cursor:pointer;transition:background .3s,border-color .3s,color .3s}
+.icon-btn:hover{background:var(--bone);color:var(--ink);border-color:var(--bone)}
+.icon-btn:disabled{opacity:.3;cursor:default;background:transparent;color:var(--bone);border-color:var(--line-d)}
+.icon-btn svg{width:18px;height:10px}
+.hint{font-size:12px;letter-spacing:0.202em;text-transform:uppercase;color:var(--mute-d)}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:0 var(--gut);margin:0 calc(50% - 50vw);scroll-padding:0 var(--gut);cursor:grab;outline-offset:-3px}
+@media (min-width:1441px){.track{padding-left:calc((100vw - var(--max))/2 + var(--gut));scroll-padding-left:calc((100vw - var(--max))/2 + var(--gut))}}
+.track::-webkit-scrollbar{display:none}
+.track.dragging{cursor:grabbing;scroll-snap-type:none}
+.track.dragging *{user-select:none}
+.stage{flex:0 0 clamp(290px,25.5vw,370px);scroll-snap-align:start;position:relative;padding-right:clamp(28px,3vw,48px)}
+.stage:last-child{flex-basis:clamp(320px,30vw,430px)}
+.num{display:flex;align-items:baseline;gap:12px;height:clamp(112px,10vw,150px);font-weight:200;font-size:clamp(84px,8.4vw,132px);line-height:1;letter-spacing:-.06em;color:var(--bone);font-variant-numeric:tabular-nums lining-nums}
+.num small{font-size:12px;font-weight:500;letter-spacing:0.202em;text-transform:uppercase;color:var(--mute-d)}
+.rail{position:relative;height:1px;background:rgba(238,234,227,.22);margin:22px calc(-1 * clamp(28px,3vw,48px)) 34px 0}
+.stage.pre .rail{background:repeating-linear-gradient(90deg,rgba(238,234,227,.3) 0 4px,transparent 4px 9px)}
+.stage:last-child .rail{background:linear-gradient(90deg,var(--line-d),transparent)}
+.rail::before{content:"";position:absolute;left:0;top:-4px;width:9px;height:9px;border-radius:50%;background:var(--ink);border:1px solid rgba(238,234,227,.55)}
+.stage.zero .num{color:var(--champ)}
+.stage.zero .rail::before{background:var(--champ);border-color:var(--champ);box-shadow:0 0 0 6px rgba(201,180,138,.14)}
+.stage h3{margin:0 0 14px;font-weight:400;font-size:22px;letter-spacing:-.015em;line-height:1.2}
+.stage p{margin:0 0 22px;font-size:15.5px;line-height:1.62;color:var(--mute-d);max-width:24em}
+.stage ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.stage li{font-size:12px;letter-spacing:0.11em;text-transform:uppercase;color:rgba(238,234,227,.7);border:1px solid var(--line-d);padding:7px 10px;line-height:1}
+.progress{margin-top:clamp(48px,5vw,72px);height:1px;background:var(--line-d);position:relative}
+.progress i{position:absolute;left:0;top:0;height:1px;background:var(--champ);width:20%;transition:width .2s linear}
+.life-foot{display:flex;justify-content:space-between;gap:24px;margin-top:18px;font-size:12px;letter-spacing:0.202em;text-transform:uppercase;color:var(--mute-d)}
+
+/* services */
+.services{background:var(--paper);padding:clamp(100px,11vw,170px) 0}
+.svc-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.svc{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);padding:clamp(28px,3vw,40px) 0;border-bottom:1px solid var(--line);position:relative;align-items:baseline}
+.svc::after{content:"";position:absolute;left:0;bottom:-1px;height:1px;width:0;background:var(--champ-ink);transition:width .9s var(--ease)}
+.svc:hover::after{width:100%}
+.svc h3{grid-column:1/6;margin:0;font-weight:300;font-size:clamp(26px,2.5vw,38px);line-height:1.1;letter-spacing:-.028em;transition:transform .6s var(--ease)}
+.svc:hover h3{transform:translateX(10px)}
+.svc p{grid-column:6/11;margin:0;color:var(--mute);font-size:16.5px;line-height:1.62;max-width:34em}
+.svc .tags{grid-column:11/13;justify-self:end;text-align:right;font-size:12px;letter-spacing:0.165em;text-transform:uppercase;color:var(--mute);line-height:1.9}
+
+/* approach */
+.approach{padding:clamp(100px,11vw,170px) 0}
+.approach .grid{align-items:start}
+.ap-media{grid-column:1/7;margin:0;position:sticky;top:120px}
+.ap-media img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:74% 50%}
+.ap-media figcaption{margin-top:14px;font-size:12px;color:var(--mute);display:flex;justify-content:space-between}
+.ap-body{grid-column:8/13;padding-top:8px}
+.ap-body .label{margin-bottom:28px}
+.ap-body .lede{margin:32px 0 0}
+.principles{list-style:none;margin:clamp(48px,5vw,72px) 0 0;padding:0}
+.principles li{padding:28px 0;border-top:1px solid var(--line)}
+.principles li:last-child{border-bottom:1px solid var(--line)}
+.principles h3{margin:0 0 10px;font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(26px,2.2vw,32px);line-height:1.1;letter-spacing:-.005em}
+.principles p{margin:0;color:var(--mute);font-size:16px;line-height:1.62;text-wrap:pretty}
+
+/* interlude */
+.interlude{position:relative;height:clamp(520px,82svh,820px);overflow:hidden;background:#e9e7e6}
+.interlude img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 70%;filter:saturate(.55)}
+.interlude .wrap{position:relative;height:100%;display:flex;flex-direction:column;justify-content:flex-start;padding-top:clamp(72px,10vw,130px)}
+.interlude blockquote{margin:0;max-width:16em;font-weight:300;font-size:clamp(34px,4.4vw,68px);line-height:1.05;letter-spacing:-.035em;color:var(--ink)}
+.interlude blockquote .it{font-size:1.1em}
+.interlude cite{display:block;margin-top:26px;font-style:normal;font-size:12px;letter-spacing:0.202em;text-transform:uppercase;color:#4c4c4f}
+
+/* offices */
+.offices{padding:clamp(100px,11vw,170px) 0}
+.cities{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)}
+.city figure{margin:0;overflow:hidden;aspect-ratio:3/2;background:#222}
+.city img{width:100%;height:100%;object-fit:cover;filter:grayscale(.2) contrast(1.02);transition:transform 1.6s var(--ease)}
+.city:hover img{transform:scale(1.04)}
+.city-meta{display:grid;grid-template-columns:1fr auto;align-items:end;gap:18px;padding-top:28px;border-bottom:1px solid var(--line-d);padding-bottom:26px}
+.city h3{margin:0;font-weight:300;font-size:clamp(34px,3.4vw,54px);letter-spacing:-.035em;line-height:1}
+.city .co{font-size:12px;letter-spacing:0.183em;text-transform:uppercase;color:var(--mute-d);text-align:right;line-height:1.9}
+.city dl{margin:22px 0 0;display:grid;grid-template-columns:auto 1fr;gap:10px 28px;font-size:15px}
+.city dt{font-size:12px;letter-spacing:0.183em;text-transform:uppercase;color:var(--mute-d);padding-top:4px}
+.city dd{margin:0;color:rgba(238,234,227,.88)}
+.city dd a:hover{color:var(--champ)}
+
+/* insights */
+.insights{padding:clamp(100px,11vw,170px) 0}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap)}
+.card{display:flex;flex-direction:column}
+.card figure{margin:0;overflow:hidden;aspect-ratio:3/2;background:#d8d4cc}
+.card img{width:100%;height:100%;object-fit:cover;filter:grayscale(.7);transition:transform 1.4s var(--ease),filter 1s}
+.card:hover img{filter:grayscale(.2)}
+.card:hover img{transform:scale(1.045)}
+.card .meta{display:flex;justify-content:space-between;margin:24px 0 16px;padding-bottom:14px;border-bottom:1px solid var(--line);font-size:12px;letter-spacing:0.183em;text-transform:uppercase;color:var(--mute)}
+.card .meta b{font-weight:500;color:var(--champ-ink)}
+.card h3{margin:0 0 14px;font-weight:300;font-size:clamp(24px,2vw,30px);line-height:1.14;letter-spacing:-.025em}
+.card p{margin:0 0 24px;color:var(--mute);font-size:15.5px;line-height:1.62}
+.card .tlink{margin-top:auto;align-self:flex-start}
+
+/* fees */
+.fees{background:var(--paper);padding:clamp(100px,11vw,170px) 0}
+.fees .t{grid-column:1/6}
+.fees .t .label{margin-bottom:28px}
+.fees .b{grid-column:7/13}
+.fees .b p{margin:0 0 22px;font-size:17px;line-height:1.68;color:#34353a;max-width:38em}
+.fees .b p:first-child{font-size:clamp(20px,1.7vw,24px);line-height:1.5;color:var(--text);font-weight:300;letter-spacing:-.01em}
+.terms{margin:44px 0 0;border-top:1px solid var(--line)}
+.terms div{display:grid;grid-template-columns:minmax(150px,1fr) 2fr;gap:24px;padding:18px 0;border-bottom:1px solid var(--line);font-size:15px}
+.terms dt{font-size:12px;letter-spacing:0.183em;text-transform:uppercase;color:var(--mute);padding-top:3px}
+.terms dd{margin:0}
+
+/* contact */
+.contact{padding:clamp(100px,11vw,170px) 0 clamp(90px,9vw,140px)}
+.contact .t{grid-column:1/6}
+.contact .t .label{margin-bottom:28px}
+.contact .t .lede{margin-top:30px;max-width:26em}
+.reach{margin-top:48px;display:grid;gap:22px}
+.reach div{border-top:1px solid var(--line-d);padding-top:18px;display:flex;justify-content:space-between;gap:16px;font-size:15px}
+.reach span{font-size:12px;letter-spacing:0.183em;text-transform:uppercase;color:var(--mute-d);padding-top:3px}
+.reach a:hover{color:var(--champ)}
+form{grid-column:7/13}
+.field{position:relative;margin-bottom:30px}
+.field label,.fs legend{display:block;font-size:12px;letter-spacing:0.183em;text-transform:uppercase;color:var(--mute-d);margin-bottom:10px;font-weight:500}
+.field input,.field textarea,.field select{width:100%;background:transparent;border:0;border-bottom:1px solid rgba(238,234,227,.28);padding:10px 0 14px;font-size:18px;font-weight:300;color:var(--bone);border-radius:0;transition:border-color .3s;-webkit-appearance:none;appearance:none}
+.field textarea{resize:vertical;min-height:96px;line-height:1.5}
+.field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23C9B48A' stroke-width='1.2'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 2px center;padding-right:24px;cursor:pointer}
+.field select option{background:var(--ink);color:var(--bone)}
+.field input::placeholder,.field textarea::placeholder{color:rgba(238,234,227,.32)}
+.field input:focus,.field textarea:focus,.field select:focus{outline:none;border-bottom-color:var(--champ)}
+.field input:focus-visible,.field textarea:focus-visible,.field select:focus-visible{outline:none;box-shadow:0 1px 0 0 var(--champ)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:0 var(--gap)}
+.fs{border:0;padding:0;margin:0 0 34px;min-width:0}
+.fs legend{padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative;cursor:pointer}
+.chips input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.chips span{display:inline-block;padding:11px 16px;border:1px solid rgba(238,234,227,.24);font-size:13px;letter-spacing:.04em;color:rgba(238,234,227,.82);transition:all .25s}
+.chips label:hover span{border-color:rgba(238,234,227,.6)}
+.chips input:checked + span{background:var(--bone);color:var(--ink);border-color:var(--bone)}
+.chips input:focus-visible + span{outline:2px solid var(--champ);outline-offset:3px}
+.form-foot{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-top:8px}
+.form-foot p{margin:0;font-size:13px;color:var(--mute-d);max-width:23em;line-height:1.55}
+
+/* footer */
+.foot{background:var(--ink);color:var(--bone);padding:0 0 40px}
+.foot-top{border-top:1px solid var(--line-d);padding-top:clamp(56px,6vw,88px)}
+.foot-brand{grid-column:1/5}
+.foot-brand p{margin:22px 0 0;color:var(--mute-d);font-size:14px;max-width:22em}
+.foot-col{grid-column:span 2}
+.foot-brand + .foot-col{grid-column:7/9}
+.foot-col h3{margin:0 0 18px;font-size:12px;letter-spacing:0.183em;text-transform:uppercase;color:var(--mute-d);font-weight:500}
+.foot-col ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:14.5px}
+.foot-col a{color:rgba(238,234,227,.86)}
+.foot-col a:hover{color:var(--champ)}
+.disclose{margin-top:clamp(56px,6vw,80px);padding-top:28px;border-top:1px solid var(--line-d)}
+.disclose p{grid-column:1/9;margin:0;font-size:12.5px;line-height:1.7;color:#8b8b90}
+.disclose .legal{grid-column:10/13;display:flex;flex-direction:column;gap:8px;font-size:12.5px;justify-self:end;text-align:right}
+.disclose .legal a{color:rgba(238,234,227,.86);text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(238,234,227,.3)}
+.disclose .legal a:hover{text-decoration-color:var(--champ)}
+.base{margin-top:36px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12px;color:#7d7d82}
+.base em{font-style:normal;color:var(--champ)}
+
+/* dialog */
+dialog{border:0;padding:0;background:var(--bone);color:var(--text);max-width:520px;width:calc(100% - 40px)}
+dialog::backdrop{background:rgba(8,9,10,.72);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.dlg{padding:44px 40px 36px}
+.dlg .label{color:var(--champ-ink);margin-bottom:22px}
+.dlg h2{margin:0 0 16px;font-weight:300;font-size:36px;letter-spacing:-.03em;line-height:1.05}
+.dlg p{margin:0 0 28px;color:var(--mute);font-size:16px}
+
+/* reveal */
+.js-motion .reveal{opacity:0;transform:translate3d(0,26px,0);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease)}
+.js-motion .reveal.in{opacity:1;transform:none}
+
+/* responsive */
+@media (max-width:1180px){
+  .nav{display:none}
+  .menu-btn{display:inline-flex}
+  .head-r .login{display:none}
+}
+@media (max-width:1024px){
+  .hero-foot p{grid-column:1/8}
+  .hero-cta{grid-column:8/13;justify-content:flex-end}
+  .coords{display:none}
+  .sec-head .t,.life .sec-head .t{grid-column:1/13}
+  .sec-head .aside,.life .sec-head .aside{grid-column:1/13;margin-top:28px;max-width:40em}
+  .svc h3{grid-column:1/13;margin-bottom:12px}
+  .svc p{grid-column:1/10}
+  .svc .tags{grid-column:10/13}
+  .ap-media{grid-column:1/13;position:relative;top:0;margin-bottom:56px}
+  .ap-media img{aspect-ratio:16/10}
+  .ap-body{grid-column:1/13}
+  .fees .t,.fees .b,.contact .t,form{grid-column:1/13}
+  .fees .b,form{margin-top:48px}
+  .foot-brand{grid-column:1/13;margin-bottom:44px}
+  .foot-col,.foot-brand + .foot-col{grid-column:span 4}
+  .disclose p,.disclose .legal{grid-column:1/13}
+  .disclose .legal{justify-self:start;text-align:left;flex-direction:row;flex-wrap:wrap;gap:20px;margin-top:22px}
+}
+@media (max-width:760px){
+  body{font-size:16px}
+  .ribbon{font-size:12px;letter-spacing:0.158em}
+  .bar .wrap,.site-head.solid .bar .wrap{height:64px}
+  .brand small{display:none}
+  .brand b{font-size:12px;letter-spacing:.28em}
+  .head-r .btn{display:none}
+  .hero{height:clamp(640px,100svh,860px)}
+  .hero-media img{object-position:72% 50%}
+  .hero::before{background:linear-gradient(180deg,rgba(14,15,17,.6) 0%,rgba(14,15,17,.2) 28%,rgba(14,15,17,.5) 52%,rgba(14,15,17,.95) 100%)}
+  .hero .wrap{padding-bottom:30px}
+  .hero h1{font-size:clamp(42px,12.4vw,60px);line-height:1}
+  .hero-foot{display:block;padding-top:22px;margin-top:28px}
+  .hero-foot p{font-size:15.5px;margin-bottom:24px}
+  .hero-cta{flex-direction:column;align-items:flex-start;gap:22px;padding-left:0}
+  .hero-cta .btn{width:100%;height:54px}
+  .hide-sm{display:none}
+  .intro .label{grid-column:1/13;margin:0 0 28px}
+  .intro-body{grid-column:1/13}
+  .facts{grid-template-columns:1fr}
+  .facts li,.facts li + li{padding:22px 0;border-left:0;border-bottom:1px solid var(--line)}
+  .paths{grid-template-columns:1fr;gap:56px}
+  .path figure{aspect-ratio:5/4}
+  .stage{flex-basis:80vw;padding-right:28px}
+  .stage:last-child{flex-basis:86vw}
+  .num{height:100px;font-size:86px}
+  .life-ctrl .hint{display:none}
+  .svc p,.svc .tags{grid-column:1/13}
+  .svc .tags{justify-self:start;text-align:left;margin-top:14px}
+  .interlude{height:560px}
+  .interlude img{object-position:58% 75%}
+  .cities{grid-template-columns:1fr;gap:64px}
+  .cards{grid-template-columns:1fr;gap:56px}
+  .terms div{grid-template-columns:1fr;gap:6px}
+  .row2{grid-template-columns:1fr}
+  .form-foot .btn{width:100%;height:56px}
+  .foot-col,.foot-brand + .foot-col{grid-column:span 6;margin-bottom:36px}
+  .foot-col:last-of-type{grid-column:1/13}
+  .dlg{padding:36px 26px 28px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  .hero-media img{animation:none;transform:scale(1.03)}
+}
+/* port: accessibility and packaging */
+@media (prefers-reduced-motion:no-preference){html:focus-within{scroll-behavior:smooth}}
+.rf-note{margin:auto;max-width:min(26rem,calc(100vw - 32px));padding:28px 28px 24px;border:1px solid #121316;background:#F5F3EF;color:#121316;font:inherit;font-size:16px;line-height:1.55;box-shadow:0 24px 60px rgba(0,0,0,.25)}.rf-note::backdrop{background:rgba(0,0,0,.35)}.rf-note p{margin:0 0 18px}.rf-note .rf-note-k{font-family:var(--sans);font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;margin-bottom:10px}.rf-note button{min-height:44px;min-width:88px;padding:0 20px;border:1px solid currentColor;background:transparent;color:inherit;font:inherit;font-size:13px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}.rf-note button:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+:root{--champ-ink:#6E5C3A}
+.site-head:not(.solid) .bar{background:linear-gradient(180deg,rgba(8,9,10,.42),rgba(8,9,10,0))}
+.skip{padding:12px 16px}
+.chips span{padding:12px 16px;min-height:44px}
+.field input:focus-visible,.field textarea:focus-visible,.field select:focus-visible{outline:2px solid var(--champ);outline-offset:4px}
+@media (max-width:699px){
+  .brand,.login,.tlink,.reach a,.foot .legal a,.base a{min-height:44px;display:inline-flex;align-items:center}
+  .brand{display:flex}
+  .menu-btn{min-height:44px;min-width:44px}
+}
+.chips span{min-height:46px;display:inline-flex;align-items:center}
+@media (max-width:699px){.legal a{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center}}
+.chips label{display:inline-flex}
+.chips input{margin:0;width:100%;height:100%}
+.nav a,.login,.site-head .btn{white-space:nowrap}
+.nav{gap:clamp(14px,1.6vw,32px)}
+.nav a{letter-spacing:.12em}
+@media (max-width:1380px){.head-r .login{display:none}}
+/* port: former inline styles */
+.is1{--i:0!important}
+.is2{--i:1!important}
+.is3{--i:2!important}
+.is4{object-position:58% 50%!important}
+.is5{list-style:none!important;margin-top:0!important;margin-bottom:0!important}
+.is6{object-position:50% 60%!important}
+.is7{font-size:13px!important;padding-bottom:3px!important}
+.is8{text-transform:none!important;letter-spacing:0!important}
+.is9{color:inherit!important}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+<script src="/rf-track.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head" id="top">
+  <div class="ribbon">Studio concept<span>·</span>Fictional firm</div>
+  <div class="bar">
+    <div class="wrap">
+      <a class="brand" href="#top">
+        <svg viewBox="0 0 22 22" aria-hidden="true"><rect x=".5" y=".5" width="21" height="21" fill="none" stroke="currentColor"/><path d="M.5 13.5h21" stroke="#C9B48A"/></svg>
+        <span><b>Marlowe Vance</b> <small>Family Office</small></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#serve">Who we serve</a>
+        <a href="#life">The liquidity event</a>
+        <a href="#services">Services</a>
+        <a href="#insights">Insights</a>
+        <a href="#fees">Fees</a>
+      </nav>
+      <div class="head-r">
+        <a class="login" href="#note" data-note="This would open the secure client portal. This is a concept site for a fictional firm."><svg viewBox="0 0 11 13" aria-hidden="true"><rect x=".5" y="5.5" width="10" height="7" fill="none" stroke="currentColor"/><path d="M2.5 5.5V3.8a3 3 0 0 1 6 0v1.7" fill="none" stroke="currentColor"/></svg>Client login</a>
+        <a class="btn btn-sm" href="#contact">Schedule an introduction</a>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="drawer">Menu <i aria-hidden="true"></i></button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" inert>
+  <nav aria-label="Mobile">
+    <a href="#serve">Who we serve</a>
+    <a href="#life">The liquidity event</a>
+    <a href="#services">Services</a>
+    <a href="#approach">Approach</a>
+    <a href="#insights">Insights</a>
+    <a href="#fees">How we’re paid</a>
+  </nav>
+  <div class="d-foot">
+    <a class="btn" href="#contact">Schedule an introduction</a>
+    <a class="login" href="#note" data-note="This would open the secure client portal. This is a concept site for a fictional firm.">Client login</a>
+    <p>San Francisco · New York</p>
+  </div>
+</div>
+
+<main id="main">
+<section class="hero" aria-label="Introduction">
+  <div class="hero-media"><img src="assets/hero-sea-1200.webp" srcset="assets/hero-sea-480.webp 480w, assets/hero-sea-800.webp 800w, assets/hero-sea-1200.webp 1200w, assets/hero-sea-1600.webp 1600w, assets/hero-sea-2000.webp 2000w" sizes="100vw" alt="A dark, calm sea at dusk with a pale band of light along the horizon" width="2000" height="1333" fetchpriority="high"></div>
+  <div class="wrap">
+    <p class="label hero-eyebrow fade-in"><span><span class="hide-sm">Family office · </span>San Francisco &amp; New York</span></p>
+    <h1>
+      <span class="ln"><span class="is1">Liquidity is a moment.</span></span>
+      <span class="ln"><span class="is2">Stewardship is</span></span>
+      <span class="ln"><span class="is3"><span class="it">a lifetime.</span></span></span>
+    </h1>
+    <div class="hero-foot fade-in">
+      <p>An independent, fee-only family office for founders, executives and families in the years on either side of a liquidity event.</p>
+      <div class="hero-cta">
+        <a class="btn btn-solid" href="#contact">Schedule an introduction <svg class="arrow" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h17M12.5.5 17 5l-4.5 4.5" fill="none" stroke="currentColor"/></svg></a>
+        <a class="tlink" href="#life">How the work unfolds</a>
+      </div>
+      <div class="coords" aria-hidden="true"><b>San Francisco</b> 37.77° N<br><b>New York</b> 40.71° N</div>
+    </div>
+  </div>
+</section>
+
+<section class="intro" aria-labelledby="intro-h">
+  <div class="wrap grid">
+    <p class="label champ" id="intro-h">The firm</p>
+    <div class="intro-body reveal">
+      <p class="statement">Marlowe Vance works with a deliberately small number of founders, executives and families through the years around a liquidity event, when decisions are <span class="it">largest,</span> least reversible and most crowded with advice.</p>
+      <ul class="facts">
+        <li><b>Fee-only</b><span>Paid by our clients alone. No commissions, referral fees or product revenue.</span></li>
+        <li><b>Fiduciary</b><span>A legal duty to act in your interest, on every account we advise.</span></li>
+        <li><b>Independent</b><span>No proprietary funds. Assets held at independent custodians, in your name.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="serve" id="serve" aria-labelledby="serve-h">
+  <div class="wrap">
+    <div class="grid sec-head">
+      <div class="t">
+        <p class="label champ">Who we serve</p>
+        <h2 class="h2" id="serve-h">Three ways in. <span class="it">One office.</span></h2>
+      </div>
+      <p class="aside lede">Relationships typically begin at $10 million in investable assets. The more useful test is complexity: concentrated stock, several entities, a sale on the horizon, or more than one generation at the table.</p>
+    </div>
+    <div class="paths">
+      <a class="path reveal" href="#contact" data-path="Founder">
+        <figure><img src="assets/founders-concrete-light-1100.webp" srcset="assets/founders-concrete-light-480.webp 480w, assets/founders-concrete-light-800.webp 800w, assets/founders-concrete-light-1100.webp 1100w" sizes="(min-width:1920px) 22vw, (min-width:768px) 29vw, (min-width:600px) 91vw, 89vw" alt="Sunlight falling through a window into a bare concrete stairwell" width="1100" height="1400" loading="lazy"></figure>
+        <div class="path-body">
+          <p class="label champ">Founders</p>
+          <h3>Before the term sheet, <span class="it">and after.</span></h3>
+          <p>Pre-sale planning with your deal counsel and CPA: Section 1202 review, trusts funded while values are modest, and a plan for the proceeds before the wire arrives.</p>
+          <span class="tlink">Begin a conversation <svg class="arrow" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h17M12.5.5 17 5l-4.5 4.5" fill="none" stroke="currentColor"/></svg></span>
+        </div>
+      </a>
+      <a class="path reveal" href="#contact" data-path="Executive">
+        <figure><img src="assets/executives-tower-fog-1050.webp" srcset="assets/executives-tower-fog-480.webp 480w, assets/executives-tower-fog-800.webp 800w, assets/executives-tower-fog-1050.webp 1050w" sizes="(min-width:1920px) 22vw, (min-width:768px) 29vw, (min-width:600px) 91vw, 89vw" alt="A single glass tower disappearing into low fog" width="1050" height="1400" loading="lazy"></figure>
+        <div class="path-body">
+          <p class="label champ">Executives</p>
+          <h3>Concentrated equity, <span class="it">unwound with care.</span></h3>
+          <p>Vesting schedules, option exercises, 10b5-1 trading plans and deferred compensation, organised around a single tax calendar rather than a series of surprises.</p>
+          <span class="tlink">Begin a conversation <svg class="arrow" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h17M12.5.5 17 5l-4.5 4.5" fill="none" stroke="currentColor"/></svg></span>
+        </div>
+      </a>
+      <a class="path reveal" href="#contact" data-path="Family">
+        <figure><img src="assets/families-garden-window-1200.webp" srcset="assets/families-garden-window-480.webp 480w, assets/families-garden-window-800.webp 800w, assets/families-garden-window-1200.webp 1200w, assets/families-garden-window-1400.webp 1400w" sizes="(min-width:1920px) 41vw, (min-width:768px) 55vw, 100vw" alt="A wide window in a dark room looking onto a small walled garden" width="1400" height="933" loading="lazy" class="is4"></figure>
+        <div class="path-body">
+          <p class="label champ">Families</p>
+          <h3>Shared wealth, <span class="it">shared understanding.</span></h3>
+          <p>Trusts, entities, governance and philanthropy run from one ledger, with reporting the whole family can read and a patient approach to the next generation.</p>
+          <span class="tlink">Begin a conversation <svg class="arrow" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h17M12.5.5 17 5l-4.5 4.5" fill="none" stroke="currentColor"/></svg></span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="life dark" id="life" aria-labelledby="life-h">
+  <div class="wrap">
+    <div class="grid sec-head">
+      <div class="t">
+        <p class="label champ">The life of a liquidity event</p>
+        <h2 class="h2" id="life-h">Most decisions that matter are made <span class="it">before the wire arrives.</span></h2>
+      </div>
+      <div class="aside">
+        <p class="lede">We sequence the work across years, not quarters. Each figure marks time relative to the day a transaction closes.</p>
+        <div class="life-ctrl">
+          <span class="hint">Drag or use the arrows</span>
+          <div class="btns">
+            <button class="icon-btn" type="button" data-dir="-1" aria-label="Previous stage" aria-controls="track"><svg viewBox="0 0 18 10" aria-hidden="true"><path d="M18 5H1M5.5.5 1 5l4.5 4.5" fill="none" stroke="currentColor"/></svg></button>
+            <button class="icon-btn" type="button" data-dir="1" aria-label="Next stage" aria-controls="track"><svg viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h17M12.5.5 17 5l-4.5 4.5" fill="none" stroke="currentColor"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <ol class="track is5" id="track" tabindex="0" aria-label="Timeline of a liquidity event, scrolls horizontally">
+    <li class="stage pre">
+      <div class="num"><span aria-hidden="true">−24<small>months</small></span><span class="vh">24 months before closing</span></div>
+      <div class="rail"></div>
+      <h3>Before the term sheet</h3>
+      <p>The least expensive time to plan is before a buyer appears. We review Section 1202 eligibility, model residency and trust options, and consider transfers while values are still modest.</p>
+      <ul><li>1202 review</li><li>Trust design</li><li>Residency</li></ul>
+    </li>
+    <li class="stage pre">
+      <div class="num"><span aria-hidden="true">−9<small>months</small></span><span class="vh">9 months before closing</span></div>
+      <div class="rail"></div>
+      <h3>Diligence and structure</h3>
+      <p>Alongside your deal counsel and CPA, we model cash against stock, earn-outs, escrow and rollover equity, and estimate the tax before terms are final.</p>
+      <ul><li>Deal modelling</li><li>Tax estimate</li><li>Rollover</li></ul>
+    </li>
+    <li class="stage zero">
+      <div class="num"><span aria-hidden="true">0<small>closing</small></span><span class="vh">Closing day</span></div>
+      <div class="rail"></div>
+      <h3>The wire arrives</h3>
+      <p>Taxes are set aside on day one in short-term Treasuries. Accounts are opened at an independent custodian in your name. Nothing irreversible happens yet.</p>
+      <ul><li>Tax reserve</li><li>Custody</li><li>Cash plan</li></ul>
+    </li>
+    <li class="stage">
+      <div class="num"><span aria-hidden="true">+90<small>days</small></span><span class="vh">90 days after closing</span></div>
+      <div class="rail"></div>
+      <h3>The quiet period</h3>
+      <p>Time to decide what the money is for. Family conversations, a written statement of goals, and a spending plan that does not depend on markets.</p>
+      <ul><li>Goals</li><li>Spending policy</li><li>Family meeting</li></ul>
+    </li>
+    <li class="stage">
+      <div class="num"><span aria-hidden="true">+1<small>year</small></span><span class="vh">1 year after closing</span></div>
+      <div class="rail"></div>
+      <h3>Architecture</h3>
+      <p>An investment policy statement, trusts funded and entities in place, insurance reviewed, and a vehicle for giving if the family wants one.</p>
+      <ul><li>Investment policy</li><li>Entities</li><li>Philanthropy</li></ul>
+    </li>
+    <li class="stage">
+      <div class="num"><span aria-hidden="true">+5<small>years</small></span><span class="vh">5 years after closing</span></div>
+      <div class="rail"></div>
+      <h3>Stewardship</h3>
+      <p>Rebalancing and tax work each year, a steady pace for private investments, and room for the next company or the next chapter.</p>
+      <ul><li>Rebalancing</li><li>Pacing</li><li>Reporting</li></ul>
+    </li>
+    <li class="stage">
+      <div class="num"><span aria-hidden="true">+25<small>years</small></span><span class="vh">25 years after closing</span></div>
+      <div class="rail"></div>
+      <h3>The next generation</h3>
+      <p>Governance documents, trustee succession and education for heirs, so the structure still makes sense to people who were not in the room.</p>
+      <ul><li>Governance</li><li>Succession</li><li>Education</li></ul>
+    </li>
+  </ol>
+  <div class="wrap">
+    <div class="progress" aria-hidden="true"><i></i></div>
+    <div class="life-foot" aria-hidden="true"><span>Before closing</span><span>After closing</span></div>
+  </div>
+</section>
+
+<section class="services" id="services" aria-labelledby="svc-h">
+  <div class="wrap">
+    <div class="grid sec-head">
+      <div class="t">
+        <p class="label champ">Services</p>
+        <h2 class="h2" id="svc-h">One office for everything <span class="it">the money touches.</span></h2>
+      </div>
+      <p class="aside lede">Each family has a single principal adviser and a small team behind them. We coordinate with your attorneys and accountants rather than replacing them.</p>
+    </div>
+    <ul class="svc-list">
+      <li class="svc reveal"><h3>Liquidity and transaction planning</h3><p>Pre-sale planning, deal modelling and steady coordination with the counsel and accountants already on your side of the table.</p><span class="tags">Pre-sale<br>Deal terms</span></li>
+      <li class="svc reveal"><h3>Investment management</h3><p>Portfolios built from a written investment policy, held at an independent custodian in your name, with public and private holdings in one view.</p><span class="tags">Policy<br>Private markets</span></li>
+      <li class="svc reveal"><h3>Tax and estate coordination</h3><p>Multi-year tax projections, trust and entity design with your attorneys, and the annual calendar that keeps every structure in good standing.</p><span class="tags">Projections<br>Trusts</span></li>
+      <li class="svc reveal"><h3>Family governance</h3><p>Family meetings, decision rights, a written constitution where it helps, and an unhurried approach to preparing the next generation.</p><span class="tags">Meetings<br>Education</span></li>
+      <li class="svc reveal"><h3>Philanthropy</h3><p>Donor-advised funds and private foundations, and the quieter work of deciding what a family wants its giving to say.</p><span class="tags">Foundations<br>DAFs</span></li>
+      <li class="svc reveal"><h3>Family office administration</h3><p>Consolidated reporting, bill pay, insurance reviews, property and entity records: the administration that otherwise lands on a founder’s desk.</p><span class="tags">Reporting<br>Bill pay</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="approach" id="approach" aria-labelledby="ap-h">
+  <div class="wrap grid">
+    <figure class="ap-media reveal">
+      <img src="assets/approach-concrete-hall-1200.webp" srcset="assets/approach-concrete-hall-480.webp 480w, assets/approach-concrete-hall-800.webp 800w, assets/approach-concrete-hall-1200.webp 1200w, assets/approach-concrete-hall-1400.webp 1400w" sizes="(min-width:1920px) 62vw, (min-width:1280px) 84vw, (min-width:600px) 91vw, 89vw" alt="A concrete gallery hall with timber benches and bands of afternoon light" width="1400" height="933" loading="lazy">
+    </figure>
+    <div class="ap-body">
+      <p class="label champ">Approach</p>
+      <h2 class="h2" id="ap-h">Slow down <span class="it">the irreversible.</span></h2>
+      <p class="lede">New liquidity attracts urgency: opportunities, introductions, products with deadlines. Our first job is to separate the decisions that must be made now from the ones that only feel that way.</p>
+      <ul class="principles">
+        <li><h3>Sequence before selection.</h3><p>We agree the order of decisions before choosing a single investment. Many of the costliest mistakes after a sale are mistakes of timing.</p></li>
+        <li><h3>One ledger.</h3><p>Every account, entity and trust in one consolidated view, so the family and its advisers are reading the same numbers.</p></li>
+        <li><h3>Written down.</h3><p>Goals, policies and decisions are documented, so the plan can be tested in a hard year and handed on in a good one.</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="interlude" aria-label="A guiding principle">
+  <img src="assets/interlude-rocks-1200.webp" srcset="assets/interlude-rocks-480.webp 480w, assets/interlude-rocks-800.webp 800w, assets/interlude-rocks-1200.webp 1200w, assets/interlude-rocks-1600.webp 1600w, assets/interlude-rocks-2000.webp 2000w" sizes="100vw" alt="Rocks rising from still, misted water in a long exposure" width="2000" height="1429" loading="lazy">
+  <div class="wrap">
+    <blockquote class="reveal">Wealth should make a family’s life <span class="it">quieter,</span> not louder.<cite>A principle of the firm</cite></blockquote>
+  </div>
+</section>
+
+<section class="offices dark" aria-labelledby="off-h">
+  <div class="wrap">
+    <div class="grid sec-head">
+      <div class="t">
+        <p class="label champ">Offices</p>
+        <h2 class="h2" id="off-h">Two coasts. <span class="it">One table.</span></h2>
+      </div>
+      <p class="aside lede">Most of our clients built something on one of these coasts. We meet in either office, in your home, or by video, and every family is served by the whole firm.</p>
+    </div>
+    <div class="cities">
+      <article class="city reveal">
+        <figure><img src="assets/office-sf-bridge-fog-1200.webp" srcset="assets/office-sf-bridge-fog-480.webp 480w, assets/office-sf-bridge-fog-800.webp 800w, assets/office-sf-bridge-fog-1200.webp 1200w, assets/office-sf-bridge-fog-1400.webp 1400w" sizes="(min-width:1920px) 33vw, (min-width:768px) 45vw, (min-width:600px) 91vw, 89vw" alt="A suspension bridge deck vanishing into thick fog" width="1400" height="934" loading="lazy"></figure>
+        <div class="city-meta"><h3>San Francisco</h3><span class="co">37.77° N<br>122.42° W</span></div>
+        <dl><dt>Telephone</dt><dd><a href="tel:+14155550142">+1&nbsp;(415)&nbsp;555&#8209;0142</a></dd><dt>Meetings</dt><dd>By appointment, in person or by video</dd></dl>
+      </article>
+      <article class="city reveal">
+        <figure><img src="assets/office-ny-bridge-fog-1200.webp" srcset="assets/office-ny-bridge-fog-480.webp 480w, assets/office-ny-bridge-fog-800.webp 800w, assets/office-ny-bridge-fog-1200.webp 1200w, assets/office-ny-bridge-fog-1400.webp 1400w" sizes="(min-width:1920px) 34vw, (min-width:768px) 45vw, (min-width:600px) 92vw, 90vw" alt="A New York suspension bridge softened by morning fog over the river" width="1400" height="927" loading="lazy"></figure>
+        <div class="city-meta"><h3>New York</h3><span class="co">40.71° N<br>74.01° W</span></div>
+        <dl><dt>Telephone</dt><dd><a href="tel:+12125550186">+1&nbsp;(212)&nbsp;555&#8209;0186</a></dd><dt>Meetings</dt><dd>By appointment, in person or by video</dd></dl>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="insights" id="insights" aria-labelledby="ins-h">
+  <div class="wrap">
+    <div class="grid sec-head">
+      <div class="t">
+        <p class="label champ">Insights</p>
+        <h2 class="h2" id="ins-h">Notes for the years <span class="it">around a sale.</span></h2>
+      </div>
+      <p class="aside lede">Plain-language notes for clients and the attorneys and accountants who work alongside them. General education only, not advice.</p>
+    </div>
+    <div class="cards">
+      <a class="card reveal" href="#note" data-note="This would open the full article. The firm is invented, so only the titles and summaries were written.">
+        <figure><img src="assets/insight-pier-fog-1200.webp" srcset="assets/insight-pier-fog-480.webp 480w, assets/insight-pier-fog-800.webp 800w, assets/insight-pier-fog-1200.webp 1200w, assets/insight-pier-fog-1400.webp 1400w" sizes="(min-width:1920px) 22vw, (min-width:768px) 29vw, (min-width:600px) 91vw, 89vw" alt="Old pier posts fading into white fog over water" width="1400" height="1400" loading="lazy" class="is6"></figure>
+        <div class="meta"><b>Liquidity</b><time datetime="2026-11-12">12 Nov 2026</time></div>
+        <h3>The first ninety days after a sale</h3>
+        <p>Why the most useful thing a family can do with new liquidity is very little, and how to make that pause deliberate.</p>
+        <span class="tlink">Read the note</span>
+      </a>
+      <a class="card reveal" href="#note" data-note="This would open the full article. The firm is invented, so only the titles and summaries were written.">
+        <figure><img src="assets/insight-stairs-1200.webp" srcset="assets/insight-stairs-480.webp 480w, assets/insight-stairs-800.webp 800w, assets/insight-stairs-1200.webp 1200w, assets/insight-stairs-1400.webp 1400w" sizes="(min-width:1920px) 22vw, (min-width:768px) 29vw, (min-width:600px) 91vw, 89vw" alt="Interlocking concrete staircases in soft daylight" width="1400" height="1003" loading="lazy"></figure>
+        <div class="meta"><b>Tax</b><time datetime="2026-09-08">8 Sep 2026</time></div>
+        <h3>Section 1202 after the 2025 changes: questions for founders</h3>
+        <p>The qualified small business stock rules changed in 2025. Five questions to bring to your CPA before you sign a letter of intent.</p>
+        <span class="tlink">Read the note</span>
+      </a>
+      <a class="card reveal" href="#note" data-note="This would open the full article. The firm is invented, so only the titles and summaries were written.">
+        <figure><img src="assets/insight-towers-fog-1200.webp" srcset="assets/insight-towers-fog-480.webp 480w, assets/insight-towers-fog-800.webp 800w, assets/insight-towers-fog-1200.webp 1200w, assets/insight-towers-fog-1400.webp 1400w" sizes="(min-width:1920px) 26vw, (min-width:768px) 35vw, 100vw" alt="Manhattan towers disappearing into low grey cloud" width="1400" height="792" loading="lazy"></figure>
+        <div class="meta"><b>Governance</b><time datetime="2026-06-17">17 Jun 2026</time></div>
+        <h3>Writing a family’s first investment policy statement</h3>
+        <p>A good policy statement is short, specific and written for the person who will read it in a difficult year.</p>
+        <span class="tlink">Read the note</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="fees" id="fees" aria-labelledby="fee-h">
+  <div class="wrap grid">
+    <div class="t">
+      <p class="label champ">How we’re paid</p>
+      <h2 class="h2" id="fee-h">Fee-only.<br><span class="it">Agreed in advance.</span></h2>
+    </div>
+    <div class="b reveal">
+      <p>We are paid only by our clients. Fees are either a percentage of the assets we advise on or a fixed annual retainer for families who use the full office, and both are agreed in writing before work begins.</p>
+      <p>We do not accept commissions, referral payments or revenue sharing from any product provider, and we act as a fiduciary on every account we advise. Where a conflict of interest exists, we describe it to you in writing. Our full fee schedule and conflicts are set out in our Form ADV Part 2A.</p>
+      <dl class="terms">
+        <div><dt>Compensation</dt><dd>Client fees only</dd></div>
+        <div><dt>Standard of care</dt><dd>Fiduciary, under the Investment Advisers Act of 1940</dd></div>
+        <div><dt>Custody</dt><dd>Independent third-party custodians, accounts in your name</dd></div>
+        <div><dt>Documents</dt><dd><a class="tlink is7" href="#note" data-note="This would link to the firm’s Form ADV Part 2A brochure, which sets out its services, fees and conflicts of interest.">Form ADV</a>&nbsp;&nbsp;&nbsp;<a class="tlink is7" href="#note" data-note="This would link to the firm’s Form CRS, the short relationship summary written for retail investors.">Form CRS</a></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="contact dark" id="contact" aria-labelledby="ct-h">
+  <div class="wrap grid">
+    <div class="t">
+      <p class="label champ">Schedule an introduction</p>
+      <h2 class="h2" id="ct-h">Begin with <span class="it">a conversation.</span></h2>
+      <p class="lede">A first meeting is an unhurried conversation about where you are and what is ahead. There is no presentation and no obligation, and everything you share is held in confidence.</p>
+      <div class="reach">
+        <div><span>San Francisco</span><a href="tel:+14155550142">+1&nbsp;(415)&nbsp;555&#8209;0142</a></div>
+        <div><span>New York</span><a href="tel:+12125550186">+1&nbsp;(212)&nbsp;555&#8209;0186</a></div>
+      </div>
+    </div>
+    <form id="intro-form" novalidate>
+      <div class="row2">
+        <div class="field"><label for="f-name">Name</label><input type="text" id="f-name" name="name" autocomplete="name" placeholder="Your full name"></div>
+        <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email"></div>
+      </div>
+      <fieldset class="fs">
+        <legend>I am a</legend>
+        <div class="chips">
+          <label><input type="radio" name="path" value="Founder"><span>Founder</span></label>
+          <label><input type="radio" name="path" value="Executive"><span>Executive</span></label>
+          <label><input type="radio" name="path" value="Family"><span>Family member</span></label>
+          <label><input type="radio" name="path" value="Adviser"><span>Referring adviser</span></label>
+        </div>
+      </fieldset>
+      <div class="field">
+        <label for="f-when">Timing</label>
+        <select id="f-when" name="timing">
+          <option>Transaction expected within a year</option>
+          <option>Transaction closed in the past year</option>
+          <option>No transaction; reviewing our structure</option>
+        </select>
+      </div>
+      <div class="field"><label for="f-msg">Anything we should know <span class="is8">(optional)</span></label><textarea id="f-msg" name="message" rows="3" placeholder="A few lines is plenty"></textarea></div>
+      <div class="form-foot">
+        <p>We reply within one business day. Please do not include account numbers or other sensitive details.</p>
+        <button class="btn btn-solid" type="submit">Request an introduction <svg class="arrow" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h17M12.5.5 17 5l-4.5 4.5" fill="none" stroke="currentColor"/></svg></button>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top grid">
+      <div class="foot-brand">
+        <a class="brand" href="#top">
+          <svg viewBox="0 0 22 22" aria-hidden="true"><rect x=".5" y=".5" width="21" height="21" fill="none" stroke="currentColor"/><path d="M.5 13.5h21" stroke="#C9B48A"/></svg>
+          <span><b>Marlowe Vance</b> <small>Family Office</small></span>
+        </a>
+        <p>An independent, fee-only family office for founders, executives and families. San Francisco and New York.</p>
+      </div>
+      <div class="foot-col"><h3>The firm</h3><ul><li><a href="#serve">Who we serve</a></li><li><a href="#life">The liquidity event</a></li><li><a href="#services">Services</a></li><li><a href="#approach">Approach</a></li></ul></div>
+      <div class="foot-col"><h3>Clients</h3><ul><li><a href="#note" data-note="This would open the secure client portal. This is a concept site for a fictional firm.">Client login</a></li><li><a href="#contact">Schedule an introduction</a></li><li><a href="#insights">Insights</a></li><li><a href="#fees">How we’re paid</a></li></ul></div>
+      <div class="foot-col"><h3>Offices</h3><ul><li>San Francisco</li><li><a href="tel:+14155550142">+1&nbsp;(415)&nbsp;555&#8209;0142</a></li><li>New York</li><li><a href="tel:+12125550186">+1&nbsp;(212)&nbsp;555&#8209;0186</a></li></ul></div>
+    </div>
+    <div class="disclose grid">
+      <p>Marlowe Vance Family Office is presented as an SEC-registered investment adviser. Registration does not imply a certain level of skill or training. Information on this site is general in nature and is not investment, tax or legal advice; advice is provided only under a written agreement and after a review of individual circumstances. Investing involves risk, including the possible loss of principal. Please read our Form ADV Part 2A and Form CRS for a description of our services, fees and conflicts of interest.</p>
+      <div class="legal"><a href="#note" data-note="This would link to the firm’s Form ADV Part 2A brochure, which sets out its services, fees and conflicts of interest.">Form ADV</a><a href="#note" data-note="This would link to the firm’s Form CRS, the short relationship summary written for retail investors.">Form CRS</a><a href="#note" data-note="This would link to the firm’s privacy notice.">Privacy</a></div>
+    </div>
+    <div class="base"><span>© 2026 Marlowe Vance Family Office</span><em>Concept site by Revenue Fuel for a fictional firm. Not a real adviser. <a href="https://revenuefuel.ai/advisors/" class="is9">Powered by revenuefuel.ai</a></em></div>
+  </div>
+</footer>
+
+<dialog id="concept" aria-labelledby="dlg-h">
+  <div class="dlg">
+    <p class="label">Studio concept</p>
+    <h2 id="dlg-h">This is a concept.</h2>
+    <p>Marlowe Vance Family Office is a fictional firm, designed by Revenue Fuel as a portfolio study. Nothing you typed was sent or kept.</p>
+    <form method="dialog"><button type="submit" class="btn btn-ink" value="close">Close</button></form>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var root = document.documentElement;
+
+  /* header state */
+  var head = document.querySelector('.site-head');
+  function onScroll(){ head.classList.toggle('solid', window.scrollY > 40); }
+  onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
+
+  /* mobile menu */
+  var btn = document.querySelector('.menu-btn'), drawer = document.getElementById('drawer');
+  function setMenu(open){
+    btn.setAttribute('aria-expanded', open);
+    drawer.classList.toggle('open', open);
+    drawer.inert = !open;
+    document.body.style.overflow = open ? 'hidden' : '';
+    head.classList.toggle('solid', open || window.scrollY > 40);
+    if(open){ var f = drawer.querySelector('a'); f && f.focus(); }
+  }
+  btn.addEventListener('click', function(){ setMenu(btn.getAttribute('aria-expanded') !== 'true'); });
+  drawer.addEventListener('click', function(e){ if(e.target.closest('a')) setMenu(false); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && drawer.classList.contains('open')){ setMenu(false); btn.focus(); } });
+
+  /* scroll reveals */
+  if(!reduce && 'IntersectionObserver' in window){
+    root.classList.add('js-motion');
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, {rootMargin:'0px 0px -8% 0px', threshold:.08});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  }
+
+  /* timeline */
+  var track = document.getElementById('track');
+  var bar = document.querySelector('.progress i');
+  var prev = document.querySelector('[data-dir="-1"]'), next = document.querySelector('[data-dir="1"]');
+  function step(){ var s = track.querySelector('.stage'); return s ? s.getBoundingClientRect().width : 320; }
+  function update(){
+    var max = track.scrollWidth - track.clientWidth;
+    var p = max > 0 ? track.scrollLeft / max : 1;
+    var vis = track.clientWidth / track.scrollWidth;
+    bar.style.width = ((vis + p * (1 - vis)) * 100) + '%';
+    prev.disabled = track.scrollLeft < 4;
+    next.disabled = track.scrollLeft > max - 4;
+  }
+  [prev, next].forEach(function(b){
+    b.addEventListener('click', function(){ track.scrollBy({left: step() * +b.dataset.dir, behavior: reduce ? 'auto' : 'smooth'}); });
+  });
+  track.addEventListener('scroll', update, {passive:true});
+  window.addEventListener('resize', update);
+  track.addEventListener('keydown', function(e){
+    if(e.key === 'ArrowRight'){ e.preventDefault(); next.click(); }
+    if(e.key === 'ArrowLeft'){ e.preventDefault(); prev.click(); }
+  });
+  var down = false, sx = 0, sl = 0, moved = false;
+  track.addEventListener('pointerdown', function(e){ if(e.pointerType !== 'mouse') return; down = true; moved = false; sx = e.clientX; sl = track.scrollLeft; });
+  window.addEventListener('pointermove', function(e){ if(!down) return; var dx = e.clientX - sx; if(Math.abs(dx) > 4){ moved = true; track.classList.add('dragging'); } track.scrollLeft = sl - dx; });
+  window.addEventListener('pointerup', function(){ if(!down) return; down = false; track.classList.remove('dragging'); });
+  update();
+
+  /* audience paths preselect the form */
+  document.querySelectorAll('[data-path]').forEach(function(a){
+    a.addEventListener('click', function(){
+      var r = document.querySelector('input[name="path"][value="' + a.dataset.path + '"]');
+      if(r) r.checked = true;
+    });
+  });
+
+  /* concept dialog */
+  var dlg = document.getElementById('concept');
+  document.getElementById('intro-form').addEventListener('submit', function(e){
+    e.preventDefault();
+    if(dlg.showModal) dlg.showModal(); else alert('This is a concept. Marlowe Vance Family Office is a fictional firm; nothing you typed was sent or kept.');
+  });
+})();
+</script>
+<div popover id="note" class="rf-note" role="dialog" aria-labelledby="note-k"><p class="rf-note-k" id="note-k">Concept site</p><p id="note-t">This is a concept site for a fictional firm.</p><button type="button" popovertarget="note" popovertargetaction="hide">Close</button></div>
+<script>(function(){var n=document.getElementById("note"),t=document.getElementById("note-t");if(!n||!n.showPopover)return;document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href="#note"]');if(!a)return;e.preventDefault();t.textContent=a.getAttribute("data-note");n.showPopover();n.querySelector("button").focus()})})();</script>
+</body>
+</html>

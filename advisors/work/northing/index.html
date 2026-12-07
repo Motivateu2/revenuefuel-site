@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Northing Family Office, Minneapolis (concept site)</title>
+<meta name="description" content="Concept site for an invented firm. Northing is a multi-family office in Minneapolis that serves thirty-eight families across generations.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f3f2ee">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<script>document.documentElement.className="js"</script>
+<link rel="preload" href="fonts/eb-garamond-normal-400-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/ysabeau-office-normal-1-1000-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/cormorant-garamond-600-digits.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"EB Garamond";font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/eb-garamond-normal-400-800-latin.woff2) format("woff2")}
+@font-face{font-family:"Ysabeau Office";font-style:normal;font-weight:1 1000;font-display:swap;src:url(fonts/ysabeau-office-normal-1-1000-latin.woff2) format("woff2")}
+/* old-style figures for the reading serif: digits only */
+@font-face{font-family:"Northing Figures";font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/cormorant-garamond-600-digits.woff2) format("woff2");unicode-range:U+30-39;size-adjust:104%}
+@font-face{font-family:"Northing Serif Fallback";src:local("Times New Roman"),local("Times");size-adjust:93.5%}
+@font-face{font-family:"Northing Sans Fallback";src:local("Arial"),local("Helvetica Neue");size-adjust:94.4%}
+
+:root{
+  --paper:#fcfcfa; --grey:#f3f2ee; --ink:#34332f; --ink2:#67655f;
+  --accent:#36597b; --soft:#a3b3c1; --field:#6f879c; --rule:#bfc9d2; --rule2:#dbe1e6;
+  --m:clamp(32px,4.4444vw,64px); --g:32px; --W:min(1312px,100vw - 2*var(--m));
+  --x:calc(25% - var(--g)*.75);   /* the vertical rule: the right edge of column three */
+  --s:calc(var(--W)/1312);        /* one unit of the bridge drawing */
+  --pt:96px; --pad:96px; --hd:124px;
+  --serif:"Northing Figures","EB Garamond","Northing Serif Fallback",Georgia,"Times New Roman",serif;
+  --sans:"Ysabeau Office","Northing Sans Fallback",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --out:cubic-bezier(.22,.61,.36,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:430 20px/30px var(--serif);font-kerning:normal;font-optical-sizing:auto;text-rendering:optimizeLegibility}
+h1,h2,h3,p,ul,ol,dl,dt,dd,figure{margin:0;padding:0}
+h1,h2,h3{font-weight:400}
+ul,ol{list-style:none}
+p,dd{text-wrap:pretty}
+svg{display:block}
+::selection{background:#d9e1e8;color:var(--ink)}
+.nb{white-space:nowrap}
+
+/* interface voice: one sans at 14 */
+.s,.lab,.note,.nav,.concept,.cap,.def,.date,.cn,.months,.strip,label,dt,.ft{font-family:var(--sans);font-size:14px;line-height:20px;letter-spacing:.012em;font-weight:450}
+
+/* links. The one action and links inside text are the accent, underlined.
+   Everything that only moves you about the page is ink, and takes its hairline on hover or focus. */
+a,.lk{color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.26em;text-decoration-color:currentColor;transition:color .2s ease,text-decoration-color .2s ease}
+a:hover,.lk:hover{color:var(--ink)}
+a.q{color:var(--ink);text-decoration-color:transparent}
+a.q:hover,a.q:focus-visible{color:var(--ink);text-decoration-color:var(--field)}
+a.q2{color:var(--ink2)}
+a.u{text-decoration-color:var(--soft)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.lk{font:inherit;background:none;border:0;padding:0;border-radius:0;cursor:pointer;-webkit-appearance:none;appearance:none}
+.skip{position:absolute;left:var(--m);top:-60px;background:var(--paper);padding:8px 12px;z-index:10;font-family:var(--sans);font-size:14px}
+.skip:focus{top:44px}
+
+/* the sheet: twelve columns in four groups of three, one margin */
+.w{width:min(1312px,100% - 2*var(--m));margin-inline:auto}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g)}
+
+/* concept line */
+.concept{background:var(--grey);color:var(--ink2)}
+.concept p{line-height:20px;padding-block:8px;letter-spacing:.02em}
+
+/* header */
+.hd{position:relative}
+.hd__in{align-items:center;height:88px;border-bottom:1px solid var(--rule)}
+.brand{grid-column:1/span 3;display:inline-flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none;justify-self:start;min-height:44px}
+.brand svg{width:18px;height:16px;flex:none;margin-top:-2px}
+.brand__n{font-family:var(--serif);font-size:18px;line-height:1;letter-spacing:.2em;text-transform:uppercase;font-weight:400}
+.nav{grid-column:4/span 6}
+.nav ul{display:flex;gap:32px}
+.aux{grid-column:10/span 3;justify-self:end;display:flex;gap:32px;align-items:baseline;position:relative;font-family:var(--sans);font-size:14px;line-height:20px;letter-spacing:.012em;font-weight:450}
+.menu{display:none}
+
+/* hero: the title page */
+.hero{overflow-x:clip}
+.hero__in{padding-top:56px;align-items:baseline}
+.def{grid-column:1/span 3;grid-row:1;color:var(--ink2);max-width:236px}
+.def b{font-weight:inherit;color:var(--ink);display:block}
+h1,.say{font-size:clamp(40px,3.2vw,46px);line-height:1.174;font-weight:400;text-wrap:balance}
+.say{font-size:38px;line-height:46px}
+h1{grid-column:4/span 9;grid-row:1}
+.hero__p{grid-column:4/span 5;margin-top:28px}
+.act{grid-column:4/span 9;margin-top:24px}
+
+/* the picture: the bridge leaves the west bank on the first rule and runs off the right edge */
+.bridge{margin-top:48px;position:relative}
+.cap{color:var(--ink2);max-width:262px}
+.bridge .cap{margin-bottom:8px}
+.bridge__d{margin-inline:calc((100% - 100vw)/2);overflow-x:clip}
+.bridge svg{width:calc(var(--s)*3885.5);height:auto;margin-left:calc((100vw - var(--W))/2 + var(--W)*.0179 - var(--g)*.75 + .5px);overflow:visible}
+.bridge::after{content:"";position:absolute;left:0;right:calc((100% - 100vw)/2);bottom:calc(var(--s)*105.5);height:1px;background:var(--rule);pointer-events:none}
+.b,.r,.h{fill:none;stroke:var(--ink);vector-effect:non-scaling-stroke}
+.h{stroke-width:.8;stroke-opacity:.42}
+.b{stroke-width:1.1}
+.r{stroke-width:.8;stroke-opacity:.42;stroke-dasharray:7 5}
+@media (prefers-reduced-motion:no-preference){
+  .js .bridge svg{animation:draw 1.4s var(--out) .1s both}
+  @keyframes draw{from{clip-path:inset(-20px 100% -20px -1200px)}to{clip-path:inset(-20px 0 -20px -1200px)}}
+  .cn.on,.cn:target{animation:arrive .3s var(--out) both}
+  @keyframes arrive{from{opacity:0}to{opacity:1}}
+  html{scroll-behavior:smooth}
+}
+
+/* the ledger: rail, term, particulars; one pier of the bridge runs on down the page as its rule */
+.ruled{position:relative}
+.ruled::before{content:"";position:absolute;top:0;bottom:0;left:var(--x);width:1px;background:var(--rule)}
+.ruled.first::before{top:calc(var(--s)*-105.5)}
+.sec{border-top:1px solid var(--rule);padding-bottom:var(--pad);align-items:baseline}
+.sec:first-child{border-top:0;--pt:28px}
+.end .sec:first-child{--pt:96px}
+.rail{grid-column:1/span 3;position:sticky;top:calc(32px - var(--pt));padding-top:var(--pt)}
+.lab{color:var(--ink)}
+.lab span{display:inline-block;width:28px;color:var(--ink2)}
+.note{color:var(--ink2);max-width:min(236px,100% - 16px);margin-top:14px}
+.rows{grid-column:4/span 9}
+.rows>:first-child{padding-top:var(--pt)}
+.row{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));column-gap:var(--g);align-items:baseline;padding:28px 0 56px;border-top:1px solid var(--rule2)}
+.row:first-child{border-top:0}
+.row:last-child{padding-bottom:0}
+.term{grid-column:1/span 3}
+.term h3,.title,.lede,.quarters h3{font-size:30px;line-height:36px;font-weight:400;text-wrap:balance}
+.part{grid-column:4/span 5}
+.part p+p{margin-top:16px}
+
+/* an index */
+.index .row{padding:22px 0 26px}
+.index .row:last-child{padding-bottom:0}
+
+/* the year, drawn on the twelve columns as a deck and three piers */
+#year{padding-bottom:0}
+#year .rail{position:static}
+.lede{grid-column:1/span 7}
+.year{grid-column:1/-1;margin-top:88px}
+.months{border-bottom:1px solid var(--ink);padding-bottom:10px;color:var(--ink)}
+.months span{position:relative}
+.months span:not(:last-child)::after{content:"";position:absolute;right:calc(var(--g)*-1);bottom:-10px;width:1px;height:8px;background:var(--ink)}
+.quarters{padding:24px 0 var(--pad)}
+.quarters li{grid-column:span 3;position:relative;padding-right:var(--g)}
+.quarters li+li::before{content:"";position:absolute;left:calc(var(--g)*-1);top:-24px;bottom:calc(var(--pad)*-1);width:1px;background:var(--rule)}
+.quarters p{margin-top:12px}
+.strip{display:none}
+
+/* one statement and a schedule */
+.rows>.say:first-child{padding-top:calc(var(--pt) - 8px)}
+.sched{margin-top:64px;border-bottom:1px solid var(--rule2)}
+.sched div{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));column-gap:var(--g);align-items:baseline;padding:13px 0 15px;border-top:1px solid var(--rule2)}
+.sched dt{grid-column:1/span 3;color:var(--ink)}
+.sched dd{grid-column:4/span 5}
+
+/* writing */
+.titles .row{padding:24px 0 28px}
+.titles .row:last-child{padding-bottom:0}
+.title{grid-column:1/span 6}
+.title a{text-underline-offset:.2em}
+.title a.q{text-decoration-color:var(--rule)}
+.title a.q:hover,.title a.q:focus-visible{text-decoration-color:var(--field)}
+.date{grid-column:7/span 3;color:var(--ink2)}
+.date b{font-weight:inherit;color:var(--ink);display:block}
+
+/* concept notes: shown in place */
+.cn{display:none;color:var(--ink);border-left:1px solid var(--accent);padding:2px 0 2px 14px;margin-top:16px;max-width:300px;outline:0}
+.cn:target,.cn.on{display:block}
+.aux .cn{position:absolute;right:0;top:calc(100% + 12px);width:264px;margin:0;background:var(--paper);border:1px solid var(--rule);border-left-color:var(--accent);padding:12px 14px;z-index:5}
+.title+.date+.cn{grid-column:1/-1}
+.sched .cn{grid-column:4/span 5}
+
+/* the close: warm grey; the bridge arrives on the last rule */
+.end{background:var(--grey);overflow-x:clip}
+.end .w::after{content:"";position:absolute;bottom:0;right:0;left:calc((100% - 100vw)/2);height:1px;background:var(--rule)}
+.end .sec{border-top:0;padding-bottom:var(--pad);position:relative}
+.end .say{padding-bottom:80px}
+.end .say+.row{border-top:1px solid var(--rule2)}
+form{margin-top:28px}
+label{display:block;color:var(--ink2);margin-top:20px}
+input,textarea{display:block;width:100%;font:430 20px/30px var(--serif);color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--field);border-radius:0;padding:6px 0 7px;margin:0;min-height:44px;-webkit-appearance:none;appearance:none}
+textarea{resize:none;min-height:104px;field-sizing:content}
+input:focus-visible,textarea:focus-visible{outline:0;border-bottom:2px solid var(--accent);padding-bottom:6px}
+form .act{margin-top:28px}
+form .cn{max-width:none}
+.land{position:absolute;left:0;bottom:0;width:calc(var(--x) - 16px)}
+.land .cap{margin-bottom:14px;max-width:236px}
+.land__d{position:relative;height:calc(var(--s)*224.5)}
+.land svg{position:absolute;right:0;bottom:calc(var(--s)*-105.5);width:calc(var(--s)*3885.5);height:auto;overflow:visible}
+
+/* footer */
+.ft{background:var(--grey);color:var(--ink)}
+.ft__in{padding:28px 0 72px;align-items:start}
+.ft__brand{grid-column:1/span 3}
+.ft__brand .brand{min-height:20px}
+.ft__brand p{color:var(--ink2);margin-top:14px}
+.ft__links{grid-column:4/span 3}
+.ft__links li+li{margin-top:8px}
+.ft__legal{grid-column:7/span 5;color:var(--ink2)}
+.ft__legal p+p{margin-top:12px}
+.ft__base{border-top:1px solid var(--rule);padding:20px 0 28px;color:var(--ink2);align-items:baseline}
+.ft__base p:first-child{grid-column:1/span 6}
+.ft__base p:last-child{grid-column:7/span 6}
+
+.d{display:inline}
+
+/* under 1100: the navigation folds into one text link; the year becomes rows, each with its own twelve-month strip */
+@media (max-width:1099px){
+  :root{--g:24px}
+  .nav,.aux{display:none}
+  .menu{display:block;grid-column:8/span 5;justify-self:end;font-family:var(--sans);font-size:14px;line-height:20px;letter-spacing:.012em;font-weight:450}
+  .menu summary{list-style:none;cursor:pointer;color:var(--ink);min-height:44px;min-width:44px;display:flex;align-items:center;justify-content:flex-end}
+  .menu summary::-webkit-details-marker{display:none}
+  .menu summary span{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.26em;text-decoration-color:var(--soft)}
+  .menu .x,.menu[open] .o{display:none}
+  .menu[open] .x{display:inline}
+  .menu__p{position:absolute;left:0;right:0;top:100%;min-height:calc(100vh - var(--hd));min-height:calc(100dvh - var(--hd));background:var(--paper);z-index:6}
+  .menu__p ul{width:min(1312px,100% - 2*var(--m));margin-inline:auto;padding:8px 0 20px}
+  .menu__p li{border-top:1px solid var(--rule2)}
+  .menu__p li:first-child{border-top:0}
+  .menu__p a{display:block;padding:14px 0}
+  .menu__p a.q{font-family:var(--serif);font-size:30px;line-height:36px;letter-spacing:0;font-weight:400;padding:16px 0 18px}
+  .menu__p a.q2{font-family:var(--sans);font-size:14px;line-height:20px;letter-spacing:.012em;font-weight:450;padding:14px 0}
+  .menu__p .cn{margin:0 0 14px}
+  h1,.say{font-size:40px;line-height:48px}
+  .say{font-size:34px;line-height:42px}
+  .d{display:none}
+  #year{padding-bottom:var(--pad)}
+  .year .months{display:none}
+  .year{grid-column:4/span 9;margin-top:56px}
+  .quarters{display:block;padding:0}
+  .quarters li{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));column-gap:var(--g);align-items:baseline;padding:20px 0 30px;border-top:1px solid var(--rule2)}
+  .quarters li:last-child{padding-bottom:0}
+  .quarters li+li::before{display:none}
+  .strip{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-column:1/-1;margin-bottom:18px;color:var(--ink);max-width:528px}
+  .strip i{font-style:normal;height:28px;padding:9px 0 0 4px;letter-spacing:0;border-top:1px solid var(--rule);border-left:1px solid var(--rule);white-space:nowrap;overflow:visible}
+  .strip i:last-child{border-right:1px solid var(--rule)}
+  .strip i.on{border-top-color:var(--ink);border-left-color:var(--ink)}
+  .strip i.on+i:not(.on){border-left-color:var(--ink)}
+  .strip i.on:last-child{border-right-color:var(--ink)}
+  .quarters h3{grid-column:1/span 4}
+  .quarters p{grid-column:5/span 5;margin-top:0}
+  .lede{grid-column:1/-1}
+  .term{grid-column:1/span 4}
+  .part,.sched dd,.sched .cn{grid-column:5/span 5}
+  .sched dt{grid-column:1/span 4}
+  .title{grid-column:1/span 6}
+}
+/* under 900: term above particulars */
+@media (max-width:899px){
+  :root{--pt:72px;--pad:80px}
+  .end .sec:first-child{--pt:72px}
+  .row,.quarters li{display:block}
+  .row{padding-bottom:44px}
+  .part{margin-top:14px;max-width:528px}
+  .quarters p{margin-top:8px;max-width:528px}
+  .hero__p{grid-column:4/span 9;max-width:528px}
+  .term h3,.title,.lede,.quarters h3{font-size:27px;line-height:33px}
+  .date{margin-top:10px}
+  .sched div{display:block}
+  .sched dd{margin-top:2px;max-width:528px}
+  .ft__links{grid-column:4/span 9}
+  .ft__legal{grid-column:4/span 9;margin-top:32px}
+  .ft__base p:first-child,.ft__base p:last-child{grid-column:4/span 9}
+  .ft__base p:last-child{margin-top:8px}
+}
+/* narrow phone: the month strip keeps one letter per month so no label meets a rule */
+@media (max-width:559px){
+  .strip i{color:transparent;overflow:hidden}
+  .strip i::first-letter{color:var(--ink)}
+}
+/* phone: one column, no vertical rule; the bridge can be walked sideways with a finger */
+@media (max-width:639px){
+  :root{--m:20px;--pt:44px;--pad:60px;--s:.5px;--hd:100px}
+  body{font-size:19px;line-height:28px}
+  .grid{display:block}
+  .hd__in{display:flex;justify-content:space-between;height:64px}
+  .hero__in{padding-top:36px;display:flex;flex-direction:column}
+  h1,.say{font-size:30px;line-height:36px}
+  .say{font-size:27px;line-height:33px}
+  .hero__p{margin-top:16px}
+  .act{margin-top:10px}
+  .act a{display:inline-block;padding:8px 0}
+  .def{margin-top:22px;max-width:320px}
+  .bridge{margin-top:34px}
+  .bridge .cap,.land .cap{max-width:none}
+  .bridge .cap{margin-bottom:0}
+  .bridge__d{overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .bridge__d::-webkit-scrollbar{display:none}
+  .bridge svg{margin-left:calc(var(--m) - var(--s)*127.5);margin-right:20px}
+  .bridge::after{left:calc(var(--m)*-1);right:calc(var(--m)*-1)}
+  .ruled::before{display:none}
+  .sec:first-child{--pt:16px}
+  .end .sec:first-child{--pt:44px}
+  .rail{position:static}
+  .lab span{width:22px}
+  .note{max-width:none;margin-top:8px}
+  .rows>:first-child{padding-top:24px}
+  .row,.index .row,.titles .row{padding:20px 0 30px}
+  .term h3,.title,.lede,.quarters h3{font-size:24px;line-height:30px}
+  .part{margin-top:10px}
+  .part p+p{margin-top:14px}
+  .title a{display:inline-block;padding:7px 0}
+  .titles .row{padding:14px 0 22px}
+  .titles .row:first-child{padding-top:18px}
+  .date{margin-top:2px}
+  .year{margin-top:32px}
+  .quarters li{padding:20px 0 28px}
+  .strip{margin-bottom:14px}
+  .rows>.say:first-child{padding-top:24px}
+  .sched{margin-top:32px}
+  .end .sec{padding-bottom:0}
+  .end .say{padding-bottom:32px}
+  input,textarea{font-size:19px;line-height:28px;min-height:48px}
+  textarea{min-height:104px}
+  form .lk{min-height:44px;min-width:44px;text-align:left}
+  .land{position:static;width:auto;margin-top:56px}
+  .land .cap{margin-bottom:0}
+  .ft__in{padding-bottom:48px}
+  .ft__links{margin-top:32px}
+  .ft__links li+li{margin-top:0}
+  .ft__links a{display:inline-block;padding:12px 0}
+  .ft__legal{margin-top:24px}
+  .ft__base p:last-child{margin-top:12px}
+  .ft__base a{display:inline-block;padding:12px 0}
+  .skip{left:12px}
+}
+</style>
+<script src="/rf-track.js" defer></script>
+</head>
+<body id="top">
+<header class="hd">
+  <a class="skip" href="#main">Skip to the text</a>
+  <div class="concept"><p class="w">Concept · An invented firm · Design by Revenue Fuel</p></div>
+  <div class="w grid hd__in">
+    <a class="brand" href="#top" aria-label="Northing Family Office, top of page">
+      <svg viewBox="0 0 18 16" aria-hidden="true"><path d="M9 1.2 17 15.5H1z" fill="none" stroke="currentColor"/><circle cx="9" cy="10.7" r="1.25" fill="currentColor"/></svg>
+      <span class="brand__n">Northing</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <ul>
+        <li><a class="q" href="#year">The year</a></li>
+        <li><a class="q" href="#families">The families</a></li>
+        <li><a class="q" href="#work">The work</a></li>
+        <li><a class="q" href="#fees">Fees</a></li>
+        <li><a class="q" href="#writing">Writing</a></li>
+      </ul>
+    </nav>
+    <div class="aux">
+      <a class="q q2" href="#n-login">Client login</a>
+      <a href="#introductions">Request an introduction</a>
+      <p class="cn" id="n-login" tabindex="-1">Concept site: this would open the families’ secure reporting portal.</p>
+    </div>
+    <details class="menu">
+      <summary><span class="o">Menu</span><span class="x">Close</span></summary>
+      <nav class="menu__p" aria-label="Menu">
+        <ul>
+          <li><a class="q" href="#year">The year</a></li>
+          <li><a class="q" href="#families">The families</a></li>
+          <li><a class="q" href="#work">The work</a></li>
+          <li><a class="q" href="#fees">Fees</a></li>
+          <li><a class="q" href="#writing">Writing</a></li>
+          <li><a href="#introductions">Request an introduction</a></li>
+          <li><a class="q q2" href="#n-login-m">Client login</a><p class="cn" id="n-login-m" tabindex="-1">Concept site: this would open the families’ secure reporting portal.</p></li>
+        </ul>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero">
+    <div class="w">
+      <div class="grid hero__in">
+        <h1>A family office for thirty-eight families <br class="d">and the grandchildren they have yet to&nbsp;meet.</h1>
+        <p class="hero__p">Northing oversees investments, coordinates tax and estate work, and helps each generation prepare the next. We have done this from one office in Minneapolis since&nbsp;1996.</p>
+        <p class="act"><a href="#introductions">Request an introduction</a></p>
+        <p class="def"><b>northing, noun</b> The distance of a point north of a fixed line. Surveyors record it so that whoever comes next can find the same&nbsp;ground.</p>
+      </div>
+      <figure class="bridge">
+        <figcaption class="cap">The Stone Arch Bridge, Minneapolis, leaving the west bank. Built for the railroad in 1883; open to walkers since&nbsp;1994.</figcaption>
+        <div class="bridge__d" id="walk"><svg viewBox="0 0 3885.5 330" width="3885.5" height="330" role="img" aria-label="Line drawing of the Stone Arch Bridge in elevation, setting out from the west bank: stone arches on tall piers, reflected in the river, standing on the rule that divides the page and running off the right edge."><g id="brg"><path class="b" d="M129.5 36.5L3855.5 36.5M129.5 44.5L3855.5 44.5M129.5 36.5L129.5 44.5M129.5 27.5L3855.5 27.5M129.5 27.5L129.5 36.5M163.5 27.5L163.5 36.5M197.5 27.5L197.5 36.5M231.5 27.5L231.5 36.5M265.5 27.5L265.5 36.5M299.5 27.5L299.5 36.5M333.5 27.5L333.5 36.5M367.5 27.5L367.5 36.5M401.5 27.5L401.5 36.5M435.5 27.5L435.5 36.5M469.5 27.5L469.5 36.5M503.5 27.5L503.5 36.5M537.5 27.5L537.5 36.5M571.5 27.5L571.5 36.5M605.5 27.5L605.5 36.5M639.5 27.5L639.5 36.5M673.5 27.5L673.5 36.5M707.5 27.5L707.5 36.5M741.5 27.5L741.5 36.5M775.5 27.5L775.5 36.5M809.5 27.5L809.5 36.5M843.5 27.5L843.5 36.5M877.5 27.5L877.5 36.5M911.5 27.5L911.5 36.5M945.5 27.5L945.5 36.5M979.5 27.5L979.5 36.5M1013.5 27.5L1013.5 36.5M1047.5 27.5L1047.5 36.5M1081.5 27.5L1081.5 36.5M1115.5 27.5L1115.5 36.5M1149.5 27.5L1149.5 36.5M1183.5 27.5L1183.5 36.5M1217.5 27.5L1217.5 36.5M1251.5 27.5L1251.5 36.5M1285.5 27.5L1285.5 36.5M1319.5 27.5L1319.5 36.5M1353.5 27.5L1353.5 36.5M1387.5 27.5L1387.5 36.5M1421.5 27.5L1421.5 36.5M1455.5 27.5L1455.5 36.5M1489.5 27.5L1489.5 36.5M1523.5 27.5L1523.5 36.5M1557.5 27.5L1557.5 36.5M1591.5 27.5L1591.5 36.5M1625.5 27.5L1625.5 36.5M1659.5 27.5L1659.5 36.5M1693.5 27.5L1693.5 36.5M1727.5 27.5L1727.5 36.5M1761.5 27.5L1761.5 36.5M1795.5 27.5L1795.5 36.5M1829.5 27.5L1829.5 36.5M1863.5 27.5L1863.5 36.5M1897.5 27.5L1897.5 36.5M1931.5 27.5L1931.5 36.5M1965.5 27.5L1965.5 36.5M1999.5 27.5L1999.5 36.5M2033.5 27.5L2033.5 36.5M2067.5 27.5L2067.5 36.5M2101.5 27.5L2101.5 36.5M2135.5 27.5L2135.5 36.5M2169.5 27.5L2169.5 36.5M2203.5 27.5L2203.5 36.5M2237.5 27.5L2237.5 36.5M2271.5 27.5L2271.5 36.5M2305.5 27.5L2305.5 36.5M2339.5 27.5L2339.5 36.5M2373.5 27.5L2373.5 36.5M2407.5 27.5L2407.5 36.5M2441.5 27.5L2441.5 36.5M2475.5 27.5L2475.5 36.5M2509.5 27.5L2509.5 36.5M2543.5 27.5L2543.5 36.5M2577.5 27.5L2577.5 36.5M2611.5 27.5L2611.5 36.5M2645.5 27.5L2645.5 36.5M2679.5 27.5L2679.5 36.5M2713.5 27.5L2713.5 36.5M2747.5 27.5L2747.5 36.5M2781.5 27.5L2781.5 36.5M2815.5 27.5L2815.5 36.5M2849.5 27.5L2849.5 36.5M2883.5 27.5L2883.5 36.5M2917.5 27.5L2917.5 36.5M2951.5 27.5L2951.5 36.5M2985.5 27.5L2985.5 36.5M3019.5 27.5L3019.5 36.5M3053.5 27.5L3053.5 36.5M3087.5 27.5L3087.5 36.5M3121.5 27.5L3121.5 36.5M3155.5 27.5L3155.5 36.5M3189.5 27.5L3189.5 36.5M3223.5 27.5L3223.5 36.5M3257.5 27.5L3257.5 36.5M3291.5 27.5L3291.5 36.5M3325.5 27.5L3325.5 36.5M3359.5 27.5L3359.5 36.5M3393.5 27.5L3393.5 36.5M3427.5 27.5L3427.5 36.5M3461.5 27.5L3461.5 36.5M3495.5 27.5L3495.5 36.5M3529.5 27.5L3529.5 36.5M3563.5 27.5L3563.5 36.5M3597.5 27.5L3597.5 36.5M3631.5 27.5L3631.5 36.5M3665.5 27.5L3665.5 36.5M3699.5 27.5L3699.5 36.5M3733.5 27.5L3733.5 36.5M3767.5 27.5L3767.5 36.5M3801.5 27.5L3801.5 36.5M3835.5 27.5L3835.5 36.5M-900 44.5L129.5 44.5M143.5 44.5L143.5 224.5M127.5 44.5L127.5 224.5M127.5 59.5L143.5 59.5M127.5 74.5L143.5 74.5M127.5 89.5L143.5 89.5M127.5 104.5L143.5 104.5M127.5 119.5L143.5 119.5M127.5 134.5L143.5 134.5M127.5 149.5L143.5 149.5M127.5 164.5L143.5 164.5M127.5 179.5L143.5 179.5M127.5 194.5L143.5 194.5M127.5 209.5L143.5 209.5M143.5 134.5A76 76 0 0 1 295.5 134.5M134.5 134.5A85 85 0 0 1 304.5 134.5M144.8 120.5L135.9 118.9M148.6 107L140.2 103.8M154.9 94.5L147.2 89.8M163.3 83.3L156.7 77.2M173.7 73.9L168.3 66.7M185.6 66.5L181.6 58.4M198.7 61.4L196.2 52.7M212.5 58.8L211.7 49.9M226.5 58.8L227.3 49.9M240.3 61.4L242.8 52.7M253.4 66.5L257.4 58.4M265.3 73.9L270.7 66.7M275.7 83.3L282.3 77.2M284.1 94.5L291.8 89.8M290.4 107L298.8 103.8M294.2 120.5L303.1 118.9M313.5 134.5A76 76 0 0 1 465.5 134.5M304.5 134.5A85 85 0 0 1 474.5 134.5M314.8 120.5L305.9 118.9M318.6 107L310.2 103.8M324.9 94.5L317.2 89.8M333.3 83.3L326.7 77.2M343.7 73.9L338.3 66.7M355.6 66.5L351.6 58.4M368.7 61.4L366.2 52.7M382.5 58.8L381.7 49.9M396.5 58.8L397.3 49.9M410.3 61.4L412.8 52.7M423.4 66.5L427.4 58.4M435.3 73.9L440.7 66.7M445.7 83.3L452.3 77.2M454.1 94.5L461.8 89.8M460.4 107L468.8 103.8M464.2 120.5L473.1 118.9M483.5 134.5A76 76 0 0 1 635.5 134.5M474.5 134.5A85 85 0 0 1 644.5 134.5M484.8 120.5L475.9 118.9M488.6 107L480.2 103.8M494.9 94.5L487.2 89.8M503.3 83.3L496.7 77.2M513.7 73.9L508.3 66.7M525.6 66.5L521.6 58.4M538.7 61.4L536.2 52.7M552.5 58.8L551.7 49.9M566.5 58.8L567.3 49.9M580.3 61.4L582.8 52.7M593.4 66.5L597.4 58.4M605.3 73.9L610.7 66.7M615.7 83.3L622.3 77.2M624.1 94.5L631.8 89.8M630.4 107L638.8 103.8M634.2 120.5L643.1 118.9M653.5 134.5A76 76 0 0 1 805.5 134.5M644.5 134.5A85 85 0 0 1 814.5 134.5M654.8 120.5L645.9 118.9M658.6 107L650.2 103.8M664.9 94.5L657.2 89.8M673.3 83.3L666.7 77.2M683.7 73.9L678.3 66.7M695.6 66.5L691.6 58.4M708.7 61.4L706.2 52.7M722.5 58.8L721.7 49.9M736.5 58.8L737.3 49.9M750.3 61.4L752.8 52.7M763.4 66.5L767.4 58.4M775.3 73.9L780.7 66.7M785.7 83.3L792.3 77.2M794.1 94.5L801.8 89.8M800.4 107L808.8 103.8M804.2 120.5L813.1 118.9M823.5 134.5A76 76 0 0 1 975.5 134.5M814.5 134.5A85 85 0 0 1 984.5 134.5M824.8 120.5L815.9 118.9M828.6 107L820.2 103.8M834.9 94.5L827.2 89.8M843.3 83.3L836.7 77.2M853.7 73.9L848.3 66.7M865.6 66.5L861.6 58.4M878.7 61.4L876.2 52.7M892.5 58.8L891.7 49.9M906.5 58.8L907.3 49.9M920.3 61.4L922.8 52.7M933.4 66.5L937.4 58.4M945.3 73.9L950.7 66.7M955.7 83.3L962.3 77.2M964.1 94.5L971.8 89.8M970.4 107L978.8 103.8M974.2 120.5L983.1 118.9M993.5 134.5A76 76 0 0 1 1145.5 134.5M984.5 134.5A85 85 0 0 1 1154.5 134.5M994.8 120.5L985.9 118.9M998.6 107L990.2 103.8M1004.9 94.5L997.2 89.8M1013.3 83.3L1006.7 77.2M1023.7 73.9L1018.3 66.7M1035.6 66.5L1031.6 58.4M1048.7 61.4L1046.2 52.7M1062.5 58.8L1061.7 49.9M1076.5 58.8L1077.3 49.9M1090.3 61.4L1092.8 52.7M1103.4 66.5L1107.4 58.4M1115.3 73.9L1120.7 66.7M1125.7 83.3L1132.3 77.2M1134.1 94.5L1141.8 89.8M1140.4 107L1148.8 103.8M1144.2 120.5L1153.1 118.9M1163.5 134.5A76 76 0 0 1 1315.5 134.5M1154.5 134.5A85 85 0 0 1 1324.5 134.5M1164.8 120.5L1155.9 118.9M1168.6 107L1160.2 103.8M1174.9 94.5L1167.2 89.8M1183.3 83.3L1176.7 77.2M1193.7 73.9L1188.3 66.7M1205.6 66.5L1201.6 58.4M1218.7 61.4L1216.2 52.7M1232.5 58.8L1231.7 49.9M1246.5 58.8L1247.3 49.9M1260.3 61.4L1262.8 52.7M1273.4 66.5L1277.4 58.4M1285.3 73.9L1290.7 66.7M1295.7 83.3L1302.3 77.2M1304.1 94.5L1311.8 89.8M1310.4 107L1318.8 103.8M1314.2 120.5L1323.1 118.9M1333.5 134.5A76 76 0 0 1 1485.5 134.5M1324.5 134.5A85 85 0 0 1 1494.5 134.5M1334.8 120.5L1325.9 118.9M1338.6 107L1330.2 103.8M1344.9 94.5L1337.2 89.8M1353.3 83.3L1346.7 77.2M1363.7 73.9L1358.3 66.7M1375.6 66.5L1371.6 58.4M1388.7 61.4L1386.2 52.7M1402.5 58.8L1401.7 49.9M1416.5 58.8L1417.3 49.9M1430.3 61.4L1432.8 52.7M1443.4 66.5L1447.4 58.4M1455.3 73.9L1460.7 66.7M1465.7 83.3L1472.3 77.2M1474.1 94.5L1481.8 89.8M1480.4 107L1488.8 103.8M1484.2 120.5L1493.1 118.9M1503.5 96.5L1825.5 96.5M1503.5 90.5L1825.5 90.5M1503.5 44.5L1503.5 96.5M1530.3 44.5L1530.3 96.5M1557.2 44.5L1557.2 96.5M1584 44.5L1584 96.5M1610.8 44.5L1610.8 96.5M1637.7 44.5L1637.7 96.5M1664.5 44.5L1664.5 96.5M1691.3 44.5L1691.3 96.5M1718.2 44.5L1718.2 96.5M1745 44.5L1745 96.5M1771.8 44.5L1771.8 96.5M1798.7 44.5L1798.7 96.5M1825.5 44.5L1825.5 96.5M1503.5 44.5L1530.3 90.5M1530.3 90.5L1557.2 44.5M1557.2 44.5L1584 90.5M1584 90.5L1610.8 44.5M1610.8 44.5L1637.7 90.5M1637.7 90.5L1664.5 44.5M1664.5 44.5L1691.3 90.5M1691.3 90.5L1718.2 44.5M1718.2 44.5L1745 90.5M1745 90.5L1771.8 44.5M1771.8 44.5L1798.7 90.5M1798.7 90.5L1825.5 44.5M1843.5 134.5A76 76 0 0 1 1995.5 134.5M1834.5 134.5A85 85 0 0 1 2004.5 134.5M1844.8 120.5L1835.9 118.9M1848.6 107L1840.2 103.8M1854.9 94.5L1847.2 89.8M1863.3 83.3L1856.7 77.2M1873.7 73.9L1868.3 66.7M1885.6 66.5L1881.6 58.4M1898.7 61.4L1896.2 52.7M1912.5 58.8L1911.7 49.9M1926.5 58.8L1927.3 49.9M1940.3 61.4L1942.8 52.7M1953.4 66.5L1957.4 58.4M1965.3 73.9L1970.7 66.7M1975.7 83.3L1982.3 77.2M1984.1 94.5L1991.8 89.8M1990.4 107L1998.8 103.8M1994.2 120.5L2003.1 118.9M2013.5 134.5A76 76 0 0 1 2165.5 134.5M2004.5 134.5A85 85 0 0 1 2174.5 134.5M2014.8 120.5L2005.9 118.9M2018.6 107L2010.2 103.8M2024.9 94.5L2017.2 89.8M2033.3 83.3L2026.7 77.2M2043.7 73.9L2038.3 66.7M2055.6 66.5L2051.6 58.4M2068.7 61.4L2066.2 52.7M2082.5 58.8L2081.7 49.9M2096.5 58.8L2097.3 49.9M2110.3 61.4L2112.8 52.7M2123.4 66.5L2127.4 58.4M2135.3 73.9L2140.7 66.7M2145.7 83.3L2152.3 77.2M2154.1 94.5L2161.8 89.8M2160.4 107L2168.8 103.8M2164.2 120.5L2173.1 118.9M2183.5 134.5A76 76 0 0 1 2335.5 134.5M2174.5 134.5A85 85 0 0 1 2344.5 134.5M2184.8 120.5L2175.9 118.9M2188.6 107L2180.2 103.8M2194.9 94.5L2187.2 89.8M2203.3 83.3L2196.7 77.2M2213.7 73.9L2208.3 66.7M2225.6 66.5L2221.6 58.4M2238.7 61.4L2236.2 52.7M2252.5 58.8L2251.7 49.9M2266.5 58.8L2267.3 49.9M2280.3 61.4L2282.8 52.7M2293.4 66.5L2297.4 58.4M2305.3 73.9L2310.7 66.7M2315.7 83.3L2322.3 77.2M2324.1 94.5L2331.8 89.8M2330.4 107L2338.8 103.8M2334.2 120.5L2343.1 118.9M2353.5 134.5A76 76 0 0 1 2505.5 134.5M2344.5 134.5A85 85 0 0 1 2514.5 134.5M2354.8 120.5L2345.9 118.9M2358.6 107L2350.2 103.8M2364.9 94.5L2357.2 89.8M2373.3 83.3L2366.7 77.2M2383.7 73.9L2378.3 66.7M2395.6 66.5L2391.6 58.4M2408.7 61.4L2406.2 52.7M2422.5 58.8L2421.7 49.9M2436.5 58.8L2437.3 49.9M2450.3 61.4L2452.8 52.7M2463.4 66.5L2467.4 58.4M2475.3 73.9L2480.7 66.7M2485.7 83.3L2492.3 77.2M2494.1 94.5L2501.8 89.8M2500.4 107L2508.8 103.8M2504.2 120.5L2513.1 118.9M2523.5 134.5A76 76 0 0 1 2675.5 134.5M2514.5 134.5A85 85 0 0 1 2684.5 134.5M2524.8 120.5L2515.9 118.9M2528.6 107L2520.2 103.8M2534.9 94.5L2527.2 89.8M2543.3 83.3L2536.7 77.2M2553.7 73.9L2548.3 66.7M2565.6 66.5L2561.6 58.4M2578.7 61.4L2576.2 52.7M2592.5 58.8L2591.7 49.9M2606.5 58.8L2607.3 49.9M2620.3 61.4L2622.8 52.7M2633.4 66.5L2637.4 58.4M2645.3 73.9L2650.7 66.7M2655.7 83.3L2662.3 77.2M2664.1 94.5L2671.8 89.8M2670.4 107L2678.8 103.8M2674.2 120.5L2683.1 118.9M2693.5 134.5A76 76 0 0 1 2845.5 134.5M2684.5 134.5A85 85 0 0 1 2854.5 134.5M2694.8 120.5L2685.9 118.9M2698.6 107L2690.2 103.8M2704.9 94.5L2697.2 89.8M2713.3 83.3L2706.7 77.2M2723.7 73.9L2718.3 66.7M2735.6 66.5L2731.6 58.4M2748.7 61.4L2746.2 52.7M2762.5 58.8L2761.7 49.9M2776.5 58.8L2777.3 49.9M2790.3 61.4L2792.8 52.7M2803.4 66.5L2807.4 58.4M2815.3 73.9L2820.7 66.7M2825.7 83.3L2832.3 77.2M2834.1 94.5L2841.8 89.8M2840.4 107L2848.8 103.8M2844.2 120.5L2853.1 118.9M2863.5 134.5A76 76 0 0 1 3015.5 134.5M2854.5 134.5A85 85 0 0 1 3024.5 134.5M2864.8 120.5L2855.9 118.9M2868.6 107L2860.2 103.8M2874.9 94.5L2867.2 89.8M2883.3 83.3L2876.7 77.2M2893.7 73.9L2888.3 66.7M2905.6 66.5L2901.6 58.4M2918.7 61.4L2916.2 52.7M2932.5 58.8L2931.7 49.9M2946.5 58.8L2947.3 49.9M2960.3 61.4L2962.8 52.7M2973.4 66.5L2977.4 58.4M2985.3 73.9L2990.7 66.7M2995.7 83.3L3002.3 77.2M3004.1 94.5L3011.8 89.8M3010.4 107L3018.8 103.8M3014.2 120.5L3023.1 118.9M3033.5 134.5A76 76 0 0 1 3185.5 134.5M3024.5 134.5A85 85 0 0 1 3194.5 134.5M3034.8 120.5L3025.9 118.9M3038.6 107L3030.2 103.8M3044.9 94.5L3037.2 89.8M3053.3 83.3L3046.7 77.2M3063.7 73.9L3058.3 66.7M3075.6 66.5L3071.6 58.4M3088.7 61.4L3086.2 52.7M3102.5 58.8L3101.7 49.9M3116.5 58.8L3117.3 49.9M3130.3 61.4L3132.8 52.7M3143.4 66.5L3147.4 58.4M3155.3 73.9L3160.7 66.7M3165.7 83.3L3172.3 77.2M3174.1 94.5L3181.8 89.8M3180.4 107L3188.8 103.8M3184.2 120.5L3193.1 118.9M3203.5 134.5A76 76 0 0 1 3355.5 134.5M3194.5 134.5A85 85 0 0 1 3364.5 134.5M3204.8 120.5L3195.9 118.9M3208.6 107L3200.2 103.8M3214.9 94.5L3207.2 89.8M3223.3 83.3L3216.7 77.2M3233.7 73.9L3228.3 66.7M3245.6 66.5L3241.6 58.4M3258.7 61.4L3256.2 52.7M3272.5 58.8L3271.7 49.9M3286.5 58.8L3287.3 49.9M3300.3 61.4L3302.8 52.7M3313.4 66.5L3317.4 58.4M3325.3 73.9L3330.7 66.7M3335.7 83.3L3342.3 77.2M3344.1 94.5L3351.8 89.8M3350.4 107L3358.8 103.8M3354.2 120.5L3363.1 118.9M3373.5 134.5A76 76 0 0 1 3525.5 134.5M3364.5 134.5A85 85 0 0 1 3534.5 134.5M3374.8 120.5L3365.9 118.9M3378.6 107L3370.2 103.8M3384.9 94.5L3377.2 89.8M3393.3 83.3L3386.7 77.2M3403.7 73.9L3398.3 66.7M3415.6 66.5L3411.6 58.4M3428.7 61.4L3426.2 52.7M3442.5 58.8L3441.7 49.9M3456.5 58.8L3457.3 49.9M3470.3 61.4L3472.8 52.7M3483.4 66.5L3487.4 58.4M3495.3 73.9L3500.7 66.7M3505.7 83.3L3512.3 77.2M3514.1 94.5L3521.8 89.8M3520.4 107L3528.8 103.8M3524.2 120.5L3533.1 118.9M3543.5 96.5A38 38 0 0 1 3619.5 96.5M3537.5 96.5A44 44 0 0 1 3625.5 96.5M3545.8 83.5L3540.2 81.5M3552.4 72.1L3547.8 68.2M3562.5 63.6L3559.5 58.4M3574.9 59.1L3573.9 53.2M3588.1 59.1L3589.1 53.2M3600.5 63.6L3603.5 58.4M3610.6 72.1L3615.2 68.2M3617.2 83.5L3622.8 81.5M3633.5 96.5A38 38 0 0 1 3709.5 96.5M3627.5 96.5A44 44 0 0 1 3715.5 96.5M3635.8 83.5L3630.2 81.5M3642.4 72.1L3637.8 68.2M3652.5 63.6L3649.5 58.4M3664.9 59.1L3663.9 53.2M3678.1 59.1L3679.1 53.2M3690.5 63.6L3693.5 58.4M3700.6 72.1L3705.2 68.2M3707.2 83.5L3712.8 81.5M3723.5 96.5A38 38 0 0 1 3799.5 96.5M3717.5 96.5A44 44 0 0 1 3805.5 96.5M3725.8 83.5L3720.2 81.5M3732.4 72.1L3727.8 68.2M3742.5 63.6L3739.5 58.4M3754.9 59.1L3753.9 53.2M3768.1 59.1L3769.1 53.2M3780.5 63.6L3783.5 58.4M3790.6 72.1L3795.2 68.2M3797.2 83.5L3802.8 81.5M295.5 134.5L295.5 224.5M313.5 134.5L313.5 224.5M292.5 134.5L316.5 134.5M292.5 140.5L316.5 140.5M292.5 134.5L292.5 140.5M316.5 134.5L316.5 140.5M295.5 154.5L313.5 154.5M295.5 168.5L313.5 168.5M295.5 182.5L313.5 182.5M290.5 198.5L318.5 198.5M290.5 198.5L290.5 224.5M318.5 198.5L318.5 224.5M304.5 27.5L304.5 13M301.3 9.8a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0M465.5 134.5L465.5 224.5M483.5 134.5L483.5 224.5M462.5 134.5L486.5 134.5M462.5 140.5L486.5 140.5M462.5 134.5L462.5 140.5M486.5 134.5L486.5 140.5M465.5 154.5L483.5 154.5M465.5 168.5L483.5 168.5M465.5 182.5L483.5 182.5M460.5 198.5L488.5 198.5M460.5 198.5L460.5 224.5M488.5 198.5L488.5 224.5M474.5 27.5L474.5 13M471.3 9.8a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0M635.5 134.5L635.5 224.5M653.5 134.5L653.5 224.5M632.5 134.5L656.5 134.5M632.5 140.5L656.5 140.5M632.5 134.5L632.5 140.5M656.5 134.5L656.5 140.5M635.5 154.5L653.5 154.5M635.5 168.5L653.5 168.5M635.5 182.5L653.5 182.5M630.5 198.5L658.5 198.5M630.5 198.5L630.5 224.5M658.5 198.5L658.5 224.5M644.5 27.5L644.5 13M641.3 9.8a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0M805.5 134.5L805.5 224.5M823.5 134.5L823.5 224.5M802.5 134.5L826.5 134.5M802.5 140.5L826.5 140.5M802.5 134.5L802.5 140.5M826.5 134.5L826.5 140.5M805.5 154.5L823.5 154.5M805.5 168.5L823.5 168.5M805.5 182.5L823.5 182.5M800.5 198.5L828.5 198.5M800.5 198.5L800.5 224.5M828.5 198.5L828.5 224.5M814.5 27.5L814.5 13M811.3 9.8a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0M975.5 134.5L975.5 224.5M993.5 134.5L993.5 224.5M972.5 134.5L996.5 134.5M972.5 140.5L996.5 140.5M972.5 134.5L972.5 140.5M996.5 134.5L996.5 140.5M975.5 154.5L993.5 154.5M975.5 168.5L993.5 168.5M975.5 182.5L993.5 182.5M970.5 198.5L998.5 198.5M970.5 198.5L970.5 224.5M998.5 198.5L998.5 224.5M984.5 27.5L984.5 13M981.3 9.8a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0M1145.5 134.5L1145.5 224.5M1163.5 134.5L1163.5 224.5M1142.5 134.5L1166.5 134.5M1142.5 140.5L1166.5 140.5M1142.5 134.5L1142.5 140.5M1166.5 134.5L1166.5 140.5M1145.5 154.5L1163.5 154.5M1145.5 168.5L1163.5 168.5M1145.5 182.5L1163.5 182.5M1140.5 198.5L1168.5 198.5M1140.5 198.5L1140.5 224.5M1168.5 198.5L1168.5 224.5M1154.5 27.5L1154.5 13M1151.3 9.8a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0M1315.5 134.5L1315.5 224.5M1333.5 134.5L1333.5 224.5M1312.5 134.5L1336.5 134.5M1312.5 140.5L1336.5 140.5M1312.5 134.5L1312.5 140.5M1336.5 134.5L1336.5 140.5M1315.5 154.5L1333.5 154.5M1315.5 168.5L1333.5 168.5M1315.5 182.5L1333.5 182.5M1310.5 198.5L1338.5 198.5M1310.5 198.5L1310.5 224.5M1338.5 198.5L1338.5 224.5M1324.5 27.5L1324.5 13M1321.3 9.8a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0M1485.5 134.5L1485.5 224.5M1503.5 96.5L1503.5 224.5M1482.5 134.5L1506.5 134.5M1482.5 140.5L1506.5 140.5M1482.5 134.5L1482.5 140.5M1506.5 134.5L1506.5 140.5M1485.5 154.5L1503.5 154.5M1485.5 168.5L1503.5 168.5M1485.5 182.5L1503.5 182.5M1480.5 198.5L1508.5 198.5M1480.5 198.5L1480.5 224.5M1508.5 198.5L1508.5 224.5M1494.5 27.5L1494.5 13M1491.3 9.8a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0M1825.5 96.5L1825.5 224.5M1843.5 134.5L1843.5 224.5M1822.5 134.5L1846.5 134.5M1822.5 140.5L1846.5 140.5M1822.5 134.5L1822.5 140.5M1846.5 134.5L1846.5 140.5M1825.5 154.5L1843.5 154.5M1825.5 168.5L1843.5 168.5M1825.5 182.5L1843.5 182.5M1820.5 198.5L1848.5 198.5M1820.5 198.5L1820.5 224.5M1848.5 198.5L1848.5 224.5M1834.5 27.5L1834.5 13M1831.3 9.8a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0M1995.5 134.5L1995.5 224.5M2013.5 134.5L2013.5 224.5M1992.5 134.5L2016.5 134.5M1992.5 140.5L2016.5 140.5M1992.5 134.5L1992.5 140.5M2016.5 134.5L2016.5 140.5M1995.5 154.5L2013.5 154.5M1995.5 168.5L2013.5 168.5M1995.5 182.5L2013.5 182.5M1990.5 198.5L2018.5 198.5M1990.5 198.5L1990.5 224.5M2018.5 198.5L2018.5 224.5M2004.5 27.5L2004.5 13M2001.3 9.8a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0M2165.5 134.5L2165.5 224.5M2183.5 134.5L2183.5 224.5M2162.5 134.5L2186.5 134.5M2162.5 140.5L2186.5 140.5M2162.5 134.5L2162.5 140.5M2186.5 134.5L2186.5 140.5M2165.5 154.5L2183.5 154.5M2165.5 168.5L2183.5 168.5M2165.5 182.5L2183.5 182.5M2160.5 198.5L2188.5 198.5M2160.5 198.5L2160.5 224.5M2188.5 198.5L2188.5 224.5M2174.5 27.5L2174.5 13M2171.3 9.8a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0M2335.5 134.5L2335.5 224.5M2353.5 134.5L2353.5 224.5M2332.5 134.5L2356.5 134.5M2332.5 140.5L2356.5 140.5M2332.5 134.5L2332.5 140.5M2356.5 134.5L2356.5 140.5M2335.5 154.5L2353.5 154.5M2335.5 168.5L2353.5 168.5M2335.5 182.5L2353.5 182.5M2330.5 198.5L2358.5 198.5M2330.5 198.5L2330.5 224.5M2358.5 198.5L2358.5 224.5M2344.5 27.5L2344.5 13M2341.3 9.8a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0M2505.5 134.5L2505.5 224.5M2523.5 134.5L2523.5 224.5M2502.5 134.5L2526.5 134.5M2502.5 140.5L2526.5 140.5M2502.5 134.5L2502.5 140.5M2526.5 134.5L2526.5 140.5M2505.5 154.5L2523.5 154.5M2505.5 168.5L2523.5 168.5M2505.5 182.5L2523.5 182.5M2500.5 198.5L2528.5 198.5M2500.5 198.5L2500.5 224.5M2528.5 198.5L2528.5 224.5M2514.5 27.5L2514.5 13M2511.3 9.8a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0M2675.5 134.5L2675.5 224.5M2693.5 134.5L2693.5 224.5M2672.5 134.5L2696.5 134.5M2672.5 140.5L2696.5 140.5M2672.5 134.5L2672.5 140.5M2696.5 134.5L2696.5 140.5M2675.5 154.5L2693.5 154.5M2675.5 168.5L2693.5 168.5M2675.5 182.5L2693.5 182.5M2670.5 198.5L2698.5 198.5M2670.5 198.5L2670.5 224.5M2698.5 198.5L2698.5 224.5M2684.5 27.5L2684.5 13M2681.3 9.8a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0M2845.5 134.5L2845.5 224.5M2863.5 134.5L2863.5 224.5M2842.5 134.5L2866.5 134.5M2842.5 140.5L2866.5 140.5M2842.5 134.5L2842.5 140.5M2866.5 134.5L2866.5 140.5M2845.5 154.5L2863.5 154.5M2845.5 168.5L2863.5 168.5M2845.5 182.5L2863.5 182.5M2840.5 198.5L2868.5 198.5M2840.5 198.5L2840.5 224.5M2868.5 198.5L2868.5 224.5M2854.5 27.5L2854.5 13M2851.3 9.8a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0M3015.5 134.5L3015.5 224.5M3033.5 134.5L3033.5 224.5M3012.5 134.5L3036.5 134.5M3012.5 140.5L3036.5 140.5M3012.5 134.5L3012.5 140.5M3036.5 134.5L3036.5 140.5M3015.5 154.5L3033.5 154.5M3015.5 168.5L3033.5 168.5M3015.5 182.5L3033.5 182.5M3010.5 198.5L3038.5 198.5M3010.5 198.5L3010.5 224.5M3038.5 198.5L3038.5 224.5M3024.5 27.5L3024.5 13M3021.3 9.8a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0M3185.5 134.5L3185.5 224.5M3203.5 134.5L3203.5 224.5M3182.5 134.5L3206.5 134.5M3182.5 140.5L3206.5 140.5M3182.5 134.5L3182.5 140.5M3206.5 134.5L3206.5 140.5M3185.5 154.5L3203.5 154.5M3185.5 168.5L3203.5 168.5M3185.5 182.5L3203.5 182.5M3180.5 198.5L3208.5 198.5M3180.5 198.5L3180.5 224.5M3208.5 198.5L3208.5 224.5M3194.5 27.5L3194.5 13M3191.3 9.8a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0M3355.5 134.5L3355.5 224.5M3373.5 134.5L3373.5 223.2M3352.5 134.5L3376.5 134.5M3352.5 140.5L3376.5 140.5M3352.5 134.5L3352.5 140.5M3376.5 134.5L3376.5 140.5M3355.5 154.5L3373.5 154.5M3355.5 168.5L3373.5 168.5M3355.5 182.5L3373.5 182.5M3350.5 197.2L3378.5 197.2M3350.5 197.2L3350.5 224.5M3378.5 197.2L3378.5 224.5M3364.5 27.5L3364.5 13M3361.3 9.8a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0M3525.5 134.5L3525.5 185.1M3543.5 96.5L3543.5 179.3M3522.5 134.5L3546.5 134.5M3522.5 140.5L3546.5 140.5M3522.5 134.5L3522.5 140.5M3546.5 134.5L3546.5 140.5M3525.5 154.5L3543.5 154.5M3525.5 168.5L3543.5 168.5M3534.5 27.5L3534.5 13M3531.3 9.8a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0M3619.5 96.5L3619.5 154.1M3633.5 96.5L3633.5 149.5M3616.5 96.5L3636.5 96.5M3616.5 102.5L3636.5 102.5M3616.5 96.5L3616.5 102.5M3636.5 96.5L3636.5 102.5M3619.5 116.5L3633.5 116.5M3619.5 130.5L3633.5 130.5M3626.5 27.5L3626.5 13M3623.3 9.8a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0M3709.5 96.5L3709.5 126.9M3723.5 96.5L3723.5 123.3M3706.5 96.5L3726.5 96.5M3706.5 102.5L3726.5 102.5M3706.5 96.5L3706.5 102.5M3726.5 96.5L3726.5 102.5M3709.5 116.5L3723.5 116.5M3716.5 27.5L3716.5 13M3713.3 9.8a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0M3799.5 96.5L3799.5 108.5M3364.5 224.5L3372.7 223.3L3380.9 222.1L3389.1 220.7L3397.2 219.2L3405.4 217.6L3413.6 215.9L3421.8 214.1L3430 212.2L3438.2 210.3L3446.3 208.2L3454.5 206.1L3462.7 203.9L3470.9 201.6L3479.1 199.3L3487.2 196.9L3495.4 194.4L3503.6 191.9L3511.8 189.4L3520 186.8L3528.2 184.2L3536.3 181.6L3544.5 178.9L3552.7 176.2L3560.9 173.5L3569.1 170.8L3577.3 168.1L3585.4 165.4L3593.6 162.6L3601.8 159.9L3610 157.2L3618.2 154.5L3626.4 151.8L3634.6 149.2L3642.7 146.6L3650.9 144L3659.1 141.4L3667.3 138.9L3675.5 136.5L3683.7 134.1L3691.8 131.8L3700 129.5L3708.2 127.3L3716.4 125.1L3724.6 123.1L3732.8 121.1L3740.9 119.2L3749.1 117.4L3757.3 115.7L3765.5 114L3773.7 112.5L3781.8 111.1L3790 109.8L3798.2 108.7L3806.4 100.6L3814.6 91.3L3822.8 81.9L3830.9 72.6L3839.1 63.2L3847.3 53.9L3855.5 44.5L3879.5 44.5"/><path class="h" d="M-890 48.5L-896 56.5M-877 48.5L-883 56.5M-864 48.5L-870 56.5M-851 48.5L-857 56.5M-838 48.5L-844 56.5M-825 48.5L-831 56.5M-812 48.5L-818 56.5M-799 48.5L-805 56.5M-786 48.5L-792 56.5M-773 48.5L-779 56.5M-760 48.5L-766 56.5M-747 48.5L-753 56.5M-734 48.5L-740 56.5M-721 48.5L-727 56.5M-708 48.5L-714 56.5M-695 48.5L-701 56.5M-682 48.5L-688 56.5M-669 48.5L-675 56.5M-656 48.5L-662 56.5M-643 48.5L-649 56.5M-630 48.5L-636 56.5M-617 48.5L-623 56.5M-604 48.5L-610 56.5M-591 48.5L-597 56.5M-578 48.5L-584 56.5M-565 48.5L-571 56.5M-552 48.5L-558 56.5M-539 48.5L-545 56.5M-526 48.5L-532 56.5M-513 48.5L-519 56.5M-500 48.5L-506 56.5M-487 48.5L-493 56.5M-474 48.5L-480 56.5M-461 48.5L-467 56.5M-448 48.5L-454 56.5M-435 48.5L-441 56.5M-422 48.5L-428 56.5M-409 48.5L-415 56.5M-396 48.5L-402 56.5M-383 48.5L-389 56.5M-370 48.5L-376 56.5M-357 48.5L-363 56.5M-344 48.5L-350 56.5M-331 48.5L-337 56.5M-318 48.5L-324 56.5M-305 48.5L-311 56.5M-292 48.5L-298 56.5M-279 48.5L-285 56.5M-266 48.5L-272 56.5M-253 48.5L-259 56.5M-240 48.5L-246 56.5M-227 48.5L-233 56.5M-214 48.5L-220 56.5M-201 48.5L-207 56.5M-188 48.5L-194 56.5M-175 48.5L-181 56.5M-162 48.5L-168 56.5M-149 48.5L-155 56.5M-136 48.5L-142 56.5M-123 48.5L-129 56.5M-110 48.5L-116 56.5M-97 48.5L-103 56.5M-84 48.5L-90 56.5M-71 48.5L-77 56.5M-58 48.5L-64 56.5M-45 48.5L-51 56.5M-32 48.5L-38 56.5M-19 48.5L-25 56.5M-6 48.5L-12 56.5M7 48.5L1 56.5M20 48.5L14 56.5M33 48.5L27 56.5M46 48.5L40 56.5M59 48.5L53 56.5M72 48.5L66 56.5M85 48.5L79 56.5M98 48.5L92 56.5M111 48.5L105 56.5M3404.5 221.8L3398.5 229.8M3417.5 219.1L3411.5 227.1M3430.5 216.1L3424.5 224.1M3443.5 212.9L3437.5 220.9M3456.5 209.5L3450.5 217.5M3469.5 206L3463.5 214M3482.5 202.3L3476.5 210.3M3495.5 198.4L3489.5 206.4M3508.5 194.4L3502.5 202.4M3521.5 190.4L3515.5 198.4M3534.5 186.2L3528.5 194.2M3547.5 181.9L3541.5 189.9M3560.5 177.7L3554.5 185.7M3573.5 173.3L3567.5 181.3M3586.5 169L3580.5 177M3599.5 164.7L3593.5 172.7M3612.5 160.4L3606.5 168.4M3625.5 156.1L3619.5 164.1M3638.5 151.9L3632.5 159.9M3651.5 147.8L3645.5 155.8M3664.5 143.8L3658.5 151.8M3677.5 139.9L3671.5 147.9M3690.5 136.1L3684.5 144.1M3703.5 132.5L3697.5 140.5M3716.5 129.1L3710.5 137.1M3729.5 125.9L3723.5 133.9M3742.5 122.8L3736.5 130.8M3755.5 120L3749.5 128M3768.5 117.5L3762.5 125.5M3781.5 115.2L3775.5 123.2M3794.5 113.2L3788.5 121.2M3807.5 103.4L3801.5 111.4M3820.5 88.5L3814.5 96.5M3833.5 73.6L3827.5 81.6M3846.5 58.8L3840.5 66.8M3859.5 48.5L3853.5 56.5M3872.5 48.5L3866.5 56.5"/></g><path class="r" d="M143.5 262.3A76 31.9 0 0 0 295.5 262.3M313.5 262.3A76 31.9 0 0 0 465.5 262.3M483.5 262.3A76 31.9 0 0 0 635.5 262.3M653.5 262.3A76 31.9 0 0 0 805.5 262.3M823.5 262.3A76 31.9 0 0 0 975.5 262.3M993.5 262.3A76 31.9 0 0 0 1145.5 262.3M1163.5 262.3A76 31.9 0 0 0 1315.5 262.3M1333.5 262.3A76 31.9 0 0 0 1485.5 262.3M1503.5 278.3L1825.5 278.3M1843.5 262.3A76 31.9 0 0 0 1995.5 262.3M2013.5 262.3A76 31.9 0 0 0 2165.5 262.3M2183.5 262.3A76 31.9 0 0 0 2335.5 262.3M2353.5 262.3A76 31.9 0 0 0 2505.5 262.3M2523.5 262.3A76 31.9 0 0 0 2675.5 262.3M2693.5 262.3A76 31.9 0 0 0 2845.5 262.3M2863.5 262.3A76 31.9 0 0 0 3015.5 262.3M3033.5 262.3A76 31.9 0 0 0 3185.5 262.3M3203.5 262.3A76 31.9 0 0 0 3355.5 262.3M290.5 227.5L290.5 238.4M318.5 227.5L318.5 238.4M295.5 235.4L295.5 262.3M313.5 235.4L313.5 262.3M460.5 227.5L460.5 238.4M488.5 227.5L488.5 238.4M465.5 235.4L465.5 262.3M483.5 235.4L483.5 262.3M630.5 227.5L630.5 238.4M658.5 227.5L658.5 238.4M635.5 235.4L635.5 262.3M653.5 235.4L653.5 262.3M800.5 227.5L800.5 238.4M828.5 227.5L828.5 238.4M805.5 235.4L805.5 262.3M823.5 235.4L823.5 262.3M970.5 227.5L970.5 238.4M998.5 227.5L998.5 238.4M975.5 235.4L975.5 262.3M993.5 235.4L993.5 262.3M1140.5 227.5L1140.5 238.4M1168.5 227.5L1168.5 238.4M1145.5 235.4L1145.5 262.3M1163.5 235.4L1163.5 262.3M1310.5 227.5L1310.5 238.4M1338.5 227.5L1338.5 238.4M1315.5 235.4L1315.5 262.3M1333.5 235.4L1333.5 262.3M1480.5 227.5L1480.5 238.4M1508.5 227.5L1508.5 238.4M1485.5 235.4L1485.5 262.3M1503.5 235.4L1503.5 262.3M1820.5 227.5L1820.5 238.4M1848.5 227.5L1848.5 238.4M1825.5 235.4L1825.5 262.3M1843.5 235.4L1843.5 262.3M1990.5 227.5L1990.5 238.4M2018.5 227.5L2018.5 238.4M1995.5 235.4L1995.5 262.3M2013.5 235.4L2013.5 262.3M2160.5 227.5L2160.5 238.4M2188.5 227.5L2188.5 238.4M2165.5 235.4L2165.5 262.3M2183.5 235.4L2183.5 262.3M2330.5 227.5L2330.5 238.4M2358.5 227.5L2358.5 238.4M2335.5 235.4L2335.5 262.3M2353.5 235.4L2353.5 262.3M2500.5 227.5L2500.5 238.4M2528.5 227.5L2528.5 238.4M2505.5 235.4L2505.5 262.3M2523.5 235.4L2523.5 262.3M2670.5 227.5L2670.5 238.4M2698.5 227.5L2698.5 238.4M2675.5 235.4L2675.5 262.3M2693.5 235.4L2693.5 262.3M2840.5 227.5L2840.5 238.4M2868.5 227.5L2868.5 238.4M2845.5 235.4L2845.5 262.3M2863.5 235.4L2863.5 262.3M3010.5 227.5L3010.5 238.4M3038.5 227.5L3038.5 238.4M3015.5 235.4L3015.5 262.3M3033.5 235.4L3033.5 262.3M3180.5 227.5L3180.5 238.4M3208.5 227.5L3208.5 238.4M3185.5 235.4L3185.5 262.3M3203.5 235.4L3203.5 262.3M3350.5 227.5L3350.5 239M3378.5 227.5L3378.5 239M3355.5 236L3355.5 262.3M3373.5 236L3373.5 262.3M173.5 308.5L243.5 308.5M343.5 308.5L413.5 308.5M513.5 308.5L583.5 308.5M683.5 308.5L753.5 308.5M853.5 308.5L923.5 308.5M1023.5 308.5L1093.5 308.5M1193.5 308.5L1263.5 308.5M1363.5 308.5L1433.5 308.5M1533.5 308.5L1603.5 308.5M1703.5 308.5L1773.5 308.5M1873.5 308.5L1943.5 308.5M2043.5 308.5L2113.5 308.5M2213.5 308.5L2283.5 308.5M2383.5 308.5L2453.5 308.5M2553.5 308.5L2623.5 308.5M2723.5 308.5L2793.5 308.5M2893.5 308.5L2963.5 308.5M3063.5 308.5L3133.5 308.5M3233.5 308.5L3303.5 308.5M233.5 320.5L303.5 320.5M403.5 320.5L473.5 320.5M573.5 320.5L643.5 320.5M743.5 320.5L813.5 320.5M913.5 320.5L983.5 320.5M1083.5 320.5L1153.5 320.5M1253.5 320.5L1323.5 320.5M1423.5 320.5L1493.5 320.5M1593.5 320.5L1663.5 320.5M1763.5 320.5L1833.5 320.5M1933.5 320.5L2003.5 320.5M2103.5 320.5L2173.5 320.5M2273.5 320.5L2343.5 320.5M2443.5 320.5L2513.5 320.5M2613.5 320.5L2683.5 320.5M2783.5 320.5L2853.5 320.5M2953.5 320.5L3023.5 320.5M3123.5 320.5L3193.5 320.5M3293.5 320.5L3363.5 320.5"/></svg></div>
+      </figure>
+    </div>
+  </div>
+
+  <div class="w ruled first">
+    <section class="sec grid" id="year" aria-labelledby="h1x">
+      <div class="rail">
+        <h2 class="lab" id="h1x"><span>1</span>The year</h2>
+        <p class="note">Thirty-one people work at Northing, all in one office. No group of four serves more than six&nbsp;families.</p>
+      </div>
+      <div class="rows">
+        <p class="lede">A family is served by the same four people, year after year: a lead adviser, an investment officer, a planner and an&nbsp;administrator.</p>
+      </div>
+      <div class="year">
+        <div class="months grid" aria-hidden="true"><span>January</span><span>February</span><span>March</span><span>April</span><span>May</span><span>June</span><span>July</span><span>August</span><span>September</span><span>October</span><span>November</span><span>December</span></div>
+        <ol class="quarters grid">
+          <li>
+            <span class="strip" aria-hidden="true"><i class="on">Jan</i><i class="on">Feb</i><i class="on">Mar</i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            <h3>January to March</h3>
+            <p>Tax documents go to the family’s accountants. Annual gifts are made. The investment policy is read against the year&nbsp;ahead.</p>
+          </li>
+          <li>
+            <span class="strip" aria-hidden="true"><i></i><i></i><i></i><i class="on">Apr</i><i class="on">May</i><i class="on">Jun</i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            <h3>April to June</h3>
+            <p>Estate plans are reread with counsel, line by line. Titling and beneficiaries are checked against&nbsp;them.</p>
+          </li>
+          <li>
+            <span class="strip" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i class="on">Jul</i><i class="on">Aug</i><i class="on">Sep</i><i></i><i></i><i></i></span>
+            <h3>July to September</h3>
+            <p>The family meeting. Many are held at the lake, with three generations at one table. We keep the&nbsp;minutes.</p>
+          </li>
+          <li>
+            <span class="strip" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on">Oct</i><i class="on">Nov</i><i class="on">Dec</i></span>
+            <h3>October to December</h3>
+            <p>Year-end tax work and charitable gifts. Then a letter on the year: what was decided, what was done, what is still&nbsp;open.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="sec grid" id="families" aria-labelledby="h2x">
+      <div class="rail">
+        <h2 class="lab" id="h2x"><span>2</span>The families</h2>
+        <p class="note">Figures on this page are as of September&nbsp;30,&nbsp;2026.</p>
+      </div>
+      <div class="rows">
+        <div class="row">
+          <div class="term"><h3>Founders and inheritors</h3></div>
+          <div class="part">
+            <p>Most are from Minnesota and the Upper Midwest: founders who have sold a company and founders who never will, farm and timberland families, and third and fourth generations who inherited a trust along with a name. Their affairs have outgrown any one&nbsp;adviser.</p>
+          </div>
+        </div>
+        <div class="row">
+          <div class="term"><h3>From $25&nbsp;million</h3></div>
+          <div class="part">
+            <p>A relationship begins at $25&nbsp;million in investable assets. Below that, a family office is usually more structure than a family needs, and the first conversation is the place to find that&nbsp;out.</p>
+          </div>
+        </div>
+        <div class="row">
+          <div class="term"><h3>Into a fourth generation</h3></div>
+          <div class="part">
+            <p>Our longest relationship now includes great-grandchildren. We meet each generation early, so that the people who will one day decide already know the people who keep the&nbsp;records.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec grid" id="work" aria-labelledby="h3x">
+      <div class="rail">
+        <h2 class="lab" id="h3x"><span>3</span>The work</h2>
+      </div>
+      <div class="rows index">
+        <div class="row">
+          <div class="term"><h3>Investment oversight</h3></div>
+          <div class="part"><p>A written policy, outside managers chosen and watched, and one report for everything a family owns. Northing runs no funds of its own and has nothing to&nbsp;place.</p></div>
+        </div>
+        <div class="row">
+          <div class="term"><h3>Tax and estate</h3></div>
+          <div class="part"><p>We keep the calendar and sit in the room with the family’s attorneys and accountants. Minnesota taxes estates well below the federal threshold, so sequence matters&nbsp;here.</p></div>
+        </div>
+        <div class="row">
+          <div class="term"><h3>Family governance</h3></div>
+          <div class="part"><p>Family meetings, a charter where one would help, and a fair process for the questions that have no financial&nbsp;answer.</p></div>
+        </div>
+        <div class="row">
+          <div class="term"><h3>Philanthropy</h3></div>
+          <div class="part"><p>Foundations and donor-advised funds: the grant calendar, the filings, and a seat for the grandchildren when they are&nbsp;ready.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec grid" id="fees" aria-labelledby="h4x">
+      <div class="rail">
+        <h2 class="lab" id="h4x"><span>4</span>Fees</h2>
+      </div>
+      <div class="rows">
+        <p class="say">A fixed annual retainer, set by the work <br class="d">and not by the&nbsp;wealth.</p>
+        <dl class="sched">
+          <div><dt>Annual retainer</dt><dd>From $150,000, agreed in writing and billed&nbsp;quarterly.</dd></div>
+          <div><dt>Set by</dt><dd>The work a family requires: its households, trusts and entities. Not a percentage of assets, and not a charge on&nbsp;transactions.</dd></div>
+          <div><dt>Reviewed</dt><dd>With the family, every third&nbsp;year.</dd></div>
+          <div><dt>From anyone else</dt><dd>Nothing. No commissions, referral fees or payments from managers, custodians or&nbsp;insurers.</dd></div>
+          <div><dt>Billed by others</dt><dd>Managers, custodians, attorneys and accountants send their bills to the family, not to&nbsp;us.</dd></div>
+          <div><dt>Custody</dt><dd>Independent qualified custodians hold every asset in the family’s own name. Northing holds&nbsp;none.</dd></div>
+          <div><dt>In full</dt><dd>Part 2A of our <a href="#n-adv2">Form&nbsp;ADV</a>.</dd><dd class="cn" id="n-adv2" tabindex="-1">Concept site: this would link to the firm’s Form ADV.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="sec grid" id="writing" aria-labelledby="h5x">
+      <div class="rail">
+        <h2 class="lab" id="h5x"><span>5</span>Writing</h2>
+      </div>
+      <div class="rows titles">
+        <div class="row">
+          <h3 class="title"><a class="q" href="#n-w1">Who keeps the cabin?</a></h3>
+          <p class="date"><b>November 12, 2026</b>Family governance</p>
+          <p class="cn" id="n-w1" tabindex="-1">Concept site: this would open the article.</p>
+        </div>
+        <div class="row">
+          <h3 class="title"><a class="q" href="#n-w2">What a family meeting is for, and what it is&nbsp;not</a></h3>
+          <p class="date"><b>September 17, 2026</b>Family governance</p>
+          <p class="cn" id="n-w2" tabindex="-1">Concept site: this would open the article.</p>
+        </div>
+        <div class="row">
+          <h3 class="title"><a class="q" href="#n-w3">Minnesota’s estate tax, in the right&nbsp;order</a></h3>
+          <p class="date"><b>April 9, 2026</b>Tax and estate</p>
+          <p class="cn" id="n-w3" tabindex="-1">Concept site: this would open the article.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="end">
+    <div class="w ruled">
+      <section class="sec grid" id="introductions" aria-labelledby="h6x">
+        <div class="rail">
+          <h2 class="lab" id="h6x"><span>6</span>Introductions</h2>
+        </div>
+        <div class="rows">
+          <p class="say">If no one has <span class="nb">introduced us,</span> <br class="d">introduce&nbsp;yourself.</p>
+          <div class="row">
+            <div class="term"><h3>In writing</h3></div>
+            <div class="part">
+              <p>Most families reach us through someone they already trust: an attorney, an accountant, another family. Write in any case. Every note is read by a member of the firm and answered by&nbsp;telephone.</p>
+              <form action="#n-form" method="get" id="intro">
+                <label for="f1">Your name</label>
+                <input id="f1" type="text" autocomplete="name">
+                <label for="f2">Telephone or email</label>
+                <input id="f2" type="text" autocomplete="off">
+                <label for="f3">What should we know before we speak?</label>
+                <textarea id="f3" rows="3"></textarea>
+                <p class="act"><button class="lk" type="submit">Send this note</button></p>
+                <p class="cn" id="n-form" tabindex="-1">This is a concept site. Nothing was sent and nothing was kept.</p>
+              </form>
+            </div>
+          </div>
+          <div class="row">
+            <div class="term"><h3>By telephone</h3></div>
+            <div class="part">
+              <p>612 555 0117<br>Weekdays from eight to five, Central time. <span class="nb">A person answers.</span></p>
+            </div>
+          </div>
+          <div class="row">
+            <div class="term"><h3>In person</h3></div>
+            <div class="part">
+              <p>Minneapolis, Minnesota. Visits are by&nbsp;appointment.</p>
+            </div>
+          </div>
+        </div>
+        <figure class="land">
+          <figcaption class="cap">The same bridge, arriving on the east bank. The office is a short walk from&nbsp;here.</figcaption>
+          <div class="land__d"><svg viewBox="0 0 3885.5 330" width="3885.5" height="330" role="img" aria-label="The same line drawing, further along: the last arches of the bridge come in from the left edge and land on the east bank, standing on the rule above the footer."><use href="#brg"/></svg></div>
+        </figure>
+      </section>
+    </div>
+  </div>
+</main>
+
+<footer class="ft">
+  <div class="w grid ft__in">
+    <div class="ft__brand">
+      <span class="brand">
+        <svg viewBox="0 0 18 16" aria-hidden="true"><path d="M9 1.2 17 15.5H1z" fill="none" stroke="currentColor"/><circle cx="9" cy="10.7" r="1.25" fill="currentColor"/></svg>
+        <span class="brand__n">Northing</span>
+      </span>
+      <p>Northing Family Office<br>Minneapolis, Minnesota<br>44° 58′ N, 93° 16′ W</p>
+    </div>
+    <nav class="ft__links" aria-label="Regulatory and client links">
+      <ul>
+        <li><a class="q u" href="#n-adv">Form ADV</a></li>
+        <li><a class="q u" href="#n-crs">Form CRS</a></li>
+        <li><a class="q u" href="#n-priv">Privacy</a></li>
+        <li><a class="q u" href="#n-cl">Client login</a></li>
+      </ul>
+      <p class="cn" id="n-adv" tabindex="-1">Concept site: this would link to the firm’s Form ADV.</p>
+      <p class="cn" id="n-crs" tabindex="-1">Concept site: this would link to the firm’s Form CRS, its client relationship summary.</p>
+      <p class="cn" id="n-priv" tabindex="-1">Concept site: this would link to the firm’s privacy notice.</p>
+      <p class="cn" id="n-cl" tabindex="-1">Concept site: this would open the families’ secure reporting portal.</p>
+    </nav>
+    <div class="ft__legal">
+      <p>Northing Family Office, LLC is an investment adviser registered with the U.S. Securities and Exchange Commission. Registration does not imply a certain level of skill or training.</p>
+      <p>This website is for information only. It is not an offer to sell or a solicitation to buy any security, and it is not investment, tax or legal advice. Investing involves risk, including the possible loss of principal. Northing does not practice law or prepare tax returns; it works alongside each family’s own attorneys and accountants.</p>
+    </div>
+  </div>
+  <div class="w grid ft__base">
+    <p>This is a concept site for an invented firm. It is not a real adviser and offers no advice.</p>
+    <p><a class="q q2 u" href="https://revenuefuel.ai/advisors/">Powered by revenuefuel.ai</a></p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var d=document;
+  function close(){d.querySelectorAll('.cn.on').forEach(function(n){n.classList.remove('on')})}
+  function show(n){var was=n.classList.contains('on');close();if(!was){n.classList.add('on');try{n.focus({preventScroll:true})}catch(e){}}}
+  d.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href^="#"]');
+    if(!a)return;
+    var id=a.getAttribute('href').slice(1);
+    if(id.indexOf('n-')===0){var n=d.getElementById(id);if(n){e.preventDefault();show(n)}return}
+    var m=d.querySelector('.menu[open]');if(m)m.removeAttribute('open');
+  });
+  d.addEventListener('keydown',function(e){if(e.key==='Escape'){close();var m=d.querySelector('.menu[open]');if(m){m.removeAttribute('open');m.querySelector('summary').focus()}}});
+  var f=d.getElementById('intro');
+  if(f)f.addEventListener('submit',function(e){e.preventDefault();var n=d.getElementById('n-form');close();n.classList.add('on');try{n.focus({preventScroll:true})}catch(x){}});
+  /* on a phone the bridge is a strip that scrolls sideways: make it reachable by keyboard only when it scrolls */
+  var w=d.getElementById('walk');
+  function walk(){if(!w)return;if(w.scrollWidth>w.clientWidth+2&&getComputedStyle(w).overflowX==='auto'){w.tabIndex=0;w.setAttribute('role','group');w.setAttribute('aria-label','The bridge, drawn end to end. Scroll sideways to walk it.')}else{w.removeAttribute('tabindex');w.removeAttribute('role');w.removeAttribute('aria-label')}}
+  walk();addEventListener('resize',walk);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+PHOTO CREDITS - assets/people/
+All photographs sourced from Unsplash (free library, not Unsplash+) under the Unsplash License
+(https://unsplash.com/license). Fetched 6 December 2026.
+Each <slug>.jpg is 1600px wide; <slug>-900.jpg is a 900px-wide web copy of the same photo.
+
+ret.jpg / ret-900.jpg
+  Subject:      Retirees - couple in their 60s laughing over coffee on a park bench
+  Photographer: Centre for Ageing Better
+  Source:       https://unsplash.com/photos/a-man-and-a-woman-sitting-on-a-park-bench-KshCdlnfP30
+  Licence:      Unsplash License
+  Fetched:      6 December 2026
+  Note:         Cropped 8% off each side (removes a bystander's arm at the left edge).
+
+biz.jpg / biz-900.jpg
+  Subject:      Business owner - man in his 40s-50s leaning on a barrel at his vineyard, glass in hand
+  Photographer: Michael Kahn
+  Source:       https://unsplash.com/photos/a-man-stands-by-a-barrel-in-a-sunny-vineyard-SW0nN0Z3-ow
+  Licence:      Unsplash License
+  Fetched:      6 December 2026
+
+doc.jpg / doc-900.jpg
+  Subject:      Physicians - two doctors in white coats reviewing scans together by a window
+  Photographer: Accuray
+  Source:       https://unsplash.com/photos/medical-professionals-reviewing-brain-scan-5VkNa1LrS8A
+  Licence:      Unsplash License
+  Fetched:      6 December 2026
+
+exe.jpg / exe-900.jpg
+  Subject:      Executive - man around 50 in a grey suit leaning on a glass wall in a modern office
+  Photographer: Vishal Kampani
+  Source:       https://unsplash.com/photos/a-man-in-a-suit-stands-in-an-office-hallway-wDI32vR1hCs
+  Licence:      Unsplash License
+  Fetched:      6 December 2026
+
+fam.jpg / fam-900.jpg
+  Subject:      Multi-generation family - grandfather, father and two children around a dining table
+  Photographer: Jelly Marketing
+  Source:       https://unsplash.com/photos/family-gathered-around-wooden-dining-table-qYo9shxqA6g
+  Licence:      Unsplash License
+  Fetched:      6 December 2026
+
+trn.jpg / trn-900.jpg
+  Subject:      Woman in transition - woman in her 50s-60s with coffee by a window, smiling
+  Photographer: Centre for Ageing Better
+  Source:       https://unsplash.com/photos/a-woman-sitting-at-a-table-with-a-cup-of-coffee-gH1TIiLFKdU
+  Licence:      Unsplash License
+  Fetched:      6 December 2026
+
+adv.jpg / adv-900.jpg
+  Subject:      Advisor meeting - woman and man talking at a table with laptop, notebook and charts
+  Photographer: Vitaly Gariev
+  Source:       https://unsplash.com/photos/a-man-and-woman-sitting-at-a-table-with-a-laptop-M5k978V3qBc
+  Licence:      Unsplash License
+  Fetched:      6 December 2026

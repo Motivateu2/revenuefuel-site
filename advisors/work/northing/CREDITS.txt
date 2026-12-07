@@ -1,0 +1,40 @@
+The one idea: the page is a ruled ledger sheet that never raises its voice, and its one picture is a bridge: the Stone Arch Bridge, drawn large, leaves the west bank on the first rule and runs off the right edge, one of its piers carries on down the page as the margin rule, and the bridge lands on the east bank on the last rule above the footer.
+
+NORTHING FAMILY OFFICE (concept site for an invented firm)
+Design and build: Revenue Fuel, revenuefuel.ai/advisors/
+
+IMAGES
+There are no photographs and no third-party images on this page.
+
+1. Stone Arch Bridge, elevation (inline SVG; drawn once, shown twice: leaving the west bank under the hero, arriving on the east bank above the footer)
+   Source: original line drawing made for this page by Revenue Fuel, generated from a script (portfolio/northing-work/northing-bridge.py). Not traced from any photograph or drawing.
+   Subject: the Stone Arch Bridge, Minneapolis (opened to rail traffic in 1883; pedestrian and cycle use since 1994). The drawing is schematic: 21 stone arches and the steel deck-truss span, with the river arches drawn to one span and one stroke weight; its reflection in the river is a lighter broken line.
+   Author: Revenue Fuel. Licence: owned by Revenue Fuel; no third-party rights.
+   Standalone copy: assets/stone-arch-bridge.svg
+
+2. Triangle-and-point mark (header, footer, favicon)
+   Source: original mark made for this page by Revenue Fuel, after the map symbol for a survey triangulation point.
+   Author: Revenue Fuel. Licence: owned by Revenue Fuel; no third-party rights.
+   File: assets/mark.svg
+
+3. The year (section 1)
+   Twelve months set on the page's own twelve columns, drawn in CSS as a deck with three piers; under 1100px wide each quarter carries its own twelve-month strip. No image files.
+
+FONTS (self-hosted, fonts/)
+- EB Garamond (variable, weight 400 to 800, Latin subset), by Georg Duffner and Octavio Pardo.
+  Source: https://fonts.google.com/specimen/EB+Garamond
+  Licence: SIL Open Font License 1.1.
+  File: fonts/eb-garamond-normal-400-800-latin.woff2
+- Ysabeau Office (variable, Latin subset), by Christian Thalmann (Catharsis Fonts).
+  Source: https://fonts.google.com/specimen/Ysabeau+Office
+  Licence: SIL Open Font License 1.1.
+  File: fonts/ysabeau-office-normal-1-1000-latin.woff2
+- Cormorant Garamond SemiBold, the ten digits only, by Christian Thalmann (Catharsis Fonts). Used solely to give the reading serif old-style figures, which the Latin subset of EB Garamond does not carry.
+  Source: https://fonts.google.com/specimen/Cormorant+Garamond
+  Licence: SIL Open Font License 1.1.
+  File: fonts/cormorant-garamond-600-digits.woff2
+
+NOTES
+- The firm, its figures, its fees and its articles are invented. The contact form sends and stores nothing.
+- Name check, 1 December 2026: no firm named "Northing" in the SEC adviser search (adviserinfo.sec.gov); the only near result was Northington Capital Markets, Inc., an unrelated name. A web search found no advisory firm or family office using "Northing".
+- Facts stated about real things: the Stone Arch Bridge opened to rail traffic in 1883 and to walkers and cyclists in 1994; Minnesota levies a state estate tax with an exemption well below the federal one (as of 2026); Minneapolis lies at about 44 degrees 58 minutes north, 93 degrees 16 minutes west.

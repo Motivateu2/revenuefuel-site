@@ -1,0 +1,27 @@
+Coastal Mechanical Services preview: image credits
+
+THEIR OWN IMAGES
+  None. Their current site (https://coastal-mechanical.com/) is a single text-only page with no logo and no photos.
+  No Facebook, Google or other photo source for this business was found.
+
+LOGO MARK
+  The two-wave square in the header is a simple inline SVG drawn for this preview in the blue (#3C7FB8)
+  their current site uses. It is not their logo (they have no published logo).
+
+STOCK (Unsplash License; used ONLY as darkened background/mood images, never as their work, crew or shop)
+  assets/rooftop-units.jpg    Carl Wragg, "Row of white hvac units on a rooftop"
+                              https://unsplash.com/photos/row-of-white-hvac-units-on-a-rooftop-8PuhEqdwaN8
+                              (images.unsplash.com/photo-1774290331891-5d759056c68d). Hero background (grayscale, dark overlay) + og.jpg.
+  assets/mechanical-room.jpg  Paréj Richárd (@prics), "Industrial pipes with blue valves"
+                              https://unsplash.com/photos/industrial-pipes-with-blue-valves-O1hTY20ELmM
+                              (images.unsplash.com/photo-1795350724738-6a3e4e54a92e). HVACR card background + About photo panel (cropped).
+  assets/winter-rooftop.jpg   Linus Belanger, "Rooftop with hvac units and snow patches"
+                              https://unsplash.com/photos/rooftop-with-hvac-units-and-snow-patches-vvDUCfhiDpE
+                              (images.unsplash.com/photo-1771902985060-6133bb4b2eb6). Building-service band background (dark overlay).
+
+GENERATED
+  assets/og.jpg   1200x630 share image built with Pillow from rooftop-units.jpg + text (Avenir Next).
+  Coverage map    Hand-drawn schematic SVG (not to scale).
+
+FONTS
+  Red Hat Display, Red Hat Text, Red Hat Mono (Google Fonts, SIL Open Font License).

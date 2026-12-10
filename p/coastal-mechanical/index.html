@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coastal Mechanical Services · Commercial HVAC &amp; Building Automation · Stratford, CT</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Commercial HVACR, building automation and controls, with scheduled preventive maintenance and 24-hour emergency service throughout Connecticut and Westchester County.">
+<meta property="og:title" content="Coastal Mechanical Services · Commercial HVAC &amp; mechanical · Stratford, CT">
+<meta property="og:description" content="Scheduled preventive maintenance and 24-hour emergency service for HVAC systems at over 800 locations throughout Connecticut and Westchester County.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/coastal-mechanical/">
+<meta property="og:image" content="https://revenuefuel.ai/p/coastal-mechanical/assets/og.jpg">
+<meta name="theme-color" content="#0b1c2b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;600;700;800;900&family=Red+Hat+Text:wght@400;500;600&family=Red+Hat+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0b1c2b;--ink2:#102638;--panel:#13304a;--line:rgba(160,200,235,.16);
+  --blue:#3c7fb8;--sky:#7fb9e6;--ice:#e9f2fa;--paper:#f5f8fb;--text:#13212e;--muted:#5a6b7b;
+  --amber:#f2a531;--green:#4fd18b;
+  --disp:"Red Hat Display",system-ui,sans-serif;--body:"Red Hat Text",system-ui,sans-serif;--mono:"Red Hat Mono",ui-monospace,monospace;
+  --r:18px;--wrap:1180px
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--body);color:var(--text);background:var(--paper);line-height:1.6;font-size:17px;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--disp);line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 22px}
+.mono{font-family:var(--mono);letter-spacing:.04em}
+
+/* ribbon */
+.ribbon{background:#061220;color:#b9cfe2;font:500 12px/1.4 var(--body);text-align:center;padding:7px 12px;letter-spacing:.01em}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:40;background:rgba(11,28,43,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:#fff}
+.mark{width:36px;height:36px;flex:none}
+.brand b{font:800 16px/1.05 var(--disp);letter-spacing:-.01em;display:block}
+.brand small{font:500 10.5px/1.2 var(--mono);color:var(--sky);letter-spacing:.12em;text-transform:uppercase}
+.nav ul{display:none;list-style:none;gap:26px}
+.nav ul a{color:#cfe0ee;text-decoration:none;font:600 14.5px var(--body)}
+.nav ul a:hover{color:#fff}
+.navcall{display:inline-flex;align-items:center;gap:8px;background:var(--amber);color:#1b1204;text-decoration:none;font:800 14px var(--disp);padding:10px 14px;border-radius:999px;white-space:nowrap}
+.navcall svg{width:16px;height:16px}
+.navcall .num{display:none}
+
+/* hero */
+.hero{position:relative;color:#fff;background:var(--ink);overflow:hidden}
+.hero .bg{position:absolute;inset:0;background:url(assets/rooftop-units.jpg) center/cover no-repeat;filter:grayscale(1) contrast(1.1);opacity:.42}
+.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,28,43,.55) 0%,rgba(11,28,43,.82) 55%,var(--ink) 100%),linear-gradient(90deg,rgba(60,127,184,.35),transparent 60%)}
+.grid-tex{position:absolute;inset:0;background-image:linear-gradient(rgba(127,185,230,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(127,185,230,.07) 1px,transparent 1px);background-size:32px 32px;mask-image:linear-gradient(180deg,#000 0%,transparent 85%);-webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 85%)}
+.hero .wrap{position:relative;padding-top:46px;padding-bottom:54px}
+.tag{display:inline-flex;align-items:center;gap:9px;font:600 11.5px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--sky);border:1px solid rgba(127,185,230,.35);border-radius:999px;padding:8px 13px;background:rgba(11,28,43,.5)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(79,209,139,.18);animation:pulse 2.4s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(79,209,139,0)}}
+.hero h1{font-size:clamp(38px,10.4vw,76px);font-weight:900;margin:22px 0 16px;letter-spacing:-.035em}
+.hero h1 span{color:var(--sky)}
+.hero .lede{font-size:18px;color:#d3e2ef;max-width:620px}
+.ctas{display:flex;flex-direction:column;gap:12px;margin-top:28px;max-width:440px}
+.btn{display:flex;align-items:center;justify-content:center;gap:11px;text-decoration:none;border:0;cursor:pointer;border-radius:14px;font:800 17px/1.2 var(--disp);padding:17px 20px;transition:transform .15s,box-shadow .15s}
+.btn:active{transform:scale(.98)}
+.btn-call{background:var(--amber);color:#1b1204;box-shadow:0 14px 34px -12px rgba(242,165,49,.6)}
+.btn-call small{display:block;font:600 12px/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;opacity:.75}
+.btn-call .big{font-size:22px;letter-spacing:-.01em}
+.btn-call svg{width:26px;height:26px;flex:none}
+.btn-ghost{background:rgba(255,255,255,.07);color:#fff;border:1.5px solid rgba(255,255,255,.28)}
+.btn-ghost:hover{background:rgba(255,255,255,.13)}
+
+/* readouts */
+.readouts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:34px}
+.ro{background:rgba(19,48,74,.72);border:1px solid var(--line);border-radius:14px;padding:14px 14px 13px}
+.ro .k{font:600 10.5px/1.2 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--sky)}
+.ro .v{font:900 28px/1.05 var(--disp);margin-top:8px;letter-spacing:-.02em}
+.ro .s{font-size:13px;color:#a9c0d4;margin-top:4px;line-height:1.35}
+
+/* sections */
+section{padding:72px 0}
+.eyebrow{font:600 12px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--blue);display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:22px;height:2px;background:currentColor}
+h2{font-size:clamp(30px,7.4vw,48px);font-weight:900;margin:14px 0 14px}
+.sub{color:var(--muted);font-size:17.5px;max-width:640px}
+
+/* picker (BAS panel) */
+.panel-sec{background:var(--ink2);color:#fff;position:relative;overflow:hidden}
+.panel-sec .eyebrow{color:var(--sky)}
+.panel-sec .sub{color:#b5c8d9}
+.bas{margin-top:30px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(180deg,#14324d,#0f2639);overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.bas-top{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line);font:500 11.5px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#8fb2cf}
+.bas-top i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px;background:#2f4d66}
+.bas-top i:first-child{background:var(--green)}
+.points{display:grid;gap:8px;padding:14px}
+.pt{display:flex;align-items:center;gap:12px;text-align:left;width:100%;background:rgba(255,255,255,.035);border:1px solid rgba(160,200,235,.14);color:#e6f0f8;border-radius:12px;padding:13px 14px;font:600 15.5px/1.25 var(--body);cursor:pointer;transition:background .15s,border-color .15s}
+.pt .id{font:600 11px var(--mono);color:#7fa3c2;letter-spacing:.08em;flex:none;width:52px}
+.pt .st{margin-left:auto;width:10px;height:10px;border-radius:50%;background:#2c4860;flex:none;transition:background .2s}
+.pt:hover{border-color:rgba(127,185,230,.45)}
+.pt[aria-pressed="true"]{background:rgba(60,127,184,.22);border-color:var(--sky)}
+.pt[aria-pressed="true"] .st{background:var(--amber);box-shadow:0 0 10px var(--amber)}
+.readout{border-top:1px solid var(--line);padding:18px 16px 18px;min-height:150px}
+.readout .lbl{font:600 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--amber)}
+.readout h3{font-size:22px;margin:8px 0 8px}
+.readout p{color:#c3d5e5;font-size:15.5px}
+.readout .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.chip{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:10px 15px;font:700 14px var(--disp);text-decoration:none;cursor:pointer;border:0}
+.chip-a{background:var(--amber);color:#1b1204}
+.chip-b{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.3)}
+
+/* services */
+.svc-grid{display:grid;gap:16px;margin-top:34px}
+.svc{background:#fff;border:1px solid #dce6ef;border-radius:var(--r);padding:24px 22px 22px;position:relative;box-shadow:0 1px 0 rgba(16,38,56,.04),0 18px 40px -30px rgba(16,38,56,.35);scroll-margin-top:90px;transition:border-color .3s,box-shadow .3s}
+.svc.flash{border-color:var(--blue);box-shadow:0 0 0 4px rgba(60,127,184,.18),0 18px 40px -30px rgba(16,38,56,.35)}
+.svc .code{font:600 11px var(--mono);letter-spacing:.14em;color:var(--blue);text-transform:uppercase}
+.svc .ic{width:46px;height:46px;border-radius:12px;background:var(--ice);display:grid;place-items:center;margin:14px 0 14px;color:var(--blue)}
+.svc .ic svg{width:26px;height:26px}
+.svc h3{font-size:22px;font-weight:800;margin-bottom:8px}
+.svc p{color:var(--muted);font-size:16px}
+.svc.feature{background:var(--ink);color:#fff;border-color:transparent;overflow:hidden}
+.svc.feature::before{content:"";position:absolute;inset:0;background:url(assets/mechanical-room.jpg) center/cover;opacity:.28;filter:saturate(.7)}
+.svc.feature>*{position:relative}
+.svc.feature p{color:#c9d9e7}
+.svc.feature .ic{background:rgba(127,185,230,.15);color:var(--sky)}
+.svc.feature .code{color:var(--sky)}
+
+/* audience split */
+.split{display:grid;gap:16px;margin-top:34px}
+.aud{border-radius:var(--r);padding:26px 22px;border:1px solid #dce6ef;background:#fff}
+.aud .who{font:600 11.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+.aud h3{font-size:24px;margin:10px 0 10px}
+.aud ul{list-style:none;display:grid;gap:9px;margin-top:6px}
+.aud li{display:flex;gap:10px;color:#33475a;font-size:16px}
+.aud li::before{content:"";flex:none;width:18px;height:18px;margin-top:3px;border-radius:5px;background:var(--ice) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' fill='none' stroke='%233c7fb8' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+
+/* story */
+.story{background:#fff}
+.story-grid{display:grid;gap:30px;align-items:center}
+.story .photo{border-radius:22px;overflow:hidden;aspect-ratio:4/3.4;position:relative;background:var(--ink)}
+.story .photo img{width:100%;height:100%;object-fit:cover;filter:saturate(.85)}
+.story .photo .cap{position:absolute;left:14px;bottom:14px;right:14px;background:rgba(11,28,43,.82);color:#fff;border-radius:12px;padding:12px 14px;font-size:14px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.story .photo .cap b{font-family:var(--disp);font-size:17px;display:block}
+.quote{font:700 clamp(22px,5.4vw,30px)/1.25 var(--disp);letter-spacing:-.015em;margin:18px 0 18px;color:var(--ink);border-left:4px solid var(--blue);padding-left:16px;text-wrap:balance}
+.story p{color:#3c4f61;margin-bottom:14px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.fact{background:var(--paper);border-radius:14px;padding:14px}
+.fact b{font:900 26px/1 var(--disp);color:var(--blue);display:block}
+.fact span{font-size:13.5px;color:var(--muted);line-height:1.35;display:block;margin-top:6px}
+
+/* 24h band */
+.band{position:relative;color:#fff;background:var(--ink);overflow:hidden}
+.band .bg{position:absolute;inset:0;background:url(assets/winter-rooftop.jpg) center 35%/cover;opacity:.32}
+.band .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,28,43,.7),rgba(11,28,43,.94))}
+.band .wrap{position:relative}
+.band .eyebrow{color:var(--amber)}
+.band h2{max-width:720px}
+.band p{color:#cddcea;max-width:620px;font-size:17.5px}
+.band .ctas{margin-top:26px}
+
+/* area */
+.area-grid{display:grid;gap:22px;margin-top:30px;align-items:center}
+.map{background:var(--ink);border-radius:22px;padding:16px;position:relative;overflow:hidden}
+.map svg{width:100%;height:auto;display:block}
+.regions{display:grid;gap:12px}
+.region{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid #dce6ef;border-radius:16px;padding:16px}
+.region .pin{flex:none;width:38px;height:38px;border-radius:10px;display:grid;place-items:center;background:var(--ice);color:var(--blue)}
+.region h3{font-size:19px}
+.region p{color:var(--muted);font-size:15px}
+
+/* contact */
+.contact{background:var(--ink2);color:#fff}
+.contact .eyebrow{color:var(--sky)}
+.contact .sub{color:#b5c8d9}
+.c-grid{display:grid;gap:14px;margin-top:30px}
+.c-card{display:flex;align-items:center;gap:15px;text-decoration:none;background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:16px;padding:18px;color:#fff;transition:background .15s}
+.c-card:hover{background:rgba(255,255,255,.09)}
+.c-card .ci{flex:none;width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:rgba(127,185,230,.14);color:var(--sky)}
+.c-card .ci svg{width:22px;height:22px}
+.c-card small{display:block;font:600 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#8fb2cf}
+.c-card b{font:800 19px/1.25 var(--disp);word-break:break-word}
+.c-card.hot{background:var(--amber);color:#1b1204;border-color:transparent}
+.c-card.hot .ci{background:rgba(0,0,0,.1);color:#1b1204}
+.c-card.hot small{color:#5b3b05}
+
+footer{background:#061220;color:#8ea6bb;padding:34px 0 110px;font-size:14px}
+footer .wrap{display:grid;gap:12px}
+footer b{color:#fff;font-family:var(--disp)}
+footer a{color:#cfe0ee}
+
+/* sticky call bar */
+.callbar{position:fixed;left:10px;right:10px;bottom:10px;z-index:50;display:flex;gap:8px;padding:8px;border-radius:18px;background:rgba(6,18,32,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 18px 40px -12px rgba(0,0,0,.6);border:1px solid rgba(160,200,235,.18)}
+.callbar a,.callbar button{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:12px;padding:13px 8px;font:800 15px var(--disp);text-decoration:none;border:0;cursor:pointer}
+.callbar .c1{background:var(--amber);color:#1b1204;flex:1.35}
+.callbar .c2{background:rgba(255,255,255,.08);color:#fff}
+.callbar svg{width:18px;height:18px}
+
+/* dialog */
+dialog{border:0;border-radius:22px;padding:0;width:min(520px,calc(100vw - 24px));max-height:calc(100vh - 24px);color:var(--text);box-shadow:0 40px 90px -20px rgba(0,0,0,.6)}
+dialog::backdrop{background:rgba(6,18,32,.7);backdrop-filter:blur(3px)}
+.dlg-h{background:var(--ink);color:#fff;padding:20px 22px;display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.dlg-h h3{font-size:22px}
+.dlg-h p{color:#a9c0d4;font-size:14px;margin-top:4px}
+.x{background:rgba(255,255,255,.1);color:#fff;border:0;border-radius:10px;width:38px;height:38px;font-size:22px;cursor:pointer;flex:none}
+form{padding:20px 22px 22px;display:grid;gap:13px}
+label{font:600 13px var(--body);color:#3c4f61;display:grid;gap:6px}
+input,select,textarea{font:500 16px var(--body);padding:12px 13px;border:1.5px solid #cfdbe6;border-radius:11px;background:#fff;color:var(--text);width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(60,127,184,.18)}
+textarea{min-height:84px;resize:vertical}
+.two{display:grid;gap:13px}
+form .btn{background:var(--ink);color:#fff;margin-top:4px}
+.sent{display:none;padding:28px 22px 26px;text-align:center}
+.sent .ok{width:58px;height:58px;border-radius:50%;background:var(--ice);color:var(--blue);display:grid;place-items:center;margin:0 auto 14px}
+.sent h3{font-size:22px;margin-bottom:8px}
+.sent p{color:var(--muted);font-size:15.5px;margin-bottom:16px}
+
+@media (min-width:640px){
+  .readouts{grid-template-columns:repeat(4,1fr)}
+  .ctas{flex-direction:row;max-width:none}
+  .ctas .btn{flex:0 0 auto;padding-left:26px;padding-right:26px}
+  .svc-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr 1fr}
+  .c-grid{grid-template-columns:1fr 1fr}
+  .two{grid-template-columns:1fr 1fr}
+  .points{grid-template-columns:1fr 1fr}
+}
+@media (min-width:960px){
+  body{font-size:17.5px}
+  .nav ul{display:flex}
+  .navcall .num{display:inline}
+  .hero .wrap{padding-top:90px;padding-bottom:90px}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:end}
+  .readouts{grid-template-columns:1fr 1fr;margin-top:0}
+  .ro{padding:18px}
+  .ro .v{font-size:34px}
+  section{padding:104px 0}
+  .bas{display:grid;grid-template-columns:1.1fr .9fr}
+  .bas-top{grid-column:1/-1}
+  .readout{border-top:0;border-left:1px solid var(--line);padding:28px}
+  .points{grid-template-columns:1fr}
+  .svc-grid{grid-template-columns:repeat(3,1fr)}
+  .story-grid{grid-template-columns:1fr 1.05fr;gap:64px}
+  .area-grid{grid-template-columns:1.1fr .9fr;gap:44px}
+  .c-grid{grid-template-columns:repeat(3,1fr)}
+  .callbar{display:none}
+  footer{padding-bottom:40px}
+  footer .wrap{grid-template-columns:1fr auto;align-items:center}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script src="/rf-track.js" defer></script>
+</head>
+<body>
+<div class="ribbon">Free preview built for Coastal Mechanical Services by Revenue Fuel · Not live yet</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Coastal Mechanical Services, home">
+      <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#3c7fb8"/><path d="M7 25c4-4 8-4 13 0s9 4 13 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M7 17c4-4 8-4 13 0s9 4 13 0" fill="none" stroke="#bfe0fa" stroke-width="3" stroke-linecap="round" opacity=".8"/></svg>
+      <span><b>Coastal Mechanical</b><small>Services, Inc.</small></span>
+    </a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#area">Coverage</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="navcall" href="tel:+12039533732" aria-label="Call 203-953-3732"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 013 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg><span>Call</span><span class="num">&nbsp;203-953-3732</span></a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="bg" aria-hidden="true"></div><div class="grid-tex" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="tag"><span class="dot"></span>24-hour emergency service</span>
+        <h1>Commercial HVAC, controls &amp; <span>building automation.</span></h1>
+        <p class="lede">Cost-effective solutions that reduce your building's energy costs while improving comfort and your bottom line. Scheduled preventive maintenance across Connecticut and Westchester County.</p>
+        <div class="ctas">
+          <a class="btn btn-call" href="tel:+12039533732"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 013 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg><span><small>24-hour emergency</small><span class="big">203-953-3732</span></span></a>
+          <button class="btn btn-ghost" type="button" data-open="Preventive maintenance">Request service</button>
+        </div>
+      </div>
+      <div class="readouts" aria-label="At a glance">
+        <div class="ro"><div class="k">Locations</div><div class="v">800+</div><div class="s">on scheduled preventive maintenance</div></div>
+        <div class="ro"><div class="k">Response</div><div class="v">24 hr</div><div class="s">emergency service for all HVAC systems</div></div>
+        <div class="ro"><div class="k">Experience</div><div class="v">50+ yrs</div><div class="s">Coastal and our affiliates</div></div>
+        <div class="ro"><div class="k">Coverage</div><div class="v">CT + NY</div><div class="s">Connecticut and Westchester County</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="panel-sec" id="need">
+  <div class="wrap">
+    <div class="eyebrow">Building systems</div>
+    <h2>What does your building need?</h2>
+    <p class="sub">Pick a system. We'll point you to the right service and start your request for you.</p>
+    <div class="bas" role="group" aria-label="Choose a building system">
+      <div class="bas-top"><span><i></i><i></i><i></i>&nbsp;Service request</span><span id="ptcount">6 systems</span></div>
+      <div class="points" id="points"></div>
+      <div class="readout" id="readout" aria-live="polite">
+        <div class="lbl">Select a system</div>
+        <h3>Tap any line on the panel</h3>
+        <p>Heating, cooling, refrigeration, controls, lighting control and new construction: every system Coastal Mechanical works on is listed here.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="eyebrow">Commercial expertise</div>
+    <h2>Mechanical, controls and automation under one roof.</h2>
+    <p class="sub">Recognized by the consulting community as mechanical, controls and building automation experts.</p>
+    <div class="svc-grid">
+      <article class="svc feature" id="svc-hvacr">
+        <div class="code">SYS-01 · HVACR</div>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 12c0-3 1.5-5 4-5.5M12 12c2.6 1.5 3.5 3.8 2.6 6.2M12 12c-2.6 1.5-5 1.2-6.6-.8"/><circle cx="12" cy="12" r="1.3" fill="currentColor"/></svg></div>
+        <h3>Heating, ventilation, air conditioning &amp; refrigeration</h3>
+        <p>Design, installation and maintenance of commercial HVACR systems, with ongoing maintenance and support after the job is done.</p>
+      </article>
+      <article class="svc" id="svc-bas">
+        <div class="code">SYS-02 · BAS</div>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M7 12l3-3 2 2 4-4"/></svg></div>
+        <h3>Building automation systems</h3>
+        <p>Building automation and controls that help reduce energy costs while improving environmental comfort.</p>
+      </article>
+      <article class="svc" id="svc-ops">
+        <div class="code">SYS-03 · Operations</div>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V8l8-5 8 5v13"/><path d="M9 21v-6h6v6M8 10h2M14 10h2"/></svg></div>
+        <h3>Building planning &amp; operations</h3>
+        <p>Building planning and operations expertise from a mechanical and controls team.</p>
+      </article>
+      <article class="svc" id="svc-light">
+        <div class="code">SYS-04 · Lighting</div>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0012 3z"/></svg></div>
+        <h3>Integrated lighting control</h3>
+        <p>Lighting control integrated with the rest of your building's systems.</p>
+      </article>
+      <article class="svc" id="svc-pneu">
+        <div class="code">SYS-05 · Pneumatics</div>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="7"/><path d="M12 13l3.5-3M9 3h6M12 3v3"/></svg></div>
+        <h3>Pneumatic temperature control</h3>
+        <p>Service and support for pneumatic temperature control systems.</p>
+      </article>
+      <article class="svc" id="svc-new">
+        <div class="code">SYS-06 · New build</div>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10l7-4 7 4v11"/><path d="M3 6l9-3 9 3M10 21v-5h4v5"/></svg></div>
+        <h3>New construction &amp; engineering design</h3>
+        <p>Mechanical systems for new construction, from engineering design through installation.</p>
+      </article>
+    </div>
+
+    <div class="split">
+      <div class="aud">
+        <div class="who">For facility &amp; property managers</div>
+        <h3>Keep every site running</h3>
+        <ul>
+          <li>Scheduled preventive maintenance for all HVAC systems</li>
+          <li>24-hour emergency service when a system goes down</li>
+          <li>Ongoing maintenance and support after installation</li>
+        </ul>
+      </div>
+      <div class="aud">
+        <div class="who">For contractors &amp; engineers</div>
+        <h3>Bring us in on the build</h3>
+        <ul>
+          <li>New construction and engineering design</li>
+          <li>Mechanical, controls and building automation in one firm</li>
+          <li>HVACR, BAS and integrated lighting control</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="story" id="about">
+  <div class="wrap story-grid">
+    <div class="photo">
+      <img src="assets/mechanical-room.jpg" alt="Insulated piping and valves in a building mechanical room" loading="lazy">
+      <div class="cap"><b>Designed, installed, maintained.</b>For some of the nation's most prominent companies.</div>
+    </div>
+    <div>
+      <div class="eyebrow">About Coastal</div>
+      <h2>Lower energy costs. Better comfort. A stronger bottom line.</h2>
+      <p class="quote">"Cost effective, economically justified solutions to reduce your energy costs."</p>
+      <p>For more than 50 years, Coastal and our affiliates have designed, installed and maintained mechanical systems for some of the nation's most prominent companies.</p>
+      <p>We are acknowledged by the consulting community as mechanical, controls and building automation experts. And the work doesn't stop at installation: our clients receive ongoing maintenance and support, including 24-hour emergency service.</p>
+      <div class="facts">
+        <div class="fact"><b>800+</b><span>locations on scheduled preventive maintenance</span></div>
+        <div class="fact"><b>24 hr</b><span>emergency service for all HVAC systems</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow">Building service</div>
+    <h2>Scheduled maintenance. Plus 24-hour emergency service.</h2>
+    <p>We provide scheduled preventive maintenance and 24-hour emergency service for all HVAC systems at over 800 locations throughout Connecticut and Westchester County.</p>
+    <div class="ctas">
+      <a class="btn btn-call" href="tel:+12039533732"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 013 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg><span><small>Emergency line</small><span class="big">203-953-3732</span></span></a>
+      <button class="btn btn-ghost" type="button" data-open="Preventive maintenance">Ask about a maintenance plan</button>
+    </div>
+  </div>
+</section>
+
+<section id="area">
+  <div class="wrap">
+    <div class="eyebrow">Coverage</div>
+    <h2>Based in Stratford. Serving Connecticut and Westchester County.</h2>
+    <div class="area-grid">
+      <div class="map" aria-hidden="true">
+        <svg viewBox="0 0 520 300">
+          <defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(127,185,230,.08)"/></pattern></defs>
+          <rect width="520" height="300" fill="url(#g)"/>
+          <path d="M70 46 L398 30 L404 168 L380 176 L340 188 L300 198 L262 212 L222 222 L190 232 L150 246 L118 254 L96 262 L78 250 Z" fill="rgba(60,127,184,.28)" stroke="#7fb9e6" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M78 250 L96 262 L104 296 L56 300 L40 270 L52 252 Z" fill="rgba(242,165,49,.22)" stroke="#f2a531" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M96 262 L150 246 L222 222 L300 198 L380 176 L404 168 L520 150 L520 300 L104 300 Z" fill="rgba(127,185,230,.06)"/>
+          <text x="210" y="120" fill="#cfe5f7" font-family="Red Hat Mono,monospace" font-size="15" letter-spacing="3">CONNECTICUT</text>
+          <text x="112" y="290" fill="#f7c57a" font-family="Red Hat Mono,monospace" font-size="11" letter-spacing="2">WESTCHESTER CO., NY</text>
+          <text x="300" y="262" fill="rgba(207,229,247,.45)" font-family="Red Hat Mono,monospace" font-size="11" letter-spacing="2">LONG ISLAND SOUND</text>
+          <circle cx="186" cy="214" r="16" fill="rgba(242,165,49,.18)"><animate attributeName="r" values="10;22;10" dur="3s" repeatCount="indefinite"/></circle>
+          <circle cx="186" cy="214" r="6" fill="#f2a531" stroke="#0b1c2b" stroke-width="2"/>
+          <text x="196" y="204" fill="#fff" font-family="Red Hat Display,sans-serif" font-weight="800" font-size="14">Stratford</text>
+        </svg>
+      </div>
+      <div class="regions">
+        <div class="region"><div class="pin"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-12a7 7 0 10-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></div><div><h3>Stratford, CT</h3><p>Home base for Coastal Mechanical Services.</p></div></div>
+        <div class="region"><div class="pin"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7l6-3 6 3 6-3v13l-6 3-6-3-6 3z"/><path d="M9 4v13M15 7v13"/></svg></div><div><h3>Throughout Connecticut</h3><p>Preventive maintenance and 24-hour emergency service statewide.</p></div></div>
+        <div class="region"><div class="pin"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V9l8-5 8 5v12"/><path d="M9 21v-5h6v5"/></svg></div><div><h3>Westchester County, NY</h3><p>Scheduled preventive maintenance and 24-hour emergency service.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="eyebrow">Contact</div>
+    <h2>Talk to Coastal Mechanical.</h2>
+    <p class="sub">Emergency, maintenance plan or a new project: call, email, or send a request.</p>
+    <div class="c-grid">
+      <a class="c-card hot" href="tel:+12039533732"><span class="ci"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 013 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg></span><span><small>Phone · 24-hour emergency</small><b>203-953-3732</b></span></a>
+      <a class="c-card" href="mailto:dave@coastal-mechanical.com"><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span><small>Email</small><b>dave@coastal-mechanical.com</b></span></a>
+      <button class="c-card" type="button" data-open="" style="font:inherit;text-align:left;cursor:pointer;width:100%"><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 00-2 2v14a2 2 0 002 2h12a2 2 0 002-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></span><span><small>Online</small><b>Request service</b></span></button>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>Coastal Mechanical Services, Inc.</b> · Stratford, CT · Commercial HVACR, controls &amp; building automation</div>
+    <div><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></div>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="c1" href="tel:+12039533732"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 013 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>203-953-3732</a>
+  <button class="c2" type="button" data-open="">Request service</button>
+</div>
+
+<dialog id="dlg" aria-labelledby="dlgt">
+  <div class="dlg-h"><div><h3 id="dlgt">Request service</h3><p>Tell us about the building and the system.</p></div><button class="x" type="button" id="dlgx" aria-label="Close">&times;</button></div>
+  <form id="rq">
+    <div class="two">
+      <label>Your name<input name="n" autocomplete="name" required></label>
+      <label>Company<input name="c" autocomplete="organization"></label>
+    </div>
+    <div class="two">
+      <label>Phone<input name="p" type="tel" autocomplete="tel" required></label>
+      <label>Building town<input name="t" placeholder="e.g. Stamford, CT"></label>
+    </div>
+    <label>System
+      <select name="s" id="sys">
+        <option>Preventive maintenance</option>
+        <option>Emergency HVAC service</option>
+        <option>HVACR (heating, cooling, refrigeration)</option>
+        <option>Building automation (BAS)</option>
+        <option>Building planning &amp; operations</option>
+        <option>Integrated lighting control</option>
+        <option>Pneumatic temperature control</option>
+        <option>New construction / engineering design</option>
+      </select>
+    </label>
+    <label>What's going on?<textarea name="m" id="msg"></textarea></label>
+    <button class="btn" type="submit">Send request</button>
+  </form>
+  <div class="sent" id="sent">
+    <div class="ok"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+    <h3>This is a free preview</h3>
+    <p>Nothing was sent. On the live site, this request would go straight to Coastal Mechanical. For service now, call 203-953-3732.</p>
+    <a class="btn btn-call" href="tel:+12039533732" style="justify-content:center">Call 203-953-3732</a>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  var sys=[
+    {id:"SYS-01",name:"Heating or cooling is down",svc:"svc-hvacr",opt:"Emergency HVAC service",h:"24-hour emergency service",p:"Coastal provides 24-hour emergency service for all HVAC systems. Call now and say which site and which unit."},
+    {id:"SYS-02",name:"Preventive maintenance plan",svc:"svc-hvacr",opt:"Preventive maintenance",h:"Scheduled preventive maintenance",p:"Scheduled preventive maintenance for all HVAC systems, already in place at over 800 locations in Connecticut and Westchester County."},
+    {id:"SYS-03",name:"Building automation / controls",svc:"svc-bas",opt:"Building automation (BAS)",h:"Building automation systems",p:"Recognized by the consulting community as mechanical, controls and building automation experts."},
+    {id:"SYS-04",name:"Lighting control",svc:"svc-light",opt:"Integrated lighting control",h:"Integrated lighting control",p:"Lighting control that works with the rest of your building's systems."},
+    {id:"SYS-05",name:"Pneumatic temperature control",svc:"svc-pneu",opt:"Pneumatic temperature control",h:"Pneumatic temperature control",p:"Service for pneumatic temperature control systems."},
+    {id:"SYS-06",name:"New construction / design",svc:"svc-new",opt:"New construction / engineering design",h:"New construction & engineering design",p:"Mechanical systems for new construction, from engineering design through installation."}
+  ];
+  var box=document.getElementById('points'),ro=document.getElementById('readout');
+  sys.forEach(function(s,i){
+    var b=document.createElement('button');b.type='button';b.className='pt';b.setAttribute('aria-pressed','false');
+    b.innerHTML='<span class="id">'+s.id+'</span><span>'+s.name+'</span><span class="st"></span>';
+    b.onclick=function(){
+      box.querySelectorAll('.pt').forEach(function(x){x.setAttribute('aria-pressed','false')});
+      b.setAttribute('aria-pressed','true');
+      ro.innerHTML='<div class="lbl">'+s.id+' · selected</div><h3></h3><p></p><div class="acts"><button type="button" class="chip chip-a">Request this</button><a class="chip chip-b" href="#'+s.svc+'">See the service</a></div>';
+      ro.querySelector('h3').textContent=s.h;ro.querySelector('p').textContent=s.p;
+      ro.querySelector('.chip-a').onclick=function(){openDlg(s.opt)};
+      ro.querySelector('.chip-b').onclick=function(){var el=document.getElementById(s.svc);setTimeout(function(){el.classList.add('flash');setTimeout(function(){el.classList.remove('flash')},1800)},400)};
+    };
+    box.appendChild(b);
+  });
+  var d=document.getElementById('dlg'),f=document.getElementById('rq'),sent=document.getElementById('sent'),sel=document.getElementById('sys');
+  function openDlg(opt){
+    f.style.display='';sent.style.display='none';
+    if(opt){for(var i=0;i<sel.options.length;i++){if(sel.options[i].text===opt){sel.selectedIndex=i}}}
+    if(d.showModal){d.showModal()}else{d.setAttribute('open','')}
+  }
+  document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',function(){openDlg(b.getAttribute('data-open'))})});
+  document.getElementById('dlgx').onclick=function(){d.close()};
+  d.addEventListener('click',function(e){if(e.target===d)d.close()});
+  f.addEventListener('submit',function(e){e.preventDefault();f.style.display='none';sent.style.display='block'});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+Top Coats Roofing preview: image credits (compiled 2026-12-09)
+
+FROM THEIR OWN WEBSITE (topcoatsroofing.com/data/..., downloaded 2026-12-09, not resized; all are small originals, 95-272 px)
+Note: these are the photos their site shows for each system. Several look like Conklin manufacturer/brochure photos
+rather than Top Coats' own jobs, so the preview uses them only to illustrate each roofing system, never captioned as
+"our work". Confirm with Joe Veal which (if any) are their own jobs before launch.
+  assets/logo.png                         Cropped from their header image /data/header.jpg (222x88), light-gray background whitened
+  assets/metal-roofs.jpg                  /data/metal-roofs.jpg            (metal roof card; from /roof-coatings/metal-roof-coating/)
+  assets/roof-coatings2.jpg               /data/roof-coatings2.jpg         (spray foam card; from /roof-coatings/)
+  assets/acrylic-reinforced-ply-roofing.jpg /data/acrylic-reinforced-ply-roofing.jpg (acrylic ply card)
+  assets/industrial-roofing-company.jpg   /data/industrial-roofing-company.jpg (single-ply card)
+  assets/elastomeric-roof-coatings.jpg    /data/elastomeric-roof-coatings.jpg (elastomeric card)
+  assets/flat-roof.jpg                    /data/flat-roof.jpg              (flat roof repair card)
+  assets/roof-leak.jpg                    /data/roof-leak.jpg              (leak repair card)
+  assets/asphalt-shingles.jpg             /data/asphalt-shingles.jpg       (shingle card)
+  assets/step1.jpg .. step5.jpg           /data/step1-5.jpg  (the five metal-roof-coating step photos, same order as on
+                                          /roof-coatings/metal-roof-coating/)
+
+NOT USED (clearly stock on their site): man with clipboard and hard hat, smiling man with tool belt, nail-gun close-ups,
+office computer, reflectivity charts.
+
+DRAWN FOR THIS PREVIEW (no photo): hero illustration (SVG roof, half dark / half white-coated, sun rays), Georgia map (SVG,
+approximate city positions), all icons (inline SVG).
+
+STOCK: none.
+
+GENERATED: assets/og.jpg (1200x630) is a crop of this preview's own desktop hero.
+Fonts: Archivo + Public Sans (Google Fonts, OFL).

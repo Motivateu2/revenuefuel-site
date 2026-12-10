@@ -1,0 +1,12 @@
+T.C.'s Plumbing & Heating preview: image credits (all from the business's own website, fetched Dec 9 2026)
+
+assets/logo.png            their logo, http://tcsplumbingandheatingonline.com/images/logo.png
+assets/van.jpg             their T.C.'s service van, cropped from their home-page header photo http://tcsplumbingandheatingonline.com/images/header.png
+assets/van-driver.jpg      T.C.'s plumber in the company van, http://tcsplumbingandheatingonline.com/images/pic1.jpg (white frame trimmed)
+assets/expansion-tank.jpg  technician fitting an expansion tank, http://tcsplumbingandheatingonline.com/images/pic2.jpg (frame trimmed)
+assets/kitchen-sink.jpg    plumber at a kitchen sink, http://tcsplumbingandheatingonline.com/images/pic5.jpg (frame trimmed)
+assets/faucet-install.jpg  kitchen faucet install, http://tcsplumbingandheatingonline.com/images/pic6.jpg (frame trimmed)
+assets/og.jpg              share card made from their logo + van photo
+
+No stock photography used. The hero/contact pipework line art is a hand-drawn inline SVG.
+Fonts: Archivo, IBM Plex Sans, IBM Plex Mono (Google Fonts, OFL).

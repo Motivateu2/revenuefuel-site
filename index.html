@@ -168,7 +168,7 @@ a:hover .arrow { transform: translateX(3px); }
 .slip { margin-top: auto; background: #FFFFFF; color: #131814; border-radius: 8px 8px 0 0; padding: 14px 16px 12px; font: 400 .74rem/1.55 var(--f-mono); box-shadow: 0 -12px 30px -16px rgba(0, 0, 0, .5); transform: rotate(-1.5deg) translateY(4px); transform-origin: bottom left; transition: transform .35s ease; max-width: 290px; }
 .slip-row { display: grid; grid-template-columns: 1fr auto; gap: 10px; padding-inline: 5px; margin-inline: -5px; font-variant-numeric: tabular-nums; }
 .slip-row.flag { background: var(--mark); border-radius: 3px; }
-.plan { display: none; }
+.plan, .slip .sm { display: none; }
 .slip b { display: block; font-weight: 600; letter-spacing: .06em; border-bottom: 1px solid #DAE0D6; padding-bottom: 6px; margin-bottom: 5px; }
 
 /* Shared section rhythm */
@@ -327,30 +327,35 @@ footer p { font-size: var(--s-xs); color: var(--muted); max-width: 80ch; }
   .nav a { padding-block: 12px; white-space: nowrap; }
   .brand .logo { height: 44px; }
   .hero { padding-top: 36px; }
-  /* Phones: the bars stay a rising chart. Each carries its name, a short line, an arrow and a small picture: a phone, a statement, a plan. */
+  /* Phones: three columns are too narrow to hold anything, so the bars become three full-width cards in order of weight. Each has its words on the left and its picture, at a readable size, on the right. */
   .hero-grid { display: block; }
+  .hero-grid::after { display: none; }
   .hero-sub { padding: 0; }
-  .bars { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; align-items: end; margin-top: 34px; }
-  .bar { padding: 13px 9px 0 11px; gap: 5px; border-radius: 18px 18px 0 0; }
-  .bar .eyebrow { font: 800 clamp(.7rem, 3.6vw, 1.1rem)/1.12 var(--f-display); font-variation-settings: "wdth" 104; text-transform: none; letter-spacing: -.01em; opacity: 1; }
-  .bar h2, .bar-web h2, .bar-coach h2 { font: 600 clamp(.66rem, 3vw, .9rem)/1.25 var(--f-body); font-variation-settings: normal; letter-spacing: 0; opacity: .92; }
-  .bar h2 br { display: none; }
-  .bar .go { font-size: 0; margin: 0; }
-  .bar .go .arrow { font-size: 1.1rem; margin: 0; }
-  .bar-web { min-height: clamp(300px, 88vw, 400px); margin-top: 0; }
-  .bar-proc { min-height: clamp(236px, 68vw, 310px); }
-  .bar-coach { min-height: clamp(182px, 51vw, 236px); }
-  .peek { top: auto; bottom: 0; left: 0; right: 0; margin-inline: auto; width: 90%; border-radius: 17% / 8%; padding: 3.5%; transform: translateY(14%); }
-  .peek img { border-radius: 14% 14% 0 0 / 7% 7% 0 0; }
-  .peek::after { top: 4.5%; height: 3.4%; }
-  .bar:hover .peek { transform: translateY(14%); }
-  .slip { display: block; margin-top: auto; padding: 7px 6px 6px; white-space: nowrap; font-size: clamp(.36rem, 1.95vw, .6rem); line-height: 1.5; border-radius: 6px 6px 0 0; max-width: none; }
+  .bars { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; margin-top: 32px; }
+  .bar { grid-column: auto; grid-row: auto; align-self: stretch; padding: 20px 20px 22px; gap: 9px; border-radius: 22px; }
+  .bar > .eyebrow, .bar > h2, .bar > p, .bar > .go { max-width: 54%; }
+  .bar h2, .bar-web h2, .bar-coach h2 { font-size: clamp(.95rem, 4.55vw, 1.16rem); }
+  .bar-coach h2 { font-size: clamp(.92rem, 4.2vw, 1.04rem); }
+  .bar-proc > h2, .bar-proc > p { max-width: 50%; }
+  .bar-proc h2 { font-size: clamp(.9rem, 4.25vw, 1.08rem); }
+  .bar-web p, .bar-proc p { display: block; font-size: .84rem; line-height: 1.45; }
+  .bar .go { margin-top: auto; padding-top: 6px; }
+  .bar-web { min-height: clamp(236px, 72vw, 300px); margin-top: 0; }
+  .bar-proc { min-height: clamp(172px, 50vw, 210px); }
+  .bar-coach { min-height: 150px; }
+  .peek { left: auto; right: 5%; top: auto; bottom: 0; margin: 0; width: 40%; max-width: 168px; border-radius: 15% / 7%; padding: 1.4%; transform: translateY(20%); }
+  .peek img { border-radius: 13.5% 13.5% 0 0 / 6.6% 6.6% 0 0; }
+  .peek::after { top: 3.2%; height: 3.2%; }
+  .bar:hover .peek { transform: translateY(20%); }
+  .slip { display: block; position: absolute; right: 4%; bottom: -8px; width: 43%; max-width: 200px; margin: 0; padding: 12px 12px 16px; border-radius: 8px; white-space: nowrap; font-size: clamp(.52rem, 2.65vw, .7rem); line-height: 1.7; transform: rotate(-2deg); }
+  .bar:hover .slip { transform: rotate(-2deg); }
   .slip .lg { display: none; }
-  .slip b { padding-bottom: 3px; margin-bottom: 3px; }
-  .slip-row { gap: 4px; padding-inline: 3px; margin-inline: -3px; }
-  .plan { display: grid; gap: 5px; margin-top: auto; padding: 8px 8px 9px; border-radius: 8px 8px 0 0; background: color-mix(in srgb, var(--on-coal) 9%, transparent); border: 1px solid color-mix(in srgb, var(--on-coal) 20%, transparent); border-bottom: 0; font: 600 clamp(.5rem, 2.3vw, .7rem)/1.2 var(--f-body); }
-  .plan span { display: flex; align-items: center; gap: 5px; opacity: .7; white-space: nowrap; }
-  .plan span::before { content: ""; flex: none; width: 1.25em; height: 1.25em; border-radius: 50%; border: 1.5px solid currentColor; }
+  .slip .sm { display: grid; }
+  .slip .total { margin-top: 5px; padding-top: 4px; border-top: 1.5px solid #131814; font-weight: 600; }
+  .slip-row { gap: 6px; }
+  .plan { display: grid; gap: 10px; position: absolute; right: 4.5%; bottom: 0; width: 41%; max-width: 190px; margin: 0; padding: 14px 14px 16px; border-radius: 12px 12px 0 0; background: color-mix(in srgb, var(--on-coal) 9%, transparent); border: 1px solid color-mix(in srgb, var(--on-coal) 22%, transparent); border-bottom: 0; font: 600 clamp(.72rem, 3.5vw, .88rem)/1.2 var(--f-body); }
+  .plan span { display: flex; align-items: center; gap: 8px; opacity: .72; white-space: nowrap; }
+  .plan span::before { content: ""; flex: none; width: 1.3em; height: 1.3em; border-radius: 50%; border: 1.5px solid currentColor; }
   .plan .on { opacity: 1; }
   .plan .on::before { border-color: var(--mint); background: var(--mint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%23131814' stroke-width='2'%3E%3Cpath d='m2.8 6.3 2.1 2.1 4.3-4.6'/%3E%3C/svg%3E") center / 80% no-repeat; }
   /* Phone headline: each sentence stays on one line and the three lines form one block the width of the screen. The first two share a size; the third is set smaller so it spans the same width. */
@@ -436,6 +441,8 @@ footer p { font-size: var(--s-xs); color: var(--muted); max-width: 80ch; }
             <span class="slip-row lg"><span>Auth fees</span><span>420.00</span></span>
             <span class="slip-row flag"><span>Non-qual<span class="lg"> surcharge</span></span><span>546.45</span></span>
             <span class="slip-row flag"><span>PCI<span class="lg"> non-compliance</span></span><span>99.99</span></span>
+            <span class="slip-row flag sm"><span>Regulatory fee</span><span>14.95</span></span>
+            <span class="slip-row total sm"><span>Total fees</span><span>$3,060.00</span></span>
           </span>
         </a>
         <a class="bar bar-coach" href="#coaching">

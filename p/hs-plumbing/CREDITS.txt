@@ -1,0 +1,18 @@
+H&S Plumbing preview: image credits (all images are the business's own, taken from their current website, fetched Dec 9 2026)
+No stock images are used.
+
+assets/logo.png             https://www.hsplumbing.net/sitebuildercontent/sitebuilderpictures/logo_02.jpg (white keyed to transparent)
+assets/copper-manifold.jpg  https://www.hsplumbing.net/images/gallery/enlarge/10.jpg (their Gallery page)
+assets/rooftop-piping.jpg   https://www.hsplumbing.net/images/gallery/enlarge/3.jpg (Gallery)
+assets/commercial-kitchen.jpg https://www.hsplumbing.net/images/gallery/enlarge/6.jpg (Gallery)
+assets/kitchen-line.jpg     https://www.hsplumbing.net/images/gallery/enlarge/7.jpg (Gallery)
+assets/rough-in-1.jpg       https://www.hsplumbing.net/images/gallery/enlarge/8.jpg (Gallery)
+assets/rough-in-2.jpg       https://www.hsplumbing.net/images/gallery/enlarge/9.jpg (Gallery)
+assets/crew-fleet.jpg       https://www.hsplumbing.net/sitebuildercontent/sitebuilderpictures/.pond/HSField.jpg.w300h225.jpg (New Construction page; 300x225 original)
+assets/office.jpg           https://www.hsplumbing.net/sitebuildercontent/sitebuilderpictures/.pond/HSOffice.jpg.w300h225.jpg (New Construction page; 300x225 original)
+assets/truck.jpg            https://www.hsplumbing.net/sitebuildercontent/sitebuilderpictures/web-pics-05-06-08-011.jpg (Service Department page; 300x183 original)
+assets/since-1972.jpg       https://www.hsplumbing.net/sitebuildercontent/sitebuilderpictures/photo.jpg (About Us / Affiliations page, beside Company History; 292x266 original)
+assets/og.jpg               composed from logo.png + copper-manifold.jpg
+
+Left out on purpose: gallery photos 1, 2, 4 (show Subway, BJ's and Dick's Sporting Goods signage), gallery 5 (bar interior, not clearly plumbing work).
+Fonts: Zilla Slab, Public Sans (Google Fonts, OFL).

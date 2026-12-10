@@ -1,0 +1,19 @@
+H&M Mechanical preview: image credits (built Dec 9 2026)
+
+All photos below are H&M Mechanical's own, downloaded from their current website (hmmechanical.com). No stock photos are used.
+
+assets/logo.png                 http://hmmechanical.com/images/logo.png (their logo)
+assets/fleet-trucks.jpg         http://hmmechanical.com/images/home.jpg (their trucks outside the shop; cropped to the left 760px)
+assets/boiler-room.jpg          http://hmmechanical.com/images/resized_20200723_165124.jpg (about-page background)
+assets/boiler-wall.jpg          http://hmmechanical.com/images/matches.jpg (contact-page background)
+assets/boiler-water-heater.jpg  http://hmmechanical.com/images/boiler%20and%20water%20heater480x360.jpg ("Boiler and Water Heater", photos page)
+assets/commercial-ac.jpg        http://hmmechanical.com/images/commercialac480x360.jpg ("Commercial AC", photos page)
+assets/furnace-crawlspace.jpg   http://hmmechanical.com/images/furnace%20crawlspace480x360.jpg ("Furnace Crawlspace", photos page)
+assets/furnace.jpg              http://hmmechanical.com/images/furnace2480x360.jpg ("Furnace", photos page; grey side bars cropped off)
+assets/mechanical-room.jpg      http://hmmechanical.com/images/gallery1480x360.jpg (photos page)
+assets/boiler-piping.jpg        http://hmmechanical.com/images/gallery2480x360.jpg (photos page)
+assets/residential-ac.jpg       http://hmmechanical.com/images/gallery3480x360.jpg ("Residential AC", photos page)
+assets/og.jpg                   built from fleet-trucks.jpg + logo.png
+
+Not used: images/workers.jpg (a stock photo of a man in a hard hat and mask, on their About page), the calculator stock photo on their financing card, and the Energy Star / Good Housekeeping badges (it isn't clear what those badges are meant to show).
+Icons: inline SVG drawn for this page. Fonts: Saira, Saira Condensed, Red Hat Text, Red Hat Mono (Google Fonts, SIL OFL).

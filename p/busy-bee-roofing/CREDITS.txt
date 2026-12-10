@@ -1,0 +1,32 @@
+Busy Bee Roofing preview · image credits
+
+All photos are Busy Bee Roofing's own, downloaded from https://busybeeroofingllc.com/ on Dec 9 2026 (resized, max 1600px):
+assets/hero-colonial.jpg  <- /2012/020house.jpg
+assets/house-2.jpg        <- /2012/022house.jpg
+assets/ridge.jpg          <- /2012/015coolAngles.jpg
+assets/tarp-protect.jpg   <- /photoAlbum/tarp2.jpg
+assets/tarp-yard.jpg      <- /photoAlbum/tarp1.jpg
+assets/underlayment.jpg   <- /photoAlbum/partoftheprocess1.jpg
+assets/finished.jpg       <- /photoAlbum/finishedProduct.jpg
+assets/roof-chimney.jpg   <- /photoAlbum/Bills261.JPG
+assets/biscayne-blue.jpg  <- /photoAlbum/biscayneBlue.jpg
+assets/cape.jpg           <- /photoAlbum/allisgood.jpg
+assets/colonial.jpg       <- /photoAlbum/Colonial.JPG
+assets/brick-house.jpg    <- /photoAlbum/afterhouse2.jpg
+assets/pool.jpg           <- /photoAlbum/allclean.jpg
+assets/chimney-after.jpg  <- /photoAlbum/chimneyviewAfter.jpg
+assets/skylight-1.jpg     <- /skylight/088.JPG
+assets/skylight-3.jpg     <- /skylight/90.JPG
+assets/chimney-lead.jpg   <- /chimney/chimnefix.JPG
+assets/chimney-step.jpg   <- /chimney/chimney1.JPG
+assets/chimney-winter.jpg <- /chimney/protectchimney.JPG
+assets/wood-after.jpg     <- /roof repair page/wood replacement.JPG
+assets/valley.jpg         <- /roof repair page/ValleyIceWater.JPG
+assets/deck.jpg           <- /remodeling/deck2.JPG
+assets/kitchen.jpg        <- /remodeling/kitchen/kitchen1.JPG
+assets/new-house.jpg      <- /remodeling/NewHouse.JPG
+assets/bee.png            <- /BeeJPG.jpg (their bee mascot; white background removed)
+assets/og.jpg             <- composed from hero-colonial.jpg + text
+
+No stock images used. Honeycomb pattern and icons are inline SVG/CSS drawn for this page.
+Fonts: Archivo, Figtree, Playfair Display (Google Fonts, SIL Open Font License).

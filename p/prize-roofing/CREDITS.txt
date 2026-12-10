@@ -1,0 +1,24 @@
+Prize Roofing preview: image credits (all images are Prize's own, from their current website; no stock used)
+
+assets/logo-white.png        Prize Roofing logo, recolored white from https://www.prizeremodeling.com/uploads/1/2/4/8/12482077/prizeroofing_orig.png (home page)
+assets/structure-green-roof.jpg  Gallery "New structures": https://www.prizeremodeling.com/uploads/1/2/4/8/12482077/6841158_orig.jpg (hero, gallery, og image)
+assets/roof-brick-house.jpg  Gallery "New roofs": .../8662987_orig.jpg
+assets/roof-cedar-shakes.jpg Gallery "New roofs": .../4464991_orig.jpg
+assets/structure-new-home.jpg     Gallery "New structures": .../3858681_orig.jpg
+assets/structure-framing-garage.jpg Gallery "New structures": .../6816976_orig.jpg
+assets/structure-cedar-garage.jpg Gallery "New structures": .../6269640_orig.jpg
+assets/remodel-siding.jpg    Gallery "Full remodels": .../1903347_orig.jpg
+assets/remodel-deck.jpg      Gallery "Full remodels": .../8073814_orig.jpg
+assets/remodel-addition.jpg  Gallery "Full remodels": .../5879895_orig.jpg
+assets/trim-window.jpg       Gallery "Window / door moldings & trim": .../474310_orig.jpg
+assets/trim-door.jpg         Gallery "Window / door moldings & trim": .../2285000_orig.jpg
+assets/trim-garage.jpg       Gallery "Window / door moldings & trim": .../4271101_orig.jpg
+assets/trim-shutters.jpg     Gallery "Window / door moldings & trim": .../4826603_orig.jpg
+assets/porch-addition.jpg    Gallery "Porch additions": .../7156676_orig.jpg
+assets/porch-framing.jpg     Gallery "Porch additions": .../8848936_orig.jpg
+assets/truck-job.jpg         Blog page photo of a Prize-branded truck at a job, cropped at the bottom (removes an older 636 phone number painted on the truck): https://www.prizeremodeling.com/uploads/1/2/4/8/12482077/published/lil-house.jpeg
+assets/og.jpg                Composed from logo + structure-green-roof.jpg
+
+Gallery base path: https://www.prizeremodeling.com/uploads/1/2/4/8/12482077/ (page: https://www.prizeremodeling.com/gallery.html)
+Fonts: Marcellus and Figtree via Google Fonts (OFL).
+Icons: hand-drawn inline SVG.

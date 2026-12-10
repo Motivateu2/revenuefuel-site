@@ -1,0 +1,21 @@
+Cousino Electric preview: image credits
+
+All photos below are Cousino Electric's own, downloaded from their website (http://cousinoelectric.com) on Dec 9 2026. Some were cropped to remove captions baked into their slider images. No stock photos are used.
+
+assets/logo-mark.png          their header logo emblem (Images/Header.fw.png), cream background removed
+assets/crew-panel.jpg         home slider "Service Panel Upgrades" (data1/images/boxpanelnew.jpg), cropped
+assets/crew-service.jpg       home slider "General & Emergency Service" (data1/images/generalservicepanelnew.jpg), cropped
+assets/generator-install.jpg  Generators page (Images/Generator-1.jpg)
+assets/generator-standby.jpg  Generators page (Images/Generator-2.jpg)
+assets/ev-charger-wall.jpg    Residential page (Images/Tesla-1.jpg)
+assets/ev-charger.jpg         Residential page (Images/Tesla-2.jpg)
+assets/hot-tub.jpg            Residential page (Images/Hot-Tub.jpg)
+assets/foyer-light.jpg        LED Lighting page (Images/Lighting.jpg)
+assets/dining-light.jpg       home slider "New Lighting" (data1/images/kitchenlightingpanelnew.jpg), cropped
+assets/storm-meter.jpg        home slider "Storm Damage Repairs" (data1/images/stormdamagepanelnew.jpg), cropped
+assets/new-home.jpg           home slider "New Construction" (data1/images/newconstruction2.jpg), cropped
+assets/new-build.jpg          New Construction page (Images/New-Construction.fw.png), frame cropped
+assets/og.jpg                 social share card composed from generator-install.jpg and logo-mark.png
+
+Fonts: Bricolage Grotesque, Public Sans, DM Mono (Google Fonts, SIL Open Font License).
+Service-area map is a hand-drawn SVG, not to scale.

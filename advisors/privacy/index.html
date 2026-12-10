@@ -6,150 +6,135 @@
 <title>Privacy | Revenue Fuel</title>
 <meta name="description" content="How the Revenue Fuel advisers page handles privacy: no cookies, and visits counted by GoatCounter without reading what you type.">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#ebe8e0">
-<link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="preload" href="../fonts/source-serif-4-normal-200-900-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../fonts/ibm-plex-mono-normal-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#07170F">
+<link rel="icon" type="image/png" href="../assets/rf-mark.png">
+<link rel="preload" href="../fonts/newsreader-normal-200-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/inter-tight-normal-100-900-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:"Source Serif 4";font-style:normal;font-weight:200 900;font-display:swap;src:url(../fonts/source-serif-4-normal-200-900-latin.woff2) format("woff2")}
+@font-face{font-family:"Newsreader";src:url(../fonts/newsreader-normal-200-800-latin.woff2) format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Newsreader";src:url(../fonts/newsreader-italic-200-800-latin.woff2) format("woff2");font-weight:200 800;font-style:italic;font-display:swap}
+@font-face{font-family:"Inter Tight";src:url(../fonts/inter-tight-normal-100-900-latin.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
 @font-face{font-family:"IBM Plex Mono";font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/ibm-plex-mono-normal-400-latin.woff2) format("woff2")}
 @font-face{font-family:"IBM Plex Mono";font-style:normal;font-weight:500;font-display:swap;src:url(../fonts/ibm-plex-mono-normal-500-latin.woff2) format("woff2")}
-@font-face{font-family:"SS4 fallback";src:local("Georgia");size-adjust:101%}
-@font-face{font-family:"Plex fallback";src:local("Menlo"),local("Consolas"),local("Courier New");size-adjust:99.6%}
 :root{
-  --paper:#ebe8e0;--sheet:#f5f3ee;--ink:#17191c;--ink2:#47484a;
-  --rule:rgba(23,25,28,.26);--hair:rgba(23,25,28,.32);--ox:#7a1f2b;--tint:rgba(122,31,43,.07);
-  --m:clamp(20px,4.445vw,64px);--gap:24px;
-  --serif:"Source Serif 4","SS4 fallback",Georgia,"Times New Roman",serif;
-  --mono:"IBM Plex Mono","Plex fallback",ui-monospace,Menlo,Consolas,monospace;
-  --display:100px;--h2:48px;--lead:20px;--body:17px;--note:14px;--label:12px;--sec:152px;
+  --pine-950:#07170F;--pine-900:#0A1F19;--pine-800:#0F2A23;--pine-700:#16392F;--pine-600:#1F4A3D;
+  --ink:#0B1411;--bone:#F3EFE6;--paper:#FAF8F3;--sheet:#fff;--citron:#D9F36B;--citron-d:#C4E04E;
+  --ink2:#4A5651;--rule:rgba(11,20,17,.14);--hair:rgba(11,20,17,.22);--hair-d:rgba(243,239,230,.16);--mute-d:rgba(243,239,230,.72);
+  --ox:#1F4A3D;--tint:rgba(217,243,107,.34);
+  --m:clamp(20px,4vw,48px);--gap:24px;
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --sans:"Inter Tight",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  --h2:48px;--lead:20px;--body:17px;--note:14.5px;--label:12.5px;--sec:120px;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%;color-scheme:light}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 var(--body)/1.55 var(--serif);font-optical-sizing:auto;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;font-variant-numeric:lining-nums}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 var(--body)/1.6 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;font-variant-numeric:lining-nums;overflow-x:clip}
 h1,h2,h3,p,ol,ul,dl,dd,figure,table{margin:0;padding:0}
 p,li,dd,td,th{text-wrap:pretty}
 ol,ul{list-style:none}
-a{color:inherit;text-decoration:underline;text-decoration-color:var(--ox);text-decoration-thickness:1px;text-underline-offset:.2em;transition:color .2s ease,text-decoration-color .2s ease,background-color .2s ease,border-color .2s ease}
-a:hover{color:var(--ox)}
-:focus-visible{outline:2px solid var(--ox);outline-offset:3px}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--citron-d);text-decoration-thickness:2px;text-underline-offset:.22em;transition:color .2s ease,text-decoration-color .2s ease,background-color .2s ease,border-color .2s ease}
+a:hover{color:var(--pine-600)}
+:focus-visible{outline:3px solid var(--pine-700);outline-offset:3px;border-radius:4px}
+.nav :focus-visible,.phead :focus-visible,.foot :focus-visible{outline-color:var(--citron)}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.skip{position:absolute;left:var(--m);top:-80px;background:var(--ink);color:var(--paper);padding:12px 16px;z-index:10;text-decoration:none}
-.skip:focus{position:static;display:block;width:max-content;margin:8px var(--m) 0;color:var(--paper)}
-.wrap{max-width:1440px;margin-inline:auto;padding-inline:var(--m)}
+.skip{position:absolute;left:12px;top:-60px;background:var(--citron);color:var(--ink);padding:10px 16px;border-radius:8px;font-weight:600;z-index:200;text-decoration:none}
+.skip:focus{top:12px}
+.wrap{width:100%;max-width:calc(1240px + var(--m)*2);margin-inline:auto;padding-inline:var(--m)}
 .grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap)}
-.label{font:500 var(--label)/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase}
-.lead{font-size:var(--lead);line-height:1.45}
+.label{font:500 var(--label)/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.lead{font-size:var(--lead);line-height:1.5}
 .ox{color:var(--ox)}
-.scotch{height:6px;border-top:2px solid var(--ink);border-bottom:1px solid var(--ink)}
 .rule{border-top:1px solid var(--ink)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border:1px solid var(--ink);font:500 var(--body)/1.2 var(--serif);text-decoration:none;white-space:nowrap}
-.btn-line:hover{background:var(--ink);color:var(--paper)}
-.mk{display:inline-block;width:9px;height:9px;background:var(--ox);transform:rotate(45deg) translateY(-1px);flex:none}
-
-/* Running head, as on the advisers page; the wordmark leads back to it */
-.head{display:flex;align-items:center;justify-content:space-between;gap:28px;min-height:70px;position:relative}
-.mark{display:flex;align-items:baseline;gap:16px;white-space:nowrap;text-decoration:none;padding:10px 0;min-height:44px}
-.mark:hover{color:var(--ink)}
-.mark:hover .mark-name{color:var(--ox)}
-.mark-name{font:600 var(--lead)/1 var(--serif);letter-spacing:-.01em;transition:color .2s ease}
-.mark-desc{font:400 var(--label)/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;padding-left:16px;border-left:1px solid var(--rule)}
-.head-r{display:flex;align-items:center;gap:32px}
-.toc-wide ol{display:flex;gap:28px}
-.toc-wide a{text-decoration:none;white-space:nowrap;display:inline-flex;align-items:baseline;gap:8px;padding:12px 0}
-.toc-wide a:hover{text-decoration:underline}
-.toc-n{font:500 var(--label)/1 var(--mono);color:var(--ox)}
-.toc-small .toc-a{font:400 var(--body)/1 var(--serif)}
-.toc-a svg{display:inline-block;vertical-align:1px}
 .nw{white-space:nowrap}
-.head .btn{min-height:44px;padding:0 18px}
-.toc-small{display:none}
-.toc-small summary{list-style:none;cursor:pointer;min-height:44px;min-width:44px;display:flex;align-items:center;gap:10px;font:500 var(--label)/1 var(--mono);letter-spacing:.08em;text-transform:uppercase}
-.toc-small summary::-webkit-details-marker{display:none}
-.toc-small summary::after{content:"";width:18px;height:7px;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
-.toc-small[open] summary::after{height:0;border-bottom:0}
-.toc-small[open] summary{position:relative;z-index:6}
-.toc-small[open] summary::before{content:"";position:fixed;inset:0;z-index:-1;background:rgba(23,25,28,.2);cursor:default}
-.toc-small ol{position:absolute;left:var(--m);right:var(--m);top:100%;z-index:7;background:var(--paper);border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);box-shadow:0 18px 32px -18px rgba(23,25,28,.45)}
-.toc-small li+li{border-top:1px solid var(--rule)}
-.toc-small a{display:flex;align-items:baseline;gap:12px;min-height:48px;padding:13px 0;text-decoration:none}
+.mk{display:inline-block;width:9px;height:9px;background:var(--pine-700);transform:rotate(45deg) translateY(-1px);flex:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:999px;font:600 .95rem/1 var(--sans);letter-spacing:-.005em;text-decoration:none;white-space:nowrap;border:1.5px solid transparent;transition:transform .25s,background .25s,box-shadow .25s}
+.btn-citron{background:var(--citron);color:var(--ink)}
+.btn-citron:hover{background:#E6FA84;color:var(--ink);transform:translateY(-2px);box-shadow:0 10px 30px -8px rgba(217,243,107,.5)}
+.pr-mark{display:none}
+
+/* The same bar as the advisor page. It scrolls away, so the document's own sticky table head can use the top edge. */
+.nav{background:var(--pine-950);color:var(--bone)}
+.nav .wrap{display:flex;align-items:center;gap:32px;height:76px}
+.logo{display:flex;align-items:center;min-height:44px;text-decoration:none;margin-right:auto}
+.logo img{height:48px;width:auto}
+.nav ul{display:flex;gap:30px}
+.nav ul a{display:inline-flex;align-items:center;min-height:44px;color:var(--mute-d);text-decoration:none;font-size:.95rem;font-weight:500}
+.nav ul a:hover{color:var(--bone)}
+.nav .tel{display:inline-flex;align-items:center;min-height:44px;color:var(--bone);text-decoration:none;font-weight:600;font-size:.95rem;font-variant-numeric:tabular-nums}
+.nav .tel:hover{color:var(--citron)}
+
+/* Title band */
+.phead{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(180deg,var(--pine-950),var(--pine-900) 45%,var(--pine-800));color:var(--bone);padding:clamp(36px,5vw,72px) 0 clamp(44px,6vw,84px)}
+.phead::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(820px 480px at 88% 0%,rgba(217,243,107,.11),transparent 62%)}
+.phead::after{content:"";position:absolute;inset:0;z-index:-1;opacity:.45;background-image:linear-gradient(var(--hair-d) 1px,transparent 1px),linear-gradient(90deg,var(--hair-d) 1px,transparent 1px);background-size:88px 88px;-webkit-mask-image:radial-gradient(ellipse 60% 90% at 85% 20%,#000,transparent 75%);mask-image:radial-gradient(ellipse 60% 90% at 85% 20%,#000,transparent 75%)}
+.eyebrow{font:500 .78rem/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;display:inline-flex;gap:.7em;align-items:center;margin:0 0 22px;padding:7px 14px 7px 12px;border-radius:99px;background:rgba(217,243,107,.1);border:1px solid rgba(217,243,107,.32);color:var(--citron)}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--citron);flex:none}
+h1{font:300 clamp(2.4rem,4.6vw,4rem)/1.04 var(--serif);letter-spacing:-.022em;text-wrap:balance}
+h1 em{font-style:italic;color:var(--citron)}
+.phead .lead{margin-top:24px;max-width:62ch;color:var(--mute-d);font-size:clamp(1.08rem,1.45vw,1.25rem);line-height:1.5}
+.phead a{text-decoration-color:rgba(217,243,107,.6)}
+.phead a:hover{color:var(--citron)}
+.phead-sub{margin-top:20px;padding-top:14px;border-top:1px solid var(--hair-d);max-width:62ch;font:400 var(--label)/1.5 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:rgba(243,239,230,.66)}
+main>article{padding-top:clamp(36px,5vw,64px)}
 [tabindex="-1"]:focus{outline:none}
 
-/* Title block */
-.cover-label{margin-top:24px}
-h1{font-weight:300;font-size:min(var(--display),calc((100vw - 2*var(--m))/12.6));line-height:1.01;letter-spacing:-.024em;margin-top:14px}
-h1 .l{display:block}
-
-/* Footer */
-.foot{margin-top:var(--sec);padding-bottom:56px}
-.foot-in{padding-top:24px;font-size:var(--note);line-height:1.6;row-gap:16px;color:var(--ink)}
-.foot-id{grid-column:1/4}
-.foot-id .fd{display:block;margin-bottom:10px;color:var(--ink2)}
-.foot-id .fn{font:600 var(--body)/1.3 var(--serif);display:block;margin-bottom:4px}
-.foot-txt{grid-column:5/11;display:grid;row-gap:14px;max-width:46em}
-.foot-links{grid-column:5/13;display:flex;flex-wrap:wrap;gap:0 22px;margin-top:6px;border-top:1px solid var(--rule);padding-top:8px}
-.foot-links a,.foot-links span{display:inline-block;padding:8px 0}
-.foot-links a[aria-current]{text-decoration-thickness:2px}
+/* Footer, as on the advisor page */
+.foot{margin-top:var(--sec);background:var(--ink);color:var(--mute-d);padding:56px 0 40px}
+.foot-in{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:32px 48px;font-size:.95rem}
+.foot .logo{margin:0 0 14px;width:max-content}
+.foot .logo img{height:72px}
+.foot .fh{margin:0 0 8px;font:500 .78rem/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:rgba(243,239,230,.62)}
+.foot li a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.foot a:hover{color:var(--citron)}
+.foot a[aria-current]{color:var(--bone);font-weight:600}
+.legal{margin-top:32px;padding-top:22px;border-top:1px solid var(--hair-d);font-size:.84rem;line-height:1.55;color:rgba(243,239,230,.62);max-width:90ch}
 
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
-@media (min-width:2200px){body{zoom:1.25}}
-@media screen and (max-width:1380px){
-  .mark{flex-direction:column;align-items:flex-start;gap:5px}
-  .mark-desc{padding-left:0;border-left:0}
-  .toc-wide ol{gap:22px}
-  .head-r{gap:24px}
+@media screen and (max-width:1100px){:root{--h2:42px;--sec:96px}}
+@media screen and (max-width:1020px){.nav ul{display:none}}
+@media screen and (max-width:760px){
+  .nav .wrap{height:68px;gap:12px}
+  .nav .btn{display:none}
+  .foot-in{grid-template-columns:1fr 1fr}
+  .foot-in>div:first-child{grid-column:1/-1}
 }
-@media screen and (max-width:1239px){.toc-wide{display:none}.toc-small{display:block}.head-r{gap:16px}}
-@media screen and (max-width:1100px){
-  :root{--h2:42px;--sec:128px}
-  .foot-id,.foot-txt,.foot-links{grid-column:1/13}
-}
-@media screen and (max-width:799px){.head .btn{display:none}}
-@media screen and (max-width:699px){
-  :root{--h2:30px;--lead:18px;--sec:84px;--gap:16px}
-  .head{min-height:64px;gap:12px}
-  .mark{white-space:normal;align-items:center;justify-content:center}
-  .mark-desc{display:none}
-  .cover-label{margin-top:16px;letter-spacing:.04em}
-  h1{font-size:min(46px,calc((100vw - 2*var(--m))/7.6));line-height:1.04;margin-top:10px;letter-spacing:-.02em}
-  .foot{padding-bottom:40px}
-  .foot-links{flex-direction:column;gap:0}
-  .foot-links a{padding:12px 0}
-  .foot-links span{padding-top:12px}
-}
+@media screen and (max-width:699px){:root{--h2:30px;--lead:18px;--sec:72px;--gap:16px}}
+@media screen and (max-width:420px){.foot-in{grid-template-columns:1fr}}
 
-.pv-h1{margin-top:28px}
-.pv{margin-top:34px;align-items:start;row-gap:18px}
-.pv p{grid-column:3/10;max-width:34em}
-.pv .q{border-top:1px solid var(--rule);padding-top:12px;max-width:680px}
-@media screen and (max-width:1100px){.pv p{grid-column:1/10}}
-@media screen and (max-width:699px){.pv{margin-top:20px}.pv p{grid-column:1/13}}
+.pv{align-items:start;row-gap:22px}
+.pv p{grid-column:1/9;max-width:40em}
+.pv .q{border-top:1px solid var(--rule);padding-top:14px;color:var(--ink2);font-size:var(--body)}
+@media screen and (max-width:1100px){.pv p{grid-column:1/11}}
+@media screen and (max-width:699px){.pv p{grid-column:1/13}}
 @media print{@page{size:letter portrait;margin:.6in}.pv p{grid-column:1/11}}
 
 @media print{
-  :root{--m:0;--sec:28px;--gap:14px;--display:30pt;--lead:11pt;--body:10pt;--note:8.5pt;--label:7.5pt}
+  :root{--m:0;--sec:28px;--gap:14px;--lead:11pt;--body:10pt;--note:8.5pt;--label:7.5pt;--paper:#fff}
   html,body{background:#fff}
-  body{font-size:10pt;line-height:1.45;zoom:1}
+  body{font-size:10pt;line-height:1.45}
   .wrap{max-width:none;padding:0}
-  .skip,.head-r{display:none!important}
-  main a[href^="../"]::after,.foot-links a::after{font:inherit;color:var(--ink2)}
-  .foot-links a[href="../"]::after{content:" (revenuefuel.ai/advisors/)"}
-  .foot-links{grid-column:5/13;border-top:0;margin-top:0;padding-top:2pt;gap:0 14pt}
-  .foot-links a,.foot-links span{padding:0}
-  .foot-links a[aria-current]{display:none}
+  .skip,.nav,.foot-in{display:none!important}
+  .pr-mark{display:block;font:600 13pt/1.2 var(--serif);padding-bottom:6pt;border-bottom:1.5pt solid var(--ink)}
+  .pr-mark span{font:400 7.5pt/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;margin-left:10pt}
+  .phead{background:none;color:var(--ink);padding:10pt 0 0;overflow:visible}
+  .phead::before,.phead::after{display:none}
+  .eyebrow{background:none;border:0;padding:0;margin-bottom:4pt;color:var(--ink2)}
+  .eyebrow::before{display:none}
+  h1{font-size:28pt;line-height:1.05}
+  h1 em{color:var(--ink)}
+  .phead .lead{color:var(--ink);margin-top:8pt;font-size:11pt;max-width:none}
+  .phead-sub{color:var(--ink2);border-top-color:var(--rule);margin-top:6pt;padding-top:5pt;max-width:none}
+  main>article{padding-top:10pt}
+  a{text-decoration:none}
+  main a[href^="../"]::after{font:inherit;color:var(--ink2)}
   a[href$="terms/"]::after{content:" (revenuefuel.ai/advisors/terms/)"}
   a[href$="sample-wording-document/"]::after{content:" (revenuefuel.ai/advisors/sample-wording-document/)"}
   a[href$="privacy/"]::after{content:" (revenuefuel.ai/advisors/privacy/)"}
   a[href$="work/limestone-lane/"]::after{content:" (revenuefuel.ai/advisors/work/limestone-lane/)"}
-  .head{min-height:0;padding-bottom:6pt}
-  .mark{flex-direction:row;align-items:baseline;gap:10pt;padding:0;min-height:0}
-  .mark-desc{display:inline;padding-left:10pt;border-left:1px solid var(--rule)}
-  .mark-name{font-size:13pt}
-  h1{font-size:30pt;line-height:1.05;margin-top:10pt}
-  a{text-decoration:none}
-  .foot{break-inside:avoid;margin-top:16pt;padding-bottom:0}
-  .foot-in{padding-top:8pt;font-size:8pt;row-gap:6pt}
-  .foot-id{grid-column:1/5}.foot-txt{grid-column:5/13}
+  .foot{break-inside:avoid;margin-top:16pt;padding:8pt 0 0;background:none;color:var(--ink);border-top:1pt solid var(--ink)}
+  .legal{margin:0;padding:0;border:0;color:var(--ink2);font-size:8pt;max-width:none}
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
 </style>
@@ -158,30 +143,22 @@ h1 .l{display:block}
 <body>
 <a class="skip" href="#main">Skip to the content</a>
 
-<header class="head wrap">
-  <a class="mark" href="../">
-    <span class="mark-name">Revenue Fuel</span>
-    <span class="mark-desc">Websites for independent advisers</span>
-  </a>
-  <div class="head-r">
-    <nav class="toc-wide" aria-label="Contents">
-      <ol><li><a href="../#work"><span class="toc-n">1</span>Work</a></li><li><a href="../#process"><span class="toc-n">2</span>Process</a></li><li><a href="../#compliance"><span class="toc-n">3</span>Compliance</a></li><li><a href="../#price"><span class="toc-n">4</span>Price</a></li></ol>
-    </nav>
-    <a class="btn btn-line" href="../#start">Get three versions of your homepage</a>
-    <details class="toc-small">
-      <summary>Contents</summary>
-      <nav aria-label="Contents, compact">
-        <ol><li><a href="../#work"><span class="toc-n">1</span>Work</a></li><li><a href="../#process"><span class="toc-n">2</span>Process</a></li><li><a href="../#compliance"><span class="toc-n">3</span>Compliance</a></li><li><a href="../#price"><span class="toc-n">4</span>Price</a></li><li><a href="../#start"><span class="toc-n toc-a" aria-hidden="true"><svg width="15" height="9" viewBox="0 0 15 9" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M0 4.5h13.5M10 1l3.5 3.5L10 8"/></svg></span>Get three versions of your homepage</a></li></ol>
-      </nav>
-    </details>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="../" aria-label="Revenue Fuel, advisor websites"><img src="../assets/rf-logo-dark.png" alt="Revenue Fuel" width="480" height="278"></a>
+    <nav aria-label="Advisor websites page"><ul><li><a href="../#work">Work</a></li><li><a href="../#process">Process</a></li><li><a href="../#compliance">Compliance</a></li><li><a href="../#price">Price</a></li><li><a href="../#faq">Questions</a></li></ul></nav>
+    <a class="tel" href="tel:+16149558698">(614)&nbsp;955-8698</a>
+    <a class="btn btn-citron" href="../#start">Get my 3 versions</a>
   </div>
 </header>
+<p class="pr-mark wrap" aria-hidden="true">Revenue Fuel<span>Websites for independent financial advisors</span></p>
 
 <main id="main">
+<div class="phead"><div class="wrap">
+  <p class="eyebrow">How these pages handle your data</p>
+  <h1 id="h1">Privacy, <em>in one paragraph.</em></h1>
+</div></div>
 <article class="wrap" aria-labelledby="h1">
-  <div class="scotch" aria-hidden="true"></div>
-  <p class="label cover-label">How these pages handle your data</p>
-  <h1 id="h1">Privacy</h1>
   <div class="pv grid">
     <p class="lead">These pages set no cookies. They count visits, taps on links and buttons, how far down the page a visitor scrolls and roughly how long the page stays in view, without reading anything you type. The counting is done by GoatCounter, an analytics service that sets no cookies; the counts are held on its servers. With each count GoatCounter receives the page’s address and title, any text after a question mark in that address, the address of the page that linked here, the screen width and, as any web server does, the visitor’s IP address and browser type. The request form sends what you enter (your name, email address, mobile number if you give one, your firm’s website address and the style you chose) to Formspree, a form service, which emails it to us and keeps a copy on its servers. We use it only to reply to you and to prepare your homepage&nbsp;versions.</p>
     <p class="q">Dated <span data-confirm="privacy-date">December 7, 2026</span>. Questions: <a data-confirm="email" href="mailto:jason@revenuefuel.ai">jason@revenuefuel.ai</a>.</p>
@@ -189,25 +166,18 @@ h1 .l{display:block}
 </article>
 </main>
 
-<footer class="foot wrap">
-  <div class="scotch" aria-hidden="true"></div>
-  <div class="foot-in grid">
-    <p class="foot-id"><span class="fn">Revenue Fuel</span><span class="fd">Websites for independent advisers</span><a data-confirm="email" href="mailto:jason@revenuefuel.ai">jason@revenuefuel.ai</a></p>
-    <div class="foot-txt">
-      <p>Revenue Fuel is a design studio. It is not a law firm or a compliance consultant, and nothing on this page is legal, regulatory or compliance advice.</p>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-in">
+      <div>
+        <a class="logo" href="../" aria-label="Revenue Fuel, advisor websites"><img src="../assets/rf-logo-dark.png" alt="Revenue Fuel" width="480" height="278"></a>
+        <p>Websites for independent financial advisors.</p>
+      </div>
+      <div><p class="fh">These pages</p><ul><li><a href="../">Advisor websites</a></li><li><a href="../terms/">Main terms, summarized</a></li><li><a href="../sample-wording-document/">Sample wording document</a></li><li><a href="../privacy/" aria-current="page">Privacy</a></li></ul></div>
+      <div><p class="fh">Contact</p><ul><li><a href="tel:+16149558698">(614)&nbsp;955-8698</a></li><li><a data-confirm="email" href="mailto:jason@revenuefuel.ai">jason@revenuefuel.ai</a></li></ul></div>
     </div>
-    <p class="foot-links"><a href="../terms/">Main terms</a><a href="../sample-wording-document/">Sample wording document</a><a href="../privacy/" aria-current="page">Privacy</a><a href="../">Home</a><span>© 2026 Revenue Fuel</span></p>
+    <p class="legal">Revenue Fuel is a design studio. It is not a law firm or a compliance consultant, and nothing on this page is legal, regulatory or compliance advice. © 2026 Revenue Fuel.</p>
   </div>
 </footer>
-<script>
-(function(){var d=document.querySelector('.toc-small');if(!d)return;var s=d.querySelector('summary');
-function shut(f){if(!d.open)return;d.open=false;if(f)s.focus()}
-d.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)return;shut(false);var h=a.getAttribute('href');
-if(h.charAt(0)==='#'){var t=document.getElementById(h.slice(1));if(t){if(!t.hasAttribute('tabindex'))t.setAttribute('tabindex','-1');t.focus({preventScroll:true})}}});
-document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.open)shut(true)});
-document.addEventListener('click',function(e){if(d.open&&!d.contains(e.target))shut(false)});
-d.addEventListener('focusout',function(e){if(d.open&&e.relatedTarget&&!d.contains(e.relatedTarget))shut(false)});
-})();
-</script>
 </body>
 </html>

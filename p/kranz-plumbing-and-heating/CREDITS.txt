@@ -1,0 +1,16 @@
+Kranz Plumbing & Heating preview: image credits
+
+THEIR OWN (from https://www.kranzplumbinginc.com/)
+  assets/logo.png     Their logo ("Est. 1963 Kranz Plumbing & Heating"), https://www.kranzplumbinginc.com/home.PIC.jpg, trimmed, white made transparent
+  assets/plaque.jpg   Photo of a carved wooden "Kranz Plumbing / John Kranz" thank-you plaque from Knights of Columbus Council #7847 and Saints Peter and Paul Catholic Church, https://www.kranzplumbinginc.com/about.PIC.jpg (shown on their About page)
+
+STOCK (Unsplash License, https://unsplash.com/license). Mood/background only, NOT Kranz's work, crew or customers:
+  assets/hero-snow-house.jpg  Snow-covered house at night, https://unsplash.com/photos/brown-and-white-house-near-trees-during-night-time-8uoxttsn3kg (images.unsplash.com/photo-1606879247964-21fce6c7031e). Hero background, darkened; og image background.
+  assets/copper-pipes.jpg     Copper pipes on blue, https://unsplash.com/photos/copper-pipes-forming-a-cross-shape-on-blue-background-h5If_bg7898 (images.unsplash.com/photo-1769376695235-d3253548a5d7). "Kranz difference" section texture at 32% opacity.
+  assets/chimney.jpg          Smoke from a chimney at sunrise, https://unsplash.com/photos/smoke-coming-out-of-a-chimney-on-top-of-a-house-mk9kC-klh5o (images.unsplash.com/photo-1671438137297-b28c6927c274). Contact section background at 40% opacity.
+
+GENERATED
+  assets/og.jpg  1200x630 share image built from hero-snow-house.jpg + text (name, Est. 1963 from their logo, KY license, phone).
+  Icons are inline SVG drawn for this page.
+
+NOT USED: their 186x135 header thumbnails (0.1-0.5.jpg; too small, and it can't be confirmed they're their own jobs), the service-page images (clip-art/stock/manufacturer diagrams), the "Industry-Best Quality" kitchen banner (stock template), the "Frozen pipes" and "KY weather" promo banners.

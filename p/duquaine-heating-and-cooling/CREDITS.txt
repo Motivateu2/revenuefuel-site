@@ -1,0 +1,9 @@
+Image credits: Duquaine Heating & Cooling preview
+
+assets/shop.jpg: Duquaine's own photo (their shop building with the vintage "Duquaine Refrigeration Service" pickup). It is the profile photo of their Facebook page https://www.facebook.com/DuquaineInc (fetched 2026-12-11). The street number plate on the building is blurred, per the no-street-address rule. Shown as their shop: yes, it is theirs.
+assets/logo.png, assets/logo-white.png: their logo, from https://duquaineinc.com/images/logo.jpg. Cropped to remove the phone number, background made transparent, recolored to one color (the white version is used on the page).
+assets/og.jpg: composed for this preview from shop.jpg and logo-white.png, with text.
+
+No stock photos are used. The snow-dot texture and the gradients are CSS only.
+Not used: home-image.jpg and dealer-homeowner-payment-options.jpg from their site (manufacturer stock photos with posed people), and Trane/Mitsubishi product shots and logos (the brands are named in text only).
+Fonts: Zilla Slab and Public Sans, Google Fonts (SIL Open Font License).

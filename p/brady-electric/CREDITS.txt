@@ -1,0 +1,17 @@
+Brady Electric preview - image credits
+
+THEIR OWN (downloaded from https://www.bradyelectric.net/)
+- assets/shop.jpg          images/about_image1.jpg (their shop building, frame cropped). Family section.
+- assets/tommy-brady.jpg   images/about_image2.jpg (their alt text: Tommy Brady, President)
+- assets/paul-brady.jpg    images/about_image3.jpg (their alt text: Paul Brady, Vice President)
+- assets/vicky-brady.jpg   images/about_image4.jpg (their alt text: Vicky Brady, Office Manager)
+- assets/generac-unit.jpg  images/generator.jpg (Generac unit photo from their services page; likely a Generac marketing image, shown as the brand they are authorized for)
+- assets/logo-original.jpg images/BradyLogo.jpg (reference only; the wordmark on the page is recreated in CSS in their red/navy)
+
+STOCK (Unsplash License, https://unsplash.com/license) - mood background only, not their work
+- assets/hero-lines.jpg    Power lines at sunset, https://images.unsplash.com/photo-1473341304170-971dccb5ac1e (darkened hero background + og.jpg background). No people, no signage.
+
+GENERATED
+- assets/og.jpg            1200x630 built from hero-lines.jpg + text.
+
+Fonts: Google Fonts (Sofia Sans Extra Condensed, Sofia Sans, IBM Plex Mono). Icons: inline SVG.

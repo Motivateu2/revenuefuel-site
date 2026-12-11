@@ -1,0 +1,21 @@
+Lohrum Electrical preview: image credits
+All photos below are Lohrum Electrical's own, downloaded from lohrumelectrical.com (Weebly uploads folder /uploads/3/5/5/1/35516887/). No stock images used.
+
+assets/logo.png             <- 1424902113.png (site header logo)
+assets/truck.jpg            <- header_images/1426552806.jpg (home page banner; cropped to remove baked-in text)
+assets/hero-farm-array.jpg  <- 6480850_orig.jpg (solar--wind.html)
+assets/solar-aerial.jpg     <- 7311951_orig.jpg (solar--wind.html)
+assets/solar-house-aerial.jpg <- 5307817_orig.jpg (solar--wind.html)
+assets/ground-mount-under.jpg <- 6476431_orig.jpg (solar--wind.html)
+assets/ground-mount-field.jpg <- 6544717_orig.jpg (solar--wind.html)
+assets/solar-house.jpg      <- 977662_orig.jpg (solar--wind.html)
+assets/solar-barn.jpg       <- 9707535_orig.jpg (solar--wind.html)
+assets/battery-inverter.jpg <- 1461407_orig.jpg (solar--wind.html)
+assets/inverters.jpg        <- 9717074_orig.jpg (solar--wind.html)
+assets/generac-brick.jpg    <- 300409_orig.jpg (generac.html)
+assets/generac-home.jpg     <- 9426539_orig.jpg (generac.html)
+assets/transfer-switch.jpg  <- 4241203_orig.jpg (gallery.html, "Portable generator with manual transfer switch, essential circuit panel")
+assets/wind-turbine.jpg     <- 2527509_orig.jpg (gallery.html, "Wind turbine Greensburg IN")
+assets/led-fixture.jpg      <- 9261084_orig.jpg (gallery.html, "L.E.D. Lighting retrofit")
+assets/og.jpg               built from hero-farm-array.jpg + logo.png
+Fonts: Barlow Condensed, Public Sans (Google Fonts, OFL).

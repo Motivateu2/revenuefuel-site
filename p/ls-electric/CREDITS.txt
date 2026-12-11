@@ -1,0 +1,19 @@
+L & S Electric Co., Inc. preview · image credits
+
+THEIR OWN
+- None used. Their site (https://www.lselectrical.com/) has no logo file (the name is text inside a SiteBuilder header graphic) and only two project photos:
+  sitebuilder/images/Aldi-341x214.jpg and sitebuilder/images/Walgreens-345x208.jpg. Both are about 340px wide and show
+  another company's storefront signage (Aldi, Walgreens), so they were NOT used. The L&S monogram tile is drawn in CSS.
+
+STOCK (Unsplash License, https://unsplash.com/license) · mood background only, not their work, no people, no signage
+- assets/refinery.jpg  Industrial refinery skyline, https://images.unsplash.com/photo-1516937941344-00b4e0337589
+                       Greyscale, darkened hero background and og.jpg background.
+- assets/motor.jpg     Industrial motor and piping close-up, https://images.unsplash.com/photo-1513828583688-c52646db42da
+                       Desaturated, darkened background of the "We stand behind our work" band.
+
+GENERATED
+- assets/og.jpg        1200x630, composed for this preview from refinery.jpg + text (Avenir Next / Futura system fonts).
+- compare.jpg          before-mobile.png (their live site, headless Chrome) beside the top of the new phone view.
+- One-line diagram, service and equipment icons: inline SVG drawn for this page.
+
+Fonts: Big Shoulders Display, Hanken Grotesk, Martian Mono (Google Fonts, SIL Open Font License).

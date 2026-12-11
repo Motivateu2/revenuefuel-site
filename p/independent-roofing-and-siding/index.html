@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Independent Roofing &amp; Siding Co. · Roofing · Escanaba, MI</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Residential and commercial roofing across Michigan's Upper Peninsula, from a Neumeier family business started in 1917.">
+<meta property="og:title" content="Independent Roofing &amp; Siding · Roofing · Escanaba, MI">
+<meta property="og:description" content="Residential and commercial roofing across Michigan's Upper Peninsula, from a Neumeier family business started in 1917.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/independent-roofing-and-siding/">
+<meta property="og:image" content="https://revenuefuel.ai/p/independent-roofing-and-siding/assets/og.jpg">
+<meta name="theme-color" content="#16130f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#16130f; --ink2:#2a251f; --char:#211d18;
+  --red:#d9361a; --red2:#b52a12; --ember:#ff6a3d;
+  --frost:#f6f1e8; --paper:#fbf8f2; --line:#e4dccd; --mute:#6f665a;
+  --head:"Zilla Slab",Georgia,serif; --body:"Inter",system-ui,-apple-system,Segoe UI,sans-serif;
+  --r:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--paper);line-height:1.6;font-size:16.5px;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);line-height:1.05;margin:0;text-wrap:balance;letter-spacing:-.01em}
+p{margin:0}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.eyebrow{font:600 12.5px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 24px;border-radius:999px;font:600 16.5px/1 var(--body);text-decoration:none;border:0;cursor:pointer;transition:transform .15s ease,background .15s ease}
+.btn:active{transform:scale(.98)}
+.btn-call{background:var(--red);color:#fff;box-shadow:0 14px 30px -12px rgba(217,54,26,.7)}
+.btn-call:hover{background:var(--red2)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1.5px solid rgba(255,255,255,.45);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.btn-dark{background:var(--ink);color:#fff}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* ribbon + header */
+.ribbon{background:var(--ink);color:#e9e1d3;font:500 12.5px/1.35 var(--body);text-align:center;padding:8px 14px;letter-spacing:.01em}
+header.top{position:sticky;top:0;z-index:40;background:rgba(251,248,242,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:66px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{height:44px;width:auto}
+nav.links{display:none;gap:26px;font-weight:500;font-size:15px}
+nav.links a{text-decoration:none;color:var(--ink2)}
+nav.links a:hover{color:var(--red)}
+.hdr-call{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font:700 15px/1 var(--body);color:#fff;background:var(--ink);padding:12px 16px;border-radius:999px;white-space:nowrap}
+.hdr-call svg{width:16px;height:16px}
+.hdr-call .num{display:none}
+
+/* hero */
+.hero{position:relative;color:#fff;overflow:hidden;background:var(--char)}
+.hero .bg{position:absolute;inset:0;background:url(assets/hero.jpg) center 62%/cover no-repeat;transform:scale(1.03)}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(18,14,10,.78) 0%,rgba(18,14,10,.55) 38%,rgba(18,14,10,.86) 100%)}
+.hero .wrap{position:relative;z-index:2;padding:64px 0 52px}
+.since{display:inline-flex;align-items:center;gap:10px;font:600 12.5px/1 var(--body);letter-spacing:.18em;text-transform:uppercase;color:#ffd9c9;margin-bottom:20px}
+.since::before{content:"";width:26px;height:2px;background:var(--ember)}
+.hero h1{font-size:clamp(42px,11.5vw,86px);font-weight:700;max-width:13ch}
+.hero h1 .accent{color:var(--ember)}
+.hero .lede{margin-top:20px;font-size:18px;line-height:1.55;max-width:34ch;color:#f1e9dc}
+.hero .ctas{margin-top:30px;display:grid;gap:12px;max-width:420px}
+.hero .ctas .btn{width:100%}
+.callnum{font-variant-numeric:tabular-nums;letter-spacing:.01em}
+.hero-facts{margin-top:34px;display:flex;flex-wrap:wrap;gap:8px 10px}
+.hero-facts span{font:500 13.5px/1 var(--body);padding:10px 13px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2)}
+
+/* roofline divider */
+.roofline{display:block;width:100%;height:46px;color:var(--paper);margin-top:-45px;position:relative;z-index:3}
+
+/* picker */
+.picker{padding:46px 0 26px}
+.picker h2{font-size:clamp(30px,7.4vw,46px);margin-top:10px}
+.picker p.sub{color:var(--mute);margin-top:10px;max-width:46ch}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.chip{font:600 15px/1 var(--body);padding:14px 17px;border-radius:14px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;transition:all .15s ease}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.pick-out{margin-top:18px;border-radius:var(--r);background:#fff;border:1px solid var(--line);padding:20px;display:none;box-shadow:0 18px 40px -28px rgba(22,19,15,.45)}
+.pick-out.show{display:block;animation:rise .3s ease}
+.pick-out h3{font-size:24px}
+.pick-out p{color:var(--ink2);margin-top:8px}
+.pick-out .row{display:grid;gap:10px;margin-top:16px}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* services */
+section.blk{padding:64px 0}
+.sec-head h2{font-size:clamp(32px,8vw,52px);margin-top:12px}
+.sec-head p{color:var(--mute);margin-top:12px;max-width:52ch}
+.svc{display:grid;gap:14px;margin-top:30px}
+.card{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px 22px 22px 76px;min-height:96px;transition:border-color .2s,box-shadow .2s}
+.card.hl{border-color:var(--red);box-shadow:0 0 0 3px rgba(217,54,26,.15)}
+.card .ic{position:absolute;left:20px;top:22px;width:40px;height:40px;border-radius:12px;background:var(--frost);display:grid;place-items:center;color:var(--red)}
+.card .ic svg{width:22px;height:22px}
+.card h3{font-size:22px;font-weight:700}
+.card p{color:var(--mute);margin-top:6px;font-size:15.5px;line-height:1.5}
+.split{margin-top:14px;display:grid;gap:14px}
+.both{border-radius:var(--r);padding:24px;background:var(--ink);color:#fff}
+.both h3{font-size:26px}
+.both p{color:#d9d0c2;margin-top:8px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tags span{font:500 14px/1 var(--body);padding:9px 12px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16)}
+
+/* motto band */
+.motto{background:var(--red);color:#fff;overflow:hidden}
+.motto .wrap{padding:44px 0;display:grid;gap:14px}
+.motto q{font:700 clamp(36px,10vw,72px)/1 var(--head);quotes:none;text-wrap:balance}
+.motto p{color:#ffe3da;max-width:46ch}
+
+/* story */
+.story{background:var(--frost)}
+.story-grid{display:grid;gap:34px;margin-top:30px}
+.story-grid>*,.contact-grid>*,.area-in>*{min-width:0}
+.story-lede{font-size:18px;color:var(--ink2);max-width:52ch}
+.crew{display:flex;gap:16px;align-items:center;margin-top:22px;padding:14px;background:#fff;border-radius:16px;border:1px solid var(--line);max-width:460px}
+.crew img{width:118px;height:80px;object-fit:cover;border-radius:10px;flex:none}
+.crew p{font-size:14.5px;color:var(--mute);line-height:1.45}
+.crew strong{color:var(--ink);display:block;font-size:15.5px;margin-bottom:2px}
+
+.tl{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 24px 50px -36px rgba(22,19,15,.5)}
+.tl-years{display:flex;flex-wrap:wrap;gap:6px}
+.tl-years::-webkit-scrollbar{display:none}
+.tl-years button{flex:none;font:700 15px/1 var(--body);padding:11px 13px;border-radius:12px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink2);cursor:pointer}
+.tl-years button[aria-selected="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.tl-bar{height:4px;border-radius:4px;background:var(--frost);margin:18px 0 20px;overflow:hidden}
+.tl-bar i{display:block;height:100%;width:0;background:var(--red);border-radius:4px;transition:width .35s ease}
+.tl-year{font:700 64px/1 var(--head);color:var(--ink)}
+.tl-where{font:600 12.5px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-top:10px}
+.tl-text{margin-top:12px;color:var(--ink2);min-height:6.4em}
+.tl-nav{display:flex;justify-content:space-between;margin-top:16px}
+.tl-nav button{font:600 14.5px/1 var(--body);background:none;border:0;color:var(--ink);cursor:pointer;padding:10px 2px}
+.tl-nav button:disabled{opacity:.3;cursor:default}
+
+/* why */
+.why{display:grid;gap:14px;margin-top:30px}
+.why div{padding:22px;border-radius:var(--r);background:#fff;border:1px solid var(--line)}
+.why b{display:block;font:700 22px/1.15 var(--head)}
+.why p{color:var(--mute);margin-top:8px;font-size:15.5px}
+.why .n{font:600 12.5px/1 var(--body);letter-spacing:.14em;color:var(--red);margin-bottom:12px;display:block}
+
+/* reviews */
+.reviews{background:var(--ink);color:#fff}
+.reviews .eyebrow{color:var(--ember)}
+.reviews .sec-head p{color:#cfc6b8}
+.rv{display:grid;gap:14px;margin-top:30px}
+.rv figure{margin:0;padding:26px;border-radius:var(--r);background:var(--ink2);border:1px solid rgba(255,255,255,.08)}
+.rv blockquote{margin:0;font:500 21px/1.35 var(--head);color:#fbf4e8}
+.rv blockquote::before{content:"\201C";display:block;font:700 54px/0.6 var(--head);color:var(--ember);margin-bottom:12px}
+.rv figcaption{margin-top:16px;font-size:14.5px;color:#bfb5a6}
+.rv figcaption b{color:#fff;font-weight:600}
+.rv-src{margin-top:18px;font-size:13.5px;color:#9f9586}
+
+/* area */
+.area-card{margin-top:30px;border-radius:24px;overflow:hidden;position:relative;color:#fff;background:var(--char)}
+.area-card .bg{position:absolute;inset:0;background:url(assets/night.jpg) center 40%/cover}
+.area-card::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(14,18,24,.55),rgba(14,18,24,.88))}
+.area-in{position:relative;z-index:2;padding:34px 24px;display:grid;gap:22px}
+.area-in h3{font-size:clamp(30px,7vw,44px)}
+.area-in p{color:#e3dccf;max-width:44ch}
+.facts{display:grid;gap:10px}
+.facts div{display:flex;justify-content:space-between;gap:14px;padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);font-size:15.5px}
+.facts span{color:#c7bfb1}
+.facts b{font-weight:600;text-align:right}
+.open-pill{display:inline-flex;align-items:center;gap:8px;font:600 13.5px/1 var(--body);padding:9px 12px;border-radius:999px;background:rgba(255,255,255,.12)}
+.open-pill i{width:8px;height:8px;border-radius:50%;background:#9aa0a6}
+.open-pill.on i{background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.2)}
+
+/* contact */
+.contact{background:var(--frost)}
+.contact-grid{display:grid;gap:24px;margin-top:30px}
+.c-list{display:grid;gap:12px}
+.c-item{display:flex;align-items:center;gap:14px;padding:18px;border-radius:16px;background:#fff;border:1px solid var(--line);text-decoration:none}
+.c-item .ic{width:46px;height:46px;border-radius:14px;background:var(--red);color:#fff;display:grid;place-items:center;flex:none}
+.c-item .ic svg{width:22px;height:22px}
+.c-item small{display:block;color:var(--mute);font-size:13px}
+.c-item b{font-size:17px;font-weight:600;word-break:break-word}
+form.q{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px;display:grid;gap:14px;box-shadow:0 24px 50px -36px rgba(22,19,15,.5)}
+form.q h3{font-size:26px}
+label{display:grid;gap:6px;font:600 14px/1.2 var(--body);color:var(--ink2)}
+input,select,textarea{font:400 16px/1.4 var(--body);padding:14px;border-radius:12px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--ink)}
+textarea{min-height:110px;resize:vertical}
+
+footer{background:var(--ink);color:#c9c0b2;padding:44px 0 120px;font-size:14.5px}
+footer .wrap{display:grid;gap:18px}
+footer .flogo{background:#fff;border-radius:10px;padding:8px 10px;width:max-content}
+footer .flogo img{height:40px;width:auto}
+footer a{color:#fff}
+footer .rf a{color:#ffb59f;text-decoration:none;font-weight:600}
+
+/* sticky call bar */
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1.35fr 1fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(22,19,15,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid rgba(255,255,255,.08)}
+.callbar .btn{min-height:52px;font-size:15.5px;padding:0 12px}
+
+/* dialog */
+dialog{border:0;border-radius:22px;padding:0;width:min(440px,calc(100% - 28px));box-shadow:0 40px 80px -20px rgba(0,0,0,.6);color:var(--ink)}
+dialog::backdrop{background:rgba(16,12,8,.6);backdrop-filter:blur(3px)}
+.dlg{padding:26px;display:grid;gap:14px}
+.dlg h3{font-size:26px}
+.dlg p{color:var(--ink2)}
+.dlg .tag{font:600 12px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+
+@media (min-width:760px){
+  .hero .ctas{grid-template-columns:1fr 1fr;max-width:560px}
+  .svc{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr}
+  .why{grid-template-columns:1fr 1fr}
+  .rv{grid-template-columns:repeat(3,1fr)}
+  .area-in{grid-template-columns:1.1fr 1fr;align-items:end;padding:52px 44px}
+  .contact-grid{grid-template-columns:1fr 1.1fr;align-items:start}
+}
+@media (min-width:980px){
+  nav.links{display:flex}
+  .hdr-call .num{display:inline}
+  .hero .wrap{padding:120px 0 120px}
+  .hero .bg{background-position:center 70%}
+  .svc{grid-template-columns:repeat(4,1fr)}
+  .card{padding:24px}
+  .card .ic{position:static;margin-bottom:16px}
+  .story-grid{grid-template-columns:1.05fr 1fr;align-items:start}
+  .why{grid-template-columns:repeat(4,1fr)}
+  .callbar{display:none}
+  footer{padding-bottom:44px}
+  section.blk{padding:96px 0}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script src="/rf-track.js" defer></script>
+</head>
+<body>
+
+<div class="ribbon">Free preview built for Independent Roofing &amp; Siding by Revenue Fuel · Not live yet</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Independent Roofing &amp; Siding Co. home"><img src="assets/logo.png" alt="Independent Roofing &amp; Siding Co." width="118" height="44"></a>
+    <nav class="links" aria-label="Main">
+      <a href="#services">Services</a><a href="#story">Our history</a><a href="#reviews">Customers</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="hdr-call" href="tel:+19067865242"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call<span class="num">&nbsp;906-786-5242</span></a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="bg" role="img" aria-label="Frost on a rooftop at sunrise"></div>
+  <div class="wrap">
+    <div class="since">Escanaba, Michigan · Since 1917</div>
+    <h1>Family roofers <span class="accent">since 1917.</span></h1>
+    <p class="lede">Residential and commercial roofing across the Upper Peninsula, from Escanaba. Big or small, we top them all.</p>
+    <div class="ctas">
+      <a class="btn btn-call" href="tel:+19067865242"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call <span class="callnum">906-786-5242</span></a>
+      <button class="btn btn-ghost" type="button" data-open>Get a free estimate</button>
+    </div>
+    <div class="hero-facts"><span>Family business since 1917</span><span>Residential &amp; commercial</span><span>Mon–Fri 8–5</span></div>
+  </div>
+</section>
+<svg class="roofline" viewBox="0 0 400 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 46 L0 30 L200 2 L400 30 L400 46 Z" fill="currentColor"/></svg>
+
+<section class="picker">
+  <div class="wrap">
+    <div class="eyebrow">Start here</div>
+    <h2>What are we roofing?</h2>
+    <p class="sub">Tap your project. We'll point you to the right service and start your estimate request.</p>
+    <div class="chips" role="group" aria-label="Project type">
+      <button class="chip" type="button" aria-pressed="false" data-k="asphalt">Shingle roof</button>
+      <button class="chip" type="button" aria-pressed="false" data-k="metal">Metal roof</button>
+      <button class="chip" type="button" aria-pressed="false" data-k="tearoff">Tear-off &amp; re-roof</button>
+      <button class="chip" type="button" aria-pressed="false" data-k="new">New build</button>
+      <button class="chip" type="button" aria-pressed="false" data-k="reno">Renovation</button>
+      <button class="chip" type="button" aria-pressed="false" data-k="church">Church</button>
+      <button class="chip" type="button" aria-pressed="false" data-k="commercial">Business or facility</button>
+    </div>
+    <div class="pick-out" id="pickOut" aria-live="polite">
+      <h3 id="pickH">Asphalt roofing</h3>
+      <p id="pickP"></p>
+      <div class="row">
+        <button class="btn btn-call" type="button" id="pickGo">Request a free estimate</button>
+        <a class="btn btn-dark" href="#services" id="pickSee">See the service</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="blk" id="services" style="padding-top:34px">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Our services</div>
+      <h2>Every kind of roof, large or small.</h2>
+      <p>We work on both residential and commercial projects, and each job, large or small, is treated with the same level of care.</p>
+    </div>
+    <div class="svc">
+      <article class="card" id="s-asphalt"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5 10v9h14v-9"/><path d="M5 14h14M5 17.5h14"/></svg></div><h3>Asphalt roofing</h3><p>Shingle roofs for homes and buildings across the U.P.</p></article>
+      <article class="card" id="s-metal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5 10v9M9 7.5V19M13 5.5V19M17 7.5V19M19 10v9"/></svg></div><h3>Metal roofing</h3><p>Metal roof systems for residential and commercial projects.</p></article>
+      <article class="card" id="s-tearoff"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M6 16 12 6l6 10"/><path d="m14 4 4 3"/></svg></div><h3>Tear-off projects</h3><p>Old roof off, new roof on.</p></article>
+      <article class="card" id="s-new"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V10l7-6 7 6v11"/><path d="M10 21v-6h4v6"/></svg></div><h3>New construction</h3><p>Roofing for new residential and commercial construction.</p></article>
+      <article class="card" id="s-reno"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div><h3>Renovations</h3><p>Roofing and siding work on buildings being remodeled.</p></article>
+      <article class="card" id="s-church"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M10 4h4"/><path d="m7 11 5-5 5 5"/><path d="M7 11v10h10V11"/><path d="M11 21v-4h2v4"/></svg></div><h3>Churches</h3><p>Church roofing projects, large or small.</p></article>
+      <article class="card" id="s-siding"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="1.5"/><path d="M4 8h16M4 12h16M4 16h16"/></svg></div><h3>Siding</h3><p>A full-service roofing and siding company since 1947.</p></article>
+      <article class="card" id="s-commercial"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="14" rx="1"/><path d="M7 11h2M11 11h2M15 11h2M7 15h2M11 15h2M15 15h2"/><path d="M3 7l3-4h12l3 4"/></svg></div><h3>Commercial construction</h3><p>Roofing for businesses, institutions and large facilities.</p></article>
+    </div>
+    <div class="split">
+      <div class="both">
+        <h3>Some of the biggest projects in the area.</h3>
+        <p>We have extensive experience building and remodeling:</p>
+        <div class="tags"><span>Schools</span><span>Hospitals</span><span>Churches</span><span>Restaurants</span><span>Prisons</span><span>Paper mills</span><span>Many, many homes</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="motto">
+  <div class="wrap">
+    <q>Big or small, we top them all.</q>
+    <p>No project is too big or too small. Call or email us about your roofing project.</p>
+  </div>
+</section>
+
+<section class="blk story" id="story">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Our history</div>
+      <h2>A Neumeier family business since 1917.</h2>
+    </div>
+    <div class="story-grid">
+      <div>
+        <p class="story-lede">Independent Roofing and Siding was started by Joe and Edward Neumeier in 1917. Paul Neumeier has been President since 1982, and it remains a family business, with Paul's sons Jason and Nathan working alongside him.</p>
+        <div class="crew">
+          <img src="assets/crew.jpg" alt="The Independent Roofing crew" width="118" height="80">
+          <p><strong>Our crew</strong>Serving our customers is our highest priority. We are here to help you accomplish your building goals.</p>
+        </div>
+      </div>
+      <div class="tl" id="timeline">
+        <div class="tl-years" role="tablist" aria-label="Company history"></div>
+        <div class="tl-bar"><i id="tlBar"></i></div>
+        <div class="tl-year" id="tlYear">1917</div>
+        <div class="tl-where" id="tlWhere"></div>
+        <p class="tl-text" id="tlText"></p>
+        <div class="tl-nav"><button type="button" id="tlPrev">← Earlier</button><button type="button" id="tlNext">Later →</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="blk" id="why">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Why choose us</div>
+      <h2>The same care on every job.</h2>
+    </div>
+    <div class="why">
+      <div><span class="n">01</span><b>Outstanding service</b><p>Serving our customers is our highest priority. Each job, large or small, is treated with the same level of care.</p></div>
+      <div><span class="n">02</span><b>Generations of experience</b><p>A Neumeier family business since 1917, serving the Upper Peninsula with the highest quality products and services.</p></div>
+      <div><span class="n">03</span><b>Versatility</b><p>We've worked on some of the biggest projects in the area, and many, many homes.</p></div>
+      <div><span class="n">04</span><b>Commitment to excellence</b><p>Every project gets the same level of detail and commitment. The success of your project is our goal.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="blk reviews" id="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">From our customers</div>
+      <h2>What our clients say.</h2>
+    </div>
+    <div class="rv">
+      <figure><blockquote>Thank you for the prompt service! Especially when you found the extent of the damage, and not letting it get worse. You guys did a wonderful job!</blockquote><figcaption><b>Dennis N.</b> · Business owner</figcaption></figure>
+      <figure><blockquote>They have an extremely skilled workforce; whether it requires any type of roofing work or architectural sheet metal.</blockquote><figcaption><b>Alfred B.</b> · Construction company owner</figcaption></figure>
+      <figure><blockquote>Independent Roofing has consistently provided a very reliable roofing and siding installation service with high quality workmanship.</blockquote><figcaption><b>Mark B.</b> · Architect</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="blk" id="area">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Where we work</div>
+      <h2>Based in Escanaba. Roofing the Upper Peninsula.</h2>
+    </div>
+    <div class="area-card">
+      <div class="bg" role="img" aria-label="Snow-covered houses at night"></div>
+      <div class="area-in">
+        <div>
+          <span class="open-pill" id="openPill"><i></i><span id="openTxt">Office hours Mon–Fri</span></span>
+          <h3 style="margin-top:16px">Escanaba has been home since 1930.</h3>
+          <p style="margin-top:10px">From here we work across the Upper Peninsula on homes, churches, schools and businesses.</p>
+        </div>
+        <div class="facts">
+          <div><span>Home base</span><b>Escanaba, MI</b></div>
+          <div><span>Service area</span><b>Upper Peninsula</b></div>
+          <div><span>Office hours</span><b>Mon–Fri 8:00–5:00</b></div>
+          <div><span>Projects</span><b>Residential &amp; commercial</b></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="blk contact" id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Contact us</div>
+      <h2>Get a free estimate.</h2>
+      <p>Call or email us today. We look forward to helping you plan your next building or repair project.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="c-list">
+        <a class="c-item" href="tel:+19067865242"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span><span><small>Call the office</small><b>906-786-5242</b></span></a>
+        <a class="c-item" href="mailto:pneumeier@independent-roofing.net?subject=Roofing%20estimate"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><small>Email</small><b>pneumeier@independent-roofing.net</b></span></a>
+        <div class="c-item"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span><small>Office hours</small><b>Mon–Fri, 8:00–5:00</b></span></div>
+      </div>
+      <form class="q" id="quoteForm" novalidate>
+        <h3>Request an estimate</h3>
+        <label>Name<input name="name" autocomplete="name"></label>
+        <label>Phone or email<input name="contact" autocomplete="tel"></label>
+        <label>Project<select name="project" id="projSel">
+          <option value="">Choose one</option>
+          <option>Asphalt roofing</option><option>Metal roofing</option><option>Tear-off project</option><option>New construction</option><option>Renovation</option><option>Church</option><option>Siding</option><option>Commercial construction</option>
+        </select></label>
+        <label>Tell us about it<textarea name="msg" id="msgBox"></textarea></label>
+        <button class="btn btn-call" type="submit">Send request</button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="flogo"><img src="assets/logo.png" alt="Independent Roofing &amp; Siding Co." width="107" height="40"></div>
+    <p>Independent Roofing &amp; Siding Co. · Escanaba, Michigan · Roofing the Upper Peninsula since 1930.</p>
+    <p><a href="tel:+19067865242">906-786-5242</a> · <a href="mailto:pneumeier@independent-roofing.net">pneumeier@independent-roofing.net</a></p>
+    <p class="rf"><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></p>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-call" href="tel:+19067865242"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>906-786-5242</a>
+  <button class="btn btn-ghost" type="button" data-open>Free estimate</button>
+</div>
+
+<dialog id="dlg">
+  <div class="dlg">
+    <div class="tag">Preview</div>
+    <h3>This is a preview of your new site.</h3>
+    <p id="dlgP">Once it's live, estimate requests from this form go straight to your inbox. Nothing was sent.</p>
+    <a class="btn btn-call" href="tel:+19067865242">Call 906-786-5242</a>
+    <button class="btn btn-dark" type="button" id="dlgClose">Close</button>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  var dlg=document.getElementById('dlg');
+  function openDlg(){ if(dlg.showModal) dlg.showModal(); else dlg.setAttribute('open',''); }
+  document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',openDlg);});
+  document.getElementById('dlgClose').addEventListener('click',function(){dlg.close();});
+  document.getElementById('quoteForm').addEventListener('submit',function(e){e.preventDefault();openDlg();});
+
+  /* project picker: built only from services on their site */
+  var P={
+    asphalt:['Asphalt roofing','Shingle roofs for homes and buildings. Tell us about the roof and we’ll set up your free estimate.','s-asphalt','Asphalt roofing'],
+    metal:['Metal roofing','Metal roofing for residential and commercial projects.','s-metal','Metal roofing'],
+    tearoff:['Tear-off projects','When the old roof has to come off, we handle the tear-off and the new roof.','s-tearoff','Tear-off project'],
+    'new':['New construction','Building new? We roof residential and commercial construction.','s-new','New construction'],
+    reno:['Renovations','Remodeling a home or building? We handle the roofing and siding.','s-reno','Renovation'],
+    church:['Churches','We have worked on churches, schools and hospitals across the area.','s-church','Church'],
+    commercial:['Commercial construction','Schools, hospitals, restaurants, paper mills: we’ve worked on some of the biggest projects in the area.','s-commercial','Commercial construction']
+  };
+  var out=document.getElementById('pickOut'),cur=null;
+  document.querySelectorAll('.chip').forEach(function(c){c.addEventListener('click',function(){
+    document.querySelectorAll('.chip').forEach(function(x){x.setAttribute('aria-pressed','false');});
+    c.setAttribute('aria-pressed','true'); cur=P[c.dataset.k];
+    document.getElementById('pickH').textContent=cur[0];
+    document.getElementById('pickP').textContent=cur[1];
+    document.getElementById('pickSee').setAttribute('href','#'+cur[2]);
+    out.classList.add('show');
+    document.querySelectorAll('.card').forEach(function(k){k.classList.remove('hl');});
+    document.getElementById(cur[2]).classList.add('hl');
+  });});
+  document.getElementById('pickGo').addEventListener('click',function(){
+    if(cur){document.getElementById('projSel').value=cur[3];}
+    document.getElementById('contact').scrollIntoView({behavior:'smooth'});
+  });
+
+  /* history timeline, from their History page */
+  var T=[
+    ['1917','Milwaukee, Wisconsin','Joe and Edward Neumeier start Independent Roofing and Siding in Milwaukee.'],
+    ['1930','Menominee & Escanaba','After success in Southern Wisconsin, the company expands to the Upper Peninsula: a full-service roofing company in Menominee, and a satellite in Escanaba opened by Charles Neumeier.'],
+    ['1947','Escanaba','Frank Neumeier, back from serving in the European Theater, moves to Escanaba with his wife Ruth to partner with his brother Charles. It becomes a full-service roofing and siding company.'],
+    ['1964','Escanaba','Frank and Ruth’s oldest son, Paul, starts working at Independent while in high school and then at Michigan State University.'],
+    ['1972','Escanaba','Paul buys out his uncle Charles and becomes partners with his father.'],
+    ['1982','Escanaba','Paul Neumeier becomes President of Independent Roofing and Siding, a position he still holds.'],
+    ['Today','Escanaba','Still a family business: Paul’s sons, Jason and Nathan, work alongside their father.']
+  ];
+  var yrs=document.querySelector('.tl-years'),i=0;
+  T.forEach(function(t,k){var b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.textContent=t[0];b.addEventListener('click',function(){show(k);});yrs.appendChild(b);});
+  function show(k){
+    i=k; var t=T[k];
+    document.getElementById('tlYear').textContent=t[0];
+    document.getElementById('tlWhere').textContent=t[1];
+    document.getElementById('tlText').textContent=t[2];
+    document.getElementById('tlBar').style.width=((k+1)/T.length*100)+'%';
+    yrs.querySelectorAll('button').forEach(function(b,j){b.setAttribute('aria-selected',j===k?'true':'false');});
+    document.getElementById('tlPrev').disabled=k===0;
+    document.getElementById('tlNext').disabled=k===T.length-1;
+  }
+  document.getElementById('tlPrev').addEventListener('click',function(){if(i>0)show(i-1);});
+  document.getElementById('tlNext').addEventListener('click',function(){if(i<T.length-1)show(i+1);});
+  show(0);
+
+  /* office open/closed, Mon-Fri 8-5 Eastern (their posted hours) */
+  try{
+    var parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Detroit',weekday:'short',hour:'numeric',hour12:false}).formatToParts(new Date());
+    var wd=parts.find(function(p){return p.type==='weekday';}).value, hr=parseInt(parts.find(function(p){return p.type==='hour';}).value,10)%24;
+    var open=['Mon','Tue','Wed','Thu','Fri'].indexOf(wd)>-1 && hr>=8 && hr<17;
+    document.getElementById('openTxt').textContent=open?'Office open now · until 5:00':'Office closed now · Mon–Fri 8–5';
+    if(open) document.getElementById('openPill').classList.add('on');
+  }catch(e){}
+})();
+</script>
+</body>
+</html>

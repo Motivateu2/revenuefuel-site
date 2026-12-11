@@ -1,0 +1,16 @@
+Images used in this preview
+
+THEIRS (from http://independent-roofing.net/):
+- assets/logo.png  Their logo, http://independent-roofing.net/wp-content/uploads/2016/04/indrooflogoonly2.png (header, footer, og.jpg)
+- assets/crew.jpg  Their crew photo from the History page, http://independent-roofing.net/wp-content/uploads/2016/04/crewsh.jpg (cropped to remove the baked-in white frame; 118x80, shown at native size in the "Our crew" card)
+
+STOCK (Unsplash License, https://unsplash.com/license). Mood backgrounds only, NOT Independent Roofing's work:
+- assets/hero.jpg   Smoke from a chimney on a frosty roof at sunrise, https://unsplash.com/photos/smoke-coming-out-of-a-chimney-on-top-of-a-house-mk9kC-klh5o (images.unsplash.com/photo-1671438137297-b28c6927c274). Hero background (darkened) + og.jpg background.
+- assets/night.jpg  Snow-covered houses at night, https://unsplash.com/photos/brown-and-white-house-near-trees-during-night-time-8uoxttsn3kg (images.unsplash.com/photo-1606879247964-21fce6c7031e). Service-area card background (darkened).
+
+MADE FOR THIS PREVIEW:
+- assets/og.jpg  1200x630 composite of hero.jpg + logo.png + text.
+
+NOT USED: the photos on their current home page (roof1.jpg dormers, construction workers, crane, building site) are stock images (Pexels/Pixabay file names), not their work.
+
+Fonts: Zilla Slab + Inter (Google Fonts, SIL Open Font License).

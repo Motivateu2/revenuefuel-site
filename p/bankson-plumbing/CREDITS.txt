@@ -1,0 +1,29 @@
+Bankson Plumbing & Piping preview: image credits
+
+THEIRS (saved from the Bankson Plumbing & Piping Facebook Page, facebook.com/people/Bankson-Plumbing-Piping/61589991969837, Dec 11 2026):
+  assets/their-card.jpg   Their business card (logo, "Residential & Commercial", "Trustworthy Plumbing & Piping Services",
+                          Eric Bankson, phone). From desk/photos/bankson-plumbing/business-card.jpg, cropped to y=22..650 so the
+                          card's email line and "Owner" line are NOT shown. Used in "Meet the owner".
+  Logo: redrawn in inline SVG (red BANKSON, blue PLUMBING & PIPING, blue pipes, navy drop and lines) from the logo on
+        their card and review graphic. Not their original file.
+  Review text: from their posted review graphic (desk/photos/bankson-plumbing/review-card.jpg). The graphic itself is NOT
+        shown (it carries the reviewer's full name); the text is quoted word for word, attributed "Dan C.".
+  No job photos exist, so there is no "our work" gallery.
+
+STOCK (Unsplash License, https://unsplash.com/license). Mood imagery only, NOT Bankson's work, crew, truck or customers.
+No company names, logos, vehicle lettering or uniforms in frame:
+  assets/hero-snow-house.jpg   "brown and white house near trees during night time", Yassine Khalfalli
+                               https://unsplash.com/photos/brown-and-white-house-near-trees-during-night-time-8uoxttsn3kg
+                               (images.unsplash.com/photo-1606879247964-21fce6c7031e). Hero background (darkened),
+                               closing call band background (42% opacity), og.jpg background.
+  assets/copper-pipes.jpg      "Copper pipes forming a cross shape on blue background", Zach M
+                               https://unsplash.com/photos/copper-pipes-forming-a-cross-shape-on-blue-background-h5If_bg7898
+                               (images.unsplash.com/photo-1769376695235-d3253548a5d7). "At home" (Residential) card header.
+  assets/commercial-valves.jpg "Industrial pipes with blue valves", Paréj Richárd (@prics)
+                               https://unsplash.com/photos/industrial-pipes-with-blue-valves-O1hTY20ELmM
+                               (images.unsplash.com/photo-1795350724738-6a3e4e54a92e). "At work" (Commercial) card header.
+                               Small green arrow labels on insulation are generic flow markers, no brand.
+
+MADE FOR THIS PREVIEW:
+  assets/og.jpg   1200x630 share image: hero-snow-house.jpg darkened + business name, town, phone and the redrawn logo.
+                  (No real job photo exists to build it from.)

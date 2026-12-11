@@ -1,0 +1,21 @@
+PhD Plumbing preview: image credits
+
+THEIR OWN PHOTOS: none. No usable job photos were found (see facebook-notes.md), so this page has
+no gallery and no "our work" section. Swap in real job photos later if the owner sends them.
+
+STOCK (Unsplash License, https://unsplash.com/license). NOT PhD Plumbing's work. Mood/background
+images only; no people, no company names, logos, vehicles or uniforms.
+  assets/hero-copper.jpg    Copper pipes forming a cross on a blue background (abstract render).
+                            https://unsplash.com/photos/copper-pipes-forming-a-cross-shape-on-blue-background-h5If_bg7898
+                            (images.unsplash.com/photo-1769376695235-d3253548a5d7). Hero background, darkened; og.jpg background.
+  assets/winter-house.jpg   Snow-covered house at night.
+                            https://unsplash.com/photos/brown-and-white-house-near-trees-during-night-time-8uoxttsn3kg
+                            (images.unsplash.com/photo-1606879247964-21fce6c7031e). "Winter session" section background, darkened.
+  assets/hills-chimney.jpg  Smoke from a chimney on a frosty roof, wooded hills at sunrise.
+                            https://unsplash.com/photos/smoke-coming-out-of-a-chimney-on-top-of-a-house-mk9kC-klh5o
+                            (images.unsplash.com/photo-1671438137297-b28c6927c274). "Home campus" band background, darkened.
+  (Photographer names not retrieved: unsplash.com blocks automated page fetches.)
+
+MADE FOR THIS PREVIEW
+  assets/og.jpg             1200x630 share image: hero-copper.jpg background + business name, line and phone set in type.
+  "PhD" seal                Drawn in SVG for this preview (not their logo; they have no known logo).

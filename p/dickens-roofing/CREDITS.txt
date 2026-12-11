@@ -1,0 +1,14 @@
+Dickens Roofing & Repair preview: image credits
+
+REAL (Dickens Roofing & Repair's own Facebook Page, facebook.com/Mikey33dickens, saved Dec 11 2026 into desk/photos/dickens-roofing/). Owner's photos; confirm use with Michael before launch.
+  assets/metal-roof-panels.jpg    Brown metal roof panels being screwed down, tools on the roof (hero, "From the roof" gallery, OG image)
+  assets/metal-roof-purlins.jpg   RhinoRoof underlayment + purlins with first metal panels, light snow on the ground (desktop hero inset, gallery)
+  assets/layer-underlayment.jpg   crop of metal-roof-purlins.jpg (layer 01)
+  assets/layer-purlins.jpg        crop of metal-roof-purlins.jpg (layer 02)
+  assets/layer-panels.jpg         crop of metal-roof-panels.jpg (layer 03)
+  assets/layer-trim.jpg           crop of metal-roof-panels.jpg (layer 04)
+  assets/og.jpg                   1200x630 share image built from metal-roof-panels.jpg + their name set in Archivo
+
+STOCK: none. No stock photos are used on this page.
+
+DRAWN FOR THIS PAGE: the roof-chevron wordmark mark, the roof cross-section diagram, ribbed-panel textures, icons (inline SVG/CSS) and the light snowfall (CSS).

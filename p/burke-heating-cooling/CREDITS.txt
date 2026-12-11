@@ -1,0 +1,12 @@
+Burke Heating & Cooling preview: image credits
+
+THEIR OWN (saved from the Burke Heating & Cooling Facebook Page, facebook.com/BurkeHeatingCooling):
+- assets/condensers.jpg  Two new Goodman condensers on pads with new disconnects and whips (hero, job feature, og.jpg)
+- assets/card.jpg        Top of their own business card, cropped above the PO box line (brand cues + story section)
+- assets/og.jpg          Built from condensers.jpg with their name set on it (1200x630, link preview)
+
+STOCK (Unsplash License, https://unsplash.com/license). NOT Burke Heating & Cooling's work; winter mood background only, never in a work section:
+- assets/night.jpg       Snow-covered house at night, https://unsplash.com/photos/brown-and-white-house-near-trees-during-night-time-8uoxttsn3kg (images.unsplash.com/photo-1606879247964-21fce6c7031e). Darkened background of the "furnace quit?" winter band.
+
+Drawings: the sheet-metal blueprint, icons and monogram are hand-made SVG/CSS in index.html.
+Fonts: Archivo and Playfair Display via Google Fonts (OFL).

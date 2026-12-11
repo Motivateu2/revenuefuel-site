@@ -1,0 +1,24 @@
+Steve's Plumbing preview: image credits
+
+NO real photos of Steve's Plumbing exist (facebook-notes.md: "NO photos captured"). Every photo on this page is
+STOCK (Unsplash License, https://unsplash.com/license), used only as darkened mood backgrounds. None is presented as
+their work, crew, trucks or shop. There is no gallery or "our work" section. No people, company names, logos,
+vehicle lettering or uniforms appear in any of them. Swap in their own photos when they have some.
+
+  assets/hero-copper.jpg   "Copper pipes forming a cross shape on blue background", Zach M (Unsplash)
+                           https://images.unsplash.com/photo-1769376695235-d3253548a5d7  (resized to 1600px)
+                           Used: hero background, og.jpg background.
+  assets/frozen-pipes.jpg  "A close up of two metal pipes near a brick wall" (weathered pipes, icy-blue streaks), Dug Nichols (Unsplash)
+                           https://images.unsplash.com/photo-1704750660778-db55114fa0fc  (1600px)
+                           Used: darkened background of the "Freeze watch" section.
+  assets/winter-ridge.jpg  "A snowy forest at sunset", Wes Hicks (Unsplash; found under a West Virginia winter search)
+                           https://images.unsplash.com/photo-1650638601839-9848f0d837e2  (1600px)
+                           Used: background of the "Based right here in Mineral Wells" section. Not claimed to be Mineral Wells.
+  assets/icicles.jpg       "Icicles hanging from a dark ledge", Liana S (Unsplash)
+                           https://images.unsplash.com/photo-1767455583288-f82919527581  (1600px)
+                           Used: background of the closing call section.
+  assets/og.jpg            1200x630 share image rendered for this preview from hero-copper.jpg plus their name and phone.
+
+Logo: the pipe-and-drop mark in the header is a simple icon drawn for this page, not their logo.
+Icons and the copper pipe divider: inline SVG drawn for this page.
+Fonts: Bricolage Grotesque, Inter, IBM Plex Mono (Google Fonts, SIL Open Font License).

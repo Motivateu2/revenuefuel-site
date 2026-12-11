@@ -1,0 +1,14 @@
+Darby's Heating & Cooling preview: image credits
+
+THEIR OWN PHOTOS (saved from the business's Facebook Page, facebook.com/darbysheatingcoolingLLC; gathered in ~/revenue-fuel/website-ads/desk/photos/darbys-heating-and-cooling/)
+- assets/logo.jpg              Their logo. Header, owner card, footer, og.jpg.
+- assets/rooftop-unit.jpg      Commercial rooftop unit on a curb. Hero, "Commercial rooftop units" tile, gallery #3, og.jpg.
+- assets/coil-cleaning.jpg     Tech hosing out a condenser coil. "AC & coil cleaning" tile, gallery #2.
+- assets/condenser-before.jpg  Dirty condenser before cleaning. Gallery #1.
+- assets/og.jpg                Built for this preview from rooftop-unit.jpg + logo.jpg + type (Big Shoulders Display, Barlow; SIL OFL).
+
+STOCK MOOD SHOTS (Unsplash License, free to use; not in the gallery; no company names, logos, vehicles or uniforms)
+- assets/night.jpg    Snow-covered house at night. https://unsplash.com/photos/brown-and-white-house-near-trees-during-night-time-8uoxttsn3kg (images.unsplash.com/photo-1606879247964-21fce6c7031e). "December in Portsmouth" band background, darkened.
+- assets/chimney.jpg  Smoke from a chimney on a frosty roof at sunrise. https://unsplash.com/photos/smoke-coming-out-of-a-chimney-on-top-of-a-house-mk9kC-klh5o (images.unsplash.com/photo-1671438137297-b28c6927c274). Financing band background, darkened.
+
+FONTS: Big Shoulders Display, Barlow, Barlow Condensed (Google Fonts, SIL OFL).

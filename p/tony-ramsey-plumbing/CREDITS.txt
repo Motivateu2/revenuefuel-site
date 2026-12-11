@@ -1,0 +1,19 @@
+Tony Ramsey Plumbing preview: image credits
+
+REAL (Tony Ramsey Plumbing's own Facebook page, facebook.com/people/TONY-Ramsey-Plumbing/100064467859084, saved 2026-12-11
+into ~/revenue-fuel/website-ads/desk/photos/tony-ramsey-plumbing/). Owner's photos; confirm use with the owner before launch.
+  assets/shower-sliding.jpg  Installed sliding (bypass) glass shower door. From shower-door-sliding.jpg (733x840, not upscaled).
+                             Used: hero, "New showers" card, "Real work" gallery, og.jpg.
+  assets/shower-pivot.jpg    Installed pivot glass shower door. From shower-door-pivot.jpg (733x840, not upscaled).
+                             Used: hero corner card, "Real work" gallery.
+  assets/og.jpg              1200x630 share image built from shower-sliding.jpg + their name set in Archivo.
+  Their Facebook flyer (AI-styled) was NOT used as an image; only its wording informed the copy (see research.md).
+
+STOCK (Unsplash License, https://unsplash.com/license). NOT Tony Ramsey Plumbing's work; darkened background of the
+"Early winter" section only, never in the gallery. No company names, logos, vehicles or uniforms in frame.
+  assets/winter-pipe.jpg     "Icicles dripping from a golden pipe outdoors" by Liana S
+                             https://unsplash.com/photos/icicles-dripping-from-a-golden-pipe-outdoors-YU8bHfrz79g
+                             (images.unsplash.com/photo-1767455529565-2f5f816e18d7), 1600px.
+
+Logo mark: new simple copper-elbow + water-drop icon drawn in SVG for this preview (they have no logo on file).
+Fonts: Archivo, DM Sans, Playfair Display (Google Fonts, SIL Open Font License).

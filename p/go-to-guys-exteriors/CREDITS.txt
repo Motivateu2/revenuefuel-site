@@ -1,0 +1,11 @@
+Go to Guys Exteriors preview: image credits
+
+THEIR OWN (from their Facebook Page review graphic, saved to ~/revenue-fuel/website-ads/desk/photos/go-to-guys-exteriors/deck-review-card.jpg)
+- assets/hero-deck.jpg: crop of the deck photo only (left 700px, above the yellow review box and avatar; their logo badge excluded), upscaled 2x.
+- assets/deck-wide.jpg: crop of the same deck photo (full width, below the logo badge, above the review box), upscaled 1.5x.
+- assets/og.jpg: 1200x630 share image made from hero-deck.jpg with their name and tagline set on it.
+
+STOCK (Unsplash license, background texture only, not presented as their work)
+- assets/shingle.jpg: grey asphalt shingles close-up by Hal Gatewood, https://unsplash.com/photos/a-close-up-of-a-roof-with-a-bird-perched-on-top-of-it-9u5r1XbtMJg (image photo-1573876384005-dabc14a8ccbd). Used darkened behind the Services section.
+
+Logo: their wordmark and tagline rebuilt in HTML/CSS (Lilita One + Archivo); the small hard-hat icon is drawn new in SVG (their cartoon mascot is not used).

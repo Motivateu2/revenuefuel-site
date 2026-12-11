@@ -1,0 +1,17 @@
+Troxell Electrical Solutions preview: image credits
+
+REAL (Troxell Electrical Solutions Facebook page, facebook.com/profile.php?id=100092303553486, saved Dec 11 2026 into desk/photos/next-level-services/). Owner's photos; confirm use before launch.
+  assets/barn.jpg   Pole-building interior, metal ceiling, recessed lights + two ceiling fans (from barn-lights-fans.jpg, 721x833).
+                    Used: mobile hero, desktop hero frame, "Real work" gallery, base of og.jpg.
+  assets/bath.jpg   Drywall-stage bathroom with subpanel + bath fan (from bath-rough-panel.jpg, 721x833).
+                    Used: "Real work" gallery and dimmed texture behind the Residential service card.
+  assets/og.jpg     1200x630 share image: barn.jpg + business name/phone set in Archivo (rendered with headless Chrome).
+
+STOCK (Unsplash License, https://unsplash.com/license). NOT Troxell's work; used only as dimmed card textures, never in the gallery:
+  assets/tex-breakers.jpg  Breaker/DIN-rail panel close-up. https://images.unsplash.com/photo-1544724569-5f546fd6f2b5
+                           Behind the "Commercial" service card (38% brightness, partly greyed; no legible brand names at that size).
+  assets/tex-panel.jpg     Open industrial electrical control panel with wires and modules.
+                           https://unsplash.com/photos/open-industrial-electrical-control-panel-with-wires-and-modules-NAchd3UmxXo (images.unsplash.com/photo-1780034766312-73825064806c)
+                           Behind the "Industrial" service card (dimmed).
+
+Logo: simple lightning-bolt mark + "TROXELL / ELECTRICAL SOLUTIONS" wordmark set in HTML/CSS (they have no usable logo file).

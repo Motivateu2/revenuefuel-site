@@ -1,0 +1,17 @@
+Image credits: 28 Roofing & Construction Co. preview
+
+All imagery on this page comes from ONE photo belonging to the business:
+- Source: their Facebook Page, facebook.com/p/28-Roofing-Construction-Co-61558053901592
+  (saved for this build as ~/revenue-fuel/website-ads/desk/photos/28-roofing-construction/finished-roof-drone.jpg)
+  Drone shot of a white colonial with a finished dark shingle roof, fall color, sun flare.
+  Facebook viewer icons cropped off the top (50px), light sharpening.
+
+Files made from it:
+- assets/roof-drone.jpg   hero + roof-inspector photo + inspector zoom lens (full frame, 1437x781)
+- assets/roof-detail.jpg  crop: left-wing roof (Roofing card)
+- assets/home-detail.jpg  crop: right wing wall, windows and steps (Construction card)
+- assets/roof-wing.jpg    crop: house with fall tree (quote call box)
+- assets/og.jpg           1200x630 link-preview image: same photo + business name, town and phone
+
+No stock photos used. Logo mark on the page is a simple drawn house-roof + "28" icon in their blue/silver,
+not a copy of their actual logo file. Fonts: Archivo, Manrope, JetBrains Mono (Google Fonts, OFL).

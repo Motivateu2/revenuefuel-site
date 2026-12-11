@@ -1,0 +1,12 @@
+South Bullitt Plumbing preview: image credits
+
+REAL (South Bullitt Plumbing Facebook Page, facebook.com/profile.php?id=100092610775205, saved Dec 11 2026 to
+~/revenue-fuel/website-ads/desk/photos/south-bullitt-plumbing/). Owner's own photos; confirm use with Branden before launch:
+  assets/yard-sign.jpg        "Another quality project by South Bullitt Plumbing 502-639-4543" yard sign beside a
+                              Christmas-lit toilet (733x840). Used: hero, Open Graph image.
+  assets/yard-sign-close.jpg  Crop of yard-sign.jpg (530x590). Used: Our work gallery #02.
+  assets/laundry-sink.jpg     Finished laundry room, utility sink + recessed washer box (733x840). Used: service card + Our work #01.
+  assets/og.jpg               1200x630 share image made from yard-sign.jpg + their name in type.
+
+STOCK: none. Snowfall, icons, pipe graphics and the logo mark are drawn in CSS/SVG (logo mark rebuilt from their yard sign).
+Fonts: Archivo, Figtree, Playfair Display (Google Fonts, OFL).

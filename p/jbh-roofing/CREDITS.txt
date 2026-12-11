@@ -1,0 +1,19 @@
+JBH Roofing preview: image credits
+
+THEIR OWN PHOTOS (saved from the JBH Roofing Facebook Page, facebook.com/profile.php?id=100057615962233,
+gathered into ~/revenue-fuel/website-ads/desk/photos/jbh-roofing/ on Dec 11, 2026)
+- assets/deck-railing.jpg   <- deck-stairs-railing.jpg. Two-level deck, black aluminum railing, gray stairs on a brick home. Hero, deck "tour" section, og.jpg.
+- assets/stairs-before.jpg  <- old-wood-stairs-before.jpg. Old weathered wood stairs and lattice (BEFORE). Before/after slider.
+- assets/stairs-after.jpg   <- new-stairs-gate.jpg. New stairs, black railing, gray privacy skirt (AFTER). Before/after slider, Decks & stairs service card.
+- assets/og.jpg             1200x630 share image built from deck-railing.jpg + their name (rendered locally).
+
+STOCK (Unsplash License, free to use; mood images only, never in the before/after or work sections;
+no people, no company names, logos or vehicle lettering; photographer names not retrieved, Unsplash blocked automated page reads)
+- assets/stock-metal-roof.jpg   Gray standing-seam metal roof with dormers. https://unsplash.com/photos/YldJ2NIz1Yo
+                                (images.unsplash.com/photo-1779941373840-a93f6e0d5db0). "Metal roofs" card background, desaturated.
+- assets/stock-shingle-roof.jpg Shingle roof with a gable vent. https://unsplash.com/photos/TnhkSNZPXd8
+                                (images.unsplash.com/photo-1590365876016-da05ac533e83). "Shingle roofs" card background, desaturated.
+- assets/stock-winter-roof.jpg  Chimney smoke over a frosty metal roof. https://unsplash.com/photos/mk9kC-klh5o
+                                (images.unsplash.com/photo-1671438137297-b28c6927c274). Winter band background, darkened.
+
+Fonts: Archivo, Inter, Playfair Display (Google Fonts, OFL).

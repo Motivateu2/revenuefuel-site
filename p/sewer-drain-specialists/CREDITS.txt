@@ -1,0 +1,14 @@
+Sewer & Drain Specialists preview — image credits
+
+REAL (the business's own photos, saved from their Facebook Page facebook.com/sds24hrservice on 2026-12-11;
+source folder ~/revenue-fuel/website-ads/desk/photos/sewer-drain-specialists/). Confirm use with the owner before launch.
+  assets/old-clay-sewer-dig.jpg    Deep trench along a brick foundation exposing an old clay/cast sewer line (733x840, unchanged).
+                                   Used: mobile hero background, desktop hero photo, "From the dig" gallery.
+  assets/sewer-line-excavation.jpg Excavation showing an old white sewer pipe and a new green SDR line with cleanout (1437x728, unchanged).
+                                   Used: "From the dig" gallery, darkened background of the final "Call for service" section.
+  assets/og.jpg                    1200x630 link-preview image made from old-clay-sewer-dig.jpg + their name (Archivo font, OFL).
+
+STOCK: none.
+
+ILLUSTRATIONS: the logo mark (pipe elbow), the three service-card cutaways and the house-to-street sewer cutaway
+are drawn in inline SVG for this preview. Their real logo was not available; the wordmark is set in Archivo (Google Fonts, OFL).

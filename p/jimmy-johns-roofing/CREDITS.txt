@@ -1,0 +1,10 @@
+Jimmy John's Roofing preview · image credits
+
+All photos are the business's own, saved from their Facebook Page (facebook.com/jimmyjohnsroofing):
+- assets/porch-before.jpg, assets/porch-after.jpg  -> left and right halves of their before/after composite (porch-before-after-1.jpg), cropped
+- assets/front-before.jpg, assets/front-after.jpg  -> left and right halves of their before/after composite (porch-before-after-2.jpg), cropped
+- assets/hero.jpg  -> crop of the "after" half of porch-before-after-2.jpg
+- assets/og.jpg    -> built from the "after" half of porch-before-after-2.jpg with the business name set on it
+
+No stock photography is used. Icons, ridgeline and logo mark are drawn in inline SVG for this preview.
+Fonts: Big Shoulders Display, Manrope, Playfair Display (Google Fonts, SIL Open Font License).

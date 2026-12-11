@@ -1,0 +1,21 @@
+Pablo's Quality Construction preview: image credits (built Fri Dec 11, 2026)
+
+THEIR OWN PHOTOS (saved from their Facebook Page, facebook.com/profile.php?id=100093063840602,
+into desk/photos/pablos-quality-construction/). Kept at native size (about 737x840); not upscaled in the files.
+Confirm use with the owner before launch.
+  assets/roof-ridge.jpg      from shingle-roof-ridge.jpg (unchanged). Hero photo, gallery.
+  assets/roof-finished.jpg   from shingle-roof-finished.jpg (unchanged). Gallery, contact card background.
+  assets/shingle-detail.jpg  crop (436x320) of shingle-roof-finished.jpg. Shingle service card, gallery close-up.
+  assets/og.jpg              1200x630 share card: roof-ridge.jpg on a drawn standing-seam background, name set in
+                             Big Shoulders Display + Manrope (Google Fonts, SIL Open Font License).
+
+STOCK (Unsplash License, free to use; used only as a mood background, NOT in the gallery; no company names,
+logos, lettering or uniforms visible)
+  assets/winter-chimney.jpg  Frosty roof with chimney smoke at sunrise, hills of trees behind.
+                             https://unsplash.com/photos/smoke-coming-out-of-a-chimney-on-top-of-a-house-mk9kC-klh5o
+                             (images.unsplash.com/photo-1671438137297-b28c6927c274), resized to 1067x1600.
+                             Background of the "Early winter" band only.
+
+DRAWN FOR THIS PREVIEW
+  Logo mark (roof peak + three standing seams) and the standing-seam metal texture are SVG/CSS drawn for this
+  preview; the business has no logo on file. Icons are simple inline SVG.

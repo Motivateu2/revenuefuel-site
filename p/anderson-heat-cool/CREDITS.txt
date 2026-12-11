@@ -1,0 +1,21 @@
+Anderson Heat & Cool preview — image credits
+
+REAL (Anderson Heat & Cool's own Facebook Page, facebook.com/AndersonHeatCool, saved 2026-12-11 into
+~/revenue-fuel/website-ads/desk/photos/anderson-heat-cool/) — owner's photos; confirm use with the owner before launch:
+  assets/duct-install-tech.jpg   Tech wrapping insulated ductwork on a workbench inside a framed-out renovation (733x840, native size).
+                                 Used: hero, "Our work" gallery, og.jpg.
+  assets/attic-duct-run.jpg      New insulated duct runs through open trusses, tech working on a stepladder (733x840, native size).
+                                 Used: "Ductwork" service card, "Our work" gallery.
+  assets/og.jpg                  1200x630 share image built with Pillow from duct-install-tech.jpg + their name set in
+                                 Big Shoulders Display / JetBrains Mono / Instrument Sans (Google Fonts, OFL).
+
+STOCK (Unsplash License, https://unsplash.com/license) — NOT Anderson Heat & Cool's work; mood backgrounds only, never in the "Our work" gallery.
+No company names, logos, vehicles or uniforms visible:
+  assets/house-dusk.jpg   Snowy house at dusk with warm windows (darkened background of the "Heat out?" winter section)
+                          https://unsplash.com/photos/brown-and-white-house-near-trees-during-night-time-8uoxttsn3kg
+                          (images.unsplash.com/photo-1606879247964-21fce6c7031e), resized to 1067x1600
+  assets/chimney.jpg      Smoke rising from a chimney at sunrise (darkened background of the closing "Cold house? One call." band)
+                          https://unsplash.com/photos/smoke-coming-out-of-a-chimney-on-top-of-a-house-mk9kC-klh5o
+                          (images.unsplash.com/photo-1671438137297-b28c6927c274), resized to 1067x1600
+
+DRAWN FOR THIS PAGE: the flame + snowflake split mark (nav, favicon, phone avatar) and all icons (inline SVG). No logo of theirs was found.

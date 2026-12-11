@@ -1,0 +1,13 @@
+ARC Electrical Solutions preview · image credits
+
+All photos are the business's own, saved from their Facebook Page
+(facebook.com/people/ARC-Electrical-Solutions/61572477830847) and provided in
+~/revenue-fuel/website-ads/desk/photos/arc-electrical-solutions/.
+Each was cropped 64px at the top to remove Facebook's zoom-button overlay; no other edits.
+
+assets/vaulted-garage-fan.jpg      their photo: vaulted new-build garage, ceiling fan (hero, work grid)
+assets/outdoor-junction-brick.jpg  their photo: weatherproof box + conduit on brick (work grid)
+assets/outdoor-junction-shed.jpg   their photo: weatherproof box + conduit on shed wall (work grid, Why ARC)
+assets/og.jpg                      built from vaulted-garage-fan.jpg with their name, phone and license set in Archivo / JetBrains Mono (SIL OFL)
+
+No stock photography used. Icons are hand-drawn inline SVG. Fonts: Archivo and JetBrains Mono via Google Fonts (SIL Open Font License).

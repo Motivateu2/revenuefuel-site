@@ -1,0 +1,13 @@
+Kennedy Construction & Roofing preview: image credits
+
+THEIR OWN PHOTOS (saved from the business's Facebook Page, facebook.com/johnkennedy1245; gathered Dec 11, 2026)
+- assets/crew-new-decking.jpg: crew laying new OSB roof decking (hero on phone, hero card on desktop, service card 01, og.jpg)
+- assets/new-osb-decking.jpg: fresh OSB decking with tools (service card 03, "Step 1")
+- assets/flat-roof-finished.jpg: finished low-slope roof meeting a shingle roof; top 62px cropped to remove Facebook viewer zoom icons (desktop hero background, service card 02, "Step 2")
+- assets/og.jpg: 1200x630 share image built from crew-new-decking.jpg with the business name set in Archivo
+
+STOCK
+- None. The storm-damage card art (rain, lightning, roofline) is drawn in CSS/SVG.
+
+FONTS
+- Archivo and Inter from Google Fonts (SIL Open Font License).

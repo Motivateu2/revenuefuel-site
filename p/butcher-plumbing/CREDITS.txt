@@ -1,0 +1,12 @@
+Butcher Plumbing preview: image credits
+
+REAL (Butcher Plumbing Facebook Page, facebook.com/butcher.plumbing, saved 2026-12-11): the owner's own job photos. Confirm use with the owner before launch.
+  assets/before.jpg   Crawlspace, old taped sewer line (BEFORE). From drain-before-old-pipe.jpg; top 64px cropped to remove Facebook viewer zoom buttons.
+  assets/after.jpg    Same crawlspace, new white PVC drain + wye (AFTER). From drain-after-new-pvc.jpg; same 64px top crop so the pair lines up.
+  assets/shutoff.jpg  New copper line and ball valve behind an access panel. From shutoff-valve.jpg (unchanged).
+  assets/og.jpg       1200x630 link-preview card made from after.jpg with the business name, trade, town, licence number and phone set on it.
+
+STOCK: none. Every photo on the page is Butcher Plumbing's own.
+
+Logo: no logo found; the "BUTCHER PLUMBING" wordmark is set in Archivo (Google Fonts) with a CSS pipe-elbow mark.
+Fonts: Archivo, Inter (Google Fonts, SIL Open Font License).

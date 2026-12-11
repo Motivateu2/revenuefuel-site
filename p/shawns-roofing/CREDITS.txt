@@ -1,0 +1,16 @@
+Images used in this preview: Shawn's Roofing (Pikeville, KY)
+
+THEIRS (saved from the Shawn's Roofing Facebook Page, facebook.com/people/Shawns-Roofing-llc/100063571269374, gathered Dec 11, 2026):
+- assets/pole-barn-autumn.jpg   Long pole barn frame against a fall mountainside, crew + truck. Hero, "The frame" gallery tile, og.jpg background.
+- assets/pole-barn-framing.jpg  Pole barn frame going up, crew on top. Pole Barns service card, "Up top" gallery tile.
+- assets/horse-barn-stalls.jpg  Finished barn interior with stalls, gates and concrete aisle. "Stalls & gates" gallery tile, final call section background (dimmed).
+- assets/barn-loft.jpg          Finished barn loft, OSB floor under trusses. "The loft" gallery tile.
+(All under 1600px; used at original size, no edits.)
+
+STOCK: none.
+
+MADE FOR THIS PREVIEW:
+- assets/og.jpg  1200x630: crop of pole-barn-autumn.jpg + dark gradient + name/trade/phone set in Big Shoulders Display and Barlow.
+- Roofing and Construction card line drawings, the barn planner drawing, the Pikeville ridge illustration and the favicon/mark are inline SVG drawn for this page (not their logo; they have no logo on file).
+
+Fonts: Big Shoulders Display, Barlow, Playfair Display (Google Fonts, SIL Open Font License).

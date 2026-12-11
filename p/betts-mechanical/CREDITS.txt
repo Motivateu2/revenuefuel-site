@@ -1,0 +1,32 @@
+Betts Mechanical preview: image credits
+
+THEIR OWN MATERIAL
+  None used as an image. Their Facebook poster (logo-graphic.jpg, an AI-style snowy-house graphic with their round logo)
+  is NOT on the page. Only the logo's colors were taken: black #0B0D0C, white, lime green #8DC63F.
+  The small round "BM" seal in the nav/footer is a plain CSS/SVG mark in those colors, not their logo artwork.
+  No job photos exist, so there is NO gallery or "our work" section.
+
+STOCK (Unsplash License, https://unsplash.com/license). Mood imagery only, NOT Betts Mechanical's work, home, crew or customers.
+No other company's name, logo, vehicle lettering or uniform is visible in any of them.
+  assets/hero.jpg       Snow-covered house at dusk with lit windows (mobile hero, darkened)
+  assets/hero-wide.jpg  Same photo, cropped 16:10 (desktop hero, darkened; also the og.jpg background)
+                        https://unsplash.com/photos/brown-and-white-house-near-trees-during-night-time-8uoxttsn3kg
+                        (images.unsplash.com/photo-1606879247964-21fce6c7031e)
+  assets/cabin.jpg      Den Ho (@ddennis_h), "a house is lit up at night in the snow" (No-heat card background at 28% opacity)
+                        https://unsplash.com/photos/aKuWBsO4meY  (images.unsplash.com/photo-1677935975731-fda0963ee3e9)
+  assets/thermostat.jpg HUUM (@huumsauna), "Hand adjusting a digital thermostat display" (Annual furnace service card;
+                        unbranded wall controller, no logo visible)
+                        https://unsplash.com/photos/hand-adjusting-a-digital-thermostat-display-mi95KiB9934
+                        (images.unsplash.com/photo-1759216853052-883040267c8c)
+  assets/pipes.jpg      Copper pipes on blue (Plumbing card texture at 16% opacity)
+                        https://unsplash.com/photos/copper-pipes-forming-a-cross-shape-on-blue-background-h5If_bg7898
+                        (images.unsplash.com/photo-1769376695235-d3253548a5d7)
+  assets/chimney.jpg    Smoke rising from a chimney on a frosty roof at sunrise (closing band background, darkened)
+                        https://unsplash.com/photos/smoke-coming-out-of-a-chimney-on-top-of-a-house-mk9kC-klh5o
+                        (images.unsplash.com/photo-1671438137297-b28c6927c274)
+
+MADE FOR THIS PREVIEW
+  assets/og.jpg  1200x630 share image: hero-wide.jpg darkened + "BETTS MECHANICAL", trades, Findlay OH, phone, "No heat? Call us."
+                 Set in Archivo (Google Fonts, SIL Open Font License). Built from stock because they have no real job photos.
+
+Swap in real job photos (furnace installs, service calls, their van) when Betts sends them.

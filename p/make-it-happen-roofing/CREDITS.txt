@@ -1,0 +1,8 @@
+Images used in this preview
+
+assets/eave.jpg  - Make It Happen Roofing's own Facebook photo (roofer-shingles-ladder.jpg from desk/photos/make-it-happen-roofing/). Cropped to remove a screenshot zoom-icon strip at the top. Used in hero and "On the job".
+assets/ridge.jpg - Make It Happen Roofing's own Facebook photo (roofer-on-ridge.jpg). Cropped to remove another organization's sign on the left edge and the zoom-icon strip. Used in "On the job".
+assets/og.jpg    - Link-preview image (1200x630) built from assets/eave.jpg with the business name set on it.
+
+No stock photos used. Icons and the roof logo mark are simple inline SVG drawn for this preview.
+Fonts: Big Shoulders Display and Inter (Google Fonts, SIL Open Font License).

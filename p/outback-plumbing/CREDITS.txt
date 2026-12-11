@@ -1,0 +1,9 @@
+Images (all are Outback Plumbing Repairs and Services' own photos, saved from their Facebook Page facebook.com/outbackplumbing; gathered in ~/revenue-fuel/website-ads/desk/photos/outback-plumbing/):
+- assets/hero.jpg            <- xcalibur-install.jpg (Xcalibur install on a block basement wall)
+- assets/xcalibur-2.jpg      <- xcalibur-utility-room.jpg (second Xcalibur install; Facebook login banner cropped off, screen cursor retouched out)
+- assets/rough-in.jpg        <- rough-in-framing.jpg (PEX + PVC rough-in; login banner cropped, cursor retouched out)
+- assets/water-line.jpg      <- pole-barn-pex.jpg (pole barn with PEX stubbed up; login banner cropped, cursor retouched out)
+- assets/og.jpg              <- composed from assets/hero.jpg with their name set in type (1200x630)
+
+No stock photos used. Icons and pipe graphics are hand-drawn inline SVG/CSS.
+Fonts: Archivo, Inter, JetBrains Mono (Google Fonts, SIL Open Font License).

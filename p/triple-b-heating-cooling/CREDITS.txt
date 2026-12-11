@@ -1,0 +1,25 @@
+Triple B Heating & Cooling preview: image credits
+
+REAL PHOTOS: none. No photos of Triple B's own work, team, vans or customers were available,
+so this is a design-led page with no gallery or "our work" section.
+
+STOCK (Unsplash License, https://unsplash.com/license). Mood imagery only, NOT Triple B's work,
+customers or property. No people, no company names, logos, vehicle lettering or uniforms.
+  assets/hero-barn.jpg   "A red barn sits in a snowy field" by James Peacock
+                         https://unsplash.com/photos/a-red-barn-sits-in-a-snowy-field-hTNALrWch2s
+                         (images.unsplash.com/photo-1769290111405-050ec739a6cc), 1600px. Hero background + og.jpg background.
+  assets/flame.jpg       "Blue gas flame with orange glow on black background" by Ekanta Datta
+                         https://unsplash.com/photos/fUrQeQ4Jbiw
+                         (images.unsplash.com/photo-1761848021920-ff2a212671be), 1400px. Faded background of the
+                         "Furnace quit on a cold night?" band (Heat mode).
+  assets/frost.jpg       "a close up of a frosty window" by Osman Rana
+                         https://unsplash.com/photos/LSUuu25azuM
+                         (images.unsplash.com/photo-1548097160-627fd636ee56), 1600px. Same band's background in Cool mode.
+  assets/farmhouse.jpg   "A white farmhouse in a snowy landscape with wagon wheels" by Srini Somanchi
+                         https://unsplash.com/photos/a-white-farmhouse-in-a-snowy-landscape-with-wagon-wheels-mfdFyMGgS4M
+                         (images.unsplash.com/photo-1770090288776-1b9ca3fac4b8), 1600px. Darkened "Where we work" background.
+
+GENERATED
+  assets/og.jpg          1200x630 link-preview card made by Revenue Fuel: hero-barn.jpg + "Triple B Heating & Cooling",
+                         "Smithville, Ohio · Furnace & AC" and (330) 465-6708 set in Archivo / Playfair Display.
+  Logo mark              Three rising bars drawn in CSS (a stand-in; Triple B has no logo on file). Swap for their real logo if they have one.

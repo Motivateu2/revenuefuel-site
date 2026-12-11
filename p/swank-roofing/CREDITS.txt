@@ -1,0 +1,16 @@
+Swank Roofing preview: image credits
+
+REAL (Swank Roofing's own Facebook Page, facebook.com/swankroofing; saved to desk/photos/swank-roofing/ on 2026-12-11).
+Owner's photo; confirm use with the owner before launch.
+  assets/hero.jpg   Lakefront re-roof in progress: new decking + Titanium UDL synthetic underlayment, crew on roof
+                    (from lake-house-tearoff.jpg, 1437x756, re-saved). Used in the hero, the "layer by layer" tour,
+                    and the cropped strip in the "Rooted in Darke County" section.
+  assets/og.jpg     1200x630 share image made from the same photo, with "Swank Roofing", "Roofing · Greenville, Ohio"
+                    and (937) 423-9550 set on it (Arial Black / Arial Bold).
+  Logo: none found. The roof-chevron mark and SWANK / ROOFING wordmark are drawn in SVG/CSS for the preview only.
+
+STOCK (Unsplash License, https://unsplash.com/license). NOT Swank Roofing's work; darkened, blurred background of the
+winter section only. No company names, logos, vehicles or uniforms in frame (a road "speed hump" sign is blurred out).
+  assets/winter.jpg Snow-covered trees and houses on a winter day — Emma
+                    https://unsplash.com/photos/snow-covered-trees-and-houses-on-a-winter-day-6VY-LAcGCRk
+                    (images.unsplash.com/photo-1771023169205-42953f5d30cc)

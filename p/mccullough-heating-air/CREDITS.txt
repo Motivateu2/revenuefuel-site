@@ -1,0 +1,27 @@
+McCullough Heating & Air Conditioning preview: image credits
+
+THEIR OWN IMAGES: none. No job photos were captured from their Facebook Page (only a Halloween collage, deliberately NOT used).
+There is no gallery or "our work" section on this page.
+
+LOGO: the flame mark is a stand-in drawn in SVG (red/orange/yellow flame with a blue base, on black) to echo
+their real flame logo described in facebook-notes.md. It is NOT their actual logo file; swap in the real logo before launch.
+
+STOCK (Unsplash License, https://unsplash.com/license). Mood imagery only, NOT McCullough's work, homes or customers.
+No other company's name, logo, vehicle lettering or uniform appears in any of these.
+  assets/hero.jpg        Snow-covered house at dusk, lights on. Hero background (darkened); also the og.jpg background.
+                         https://unsplash.com/photos/brown-and-white-house-near-trees-during-night-time-8uoxttsn3kg
+                         (images.unsplash.com/photo-1606879247964-21fce6c7031e)
+  assets/night.jpg       House lit up at night in the snow, Den Ho. "24-hour service" band background (darkened).
+                         https://unsplash.com/photos/aKuWBsO4meY  (images.unsplash.com/photo-1677935975731-fda0963ee3e9)
+  assets/flame.jpg       Blue flame on black, Sandip Kalal. Heating card.
+                         https://unsplash.com/photos/XP8pGpMvOvI  (images.unsplash.com/photo-1631427761971-ba40e488279f)
+  assets/thermostat.jpg  Hand turning a wall thermostat dial. Air conditioning card.
+                         https://unsplash.com/photos/hand-adjusting-a-digital-thermostat-display-mi95KiB9934
+                         (images.unsplash.com/photo-1759216853052-883040267c8c)
+  assets/pipe.jpg        Water drop on brass pipe, Elimende Inagella. Plumbing card.
+                         https://unsplash.com/photos/water-drop-on-brass-pipe-n2ZufifTbSo  (images.unsplash.com/photo-1596394723269-b2cbca4e6313)
+  assets/wires.jpg       Colorful bundle of electrical wires, Kier in Sight Archives. Electrical card.
+                         https://unsplash.com/photos/Sbxf5Dbyerk  (images.unsplash.com/photo-1761507320645-b11a00bfcc34)
+
+GENERATED
+  assets/og.jpg          1200x630 share image: hero.jpg darkened + stand-in flame mark + business name, rendered with headless Chrome.

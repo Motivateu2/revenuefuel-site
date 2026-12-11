@@ -1,0 +1,16 @@
+JLC Plumbing preview: image credits
+
+REAL (JLC Plumbing - Jeff Colwell Facebook Page, facebook.com/p/JLC-Plumbing-Jeff-Colwell-61550765121356, saved Dec 11 2026; see ~/revenue-fuel/website-ads/desk/photos/jlc-plumbing/facebook-notes.md). Owner's photo; confirm use with Jeff before launch.
+  assets/water-heater-install.jpg  New A.O. Smith Signature 100 electric water heater with expansion tank, new copper/PEX and ball valves.
+                                   733x840 as saved, not upscaled. Used in the hero and the "Work, up close" hotspot section.
+  assets/og.jpg                    1200x630 share image built from water-heater-install.jpg with the business name set on it (Pillow, DIN Condensed / Avenir Next system fonts).
+
+STOCK (Unsplash License, https://unsplash.com/license). NOT JLC Plumbing's work; mood background only, never shown as their job. No company names, logos, vehicles or uniforms in frame.
+  assets/frost-roof.jpg  Smoke from a chimney on a frosty roof at sunrise
+                         https://unsplash.com/photos/smoke-coming-out-of-a-chimney-on-top-of-a-house-mk9kC-klh5o (images.unsplash.com/photo-1671438137297-b28c6927c274)
+                         Copied from the earlier Revenue Fuel preview independent-roofing-and-siding/assets/hero.jpg, resized to 1400px.
+                         Shown greyscale under a dark blue overlay behind the Freeze watch section.
+
+Logo/badge: no logo of theirs was found; the "JLC" pipe mark and round badge are drawn in SVG for this preview (red/blue = the PEX colors in their photo).
+Fonts: Barlow Condensed, Inter, Playfair Display (Google Fonts, SIL Open Font License).
+Live data: the Freeze watch reads tonight's and the next 3 nights' forecast lows for London, KY (37.129, -84.0833) from the free Open-Meteo API (open-meteo.com) when the page opens; if the fetch fails it shows a plain-text line instead.

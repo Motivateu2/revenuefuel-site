@@ -1,0 +1,23 @@
+Valor Plumbing preview: image credits (built Dec 11, 2026)
+
+THEIRS (Valor Plumbing's own material, saved from their Facebook Page facebook.com/p/Valor-Plumbing-61581528514988):
+  assets/logo.jpg      Their logo, "VALOR PLUMBING LLC · BRAVE SOLUTIONS. TRUSTED RESULTS." gold on navy. Shown in the "Our standard" plaque. (No real photos exist, so og.jpg uses their name, tagline and colors set in type instead.)
+  The nav mark, challenge-coin seal and wordmark are drawn in HTML/SVG (Lexend type) in their navy/gold, not copied artwork.
+  NO job photos exist, so there is no gallery or "our work" section.
+
+STOCK (Unsplash License, https://unsplash.com/license). Mood/background only. NOT Valor's work, crew, vans or customers; no company names, logos or uniforms visible:
+  assets/hero-pipes.jpg    Copper pipes forming a cross on blue
+                           https://unsplash.com/photos/copper-pipes-forming-a-cross-shape-on-blue-background-h5If_bg7898
+                           (images.unsplash.com/photo-1769376695235-d3253548a5d7). Hero background (navy overlay) + og.jpg background.
+  assets/winter-house.jpg  Snow-covered house at night
+                           https://unsplash.com/photos/brown-and-white-house-near-trees-during-night-time-8uoxttsn3kg
+                           (images.unsplash.com/photo-1606879247964-21fce6c7031e). Winter section background, darkened.
+  assets/icicle.jpg        Icicle hanging from a gutter, Niko Nieminen
+                           https://unsplash.com/photos/a-icicle-hanging-from-a-gutter-gutter-M2iwL2c-AEw
+                           (images.unsplash.com/photo-1708968160353-b72db88c9d0d). "If a pipe freezes or bursts" card.
+  assets/drip.jpg          Faucet with a water drop, João Paulo Carnevalli de Oliveira
+                           https://unsplash.com/photos/a-faucet-with-a-water-drop-hanging-from-it-9CpziA2Z-Ks
+                           (images.unsplash.com/photo-1637939157381-fe0d03755314). Water-heater card.
+
+GENERATED:
+  assets/og.jpg            1200x630 share image: hero-pipes.jpg darkened + their name, tagline and phone set in Lexend in their navy/gold. Rendered locally with headless Chrome.

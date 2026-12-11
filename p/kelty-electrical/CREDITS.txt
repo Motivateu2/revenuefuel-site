@@ -1,0 +1,14 @@
+Kelty Electrical Services preview: image credits
+
+THEIR OWN (saved from their Facebook Page, facebook.com/keltyelec):
+- assets/job-commercial-panel.jpg  commercial renovation, panel terminated with MC/flex runs. Hero background, job-site gallery, og.jpg.
+- assets/job-panel-renovation.jpg  new panel set in a metal-stud wall during a renovation. Job-site gallery.
+- assets/logo.jpg                  KELTY ELECTRICAL SERVICES LLC logo with phone (4px border trimmed, off-white background cleaned to white). Contact section logo card.
+- assets/mark.jpg                  bolt-in-circle mark cropped from their logo.jpg. Nav, request ticket, footer.
+- assets/og.jpg                    1200x630 share image built from job-commercial-panel.jpg + mark.jpg, text set in Arial Black/Bold.
+
+STOCK (Unsplash License, mood backgrounds only, not in the gallery; no company names, logos, vehicles or uniforms):
+- assets/winter-house.jpg  snow-covered house at night with a utility pole.
+  https://unsplash.com/photos/brown-and-white-house-near-trees-during-night-time-8uoxttsn3kg (images.unsplash.com/photo-1606879247964-21fce6c7031e). Darkened background of the winter/generator band.
+- assets/storm.jpg  lightning over a city at night.
+  images.unsplash.com/photo-1605727216801-e27ce1d0cc28. Darkened background of the call section (55% opacity).

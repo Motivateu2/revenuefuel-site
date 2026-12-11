@@ -1,0 +1,20 @@
+KY Wide Heating & Cooling preview: image credits
+
+NO photos from the business were available (their Facebook Page had only stock gauge shots, tips graphics and a hiring graphic). None of the images below are KY Wide's work or their customers' homes; they are mood backgrounds only. No gallery or "our work" section is on the page. No other company names, logos, vehicles or uniforms appear. No American Standard logos or product images are used (the brand is named in text only).
+
+STOCK (Unsplash License, https://unsplash.com/license), downloaded 2026-12-11
+- assets/hero.jpg   Snowy house with lit windows at night, by Ivan Stepanov.
+                    https://unsplash.com/photos/a-house-is-lit-up-at-night-in-the-snow-EZAwhSOh-tg (images.unsplash.com/photo-1638866126470-16a14056b72f)
+                    Hero background (mobile), arched hero photo (desktop), og.jpg.
+- assets/porch.jpg  House with a lit doorway at night, by Austin (@austin_7792).
+                    https://unsplash.com/photos/dark-houses-with-illuminated-windows-at-night-z39wMR19EuQ (images.unsplash.com/photo-1763888597244-8eeb23043c53)
+                    "New system / American Standard" section.
+- assets/hills.jpg  Snowy hillside and fence line, by Mathias Reding.
+                    https://unsplash.com/photos/snow-covered-trees-during-daytime-qlU5_EZ6yMY (images.unsplash.com/photo-1610012157080-80a2c43b3fbb)
+                    "Where we work" background (darkened).
+
+GENERATED
+- assets/og.jpg     1200x630 share image: hero.jpg + "KY Wide Heating & Cooling", phone, town, set in Big Shoulders / Instrument Sans.
+- Logo mark (flame + half amber/half blue dial), ridgeline silhouettes and all icons are inline SVG drawn for this page.
+
+Fonts: Big Shoulders and Instrument Sans, Google Fonts (SIL Open Font License).

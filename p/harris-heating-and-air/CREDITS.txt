@@ -1,0 +1,13 @@
+Harris Heating and Air Conditioning preview - image credits
+
+THEIRS (from http://harrisheatingandair.com/)
+- assets/logo.png  - their logo, http://harrisheatingandair.com/images/451_HARIS_green_grey.jpg (white background made transparent, cropped)
+- assets/van.jpg   - their lettered service van photo, http://harrisheatingandair.com/images/600_20180922_190135.jpg (600x292, shown at original size or smaller)
+
+STOCK (Unsplash License, https://unsplash.com/license) - NOT Harris's work; mood backgrounds only, no people, no company names
+- assets/hero.jpg    - snowy house at dusk, https://unsplash.com/photos/brown-and-white-house-near-trees-during-night-time-8uoxttsn3kg (images.unsplash.com/photo-1606879247964-21fce6c7031e). Hero background (darkened) + og.jpg background.
+- assets/chimney.jpg - smoke rising from a chimney, https://unsplash.com/photos/smoke-coming-out-of-a-chimney-on-top-of-a-house-mk9kC-klh5o (images.unsplash.com/photo-1671438137297-b28c6927c274). "Where we work" band background (darkened).
+
+GENERATED
+- assets/og.jpg - 1200x630, hero.jpg darkened + their logo + text.
+- Icons are inline SVG drawn for this page.

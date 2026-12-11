@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harris Heating and Air Conditioning · Heating &amp; Cooling · Stanford, IN</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Locally owned heating and air conditioning service, repair and installation in Bloomington, IN. Serving customers since 1982.">
+<meta property="og:title" content="Harris Heating and Air Conditioning · Heating &amp; Cooling · Stanford, IN">
+<meta property="og:description" content="Serving customers since 1982, locally owned Harris Heating and Air Conditioning services and repairs all makes and models of heating and cooling equipment.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/harris-heating-and-air/">
+<meta property="og:image" content="https://revenuefuel.ai/p/harris-heating-and-air/assets/og.jpg">
+<meta name="theme-color" content="#1a1e21">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..900&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1a1e21;--ink2:#23292d;--ink3:#2e363b;--steel:#71706e;--mist:#eef2ec;--paper:#f7f8f5;--line:#dfe4dc;
+  --green:#65a729;--green-d:#3f7a16;--green-l:#9fd45f;--heat:#e2683a;--cool:#3a8fd6;
+  --head:"Archivo",system-ui,sans-serif;--body:"Source Sans 3",system-ui,sans-serif;
+  --r:18px;--shadow:0 18px 44px -22px rgba(20,30,20,.45);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font:400 17px/1.6 var(--body);color:var(--ink);background:var(--paper);overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-stretch:85%;line-height:1.04;margin:0;text-wrap:balance;letter-spacing:-.01em}
+h2{font-size:clamp(32px,6vw,52px);font-weight:800}
+h3{font-size:21px;font-weight:700;font-stretch:90%}
+p{margin:0}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.eyebrow{font:700 13px/1 var(--head);letter-spacing:.16em;text-transform:uppercase;color:var(--green-d)}
+.eyebrow.on-dark{color:var(--green-l)}
+
+/* ribbon + header */
+.ribbon{background:#0f1213;color:#cfd6cc;font-size:12.5px;line-height:1.35;text-align:center;padding:7px 14px;letter-spacing:.01em}
+
+header.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.96);backdrop-filter:saturate(1.4) blur(8px);-webkit-backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:68px}
+.top .logo img{height:46px;width:auto}
+.top nav{display:none;gap:26px;font:600 15px var(--body)}
+.top nav a{text-decoration:none;color:#3a4246}
+.top nav a:hover{color:var(--green-d)}
+.top .tcall{display:inline-flex;align-items:center;gap:8px;text-decoration:none;background:var(--ink);color:#fff;font:700 15px var(--head);padding:11px 15px;border-radius:999px;white-space:nowrap}
+.top .tcall svg{width:16px;height:16px}
+.top .tcall .num{display:none}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;border:0;cursor:pointer;font:800 18px/1 var(--head);font-stretch:90%;letter-spacing:.01em;padding:18px 24px;border-radius:14px;transition:transform .15s ease,box-shadow .15s ease}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-call{background:var(--green);color:#0d1a05;box-shadow:0 14px 30px -12px rgba(101,167,41,.75)}
+.btn-call:hover{transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.4)}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-out{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+
+/* hero */
+.hero{position:relative;color:#fff;overflow:hidden;background:var(--ink)}
+.hero .bg{position:absolute;inset:0;background:url(assets/hero.jpg) center 62%/cover no-repeat}
+.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,18,20,.72) 0%,rgba(14,18,20,.5) 38%,rgba(14,18,20,.92) 100%),linear-gradient(90deg,rgba(14,18,20,.55),rgba(14,18,20,0) 70%)}
+.hero .wrap{position:relative;padding:46px 0 40px;display:grid;gap:30px}
+.hero h1{font-size:clamp(44px,11.5vw,92px);font-weight:900;font-stretch:78%;line-height:.94;letter-spacing:-.015em;text-transform:uppercase}
+.hero h1 .g{color:var(--green-l)}
+.hero .lede{font-size:18.5px;line-height:1.55;color:#dfe6dc;max-width:560px;margin-top:18px}
+.hero .actions{display:grid;gap:12px;margin-top:26px;max-width:430px}
+.hero .actions .btn-call{font-size:21px;padding:20px 22px}
+.hero .actions .btn-call small{display:block;font:600 13px var(--body);letter-spacing:.04em;opacity:.8;text-transform:uppercase}
+.hero .trust{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;font:600 14.5px var(--body);color:#cfd8cb}
+.hero .trust span{display:inline-flex;align-items:center;gap:7px}
+.hero .trust i{width:7px;height:7px;border-radius:50%;background:var(--green-l);display:block}
+
+/* thermometer gauge in hero */
+.gauge{display:none}
+
+/* facts strip */
+.facts{background:var(--ink2);color:#fff}
+.facts .wrap{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,.08)}
+.fact{background:var(--ink2);padding:22px 16px}
+.fact b{display:block;font:900 30px/1 var(--head);font-stretch:80%;color:var(--green-l);text-transform:uppercase}
+.fact span{display:block;margin-top:6px;font-size:14.5px;line-height:1.35;color:#c8d0c5}
+
+/* picker */
+.pick{padding:72px 0 64px;background:linear-gradient(180deg,#fff 0%,var(--mist) 100%)}
+.pick .intro{max-width:640px}
+.pick .intro p{margin-top:14px;color:#4b5459}
+.chips{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:28px}
+.chip{display:flex;align-items:center;gap:10px;text-align:left;cursor:pointer;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:14px 13px;font:700 16px/1.2 var(--head);font-stretch:92%;color:var(--ink);transition:border-color .15s,box-shadow .15s,transform .15s}
+.chip .ic{width:34px;height:34px;flex:none;border-radius:10px;display:grid;place-items:center;background:var(--mist)}
+.chip .ic svg{width:19px;height:19px}
+.chip[data-t="hot"] .ic{color:var(--heat);background:#fdeee7}
+.chip[data-t="cold"] .ic{color:var(--cool);background:#e8f2fb}
+.chip[data-t="air"] .ic{color:var(--green-d);background:#ecf5e3}
+.chip:hover{border-color:#b9c4b4}
+.chip[aria-pressed="true"]{border-color:var(--green);box-shadow:0 0 0 3px rgba(101,167,41,.22);transform:translateY(-1px)}
+.answer{margin-top:18px;background:var(--ink);color:#fff;border-radius:var(--r);padding:24px 22px;display:grid;gap:16px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.answer::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:linear-gradient(180deg,var(--heat),var(--green) 50%,var(--cool))}
+.answer .tag{font:700 12.5px/1 var(--head);letter-spacing:.14em;text-transform:uppercase;color:var(--green-l)}
+.answer h3{font-size:26px;margin-top:8px}
+.answer p{color:#d3dbd0;margin-top:8px}
+.answer .row{display:flex;flex-wrap:wrap;gap:10px}
+.answer .row .btn{font-size:16px;padding:14px 18px}
+
+/* services */
+.svc{padding:76px 0}
+.svc .head{display:grid;gap:14px;max-width:680px}
+.svc .head p{color:#4b5459}
+.cards{display:grid;gap:16px;margin-top:34px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px 22px 22px;position:relative;scroll-margin-top:90px;transition:box-shadow .3s,border-color .3s}
+.card .num{font:800 13px/1 var(--head);letter-spacing:.12em;color:var(--green-d)}
+.card h3{margin-top:12px}
+.card p{margin-top:9px;color:#4b5459;font-size:16.5px}
+.card ul{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:6px;font-size:15.5px;color:#3a4246}
+.card li{padding-left:18px;position:relative}
+.card li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:2px;background:var(--green)}
+.card .flag{display:inline-block;margin-top:14px;font:700 13px/1 var(--head);letter-spacing:.06em;text-transform:uppercase;background:#ecf5e3;color:var(--green-d);padding:8px 10px;border-radius:8px}
+.card.hit{border-color:var(--green);box-shadow:0 0 0 3px rgba(101,167,41,.22),var(--shadow)}
+
+/* products */
+.prod{background:var(--ink);color:#fff;padding:76px 0;position:relative;overflow:hidden}
+.prod .grid{display:grid;gap:34px}
+.prod p.sub{color:#c3cbc0;margin-top:14px;max-width:520px}
+.eff{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:26px}
+.eff div{background:var(--ink3);border-radius:12px;padding:14px 6px 12px;text-align:center}
+.eff b{display:block;font:900 26px/1 var(--head);font-stretch:78%;color:#fff}
+.eff span{display:block;font-size:12px;color:#aab4a6;margin-top:5px;line-height:1.2}
+.eff div:last-child{background:var(--green-d)}
+.plist{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid rgba(255,255,255,.12)}
+.plist div{padding:14px 4px;border-bottom:1px solid rgba(255,255,255,.12);font:600 16.5px/1.3 var(--body);color:#e8eee5;display:flex;gap:10px;align-items:center}
+.plist div::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--green-l);flex:none}
+.brand-note{margin-top:20px;font-size:14.5px;color:#aab4a6}
+
+/* story */
+.story{padding:78px 0;background:#fff}
+.story .grid{display:grid;gap:34px;align-items:center}
+.story .pic{position:relative}
+.story .pic img{width:100%;height:auto;max-width:600px;aspect-ratio:600/292;object-fit:cover;border-radius:var(--r);box-shadow:var(--shadow)}
+.story .pic figcaption{font-size:13.5px;color:#6b7479;margin-top:10px}
+.story .txt p{margin-top:14px;color:#3a4246;font-size:18px}
+.since{display:flex;align-items:flex-end;gap:14px;margin-top:10px}
+.since b{font:900 88px/0.9 var(--head);font-stretch:75%;color:var(--green)}
+.since span{padding-bottom:8px;font:700 15px/1.25 var(--head);text-transform:uppercase;letter-spacing:.08em;color:var(--steel)}
+.team{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}
+.team div{background:var(--mist);border-radius:14px;padding:14px 14px}
+.team b{display:block;font:700 17px/1.2 var(--head);font-stretch:92%}
+.team span{display:block;font-size:14px;color:#5b6468;margin-top:3px;line-height:1.3}
+.award{display:flex;align-items:center;gap:12px;margin-top:20px;font-size:15px;color:#3a4246}
+.award i{width:40px;height:40px;border-radius:50%;background:#ecf5e3;display:grid;place-items:center;flex:none}
+.award svg{width:20px;height:20px;color:var(--green-d)}
+
+/* reviews */
+.rev{padding:76px 0;background:var(--mist)}
+.rev .top-line{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px}
+.stars{display:inline-flex;gap:3px;color:#f2b01e}
+.stars svg{width:20px;height:20px}
+.score{display:flex;align-items:center;gap:12px;font:700 16px var(--head)}
+.score b{font:900 40px/1 var(--head);font-stretch:80%}
+.quotes{display:grid;gap:14px;margin-top:30px}
+.q{background:#fff;border-radius:var(--r);padding:24px 22px;border:1px solid var(--line);display:flex;flex-direction:column}
+.q blockquote{margin:12px 0 0;font:600 20px/1.4 var(--body);color:var(--ink)}
+.q cite{display:block;margin-top:auto;padding-top:16px;font:normal 600 14.5px var(--body);color:#5b6468}
+.rev .src{margin-top:16px;font-size:13.5px;color:#6b7479}
+
+/* area band */
+.band{position:relative;color:#fff;padding:90px 0;overflow:hidden;background:#3b2a16}
+.band .bg{position:absolute;inset:0;background:url(assets/chimney.jpg) center 70%/cover}
+.band .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(26,20,12,.55),rgba(26,20,12,.82))}
+.band .wrap{position:relative;display:grid;gap:22px}
+.band p{color:#f1e6d6;font-size:18.5px;max-width:560px}
+.area{display:flex;flex-wrap:wrap;gap:10px}
+.area span{font:700 15px var(--head);font-stretch:92%;padding:10px 14px;border-radius:999px;background:rgba(255,255,255,.12);box-shadow:inset 0 0 0 1px rgba(255,255,255,.3)}
+
+/* contact */
+.contact{padding:78px 0 90px;background:#fff}
+.contact .grid{display:grid;gap:30px}
+.cbox{background:var(--ink);color:#fff;border-radius:22px;padding:28px 22px;display:grid;gap:18px}
+.cbox .big{font:900 clamp(34px,9vw,46px)/1 var(--head);font-stretch:80%;color:#fff;text-decoration:none}
+.cline{display:flex;gap:12px;align-items:flex-start;font-size:16.5px;color:#d3dbd0}
+.cline svg{width:20px;height:20px;flex:none;margin-top:3px;color:var(--green-l)}
+.cline a{color:#fff}
+.pay{display:flex;flex-wrap:wrap;gap:8px}
+.pay span{font:700 12.5px/1 var(--head);letter-spacing:.06em;text-transform:uppercase;padding:8px 10px;border-radius:8px;background:var(--ink3);color:#dfe6dc}
+form.req{display:grid;gap:12px}
+.req label{display:grid;gap:6px;font:600 14.5px var(--body);color:#3a4246}
+.req input,.req select,.req textarea{font:400 17px var(--body);padding:14px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);width:100%}
+.req textarea{min-height:110px;resize:vertical}
+.req input:focus,.req select:focus,.req textarea:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 3px rgba(101,167,41,.2)}
+.req .two{display:grid;gap:12px}
+
+/* footer */
+footer{background:#0f1213;color:#aab4a6;padding:40px 0 110px;font-size:14.5px}
+footer .wrap{display:grid;gap:18px}
+footer .flogo{background:#fff;border-radius:12px;padding:10px 14px;width:max-content}
+footer .flogo img{height:40px;width:auto}
+footer a{color:#dfe6dc}
+footer .credit a{color:var(--green-l);font-weight:600;text-decoration:none}
+
+/* sticky call bar */
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr auto;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(15,18,19,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid rgba(255,255,255,.08)}
+.callbar a,.callbar button{font:800 17px/1 var(--head);font-stretch:90%;border-radius:12px;padding:15px 14px;text-decoration:none;display:flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer}
+.callbar a{background:var(--green);color:#0d1a05}
+.callbar button{background:#2e363b;color:#fff}
+.callbar svg{width:18px;height:18px}
+
+/* dialog */
+dialog{border:0;border-radius:20px;padding:0;width:min(440px,calc(100% - 32px));box-shadow:0 40px 90px -30px rgba(0,0,0,.6)}
+dialog::backdrop{background:rgba(10,14,12,.6)}
+.dlg{padding:26px 22px 22px;display:grid;gap:12px}
+.dlg h3{font-size:24px}
+.dlg p{color:#4b5459;font-size:16px}
+.dlg .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.dlg .row .btn{font-size:16px;padding:14px 18px}
+.dlg .pill{justify-self:start;font:700 12px/1 var(--head);letter-spacing:.12em;text-transform:uppercase;color:var(--green-d);background:#ecf5e3;padding:7px 9px;border-radius:7px}
+
+@media (min-width:560px){
+  .chips{grid-template-columns:repeat(3,1fr)}
+  .quotes{grid-template-columns:1fr 1fr}
+  .req .two{grid-template-columns:1fr 1fr}
+  .top .tcall .num{display:inline}
+  .top .tcall .lbl{display:none}
+}
+@media (min-width:900px){
+  .top nav{display:flex}
+  .hero .wrap{grid-template-columns:1.25fr .75fr;align-items:end;padding:96px 0 84px;min-height:640px}
+  .hero .actions{grid-template-columns:auto auto;max-width:none;justify-content:start}
+  .gauge{display:block;justify-self:end;width:210px;padding:22px 20px;border-radius:20px;background:rgba(15,18,19,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.14)}
+  .gauge .t{font:700 12px/1 var(--head);letter-spacing:.14em;text-transform:uppercase;color:var(--green-l)}
+  .gauge .v{font:900 64px/1 var(--head);font-stretch:78%;margin-top:10px}
+  .gauge .s{font-size:14px;color:#cfd8cb;margin-top:6px;line-height:1.35}
+  .facts .wrap{grid-template-columns:repeat(4,1fr)}
+  .fact{padding:28px 24px}
+  .chips{grid-template-columns:repeat(4,1fr)}
+  .answer{grid-template-columns:1fr auto;align-items:center;padding:28px 30px}
+  .cards{grid-template-columns:repeat(3,1fr)}
+  .prod .grid{grid-template-columns:1fr 1fr;align-items:start}
+  .story .grid{grid-template-columns:1.05fr 1fr}
+  .quotes{grid-template-columns:repeat(3,1fr)}
+  .contact .grid{grid-template-columns:.9fr 1.1fr;align-items:start}
+  .cbox{padding:34px 30px}
+  .callbar{display:none}
+  footer{padding-bottom:40px}
+  footer .wrap{grid-template-columns:auto 1fr auto;align-items:center}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script src="/rf-track.js" defer></script>
+</head>
+<body>
+
+<div class="ribbon">Free preview built for Harris Heating and Air Conditioning by Revenue Fuel · Not live yet</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Harris Heating and Air Conditioning, home"><img src="assets/logo.png" alt="Harris Heating &amp; Air Conditioning" width="395" height="139"></a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a><a href="#products">Products</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="tcall" href="tel:8123320711"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span class="lbl">Call</span><span class="num">(812) 332-0711</span></a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="bg" role="img" aria-label="Snowy house at dusk"></div>
+  <div class="wrap">
+    <div>
+      <p class="eyebrow on-dark">Heating &amp; Air Conditioning · Bloomington, IN</p>
+      <h1 style="margin-top:16px">Every make. Every model. <span class="g">Kept running.</span></h1>
+      <p class="lede">Locally owned and operated in Bloomington, serving customers since 1982. Harris services, repairs and installs furnaces, air conditioners and heat pumps for homes and small businesses.</p>
+      <div class="actions">
+        <a class="btn btn-call" href="tel:8123320711"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span><small>Call the office</small>(812) 332-0711</span></a>
+        <button class="btn btn-ghost" type="button" data-open="Service request">Request service</button>
+      </div>
+      <div class="trust"><span><i></i>Free estimates on new equipment</span><span><i></i>Visa · Mastercard · Amex · Discover</span></div>
+    </div>
+    <div class="gauge" aria-hidden="true">
+      <div class="t">Serving customers since</div>
+      <div class="v">1982</div>
+      <div class="s">Residential clients and small business owners</div>
+    </div>
+  </div>
+</section>
+
+<section class="facts" aria-label="At a glance">
+  <div class="wrap">
+    <div class="fact"><b>Since 1982</b><span>Locally owned and operated</span></div>
+    <div class="fact"><b>All makes</b><span>Service and repair on every make and model</span></div>
+    <div class="fact"><b>Free</b><span>Estimates on new equipment installs</span></div>
+    <div class="fact"><b>5–20 ton</b><span>Commercial HVAC units serviced</span></div>
+  </div>
+</section>
+
+<section class="pick" id="help">
+  <div class="wrap">
+    <div class="intro">
+      <p class="eyebrow">Start here</p>
+      <h2 style="margin-top:12px">What's going on at your place?</h2>
+      <p>Tap the closest match. We'll show you how Harris handles it and get your request started.</p>
+    </div>
+    <div class="chips" role="group" aria-label="Choose what you need">
+      <button class="chip" type="button" data-t="hot" data-k="heat" aria-pressed="false"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3c2 3 5 5 5 9a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5.5 2 1.5 3 3 3-1-3 0-5.5 0-7.5z"/></svg></span>No heat / furnace trouble</button>
+      <button class="chip" type="button" data-t="cold" data-k="cool" aria-pressed="false"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M4 7l16 10M20 7 4 17M9 4l3 2 3-2M9 20l3-2 3 2"/></svg></span>AC isn't cooling</button>
+      <button class="chip" type="button" data-t="air" data-k="tune" aria-pressed="false"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.2L3 17.8V21h3.2l6.3-6.3a4 4 0 0 0 5.2-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></span>Time for a tune-up</button>
+      <button class="chip" type="button" data-t="air" data-k="new" aria-pressed="false"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M9 15h6"/></svg></span>Thinking about a new system</button>
+      <button class="chip" type="button" data-t="air" data-k="duct" aria-pressed="false"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 8h10a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h7"/></svg></span>Dusty air / duct cleaning</button>
+      <button class="chip" type="button" data-t="air" data-k="stat" aria-pressed="false"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l2.5 2.5"/></svg></span>Thermostat upgrade</button>
+      <button class="chip" type="button" data-t="air" data-k="hum" aria-pressed="false"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg></span>Filters &amp; humidifier media</button>
+      <button class="chip" type="button" data-t="air" data-k="comm" aria-pressed="false"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 21V9l6-4v4l6-4v4l6-4v16z"/><path d="M8 17h2M14 17h2"/></svg></span>Commercial rooftop unit</button>
+    </div>
+    <div class="answer" id="answer" aria-live="polite">
+      <div>
+        <div class="tag" id="aTag">Service &amp; repair</div>
+        <h3 id="aTitle">Pick what's happening above</h3>
+        <p id="aText">Harris services and repairs all makes and models of heating and cooling equipment, for homes and small businesses.</p>
+      </div>
+      <div class="row">
+        <a class="btn btn-call" href="tel:8123320711"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call now</a>
+        <button class="btn btn-ghost" type="button" id="aReq" data-open="Service request">Request this</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="svc" id="services">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Our service department</p>
+      <h2>Heating and cooling installation and repair</h2>
+      <p>Solutions for residential clients and small business owners. Call for a consultation on how Harris can become your heating and cooling expert.</p>
+    </div>
+    <div class="cards">
+      <article class="card" id="s-repair"><div class="num">01</div><h3>Troubleshooting &amp; repair</h3><p>Equipment issues and breakdowns, diagnosed and fixed.</p><ul><li>Repair of every model of furnace and air conditioner in service today</li><li>Every make and model of residential furnace</li></ul></article>
+      <article class="card" id="s-maint"><div class="num">02</div><h3>Preventative maintenance</h3><p>Furnace and air conditioning preventative maintenance.</p><ul><li>Furnace air checks and cleans</li><li>Filter changes</li><li>Humidifier media replacement</li></ul></article>
+      <article class="card" id="s-install"><div class="num">03</div><h3>New equipment installation</h3><p>Installation of every product on the Harris product line, from high-efficiency gas furnaces to heat pumps.</p><span class="flag">Free estimates on new equipment</span></article>
+      <article class="card" id="s-duct"><div class="num">04</div><h3>Whole-home duct cleaning</h3><p>Harris now provides whole-home duct cleaning services.</p><span class="flag">Call for a free quote</span></article>
+      <article class="card" id="s-stat"><div class="num">05</div><h3>Thermostats</h3><p>Programmable and Wi-Fi enabled thermostats, serviced and installed.</p></article>
+      <article class="card" id="s-comm"><div class="num">06</div><h3>Commercial HVAC</h3><p>Service on commercial units from 5 up to 20 ton, for small business owners.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="prod" id="products">
+  <div class="wrap grid">
+    <div>
+      <p class="eyebrow on-dark">Our product line</p>
+      <h2 style="margin-top:12px">Furnaces from 80% to 96+% efficient</h2>
+      <p class="sub">Single and two-stage gas furnaces, plus the cooling, air quality and controls that go with them.</p>
+      <div class="eff" aria-label="Gas furnace efficiencies offered">
+        <div><b>80%</b><span>gas furnace</span></div>
+        <div><b>92%</b><span>gas furnace</span></div>
+        <div><b>95%</b><span>gas furnace</span></div>
+        <div><b>96+%</b><span>gas furnace</span></div>
+      </div>
+      <p class="brand-note">Featured brand on the Harris product line: Tempstar® heating and cooling products.</p>
+    </div>
+    <div class="plist">
+      <div>Central air conditioning</div><div>Heat pumps</div>
+      <div>Air handlers with electric heat</div><div>Zone controls</div>
+      <div>Thermostats</div><div>Air purification</div>
+      <div>Air handling</div><div>Humidification</div>
+      <div>Ventilation</div><div>Two-stage gas furnaces</div>
+    </div>
+  </div>
+</section>
+
+<section class="story" id="about">
+  <div class="wrap grid">
+    <figure class="pic" style="margin:0">
+      <img src="assets/van.jpg" alt="Harris Heating and Air Conditioning service van" width="600" height="292" loading="lazy">
+      <figcaption>A Harris service van, lettered with the same office number you'll call.</figcaption>
+    </figure>
+    <div class="txt">
+      <p class="eyebrow">About Harris</p>
+      <div class="since"><span>Serving<br>customers since</span><b>1982</b></div>
+      <h2 style="margin-top:12px">Honest, reliable, and local</h2>
+      <p>Harris Heating and Air Conditioning began serving customers in 1982 and is locally owned and operated in Bloomington, IN. We service all makes and models of heating and cooling equipment. Contact us for exceptionally honest and reliable service.</p>
+      <div class="team">
+        <div><b>Clint Harding</b><span>Owner</span></div>
+        <div><b>Grant Hamilton</b><span>Vice President</span></div>
+        <div><b>Lauren Harding</b><span>Accounting Administrator</span></div>
+        <div><b>Duane Grubb</b><span>Service / Install Technician</span></div>
+      </div>
+      <div class="award"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 8 5-3 5 3-1.5-8"/></svg></i><span>2017 Angie's List Super Service Award recipient</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="area">
+  <div class="bg" role="img" aria-label="Smoke rising from a chimney on a cold morning"></div>
+  <div class="wrap">
+    <p class="eyebrow on-dark" style="color:#ffd9a8">Where we work</p>
+    <h2>Locally owned. Serving customers since 1982.</h2>
+    <p>Locally owned and operated in Bloomington, with the office in Stanford, Indiana. Homes and small businesses, every make and model.</p>
+    <div class="area"><span>Bloomington, IN</span><span>Stanford, IN</span><span>Residential</span><span>Small business</span></div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap grid">
+    <div class="cbox">
+      <p class="eyebrow on-dark">Call us today to schedule</p>
+      <a class="big" href="tel:8123320711">(812) 332-0711</a>
+      <div class="cline"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span><a href="mailto:info@harrisheatingandair.com">info@harrisheatingandair.com</a></span></div>
+      <div class="cline"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Stanford, IN · serving Bloomington</span></div>
+      <div class="cline"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8V6.5c0-.8.2-1.5 1.5-1.5H17V2h-2.6C11.6 2 11 3.8 11 6v2H9v3h2v11h3V11h2.4l.6-3z"/></svg><span><a href="https://www.facebook.com/Harris-Heating-and-Air-Conditioning-326146720918983/" target="_blank" rel="noopener">Harris on Facebook</a></span></div>
+      <div><p style="font-size:14px;color:#aab4a6;margin-bottom:10px">We gladly accept</p><div class="pay"><span>Visa</span><span>Mastercard</span><span>American Express</span><span>Discover</span></div></div>
+    </div>
+    <div>
+      <p class="eyebrow">Request service</p>
+      <h2 style="margin-top:12px">Tell us what's going on</h2>
+      <p style="margin:12px 0 22px;color:#4b5459">Free estimates on installation of new equipment. For anything urgent, calling is fastest.</p>
+      <form class="req" id="reqForm" novalidate>
+        <div class="two">
+          <label>Name<input name="name" autocomplete="name"></label>
+          <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+        </div>
+        <label>What do you need?
+          <select name="need" id="needSel">
+            <option>Service request</option>
+            <option>No heat / furnace repair</option>
+            <option>AC repair</option>
+            <option>Preventative maintenance</option>
+            <option>Free estimate: new equipment</option>
+            <option>Duct cleaning quote</option>
+            <option>Thermostat</option>
+            <option>Filters / humidifier media</option>
+            <option>Commercial unit</option>
+          </select>
+        </label>
+        <label>Details<textarea name="msg" placeholder="Equipment, what it's doing, best time to reach you"></textarea></label>
+        <button class="btn btn-dark" type="submit">Send request</button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="flogo"><img src="assets/logo.png" alt="Harris Heating &amp; Air Conditioning" width="395" height="139"></div>
+    <div>Harris Heating and Air Conditioning · Stanford, IN · <a href="tel:8123320711">(812) 332-0711</a></div>
+    <div class="credit"><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></div>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a href="tel:8123320711"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (812) 332-0711</a>
+  <button type="button" data-open="Service request">Request</button>
+</div>
+
+<dialog id="dlg">
+  <div class="dlg">
+    <span class="pill">Preview</span>
+    <h3 id="dTitle">Service request</h3>
+    <p>This is a preview of your new website, so this form doesn't send anything yet. Once the site is live, requests like this will go straight to the Harris office.</p>
+    <p>For now, the fastest way to reach Harris is to call.</p>
+    <div class="row">
+      <a class="btn btn-call" href="tel:8123320711">Call (812) 332-0711</a>
+      <button class="btn btn-out" type="button" id="dClose">Close</button>
+    </div>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  var data={
+    heat:{tag:"Troubleshooting & repair",title:"No heat? We fix every make and model.",text:"Harris troubleshoots equipment issues and breakdowns and repairs every model of furnace in service today.",card:"s-repair",need:"No heat / furnace repair"},
+    cool:{tag:"Troubleshooting & repair",title:"AC not keeping up? Let's find out why.",text:"Harris repairs every model of air conditioner in service today.",card:"s-repair",need:"AC repair"},
+    tune:{tag:"Preventative maintenance",title:"A furnace or AC tune-up.",text:"Preventative maintenance on furnaces and air conditioners, including furnace air checks and cleans.",card:"s-maint",need:"Preventative maintenance"},
+    "new":{tag:"Installation · free estimate",title:"Free estimates on new equipment.",text:"Gas furnaces from 80% to 96+% efficient, central air, heat pumps and more. Installation of everything on the Harris product line.",card:"s-install",need:"Free estimate: new equipment"},
+    duct:{tag:"Duct cleaning · free quote",title:"Whole-home duct cleaning.",text:"Harris now provides whole-home duct cleaning. Call for a free quote.",card:"s-duct",need:"Duct cleaning quote"},
+    stat:{tag:"Thermostats",title:"Programmable or Wi-Fi thermostats.",text:"Harris services and installs programmable and Wi-Fi enabled thermostats.",card:"s-stat",need:"Thermostat"},
+    hum:{tag:"Maintenance",title:"Filters and humidifier media.",text:"Furnace filter replacement and humidifier media replacement are part of the service department's routine work.",card:"s-maint",need:"Filters / humidifier media"},
+    comm:{tag:"Commercial HVAC",title:"Commercial units, 5 to 20 ton.",text:"Harris services commercial HVAC units up to 20 ton for small business owners.",card:"s-comm",need:"Commercial unit"}
+  };
+  var chips=document.querySelectorAll('.chip'),cur="Service request";
+  var dlg=document.getElementById('dlg'),dT=document.getElementById('dTitle'),sel=document.getElementById('needSel');
+  chips.forEach(function(c){c.addEventListener('click',function(){
+    chips.forEach(function(x){x.setAttribute('aria-pressed','false')});
+    c.setAttribute('aria-pressed','true');
+    var d=data[c.dataset.k];
+    document.getElementById('aTag').textContent=d.tag;
+    document.getElementById('aTitle').textContent=d.title;
+    document.getElementById('aText').textContent=d.text;
+    document.getElementById('aReq').dataset.open=d.need;
+    cur=d.need; sel.value=d.need;
+    document.querySelectorAll('.card').forEach(function(k){k.classList.remove('hit')});
+    var card=document.getElementById(d.card); if(card) card.classList.add('hit');
+  })});
+  function openDlg(t){dT.textContent=t||"Service request"; if(dlg.showModal) dlg.showModal(); else dlg.setAttribute('open','');}
+  document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',function(){openDlg(b.dataset.open)})});
+  document.getElementById('dClose').addEventListener('click',function(){dlg.close()});
+  dlg.addEventListener('click',function(e){if(e.target===dlg) dlg.close()});
+  document.getElementById('reqForm').addEventListener('submit',function(e){e.preventDefault(); openDlg(sel.value);});
+})();
+</script>
+</body>
+</html>

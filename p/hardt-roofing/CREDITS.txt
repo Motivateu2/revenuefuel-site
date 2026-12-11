@@ -1,0 +1,32 @@
+Hardt Roofing preview: image credits
+All photos are Hardt Roofing's own project photos, downloaded from their website (hardtroofing.com, Weebly uploads folder /uploads/3/4/8/7/34873393/). Resized, not altered. No stock images used.
+
+hero-copper-standing-seam.jpg  carl-jones-2_orig.jpg ("Standing seam copper in Julia-Ann Historic District"), home slideshow
+copper-bay-window.jpg          copper-bay-1-2_orig.jpg ("Copper bay window"), home slideshow
+copper-standing-seam-work.jpg  copper-standing-seam-1_orig.jpg ("Double-lock copper standing seam with European standing seams")
+slate-campus-martius.jpg       shutter-3_orig.jpg ("Slate repair on the Ohio Campus Martius Museum")
+camelot-copper-valleys.jpg     moe-momen-2_orig.jpg ("Camelot 2 shingles with copper valleys")
+chimney-cap-install.jpg        chimney-caps-13_orig.jpg ("Copper Chimney Cap")
+tile-julia-ann.jpg             craig-wix-2_orig.jpg ("Tile repair in Julia-Ann Historic District")
+standing-seam-metal.jpg        g0319811-2_orig.jpg ("Standing seam metal roof")
+copper-chimney-caps.jpg        chimney-caps-1_orig.jpg ("Custom copper chimney caps")
+copper-gutter-tile-house.jpg   20200911-123004_orig.jpg ("Copper box gutter lining")
+tpo-flat-roof.jpg              flat-roof_orig.jpg ("TPO Flat Roof")
+tile-dormers.jpg               herceg-1_orig.jpg ("Removed tiles, installed underlayment, copper dormers and reinstalled tiles")
+greenbrier-copper-pan.jpg      greenbrier-golf-course_orig.jpg ("Copper pan @ The Greenbrier Golf Course")
+curved-copper-coping.jpg       curved-custom-copper_orig.jpg ("Curved custom copper coping & new TPO roof")
+copper-box-gutter.jpg          copper-box-gutter-3_orig.jpg ("Copper box gutter")
+church-copper-flashing.jpg     n-parkersburg-baptist-church_orig.jpg ("North Parkersburg Baptist Church copper flashing")
+copper-valley.jpg              copper-valley_orig.jpg ("Copper valley")
+copper-chimney-flashing.jpg    chimney-flashing-1_orig.jpg ("Copper chimney flashing")
+owens-corning-duration.jpg     delzotto-roof-2_orig.jpg ("Owens Corning Duration designer shingle with copper flashings")
+shop-copper-bench.jpg          published/copper-vent-la.jpg (chimney-caps page)
+on-the-roof.jpg                web-9_orig.jpg (completed-projects, "Copper pan with drain")
+slate-valley.jpg               web-5_orig.jpg (completed-projects, "Copper valley")
+tuck-pointing.jpg              editor/tuck-point-done-2.jpeg (chimney-tuck-pointing page)
+tile-ridge.jpg                 web-8_orig.jpg (completed-projects, "Tile repair")
+copper-flat-seam.jpg           20180614-160629_orig.jpg (copper page)
+og.jpg                         built from hero-copper-standing-seam.jpg with text overlay
+
+Fonts: Libre Caslon Text, Manrope, IBM Plex Mono (Google Fonts, OFL).
+Wordmark: plain text plus a simple drawn roof chevron (not their logo file; the site has no standalone logo image).

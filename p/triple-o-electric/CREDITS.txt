@@ -1,0 +1,25 @@
+Triple O Electric preview: image credits
+
+THEIRS
+  assets/logo.png        Triple O Electric, LLC logo, cropped from their site header image
+                         https://www.tripleoelectricky.com/images/header.gif
+
+STOCK (Unsplash, free license; used only as dimmed backgrounds/texture, never as their work, crew or shop)
+  assets/switchgear-room.jpg  NIKHIL SHAHU, switchgear room ("gray machine")
+                              https://unsplash.com/photos/gray-machine-s89Z5V0plTY (images.unsplash.com/photo-1558054665-fbe00cd7d920)
+                              Hero background (dimmed) and base of assets/og.jpg
+  assets/control-panel.jpg    Raymond Sime, open industrial control panel
+                              https://unsplash.com/photos/open-industrial-electrical-control-panel-with-wires-and-modules-NAchd3UmxXo (images.unsplash.com/photo-1780034766312-73825064806c)
+                              Faint grayscale texture behind the service readout card
+  assets/transformer.jpg      American Public Power Association, transformer insulators
+                              https://unsplash.com/photos/electrical-insulators-on-power-transformer-dR3Fb6dBEc0 (images.unsplash.com/photo-1509390221805-d1c887a72a00)
+                              Faint texture behind the "Equipped to reach it" lifts card
+
+GENERATED
+  assets/og.jpg          1200x630 share image built from switchgear-room.jpg + their logo
+  compare.jpg            before-mobile.png (their live site) next to preview-mobile.png
+
+NOT USED
+  Their site's three photos (images/pg1.jpg, pg2.jpg, pg3.jpg) are 180px generic stock-style photos of
+  people from the 2007 web template, not identifiable as their crew, so they were left out.
+  Icons are inline SVG drawn for this page.

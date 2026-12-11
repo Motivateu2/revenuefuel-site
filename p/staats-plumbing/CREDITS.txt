@@ -1,0 +1,21 @@
+Staats Plumbing preview: image credits
+
+assets/logo.png
+  Staats Plumbing logo. Source: https://www.staatsplumbing.com/images/Logo_design.jpg (white background removed, cropped).
+
+assets/job-backflow-assembly.jpg  (hero)
+  Source: their site, https://www.staatsplumbing.com/images/backflow_install.jpg (shown on the Backflow Testing page).
+  Added to their site Nov 2023 together with the family photo; appears to be their own job photo, not confirmed.
+
+assets/backflow-test-kit.jpg
+  Source: their site, https://www.staatsplumbing.com/images/Backflow_Testing_Columbus.jpg (file metadata says it came from Google, likely their Google Business photo; not confirmed).
+
+assets/staats-family.jpg
+  Source: their site, https://www.staatsplumbing.com/data1/images/slide8.jpg (home page slider). Family photo; no names captioned on the preview.
+
+assets/og.jpg
+  Screenshot of this preview's hero (built from the images above).
+
+No stock photos used. Their site's obvious stock images (plumber in blue cap, shower head, faucet, toilet, etc.) were deliberately NOT used.
+Icons: hand-drawn inline SVG. Fonts: Archivo, Public Sans, IBM Plex Mono (Google Fonts, OFL).
+Brand names (American Standard, Delta, etc.) shown as plain text only, from their site's "Manufacturer Links" section.

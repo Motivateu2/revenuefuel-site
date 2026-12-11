@@ -1,0 +1,21 @@
+Peters Refrigeration, Heating & Cooling preview: image credits
+All photos are the business's own, downloaded from their current website (http://petersrhc.com) on 2026-12-11. No stock images are used.
+
+assets/crew-van.jpg            <- http://petersrhc.com/images/groupPhoto.jpg (about.html; crew in front of Peters van)
+assets/van-new-build.jpg       <- http://petersrhc.com/images/welcomeCarousel.jpg (home carousel)
+assets/ductwork-install.jpg    <- http://petersrhc.com/images/heatingCarousel.jpg (home carousel)
+assets/condenser-farm.jpg      <- http://petersrhc.com/images/coolingCarousel.jpg (home carousel)
+assets/attic-install.jpg       <- http://petersrhc.com/images/photos/AtticHeatPump.jpg (heating.html, "Attic Installations")
+assets/boiler.jpg              <- http://petersrhc.com/images/photos/boiler.jpg (heating.html, "Boiler Heating")
+assets/forced-air.jpg          <- http://petersrhc.com/images/photos/forcedair2.jpg (heating.html, "Forced Air Heating")
+assets/garage-subfloor.jpg     <- http://petersrhc.com/images/photos/garagefloor.jpg (heating.html, "Subfloor Heating - Garage")
+assets/water-heater.jpg        <- http://petersrhc.com/images/photos/hotwater.jpg (heating.html, "Hot Water Heater")
+assets/boiler-water-heater.jpg <- http://petersrhc.com/images/photos/hotwaterandboiler.jpg (heating.html, "Boiler & Hot Water Heater")
+assets/zoning-system.jpg       <- http://petersrhc.com/images/photos/zoningsystem.jpg (heating.html, "Zoning System")
+assets/central-ac.jpg          <- http://petersrhc.com/images/photos/cooling.jpg (cooling.html, "Central Air-Conditioning")
+assets/mobile-home-ac.jpg      <- http://petersrhc.com/images/photos/miller%20ac.jpg (cooling.html, "Mobile Home Air-Conditioning")
+assets/commercial-install.jpg  <- http://petersrhc.com/images/refrigeration.jpg (cooling.html, "Commercial Installations")
+assets/og.jpg                  <- composed from crew-van.jpg + typeset text (no logo file used)
+
+Fonts: Archivo and Hanken Grotesk (Google Fonts, SIL Open Font License).
+Icons: hand-drawn inline SVG.

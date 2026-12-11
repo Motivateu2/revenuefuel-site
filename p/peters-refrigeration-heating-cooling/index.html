@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Peters Refrigeration, Heating &amp; Cooling · HVAC · Cabot, PA</title>
+<meta name="description" content="Peters RHC installs, services and repairs heating and cooling systems for homes, businesses and mobile homes within about 25 miles of Cabot, PA.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Peters Refrigeration, Heating &amp; Cooling · HVAC · Cabot, PA">
+<meta property="og:description" content="Peters RHC installs, services and repairs heating and cooling systems for homes, businesses and mobile homes within about 25 miles of Cabot, PA.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/peters-refrigeration-heating-cooling/">
+<meta property="og:image" content="https://revenuefuel.ai/p/peters-refrigeration-heating-cooling/assets/og.jpg">
+<meta name="theme-color" content="#14306b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,800..900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#1d4fb3; --blue-d:#14306b; --navy:#0c1a3a; --ice:#eef3fb; --frost:#f7f9fd;
+  --copper:#c7652a; --copper-l:#f3c9a6; --ink:#13203a; --mute:#55627a; --line:#d9e2f0;
+  --head:"Archivo",system-ui,sans-serif; --body:"Hanken Grotesk",system-ui,sans-serif;
+  --r:18px; --shadow:0 24px 50px -28px rgba(12,26,58,.45);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font:400 17px/1.6 var(--body);color:var(--ink);background:var(--frost);overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{word-spacing:.05em;font-family:var(--head);font-stretch:100%;line-height:1.05;margin:0;text-wrap:balance;letter-spacing:-.01em}
+h2{font-size:clamp(30px,6.4vw,50px);font-weight:850;font-stretch:88%}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.eyebrow{font:700 12.5px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--copper);display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.eyebrow::before{content:"";width:22px;height:2px;background:currentColor;border-radius:2px}
+.lede{color:var(--mute);font-size:18px;max-width:60ch;margin:14px 0 0}
+.ico{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* ribbon + nav */
+.ribbon{background:var(--navy);color:#cfdaf0;font:500 12.5px/1.35 var(--body);text-align:center;padding:7px 14px;letter-spacing:.01em}
+.nav{position:sticky;top:0;z-index:40;background:rgba(247,249,253,.9);backdrop-filter:blur(14px) saturate(1.3);-webkit-backdrop-filter:blur(14px) saturate(1.3);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.mark{display:flex;flex-direction:column;align-items:flex-start;text-decoration:none;line-height:1}
+.mark b{font:italic 900 26px/1 var(--head);font-stretch:118%;color:var(--blue);letter-spacing:.01em;text-shadow:1px 1px 0 var(--blue-d)}
+.mark small{margin-top:3px;font:700 8.2px/1 var(--head);font-stretch:110%;letter-spacing:.14em;color:#fff;background:var(--blue-d);border-radius:20px;padding:3px 8px}
+.nav-links{display:none;gap:26px;font:600 15px var(--body)}
+.nav-links a{text-decoration:none;color:var(--mute)}
+.nav-links a:hover{color:var(--blue)}
+.nav-call{display:inline-flex;align-items:center;gap:8px;background:var(--blue);color:#fff;text-decoration:none;font:700 15px var(--body);padding:10px 16px;border-radius:999px;white-space:nowrap}
+.nav-call .ico{width:17px;height:17px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;cursor:pointer;text-decoration:none;font:700 17px/1 var(--body);padding:18px 24px;border-radius:14px;transition:transform .15s,box-shadow .15s}
+.btn:active{transform:translateY(1px)}
+.btn-call{background:var(--copper);color:#fff;box-shadow:0 14px 30px -14px rgba(199,101,42,.9)}
+.btn-call .num{font-family:var(--head);font-weight:800;font-stretch:96%;font-size:20px;letter-spacing:.01em}
+.btn-ghost{background:#fff;color:var(--blue-d);box-shadow:inset 0 0 0 2px var(--line)}
+.btn-blue{background:var(--blue);color:#fff}
+
+/* hero */
+.hero{position:relative;background:var(--navy);color:#fff;overflow:hidden}
+.hero-photo{position:relative;height:300px}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:38% 40%}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,26,58,0) 45%,rgba(12,26,58,.96) 100%)}
+.hero-body{position:relative;padding:4px 0 40px;margin-top:-56px;z-index:2}
+.status{display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:7px 14px 7px 11px;font:600 13.5px/1.2 var(--body);color:#dfe8fa}
+.dot{width:9px;height:9px;border-radius:50%;background:#9aa6bd;box-shadow:0 0 0 4px rgba(154,166,189,.2)}
+.dot.on{background:#3fd27a;box-shadow:0 0 0 4px rgba(63,210,122,.22)}
+.hero h1{font-size:clamp(38px,10.4vw,74px);font-weight:900;font-stretch:84%;margin:18px 0 0;line-height:.98}
+.hero h1 em{font-style:normal;color:var(--copper-l)}
+.hero p.sub{color:#c6d3ec;font-size:17.5px;margin:16px 0 0;max-width:52ch}
+.hero-cta{display:grid;gap:12px;margin-top:26px}
+.hero-cta .btn{width:100%}
+.hero-cta .btn-ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.35)}
+.hero-facts{display:flex;flex-wrap:wrap;gap:8px 18px;margin:24px 0 0;padding:0;list-style:none;color:#aebbd6;font-size:14.5px}
+.hero-facts li{display:flex;align-items:center;gap:7px}
+.hero-facts .ico{width:16px;height:16px;color:var(--copper-l)}
+
+/* proof strip */
+.proof{background:#fff;border-bottom:1px solid var(--line)}
+.proof .wrap{display:grid;grid-template-columns:1fr 1fr;overflow:hidden}
+.proof .wrap>div{padding:20px 8px;text-align:center}
+.proof .wrap>div:nth-child(odd){border-right:1px solid var(--line)}
+.proof .wrap>div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+.proof b{display:block;font:850 22px/1.1 var(--head);font-stretch:90%;color:var(--blue-d)}
+.proof span{font-size:13.5px;color:var(--mute)}
+
+.sec{padding:72px 0}
+
+/* triage picker */
+.triage{background:var(--ice)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chip{appearance:none;border:0;cursor:pointer;font:600 15px/1 var(--body);color:var(--blue-d);background:#fff;padding:12px 14px;border-radius:999px;box-shadow:inset 0 0 0 1.5px var(--line);display:inline-flex;align-items:center;gap:8px;transition:background .15s,color .15s,box-shadow .15s}
+.chip .ico{width:17px;height:17px;color:var(--copper)}
+.chip[aria-pressed="true"]{background:var(--blue-d);color:#fff;box-shadow:none}
+.chip[aria-pressed="true"] .ico{color:var(--copper-l)}
+.answer{margin-top:20px;background:#fff;border-radius:var(--r);box-shadow:var(--shadow);display:grid;overflow:hidden}
+.answer img{width:100%;height:200px;object-fit:cover}
+.answer .in{padding:22px 22px 24px}
+.answer .tag{font:700 12px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--copper)}
+.answer h3{font-size:26px;font-weight:850;font-stretch:90%;margin:10px 0 8px;color:var(--blue-d)}
+.answer p{margin:0;color:var(--mute)}
+.answer .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.answer .row .btn{padding:15px 18px;font-size:16px}
+
+/* services */
+.svc-head{display:flex;flex-direction:column;gap:6px}
+.svc-grid{display:grid;gap:18px;margin-top:34px}
+.svc{background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:0 1px 0 var(--line),var(--shadow);display:flex;flex-direction:column;scroll-margin-top:90px;transition:box-shadow .3s}
+.svc.flash{box-shadow:0 0 0 3px var(--copper),var(--shadow)}
+.svc .pic{height:190px;position:relative}
+.svc .pic img{width:100%;height:100%;object-fit:cover}
+.svc .pic span{position:absolute;left:14px;bottom:14px;background:rgba(12,26,58,.82);color:#fff;font:600 12.5px/1 var(--body);padding:7px 10px;border-radius:8px}
+.svc .in{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
+.svc h3{font-size:25px;font-weight:850;font-stretch:90%;color:var(--blue-d)}
+.svc p{color:var(--mute);margin:8px 0 14px}
+.svc ul{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:7px;font-size:15.5px}
+.svc li{display:flex;gap:9px;align-items:flex-start}
+.svc li::before{content:"";flex:none;width:7px;height:7px;margin-top:9px;border-radius:2px;background:var(--copper);transform:rotate(45deg)}
+.svc .more{margin-top:auto;align-self:flex-start;background:none;border:0;cursor:pointer;padding:0;font:700 15.5px var(--body);color:var(--blue);display:inline-flex;gap:6px;align-items:center}
+.fuel{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.fuel span{font:700 12px/1 var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--blue-d);background:var(--ice);padding:7px 10px;border-radius:7px}
+
+/* story */
+.story{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.story::before{content:"";position:absolute;right:-180px;top:-180px;width:520px;height:520px;border-radius:50%;border:70px solid rgba(29,79,179,.22)}
+.story .grid{display:grid;gap:34px;position:relative}
+.story h2{color:#fff}
+.story .eyebrow{color:var(--copper-l)}
+.story-photo{border-radius:var(--r);overflow:hidden;box-shadow:0 30px 60px -30px #000}
+.story-photo img{width:100%;height:auto;aspect-ratio:1150/490;object-fit:cover}
+.quote{margin:22px 0 0;font:500 19px/1.55 var(--body);color:#dbe4f6}
+.sig{margin-top:14px;font:800 16px var(--head);font-stretch:100%;color:var(--copper-l);letter-spacing:.02em}
+.values{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.values li{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:13px 14px;font:600 15px/1.3 var(--body);color:#e8eefb}
+.give{margin-top:22px;color:#aebbd6;font-size:16px}
+
+/* reviews */
+.reviews .badge{display:inline-flex;align-items:center;gap:10px;background:#fff;border-radius:999px;padding:9px 16px 9px 10px;box-shadow:inset 0 0 0 1.5px var(--line);font:600 14.5px/1.3 var(--body);color:var(--blue-d);margin-top:18px}
+.reviews .badge i{width:28px;height:28px;border-radius:50%;background:var(--copper);display:grid;place-items:center;color:#fff;font-style:normal;flex:none}
+.rv-grid{display:grid;gap:16px;margin-top:30px}
+.rv{background:#fff;border-radius:var(--r);padding:26px 24px;box-shadow:0 1px 0 var(--line),var(--shadow);position:relative}
+.rv::before{content:"\201C";position:absolute;top:6px;right:20px;font:900 80px/1 var(--head);color:var(--ice)}
+.stars{color:var(--copper);letter-spacing:3px;font-size:15px}
+.rv p{font-size:18px;line-height:1.5;margin:10px 0 14px;position:relative}
+.rv small{color:var(--mute);font-size:14px;font-weight:600}
+
+/* gallery */
+.gallery{background:#fff}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:30px}
+.gal figure{margin:0;position:relative;border-radius:14px;overflow:hidden;background:var(--ice);cursor:zoom-in}
+.gal img{width:100%;aspect-ratio:1/1;object-fit:cover;transition:transform .4s}
+.gal figure:hover img{transform:scale(1.04)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 10px 9px;font:600 12.5px/1.25 var(--body);color:#fff;background:linear-gradient(180deg,transparent,rgba(12,26,58,.85))}
+.lb{border:0;padding:0;background:transparent;max-width:min(92vw,720px)}
+.lb::backdrop{background:rgba(8,16,36,.88)}
+.lb img{width:100%;max-height:78vh;object-fit:contain;border-radius:12px}
+.lb p{color:#fff;text-align:center;font-weight:600;margin:12px 0 0}
+.lb button{position:absolute;top:8px;right:8px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:22px;cursor:pointer}
+
+/* area + hours */
+.area .grid{display:grid;gap:22px;margin-top:30px}
+.card{background:#fff;border-radius:var(--r);padding:26px 24px;box-shadow:0 1px 0 var(--line),var(--shadow)}
+.radar{position:relative;aspect-ratio:1/1;max-width:250px;margin:18px auto 0}
+.radar svg{width:100%;height:100%}
+.card h3{font-size:22px;font-weight:850;font-stretch:92%;color:var(--blue-d);margin-bottom:8px}
+.card p{margin:0;color:var(--mute)}
+.hours{list-style:none;margin:14px 0 0;padding:0}
+.hours li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px dashed var(--line);font-size:16px}
+.hours li:last-child{border-bottom:0}
+.hours li.today{font-weight:700;color:var(--blue-d)}
+.hours span:last-child{text-align:right}
+.note{margin-top:14px;font-size:14.5px;color:var(--mute);background:var(--ice);border-radius:10px;padding:12px 14px}
+.brands{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.brands span{font:700 14px/1 var(--head);font-stretch:96%;color:var(--blue-d);background:var(--ice);border-radius:8px;padding:10px 12px}
+.pay{margin-top:16px;font-size:14.5px;color:var(--mute)}
+
+/* contact */
+.contact{background:linear-gradient(160deg,var(--blue-d),var(--navy));color:#fff}
+.contact h2{color:#fff}
+.contact .eyebrow{color:var(--copper-l)}
+.contact .grid{display:grid;gap:30px;margin-top:8px}
+.lines{display:grid;gap:12px;margin-top:24px}
+.line{display:flex;align-items:center;gap:14px;text-decoration:none;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:15px 16px;color:#fff}
+.line .ico{color:var(--copper-l)}
+.line small{display:block;color:#a9b8d6;font-size:13px}
+.line b{font-weight:700;font-size:17px;word-break:break-word}
+form{background:#fff;color:var(--ink);border-radius:var(--r);padding:24px 20px;box-shadow:0 30px 60px -30px #000}
+form h3{font-size:24px;font-weight:850;font-stretch:90%;color:var(--blue-d);margin-bottom:16px}
+label{display:block;font:600 14px var(--body);color:var(--mute);margin:0 0 6px}
+.f{margin-bottom:14px}
+input,select,textarea{width:100%;font:500 16px var(--body);color:var(--ink);border:1.5px solid var(--line);border-radius:11px;padding:13px 14px;background:var(--frost)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);background:#fff}
+textarea{min-height:96px;resize:vertical}
+form .btn{width:100%}
+
+footer{background:#081127;color:#8d9bb8;padding:38px 0 120px;font-size:14.5px}
+footer .wrap{display:grid;gap:18px}
+footer .mark small{background:var(--blue)}
+footer .mark b{color:#6f9bf2;text-shadow:none}
+footer a{color:#cdd8ee}
+.credit{border-top:1px solid rgba(255,255,255,.1);padding-top:18px;display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:space-between}
+
+/* sticky call bar */
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1.35fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(8,17,39,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid rgba(255,255,255,.08)}
+.callbar .btn{padding:15px 10px;font-size:15.5px;border-radius:12px}
+.callbar .btn-ghost{background:rgba(255,255,255,.1);color:#fff;box-shadow:none}
+
+/* dialog */
+dialog.pv{border:0;border-radius:20px;padding:0;width:min(440px,calc(100% - 32px));box-shadow:0 40px 80px -20px rgba(0,0,0,.6)}
+dialog.pv::backdrop{background:rgba(8,16,36,.7)}
+.pv .in{padding:28px 24px 24px}
+.pv .pill{display:inline-block;font:700 12px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;background:var(--ice);color:var(--blue-d);padding:8px 11px;border-radius:999px}
+.pv h3{font-size:25px;font-weight:850;font-stretch:90%;color:var(--blue-d);margin:14px 0 8px}
+.pv p{color:var(--mute);margin:0 0 14px}
+.pv .sum{background:var(--frost);border:1px dashed var(--line);border-radius:12px;padding:12px 14px;font-size:15px;color:var(--ink);margin-bottom:16px}
+.pv .row{display:grid;gap:10px}
+
+@media (min-width:700px){
+  .proof .wrap{grid-template-columns:repeat(4,1fr)}
+  .proof .wrap>div{border-bottom:0!important;border-right:1px solid var(--line)}
+  .proof .wrap>div:last-child{border-right:0}
+  .svc-grid{grid-template-columns:1fr 1fr}
+  .rv-grid{grid-template-columns:minmax(0,640px)}
+  .gal{grid-template-columns:repeat(4,1fr);gap:14px}
+  .area .grid{grid-template-columns:1fr 1fr 1fr}
+  .hero-cta{grid-template-columns:auto auto;justify-content:start}
+  .hero-cta .btn{width:auto}
+  .answer{grid-template-columns:1fr 1.2fr}
+  .answer img{height:100%;min-height:230px;max-height:300px}
+  .pv .row{grid-template-columns:1fr 1fr}
+}
+@media (min-width:980px){
+  .nav-links{display:flex}
+  .sec{padding:104px 0}
+  .hero{display:grid;grid-template-columns:1fr}
+  .hero .wrap.hgrid{display:grid;grid-template-columns:1.02fr 1fr;gap:56px;align-items:center;padding:64px 0 72px}
+  .hero h1{font-size:62px}
+  .hero-photo{height:auto;border-radius:22px;overflow:hidden;box-shadow:0 40px 80px -30px #000;order:2}
+  .hero-photo img{aspect-ratio:1150/490;height:auto}
+  .hero-photo::after{display:none}
+  .hero-body{margin-top:0;padding:0;order:1}
+  .svc-grid{grid-template-columns:repeat(3,1fr)}
+  .story .grid{grid-template-columns:1.05fr 1fr;gap:64px;align-items:center}
+  .contact .grid{grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  .callbar{display:none}
+  footer{padding-bottom:40px}
+  footer .wrap{grid-template-columns:1.2fr 1fr 1fr}
+  .credit{grid-column:1/-1}
+}
+@media (max-width:979px){ .hero .wrap.hgrid{width:100%} .hero-body{width:min(1160px,100% - 40px);margin-inline:auto} }
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script src="/rf-track.js" defer></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.4-.5-2-1-3-1.1-2.1-.2-4 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.2.4-2.3 1-3.4.3 1.1 1.2 2.4 2.5 2.9z"/></symbol>
+  <symbol id="i-snow" viewBox="0 0 24 24"><path d="M2 12h20M12 2v20M20 16l-4-4 4-4M4 8l4 4-4 4M16 4l-4 4-4-4M8 20l4-4 4 4"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5S12.5 5.5 12 3c-.5 2.5-2 4.9-4 6.5S5 13 5 15a7 7 0 0 0 7 7z"/></symbol>
+  <symbol id="i-wave" viewBox="0 0 24 24"><path d="M2 6c3 0 3 3 6 3s3-3 6-3 3 3 6 3M2 12c3 0 3 3 6 3s3-3 6-3 3 3 6 3M2 18c3 0 3 3 6 3s3-3 6-3 3 3 6 3"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V21H3z"/><path d="M9 21v-6h6v6"/></symbol>
+  <symbol id="i-build" viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h1M14 9h1M9 13h1M14 13h1M9 17h1M14 17h1"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-fan" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M12 10c0-4 1-7 4-7 2 0 3 2 2 4s-4 3-6 3zM14 12c4 0 7 1 7 4 0 2-2 3-4 2s-3-4-3-6zM12 14c0 4-1 7-4 7-2 0-3-2-2-4s4-3 6-3zM10 12c-4 0-7-1-7-4 0-2 2-3 4-2s3 4 3 6z"/></symbol>
+</svg>
+
+<div class="ribbon">Free preview built for Peters Refrigeration, Heating &amp; Cooling by Revenue Fuel · Not live yet</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="Peters Refrigeration, Heating &amp; Cooling home"><b>PETERS</b><small>REFRIGERATION HEATING &amp; COOLING</small></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#services">Services</a><a href="#story">About</a><a href="#reviews">Reviews</a><a href="#work">Our work</a><a href="#area">Service area</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-call" href="tel:+17243524608"><svg class="ico"><use href="#i-phone"/></svg>(724) 352-4608</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hgrid">
+    <div class="hero-photo"><img src="assets/crew-van.jpg" alt="The Peters crew in uniform in front of their service van" width="1150" height="490"></div>
+    <div class="hero-body">
+      <span class="status" id="status"><i class="dot" id="statusDot"></i><span id="statusText">Office hours Monday to Friday, 8am to 4pm</span></span>
+      <h1>Heat, air &amp; hot water for <em>Cabot</em> and 25&nbsp;miles around.</h1>
+      <p class="sub">Install, service and repair for forced-air, boiler and radiant floor heat, central air and heat pumps. Gas, oil and electric. Homes, businesses and mobile homes.</p>
+      <div class="hero-cta">
+        <a class="btn btn-call" href="tel:+17243524608"><svg class="ico"><use href="#i-phone"/></svg>Call <span class="num">(724) 352-4608</span></a>
+        <button class="btn btn-ghost" type="button" data-open="Service request">Request service<svg class="ico"><use href="#i-arrow"/></svg></button>
+      </div>
+      <ul class="hero-facts">
+        <li><svg class="ico"><use href="#i-check"/></svg>Technicians in uniform</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>Emergency service on request</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>Visa, MasterCard, Discover</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="proof" aria-label="At a glance">
+  <div class="wrap">
+    <div><b>25 mi</b><span>radius of Cabot, PA</span></div>
+    <div><b>Mon–Fri</b><span>8am to 4pm office hours</span></div>
+    <div><b>5 years</b><span>Nextdoor Neighborhood Favorite</span></div>
+    <div><b>8 brands</b><span>incl. Rheem, Weil-McLain, Fujitsu</span></div>
+  </div>
+</section>
+
+<section class="sec triage" id="help">
+  <div class="wrap">
+    <div class="eyebrow">Start here</div>
+    <h2>What's going on at your place?</h2>
+    <p class="lede">Tap the closest match. We'll show you the right service and start your request for you.</p>
+    <div class="chips" role="group" aria-label="Pick your problem">
+      <button class="chip" type="button" data-k="noheat" aria-pressed="true"><svg class="ico"><use href="#i-flame"/></svg>No heat</button>
+      <button class="chip" type="button" data-k="boiler"><svg class="ico"><use href="#i-wave"/></svg>Boiler or radiant floor</button>
+      <button class="chip" type="button" data-k="water"><svg class="ico"><use href="#i-drop"/></svg>No hot water</button>
+      <button class="chip" type="button" data-k="ac"><svg class="ico"><use href="#i-snow"/></svg>AC not cooling</button>
+      <button class="chip" type="button" data-k="hp"><svg class="ico"><use href="#i-fan"/></svg>Heat pump</button>
+      <button class="chip" type="button" data-k="replace"><svg class="ico"><use href="#i-home"/></svg>New system or replacement</button>
+      <button class="chip" type="button" data-k="mobile"><svg class="ico"><use href="#i-home"/></svg>Mobile home</button>
+      <button class="chip" type="button" data-k="comm"><svg class="ico"><use href="#i-build"/></svg>Business or commercial</button>
+    </div>
+    <div class="answer" aria-live="polite">
+      <img id="aImg" src="assets/forced-air.jpg" alt="" width="400" height="300">
+      <div class="in">
+        <div class="tag" id="aTag">Heating</div>
+        <h3 id="aTitle">Furnace or forced-air heat</h3>
+        <p id="aText">We service and repair forced-air heating systems, gas, oil and electric, for homes, businesses and mobile homes.</p>
+        <div class="row">
+          <button class="btn btn-blue" type="button" id="aReq">Request this service</button>
+          <button class="btn btn-ghost" type="button" id="aGo">See the service<svg class="ico"><use href="#i-arrow"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="svc-head">
+      <div class="eyebrow">Services</div>
+      <h2>Heating and cooling, installed, serviced and repaired.</h2>
+      <p class="lede">New installations and replacements, residential, commercial and mobile homes.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc" id="svc-heat">
+        <div class="pic"><img src="assets/ductwork-install.jpg" alt="New ductwork and furnace installed in a basement" loading="lazy" width="1150" height="490"><span>Our install</span></div>
+        <div class="in">
+          <h3>Heating</h3>
+          <p>Install, service and repair forced-air, hot water and radiant floor heating systems.</p>
+          <div class="fuel"><span>Gas</span><span>Oil</span><span>Electric</span></div>
+          <ul><li>Forced-air heating</li><li>Attic installations</li><li>Zoning systems</li></ul>
+          <button class="more" type="button" data-open="Heating">Request heating service<svg class="ico"><use href="#i-arrow"/></svg></button>
+        </div>
+      </article>
+      <article class="svc" id="svc-boiler">
+        <div class="pic"><img src="assets/zoning-system.jpg" alt="Boiler with copper zone piping and circulator pumps" loading="lazy" width="400" height="300"><span>Our install</span></div>
+        <div class="in">
+          <h3>Boilers &amp; radiant floors</h3>
+          <p>Boiler heating, zoning systems and radiant subfloor heating, including garage floors.</p>
+          <ul><li>Boiler heating</li><li>Subfloor heating, garage</li><li>Zoning systems</li></ul>
+          <button class="more" type="button" data-open="Boiler or radiant heat">Request boiler service<svg class="ico"><use href="#i-arrow"/></svg></button>
+        </div>
+      </article>
+      <article class="svc" id="svc-water">
+        <div class="pic"><img src="assets/boiler-water-heater.jpg" alt="Boiler and water heater installed side by side" loading="lazy" width="300" height="400" style="object-position:50% 35%"><span>Our install</span></div>
+        <div class="in">
+          <h3>Hot water heaters</h3>
+          <p>Hot water heaters on their own, or paired with your boiler.</p>
+          <ul><li>Hot water heater</li><li>Boiler &amp; hot water heater</li></ul>
+          <button class="more" type="button" data-open="Hot water heater">Request water heater service<svg class="ico"><use href="#i-arrow"/></svg></button>
+        </div>
+      </article>
+      <article class="svc" id="svc-cool">
+        <div class="pic"><img src="assets/condenser-farm.jpg" alt="New outdoor air-conditioning unit beside a house in the country" loading="lazy" width="1150" height="490"><span>Our install</span></div>
+        <div class="in">
+          <h3>Central air &amp; heat pumps</h3>
+          <p>Install, service and repair central air-conditioning systems and heat pumps.</p>
+          <ul><li>Central air-conditioning</li><li>Heat pumps</li><li>New installations and replacements</li></ul>
+          <button class="more" type="button" data-open="Central air or heat pump">Request cooling service<svg class="ico"><use href="#i-arrow"/></svg></button>
+        </div>
+      </article>
+      <article class="svc" id="svc-mobile">
+        <div class="pic"><img src="assets/mobile-home-ac.jpg" alt="Air-conditioning unit installed beside a mobile home" loading="lazy" width="400" height="300"><span>Our install</span></div>
+        <div class="in">
+          <h3>Mobile homes</h3>
+          <p>Heating and air-conditioning for mobile homes, installed, serviced and repaired.</p>
+          <ul><li>Mobile home air-conditioning</li><li>Mobile home heating</li></ul>
+          <button class="more" type="button" data-open="Mobile home">Request mobile home service<svg class="ico"><use href="#i-arrow"/></svg></button>
+        </div>
+      </article>
+      <article class="svc" id="svc-comm">
+        <div class="pic"><img src="assets/commercial-install.jpg" alt="Commercial ductwork installation in a steel building" loading="lazy" width="281" height="211"><span>Our install</span></div>
+        <div class="in">
+          <h3>Commercial</h3>
+          <p>Heating and cooling for businesses, from new installations to service and repair.</p>
+          <ul><li>Commercial installations</li><li>Commercial heating and cooling</li></ul>
+          <button class="more" type="button" data-open="Commercial">Request commercial service<svg class="ico"><use href="#i-arrow"/></svg></button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec story" id="story">
+  <div class="wrap grid">
+    <div>
+      <div class="eyebrow">About Peters RHC</div>
+      <h2>Customer satisfaction is our #1 priority.</h2>
+      <p class="quote">"Our success comes from our community, and being able to give something back is a blessing and an honor. We look forward to serving you."</p>
+      <div class="sig">Rob Peters, Owner</div>
+      <ul class="values">
+        <li>Dependable products</li><li>Courteous service</li><li>Quality workmanship</li><li>Technicians in uniform</li><li>Ongoing education in our industry</li><li>Competitive rates</li>
+      </ul>
+      <p class="give">We support local organizations through donations and by volunteering our time.</p>
+    </div>
+    <div class="story-photo"><img src="assets/van-new-build.jpg" alt="Peters service van parked at a new home under construction" loading="lazy" width="1150" height="490"></div>
+  </div>
+</section>
+
+<section class="sec reviews" id="reviews">
+  <div class="wrap">
+    <div class="eyebrow">What neighbors say</div>
+    <h2>On time and reasonable.</h2>
+    <div class="badge"><i>★</i>Nextdoor Neighborhood Favorite 2019, 2022, 2023, 2024 &amp; 2025</div>
+    <div class="rv-grid">
+      <figure class="rv" style="margin:0"><div class="stars" style="letter-spacing:.08em;font:700 12px/1.6 var(--body);text-transform:uppercase">Nextdoor recommendation</div><p>"Great company and great crews. On time and reasonable!!"</p><small>D. R. · Nextdoor</small></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec gallery" id="work">
+  <div class="wrap">
+    <div class="eyebrow">Our work</div>
+    <h2>Real installs by the Peters crew.</h2>
+    <p class="lede">Every photo here is a Peters job. Tap one for a closer look.</p>
+    <div class="gal">
+      <figure><img src="assets/boiler.jpg" alt="Boiler with circulator pumps" loading="lazy"><figcaption>Boiler heating</figcaption></figure>
+      <figure><img src="assets/attic-install.jpg" alt="Air handler installed in an attic" loading="lazy"><figcaption>Attic installation</figcaption></figure>
+      <figure><img src="assets/garage-subfloor.jpg" alt="Radiant tubing laid in a garage before the pour" loading="lazy"><figcaption>Subfloor heating, garage</figcaption></figure>
+      <figure><img src="assets/zoning-system.jpg" alt="Zoning system with copper manifolds" loading="lazy"><figcaption>Zoning system</figcaption></figure>
+      <figure><img src="assets/water-heater.jpg" alt="Hot water heater installation" loading="lazy" style="object-position:50% 30%"><figcaption>Hot water heater</figcaption></figure>
+      <figure><img src="assets/forced-air.jpg" alt="Forced-air furnace in a basement" loading="lazy"><figcaption>Forced-air heating</figcaption></figure>
+      <figure><img src="assets/central-ac.jpg" alt="Central air condenser beside a brick wall" loading="lazy"><figcaption>Central air-conditioning</figcaption></figure>
+      <figure><img src="assets/commercial-install.jpg" alt="Commercial ductwork install" loading="lazy"><figcaption>Commercial installation</figcaption></figure>
+    </div>
+  </div>
+</section>
+<dialog class="lb" id="lb"><button type="button" aria-label="Close" id="lbClose">×</button><img id="lbImg" src="assets/boiler.jpg" alt=""><p id="lbCap"></p></dialog>
+
+<section class="sec area" id="area">
+  <div class="wrap">
+    <div class="eyebrow">Where &amp; when</div>
+    <h2>Based in Cabot. Working about 25 miles out.</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Service area</h3>
+        <p>We usually work within a 25 mile radius of Cabot, PA. We also offer installations to some areas outside this range for an additional charge.</p>
+        <div class="radar" aria-hidden="true">
+          <svg viewBox="0 0 300 300">
+            <defs><radialGradient id="rg" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#1d4fb3" stop-opacity=".28"/><stop offset="1" stop-color="#1d4fb3" stop-opacity=".04"/></radialGradient></defs>
+            <circle cx="150" cy="150" r="140" fill="url(#rg)" stroke="#1d4fb3" stroke-width="2" stroke-dasharray="6 6"/>
+            <circle cx="150" cy="150" r="93" fill="none" stroke="#b9c8e4" stroke-width="1"/>
+            <circle cx="150" cy="150" r="47" fill="none" stroke="#b9c8e4" stroke-width="1"/>
+            <circle cx="150" cy="150" r="9" fill="#c7652a"/><circle cx="150" cy="150" r="18" fill="none" stroke="#c7652a" stroke-opacity=".4" stroke-width="2"/>
+            <text x="150" y="182" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="800" font-size="15" fill="#14306b">CABOT, PA</text>
+            <text x="150" y="24" text-anchor="middle" font-family="Hanken Grotesk,sans-serif" font-weight="700" font-size="12" fill="#1d4fb3">25 MILES</text>
+          </svg>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Hours</h3>
+        <ul class="hours" id="hours">
+          <li data-d="1"><span>Monday</span><span>8am – 4pm</span></li>
+          <li data-d="2"><span>Tuesday</span><span>8am – 4pm</span></li>
+          <li data-d="3"><span>Wednesday</span><span>8am – 4pm</span></li>
+          <li data-d="4"><span>Thursday</span><span>8am – 4pm</span></li>
+          <li data-d="5"><span>Friday</span><span>8am – 4pm</span></li>
+          <li data-d="6"><span>Saturday</span><span>Emergency service on request</span></li>
+          <li data-d="0"><span>Sunday</span><span>Emergency service on request</span></li>
+        </ul>
+        <div class="note">After hours and on weekends, emergency service is available upon request, at an additional fee, as availability allows.</div>
+      </div>
+      <div class="card">
+        <h3>Our product manufacturers</h3>
+        <p>The equipment brands on our list:</p>
+        <div class="brands"><span>Rheem</span><span>Miller</span><span>Heatlink</span><span>AprilAire</span><span>Weil-McLain</span><span>SpacePak</span><span>Fujitsu</span><span>Panasonic</span></div>
+        <p class="pay">We accept MasterCard, Visa &amp; Discover.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec contact" id="contact">
+  <div class="wrap grid">
+    <div>
+      <div class="eyebrow">Talk to us</div>
+      <h2>Questions about parts or service? Call or email.</h2>
+      <div class="lines">
+        <a class="line" href="tel:+17243524608"><svg class="ico"><use href="#i-phone"/></svg><span><small>Service</small><b>(724) 352-4608</b></span></a>
+        <a class="line" href="mailto:petersrhc@zoominternet.net"><svg class="ico"><use href="#i-mail"/></svg><span><small>Email</small><b>petersrhc@zoominternet.net</b></span></a>
+        <div class="line"><svg class="ico"><use href="#i-clock"/></svg><span><small>Office hours</small><b>Mon–Fri, 8am to 4pm</b></span></div>
+        <div class="line"><svg class="ico"><use href="#i-pin"/></svg><span><small>Based in</small><b>Cabot, PA</b></span></div>
+      </div>
+    </div>
+    <form id="req" novalidate>
+      <h3>Request service</h3>
+      <div class="f"><label for="fName">Name</label><input id="fName" name="name" autocomplete="name"></div>
+      <div class="f"><label for="fPhone">Phone</label><input id="fPhone" name="phone" type="tel" autocomplete="tel"></div>
+      <div class="f"><label for="fType">What do you need?</label>
+        <select id="fType" name="type">
+          <option>Service request</option><option>Heating</option><option>Boiler or radiant heat</option><option>Hot water heater</option><option>Central air or heat pump</option><option>New installation or replacement</option><option>Mobile home</option><option>Commercial</option>
+        </select></div>
+      <div class="f"><label for="fMsg">Tell us a little more</label><textarea id="fMsg" name="msg"></textarea></div>
+      <button class="btn btn-call" type="submit">Send request</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="mark" href="#top"><b>PETERS</b><small>REFRIGERATION HEATING &amp; COOLING</small></a>
+      <p style="margin:14px 0 0">Peters RHC · Cabot, PA · PA-010777</p>
+    </div>
+    <div><b style="color:#fff">Phone</b><br><a href="tel:+17243524608">(724) 352-4608</a><br>Fax (724) 352-9620</div>
+    <div><b style="color:#fff">Email</b><br><a href="mailto:petersrhc@zoominternet.net">petersrhc@zoominternet.net</a></div>
+    <div class="credit"><span>© Peters RHC. All rights reserved.</span><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></div>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-call" href="tel:+17243524608"><svg class="ico"><use href="#i-phone"/></svg>Call (724) 352-4608</a>
+  <button class="btn btn-ghost" type="button" data-open="Service request">Request service</button>
+</div>
+
+<dialog class="pv" id="pv">
+  <div class="in">
+    <span class="pill">Preview only · nothing sent</span>
+    <h3>This is where your request goes out.</h3>
+    <p>On the live site, this sends straight to Peters RHC. In this preview, nothing leaves your phone.</p>
+    <div class="sum" id="pvSum">Service request</div>
+    <div class="row">
+      <button class="btn btn-ghost" type="button" id="pvClose">Got it</button>
+      <a class="btn btn-call" href="tel:+17243524608"><svg class="ico"><use href="#i-phone"/></svg>Call instead</a>
+    </div>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  var $=function(s){return document.querySelector(s)};
+  /* open/closed, Eastern time */
+  try{
+    var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+    var g={};p.forEach(function(x){g[x.type]=x.value});
+    var days={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6},d=days[g.weekday],h=(+g.hour%24)+(+g.minute)/60;
+    var open=d>=1&&d<=5&&h>=8&&h<16;
+    $('#statusDot').classList.toggle('on',open);
+    $('#statusText').textContent=open?'Office open now · until 4pm':'Office closed now · emergency service on request';
+    var li=document.querySelector('#hours li[data-d="'+d+'"]'); if(li) li.classList.add('today');
+  }catch(e){}
+
+  /* dialog */
+  var pv=$('#pv');
+  function openPv(t){$('#pvSum').textContent=t||'Service request';if(pv.showModal)pv.showModal();else pv.setAttribute('open','');}
+  $('#pvClose').onclick=function(){pv.close()};
+  pv.addEventListener('click',function(e){if(e.target===pv)pv.close()});
+  document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',function(){openPv(b.getAttribute('data-open'))})});
+  $('#req').addEventListener('submit',function(e){e.preventDefault();var n=$('#fName').value.trim(),t=$('#fType').value,m=$('#fMsg').value.trim();openPv(t+(n?' · '+n:'')+(m?' · "'+m.slice(0,80)+'"':''));});
+
+  /* triage picker: built only from services on their site */
+  var A={
+    noheat:{tag:'Heating',t:'Furnace or forced-air heat',x:'We service and repair forced-air heating systems, gas, oil and electric, for homes, businesses and mobile homes.',img:'assets/forced-air.jpg',go:'#svc-heat',req:'Heating'},
+    boiler:{tag:'Heating',t:'Boiler or radiant floor heat',x:'Hot water and radiant floor heating, installed, serviced and repaired, including zoning systems and garage subfloor heat.',img:'assets/boiler.jpg',go:'#svc-boiler',req:'Boiler or radiant heat'},
+    water:{tag:'Hot water',t:'Hot water heater',x:'Hot water heaters on their own or paired with your boiler.',img:'assets/water-heater.jpg',go:'#svc-water',req:'Hot water heater'},
+    ac:{tag:'Cooling',t:'Central air-conditioning',x:'We install, service and repair central air-conditioning systems for homes, businesses and mobile homes.',img:'assets/central-ac.jpg',go:'#svc-cool',req:'Central air or heat pump'},
+    hp:{tag:'Cooling',t:'Heat pumps',x:'Heat pumps installed, serviced and repaired, residential, commercial and mobile homes.',img:'assets/attic-install.jpg',go:'#svc-cool',req:'Central air or heat pump'},
+    replace:{tag:'Installations',t:'New system or replacement',x:'New installations and replacements for heating and cooling, residential, commercial and mobile homes.',img:'assets/zoning-system.jpg',go:'#svc-heat',req:'New installation or replacement'},
+    mobile:{tag:'Mobile homes',t:'Mobile home heating & air',x:'Heating and air-conditioning for mobile homes, installed, serviced and repaired.',img:'assets/mobile-home-ac.jpg',go:'#svc-mobile',req:'Mobile home'},
+    comm:{tag:'Commercial',t:'Commercial heating & cooling',x:'Commercial installations, plus service and repair for heating and cooling at your business.',img:'assets/commercial-install.jpg',go:'#svc-comm',req:'Commercial'}
+  },cur='noheat';
+  document.querySelectorAll('.chip').forEach(function(c){c.addEventListener('click',function(){
+    document.querySelectorAll('.chip').forEach(function(o){o.setAttribute('aria-pressed','false')});
+    c.setAttribute('aria-pressed','true');cur=c.dataset.k;var a=A[cur];
+    $('#aTag').textContent=a.tag;$('#aTitle').textContent=a.t;$('#aText').textContent=a.x;$('#aImg').src=a.img;
+  })});
+  $('#aReq').onclick=function(){var a=A[cur];$('#fType').value=a.req;openPv(a.req+' · '+a.t);};
+  $('#aGo').onclick=function(){var el=$(A[cur].go);el.scrollIntoView({behavior:'smooth',block:'start'});el.classList.add('flash');setTimeout(function(){el.classList.remove('flash')},1800);};
+
+  /* lightbox */
+  var lb=$('#lb');
+  document.querySelectorAll('.gal figure').forEach(function(f){f.addEventListener('click',function(){var i=f.querySelector('img');$('#lbImg').src=i.src;$('#lbImg').alt=i.alt;$('#lbCap').textContent=f.querySelector('figcaption').textContent;if(lb.showModal)lb.showModal();})});
+  $('#lbClose').onclick=function(){lb.close()};lb.addEventListener('click',function(e){if(e.target===lb)lb.close()});
+})();
+</script>
+</body>
+</html>

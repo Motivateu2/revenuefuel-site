@@ -1,0 +1,30 @@
+Likar Roofing preview: image credits
+All photos are Likar Roofing's own, downloaded from their current site http://likarroofing.net (index_files/), Dec 11 2026.
+Kept at original size (max 600px wide), 3px border trimmed, no upscaling. NO stock photos are used anywhere on this page.
+
+assets/fleet.jpg                  index_files/image1097.jpg  (home page) Likar trucks outside the shop
+assets/logo-white.png               index_files/image949.jpg (home page logo), white background keyed out, recolored white
+assets/res-shingle-home.jpg       image1217.jpg  Residential Roofing page
+assets/res-cupola.jpg             image1165.jpg  Residential Roofing page (Cupola)
+assets/res-copper-cupola.jpg      image1170.jpg  Residential Roofing page
+assets/com-white-pvc.jpg          image415.jpg   Commercial Roofing page (White PVC Roof)
+assets/com-modified.jpg           image830.jpg   Commercial Roofing page (Granulated Modified Roof)
+assets/com-shingle.jpg            image1220.jpg  Commercial Roofing page
+assets/com-decorative-shingle.jpg image1233.jpg  Commercial Roofing page (Decorative Shingle Roof)
+assets/sm-copper-vents.jpg        image869.jpg   Sheet Metal page
+assets/sm-copper-vent-pipe.jpg    image866.jpg   Sheet Metal page
+assets/sm-flat-lock.jpg           image872.jpg   Sheet Metal page (Flat Lock Copper)
+assets/sm-flat-lock-skylights.jpg image1186.jpg  Sheet Metal page
+assets/sm-copper-flashing.jpg     image824.jpg   Sheet Metal page
+assets/sm-slate-copper.jpg        image1024.jpg  Sheet Metal page
+assets/metal-standing-seam.jpg    image1019.jpg  Metal Roofing page
+assets/metal-copper-gazebo.jpg    image1182.jpg  Metal Roofing page (Copper Gazebo Roof)
+assets/slate-variegated.jpg       image405.jpg   Slate & Tile page
+assets/slate-variegated-2.jpg     image808.jpg   Slate & Tile page
+assets/tile-terra-cotta.jpg       image1177.jpg  Slate & Tile page (Terra Cotta Tile)
+assets/gutter-copper.jpg          image1001.jpg  Gutters page
+assets/gutter-copper-box.jpg      image913.jpg   Gutters page
+assets/soffit-fascia.jpg          image1223.jpg  Soffit & Fascia page
+assets/og.jpg                     composed from logo-white.png + fleet.jpg on a CSS background
+Hero/section textures are pure CSS gradients (no image).
+Fonts: Archivo, Public Sans, Source Serif 4 (Google Fonts, OFL).

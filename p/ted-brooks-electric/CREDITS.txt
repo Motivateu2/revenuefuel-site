@@ -1,0 +1,14 @@
+Ted Brooks Electric preview: image credits
+
+None of these images are the company's own photos. Their current site has no real photos or logo file: everything there is template stock or clip art (welder mascot, sparks, light bulb, plug). So no photo on this page is presented as their work, crew, trucks or shop. The bolt mark in the header is a simple drawn icon, not their logo.
+
+- assets/hero-lines.jpg   Power lines at sunset. Unsplash License. https://images.unsplash.com/photo-1473341304170-971dccb5ac1e
+                          Used as a darkened hero background and in the og.jpg background. No people, no signage.
+- assets/panel.jpg        Open industrial electrical control panel. Unsplash License. https://unsplash.com/photos/open-industrial-electrical-control-panel-with-wires-and-modules-NAchd3UmxXo (images.unsplash.com/photo-1780034766312-73825064806c)
+                          Used as a dimmed background behind the "Based in Somerset" section. No people; the module brand marks are too small to read at this size.
+- assets/breakers.jpg     Breaker panel close-up. Unsplash License. https://images.unsplash.com/photo-1544724569-5f546fd6f2b5
+                          Used as a 12% grayscale texture behind the "Why us" section.
+- assets/og.jpg           1200x630 share image rendered for this preview from hero-lines.jpg plus text.
+
+Fonts: Archivo and Public Sans (Google Fonts, SIL Open Font License).
+Icons: inline SVG drawn for this page.

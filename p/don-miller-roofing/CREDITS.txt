@@ -1,0 +1,16 @@
+All photos are Don Miller, Inc.'s own, downloaded 2026-12-11 from http://www.donmillerinc.com (images hosted on GoDaddy's nebula.wsimg.com). No stock images used.
+
+assets/hero-school.jpg     - site header photo on every page (id 1ca1075a911b1a9538d3b28ee1e3700e)
+assets/dmm-sign.jpg        - contact.html (id 256452ffb413a74fc7725cf5ea707cc4)
+assets/founder-velma.jpg   - about.html, captioned "Don Miller Sr. and wife Velma" (id b45ad645a60b5b3dda902cc7c8057db9)
+assets/shop-brake.jpg      - services.html (id d85c742c071887c6b161b9093adf5d07)
+assets/shop-floor.jpg      - services.html (id dd7a822d9c4309b9d921b103989be952)
+assets/metal-building.jpg  - services.html (id d55b3213aa1f4eaa77e3b836bb7dd052)
+assets/res-1..10.jpg       - residential.html gallery
+assets/com-1..9.jpg        - commercial.html gallery
+assets/edu-1..6.jpg        - educational.html gallery
+assets/rel-1..4.jpg        - religous.html gallery
+assets/og.jpg              - made from hero-school.jpg plus text (Pillow)
+
+Standing-seam background texture and icons: CSS and inline SVG drawn for this page.
+Fonts: Big Shoulders Display, Libre Franklin (Google Fonts, OFL).

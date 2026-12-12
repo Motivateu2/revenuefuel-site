@@ -1,0 +1,15 @@
+Temperature Control Heating and Air Conditioning preview: image credits
+
+THEIR OWN (from http://www.tempcontrolinc.net/images/):
+- assets/logo.png: logo.jpg (their logo)
+- assets/shop-fleet.jpg: building.jpg (their Wyandotte shop and service vans, About page)
+- assets/shop-aerial.jpg: right-hand crop of slider-2.jpg (same shop and fleet from the home page slider; the slider's text panel cropped out)
+
+STOCK (mood background only, not shown as their work):
+- assets/hero-snow.jpg: snow-covered house at night, Vidar Nordli-Mathisen on Unsplash (Unsplash License), https://unsplash.com/photos/snow-coated-house-at-nighttime-Bc3NXyX2XMk (file https://images.unsplash.com/photo-1519334684146-245b81e04575), mirrored horizontally in CSS
+
+GENERATED:
+- assets/og.jpg: screenshot of this preview's hero at 1200x630
+- compare.jpg, before-*.png, preview-*.png: headless Chrome screenshots
+
+Not used: their stock family photo (slider-1), stock house/storefront photos, manufacturer product images, Bosch loop illustrations, special-offer graphics.

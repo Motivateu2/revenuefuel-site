@@ -1,0 +1,16 @@
+A.T. Emmett preview: image credits
+
+All images come from the business's own current website (http://www.at-emmett.com/). No stock images are used.
+
+assets/logo.png              Their header wordmark ("A.T. Emmett, LLC / Electrical Contractors / Since 1941"), cropped from http://www.at-emmett.com/Home/goim006.gif (stored at 2x)
+assets/home-dusk.jpg         Home page main photo, http://www.at-emmett.com/Home/imag013.jpg (native 702x324)
+assets/photo-panel.jpg       http://www.at-emmett.com/Home/imag009.jpg
+assets/photo-conduit.jpg     http://www.at-emmett.com/Commercial/imag003.jpg
+assets/photo-trench.jpg      http://www.at-emmett.com/Commercial/imag004.jpg
+assets/photo-substation.jpg  http://www.at-emmett.com/Electrical_Services/imag003.jpg
+assets/photo-line.jpg        http://www.at-emmett.com/Industrial/imag003.jpg
+assets/photo-controls.jpg    http://www.at-emmett.com/Industrial/imag005.jpg
+assets/og.jpg                Share image built from home-dusk.jpg plus text
+
+The six gallery photos are very small on their site (108 to 147 px wide); they are stored at 2x and shown as small thumbnails only. Their site gives them no captions, so the preview gives none.
+Icons are hand-drawn inline SVG. Fonts: Zilla Slab and IBM Plex Sans (Google Fonts, OFL).

@@ -1,0 +1,19 @@
+Right Electric, Inc. preview: image credits
+
+THEIR OWN (from http://www.rightelectric.com/)
+- assets/logo.png   RE monogram logo, from their home page (nebula.wsimg.com/5468bd13d0afc478c244e513f88399f8), 125x129 original, scaled 2x to 250px. Used in header, footer, og.jpg.
+- assets/shop.jpg   Their office building with the Right Electric sign, Butler PA, from their home page (nebula.wsimg.com/bf81aaeceff7cf2ec24e4e7c54b0176a), 594x367 original, not upscaled. "Why us" section.
+
+STOCK (Unsplash License, mood/background only, no people, no other company names shown)
+- assets/bg-panel.jpg       Open industrial electrical control panel. https://unsplash.com/photos/open-industrial-electrical-control-panel-with-wires-and-modules-NAchd3UmxXo (images.unsplash.com/photo-1780034766312-73825064806c). Darkened, desaturated hero background + og.jpg background.
+- assets/bg-insulators.jpg  Electrical insulators on a power transformer. https://unsplash.com/photos/electrical-insulators-on-power-transformer-dR3Fb6dBEc0 (images.unsplash.com/photo-1509390221805-d1c887a72a00). Grayscale, darkened background of the 24-hour band.
+
+GENERATED
+- assets/og.jpg  1200x630, built with Pillow from bg-panel.jpg + their logo + text (Barlow Condensed, IBM Plex Mono; SIL OFL).
+
+NOT USED
+- Four hard-hat "workers on a job site" photos on their Projects page: GoDaddy Website Builder template stock, not their crew.
+- Lineman-in-bucket-truck banner on their home page (372x95): could not confirm it is their crew; too small anyway.
+- IBEW Local 5 and Master Builders' Association logos: third-party logos; affiliations shown as text only.
+
+Fonts: Barlow Condensed, IBM Plex Sans, IBM Plex Mono (Google Fonts, SIL OFL).

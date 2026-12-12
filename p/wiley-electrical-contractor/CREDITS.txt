@@ -1,0 +1,21 @@
+Wiley Electrical Contractor preview: image credits
+
+ALL images are Wiley Electrical Contractor's own, downloaded 2026-12-12 from their current site (http://www.wileyelectrical.com/, image host 0201.nccdn.net). Confirm use with the owner before launch. No stock images are used anywhere; the dark hero and panel backgrounds are drawn in CSS.
+
+  assets/logo.png                                   Their logo (header of every page), resized to 800px wide
+  assets/danville-main-st-bucket-truck.jpg          Wiley bucket truck, "Danville Main St." (About Us page), dark frame cropped, 618x423
+  assets/christian-wiley.jpg                        Christian Wiley at his desk (About Us page, image alt/title "Christian Wiley"), frame cropped, 230x310
+  assets/service-van-interior.jpg                   Stocked service van interior (About Us page), 447x336
+  assets/centre-college-indoor-tennis-courts.jpg    Gallery page, "Centre College ~ Indoor Tennis Courts", 640x480
+  assets/centre-college-norton-center-renovation.jpg Gallery page, their caption "Christian Wiley - Centre College - Norton Center Renovation", 850x382
+  assets/centre-college-dormitory-renovations.jpg   Gallery page, "Install Electrical System - Centre College - Dormitory Renovations"; their baked-in caption strip (which carried the dormitory's street address) cropped off, 1280x462
+  assets/timberland-conduit-cord-drops.jpg          Gallery page, "Installing Conduit & Cord Drops - Timberland - Danville, KY", 640x346
+  assets/main-street-court-house-street-light.jpg   Gallery page, "Main Street Court House - Street Light Repair", 480x388
+  assets/residential-panel-before-after.jpg         Gallery page, "Before / After / Residential Finished Control Panel", 448x262
+  assets/repair-fiber-line.jpg                      Gallery page, "Repair Fiber Line", 320x184 (shown small)
+  assets/install-fountain.jpg                       Gallery page, "Install Fountain", 160x189 (shown small)
+  assets/og.jpg                                     Share image built from their logo and the Danville Main St. truck photo
+
+NOT used (on their site but look like stock or clip art, or belong to someone else): hard-hat electrician at a panel, hand with a multimeter, "Residential Service Calls" collage, outlet/bulb line drawing, control-panel close-up beside "Industrial Clients" (origin unclear), lightning-bolt clip art, Centre College and Stuart Powell client logos, membership logo strip.
+
+Fonts: Archivo and IBM Plex Mono (Google Fonts, SIL Open Font License).

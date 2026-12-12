@@ -1,0 +1,24 @@
+Kimmen Plumbing & Heating preview: image credits
+
+All photos are the business's own, downloaded from their current website (kimmenplumbing.com, images hosted on 0201.nccdn.net). No stock images are used.
+
+assets/fleet.jpg                 Kimmen-Turcks.jpg, gallery page "KPH Fleet" (http://kimmenplumbing.com/gallery.html)
+assets/dump-truck-backhoe.jpg    KPH-Machine.jpg, gallery page ("Excavation Equipment")
+assets/equipment.jpg             Machines.jpg, gallery page
+assets/chuck-bobcat.jpg          Chuck-Machine.jpg, gallery page "Chuck Kimmen on our Bobcat"
+assets/furnace-service.jpg       Russ-Furnace.jpg, gallery page "Servicing an American Standard Gas Forced Air Furnace"
+assets/burners.jpg               Burners.jpg, gallery page
+assets/furnace-controls.jpg      Furnace.jpg, gallery page
+assets/inducer-motor.jpg         Induced-Motor.jpg, gallery page
+assets/laguna-shower-towers.jpg  Laguna-Splash-Shower-Towers.jpg, gallery page "Laguna Splash Shower Towers"
+assets/tractor-supply-build.jpg  Tractor-Supply.jpg, gallery page "Tractor Supply Ebensburg Pa"
+assets/highland-hall.jpg         Highland-Hall-Beginning.jpg, gallery page "Highland Hall Hollidaysburg Pa"
+assets/elizabeth-apartments.jpg  Elizabeth2.jpg, gallery page "Elizabeth Apartments"
+assets/shop-sign.jpg             KPH-sign.jpg, gallery page
+assets/chuck-and-charlie.jpg     Sprite-7.jpg, home page (http://kimmenplumbing.com/)
+assets/mirror-1995.jpg           20180201_131314-1.jpg, home page ("A 1995 article in the Altoona Mirror")
+assets/logo-white.png            cropped from Magnet.jpg (gallery page): company logo "No Drips Allowed"; address lines cropped out, maroon background made transparent
+assets/og.jpg                    composed from fleet.jpg + logo-white.png
+
+The AC and mini-split service cards use CSS-drawn graphics, not photos.
+Fonts: Big Shoulders Display, Public Sans (Google Fonts, SIL OFL).

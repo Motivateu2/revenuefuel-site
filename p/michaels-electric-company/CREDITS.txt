@@ -1,0 +1,35 @@
+Michaels Electric Company preview: image credits
+All photos are from the business's own website, https://michaelselectriccompany.com/ (downloaded 2026-12-12). No stock photos are used.
+
+assets/logo.jpg     their header logo (all pages), /uploads/3/4/4/8/34483474/header_images/1357579387.jpg
+assets/shop.jpg     their shop, home page, shop-outside-10-2016_orig.jpg
+assets/skyline.jpg  downtown Chattanooga picture shown on their home page, chattanooga-downtown_orig.gif (first frame; original photographer unknown)
+assets/og.jpg       made for this preview from shop.jpg plus text
+
+Gallery, from their Past Work page (/past-work.html) unless noted:
+g01 3649937_orig.jpg  solar panel array
+g02 6057961_orig.jpg  inverters
+g03 6107313_orig.jpg  meter and disconnect
+g04 2306237_orig.jpg  controls enclosure
+g05 7019001_orig.jpg  trench with conduit
+g06 edited/img-4439.jpg  CGLA Athletic Facility
+g07 editor/img-4438.jpg  CGLA Athletic Facility
+g08 7940207_orig.jpg  riser valves
+g09 8020969_orig.jpg  valves with control devices
+g10 1956830_orig.jpg  devices beside riser
+g11 479681_orig.jpg   red wall cabinet
+g12 1780344_orig.jpg  chiller (this one is from their Services page, /services.html)
+g13 1894268_orig.jpg  large ceiling fan
+g14 1035468_orig.jpg  corridor
+g15 utc-state-building-2_orig.jpg  UTC State Building
+g16 editor/tdot-rendering-of-new-headquarters-2.jpg  TDOT Regional Headquarters (a rendering, as shown on their site)
+g17 rtic-chattanooga-police-service-center_1_orig.png  Chattanooga Police Real Time Intelligence Center
+g18 editor/img-4440-1.jpg  UTC IAMAC
+g19 editor/img-4441-1.jpg  UTC IAMAC
+g20 4835052_orig.jpg  Challenger STEM Learning Center
+g21 7414312_orig.jpg  Parkridge West Hospital
+g22 3335935_orig.jpg  arched brick entrance
+g23 8481364_orig.jpg  glass and brick building
+g24 7111307_orig.jpg  hospital campus
+
+Fonts: Barlow Condensed, IBM Plex Sans, IBM Plex Mono (Google Fonts, open licenses).

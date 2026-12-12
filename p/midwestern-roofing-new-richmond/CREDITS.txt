@@ -1,0 +1,11 @@
+Midwestern Roofing preview — image credits
+
+assets/logo.png — Midwestern Roofing logo, from http://www.midwesternroofing.net/image/134278888.png
+assets/roof-over-front-entry-door.jpg — from their current site (home page banner), http://www.midwesternroofing.net/image/134281793.jpg
+assets/multi-level-roof.jpg — from their current site (Products & Services banner), http://www.midwesternroofing.net/image/134281794.jpg
+assets/shingle-roof.jpg — from their current site (Special Offer banner), http://www.midwesternroofing.net/image/134281795.jpg
+assets/roof-background.jpg — from their current site (home page background), http://www.midwesternroofing.net/files/134281792.jpg; used only as a darkened background texture
+assets/og.jpg — composed from the logo and roof-over-front-entry-door.jpg above
+
+No third-party stock images were added. Note: the four photos above look like template stock supplied with their Web.com site, not their own jobs; they are used as page banners only and are not labeled as their work.
+Fonts: Archivo, Public Sans (Google Fonts, OFL).

@@ -1,0 +1,17 @@
+Baker Cooling and Heating preview: image credits
+
+All photos are Baker Cooling and Heating LLC's own, downloaded from their website http://www.bakercooling.com/index_files/
+- assets/logo.png                      <- image601.png (logo, cropped, background made transparent)
+- assets/van.jpg                       <- image412.jpg (their service van)
+- assets/minisplit-steel-building.jpg  <- image333.jpg
+- assets/furnace-ductwork.jpg          <- image362.jpg
+- assets/air-handler.jpg               <- image340.jpg
+- assets/furnace-basement.jpg          <- image364.jpg
+- assets/condenser-side-yard.jpg       <- image313.jpg
+- assets/condenser-patio.jpg           <- image315.jpg
+- assets/furnace-install.jpg           <- image320.jpg
+- assets/minisplit-siding.jpg          <- image326.jpg
+- assets/og.jpg                        composed locally from logo.png + van.jpg
+
+No stock photography used. Favicon/dialog flame icon and all other graphics are CSS/SVG drawn for this page.
+Fonts: Archivo and Figtree via Google Fonts (SIL Open Font License).

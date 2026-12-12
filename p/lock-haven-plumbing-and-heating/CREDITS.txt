@@ -1,0 +1,17 @@
+Lock Haven Plumbing & Heating preview: image credits
+
+THEIR OWN (downloaded from http://lockhavenplumbing.com/):
+- assets/logo.png        images/lock_haven_plumbing_and_heating_logo.jpg (upscaled 2x)
+- assets/valley.jpg      images/bannerBG.gif (their site banner, river valley). Darkened background of the Service area band only.
+- assets/cust-dwyer.jpg  images/test_dwyer.jpg  (customer photo, Examples of Work page), review avatar
+- assets/cust-custer.jpg images/test_custer.jpg (customer photo, same page), review avatar
+- assets/cust-vonada.jpg images/test_vonada.jpg (customer photo, same page), review avatar
+
+STOCK (Unsplash License, https://unsplash.com/license). NOT their work; mood background only:
+- assets/hero.jpg  Misty forest with light rays, images.unsplash.com/photo-1448375240586-882707db888b. Darkened hero background + og.jpg background.
+
+GENERATED:
+- assets/og.jpg  1200x630 share card built from hero.jpg + their logo.
+
+Not used: images/air_conditioning.jpg and images/plumbing.jpg on their site look like stock photos (not provably their crew).
+Fonts: Bricolage Grotesque, Public Sans (Google Fonts, OFL).

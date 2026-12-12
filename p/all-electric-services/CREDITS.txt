@@ -1,0 +1,9 @@
+Images used on the All Electric Services preview
+
+assets/logo.jpg       Their own logo, from https://www.allelectricsi.com/images/all_electric_logo_smaller%20two.jpg (hero logo card)
+assets/ae-mark.png    Crop of the "AE" mark from that same logo (header icon)
+assets/office.jpg     Their own photo, from https://www.allelectricsi.com/images/all%20electric%20office%20smaller%20two.jpg ("Our offices north of Carbondale, Illinois"). 300x200 original, shown small.
+assets/bg-insulators.jpg  Unsplash (free license): electrical insulators on a power transformer, https://unsplash.com/photos/electrical-insulators-on-power-transformer-dR3Fb6dBEc0 (images.unsplash.com/photo-1509390221805-d1c887a72a00). Converted to dark grayscale; used only as background texture (Industrial card, Mission band). Not their work.
+assets/og.jpg         Composed from their logo + text (phone, "Serving all of Southern Illinois").
+
+Fonts: Archivo, Public Sans, Caveat (Google Fonts, OFL).

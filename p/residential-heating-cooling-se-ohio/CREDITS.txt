@@ -1,0 +1,8 @@
+All photos are the business's own, from their current website:
+assets/paul-truck.jpg  <- https://residentialheatingandcoolingofseohio.com/images/paultruck.jpg (Paul Hoover with van)
+assets/paul-ac.jpg     <- https://residentialheatingandcoolingofseohio.com/images/paulac.jpg (AC service)
+assets/paul-duct.jpg   <- https://residentialheatingandcoolingofseohio.com/images/paulduct.jpg (duct cleaning)
+assets/paul-sarah.jpg  <- https://residentialheatingandcoolingofseohio.com/images/photo1.jpg (owners Paul and Sarah Hoover)
+assets/logo.png        <- https://residentialheatingandcoolingofseohio.com/images/logosm.gif (not displayed; color reference)
+assets/og.jpg          <- screenshot of this preview's hero
+No stock images used. Fonts: Archivo, Source Serif 4 (Google Fonts, OFL).

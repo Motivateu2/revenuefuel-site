@@ -1,0 +1,11 @@
+C.K. Jones HVAC preview: image credits
+All photos are the business's own, downloaded from their current website (http://www.ckjoneshvacpa.com/). No stock images used.
+
+assets/logo.jpg            C.K. Jones logo, http://www.ckjoneshvacpa.com/image/128803916.jpg
+assets/tech-carrier.jpg    technician at outdoor AC unit; cropped (left half) from home-page banner http://www.ckjoneshvacpa.com/files/128788939.jpg
+assets/van.jpg             C.K. Jones service van; cropped (right half) from the same banner http://www.ckjoneshvacpa.com/files/128788939.jpg
+assets/rooftop-unit.jpg    rooftop packaged unit, http://www.ckjoneshvacpa.com/files/128789029.jpg (resized 2000 -> 1600)
+assets/minisplits-roof.jpg ductless outdoor units on a flat roof, http://www.ckjoneshvacpa.com/files/128789059.jpg (resized 2000 -> 1600)
+assets/ductless-wall.jpg   ductless wall unit, http://www.ckjoneshvacpa.com/image/128789072.jpg (HVAC page)
+assets/og.jpg              composed for this preview from logo.jpg + tech-carrier.jpg
+Fonts: Barlow Condensed, Manrope (Google Fonts, OFL). Icons: inline SVG drawn for this page.

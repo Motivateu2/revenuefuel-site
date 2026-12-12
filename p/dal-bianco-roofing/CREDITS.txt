@@ -1,0 +1,14 @@
+Dal Bianco Roofing preview: image credits
+
+All photos come from the business's own website (https://www.dalbiancoroofing.com/), downloaded 2026-12-12.
+
+assets/house1.jpg ... assets/house8.jpg
+  Their gallery ("Take a look at our work for yourself!"), https://www.dalbiancoroofing.com/images/house1.jpg ... house8.jpg
+  Shown in the gallery; house7.jpg is also the hero photo and is used in og.jpg.
+assets/roof-texture.jpg
+  Background image from their current site (https://www.dalbiancoroofing.com/images/n1.jpg). Used only as a faint texture behind the red bands.
+assets/og.jpg
+  Share card built for this preview from house7.jpg and text.
+
+No stock photos. No Unsplash images. Icons and the roofline shapes are drawn in SVG/CSS for this preview.
+Fonts: Archivo, Newsreader, Herr Von Muellerhoff (Google Fonts, Open Font License).

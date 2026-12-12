@@ -1,0 +1,26 @@
+All photos are the business's own, downloaded from https://www.coffeyplumbingllc.com (2026-12-11). White frames trimmed and resized only. No stock images used.
+assets/truck.jpg            /home/2.png (their box truck, home slideshow)
+assets/fleet.jpg            /images/vehicles1.png (their pickup + van, services page)
+assets/logo.png             /images/logo1.gif (their logo; downloaded, not displayed)
+assets/radiant-1.jpg        /hydronic/09.jpg
+assets/radiant-2.jpg        /hydronic/08.jpg
+assets/radiant-3.jpg        /hydronic/10.jpg
+assets/radiant-manifold.jpg /hydronic/12.jpg
+assets/kitchen.jpg          /residential/03.jpg
+assets/shower.jpg           /residential/04.jpg
+assets/tub.jpg              /residential/05.jpg
+assets/vanity.jpg           /residential/06.jpg
+assets/mech-room.jpg        /residential/08.jpg
+assets/bar-sink.jpg         /residential/09.jpg
+assets/boilers-1.jpg        /com_ind/07.jpg
+assets/boilers-2.jpg        /com_ind/08.jpg
+assets/tankless-wall.jpg    /com_ind/04.jpg
+assets/water-heaters.jpg    /com_ind/05.jpg
+assets/excavation-1.jpg     /com_ind/01.jpg
+assets/excavation-2.jpg     /com_ind/02.jpg
+assets/manifold-wall.jpg    /com_ind/14.jpg
+assets/tankless-bank.jpg    /com_ind/15.jpg
+assets/kitchen-sinks.jpg    /com_ind/11.jpg
+assets/accessible-tub.jpg   /com_ind/13.jpg
+assets/og.jpg               composed from assets/truck.jpg + text
+Fonts: Big Shoulders Display, Public Sans (Google Fonts, OFL).

@@ -1,0 +1,19 @@
+Schafer Heating & Air Conditioning preview: image credits
+
+THEIR OWN IMAGES (from http://www.schaferheating.com/)
+  assets/logo.png   SH "Since 1947" logo, http://www.schaferheating.com/images/shc_logo_100x100.jpg (100x100, shown at 44px; also on og.jpg)
+  assets/shop.jpg   Their shop sign and front door, http://www.schaferheating.com/images/SH-Building.jpg (500x298, Company page). Story section.
+
+UNSPLASH (free Unsplash license), mood backgrounds only, never shown as their work
+  assets/hero-snow-house.jpg  "A house is lit up at night in the snow"
+                              https://unsplash.com/photos/a-house-is-lit-up-at-night-in-the-snow-EZAwhSOh-tg
+                              (images.unsplash.com/photo-1638866126470-16a14056b72f), 1600px. Hero background (darkened) + og.jpg background.
+  assets/area-field.jpg       "Snow-covered trees during daytime"
+                              https://unsplash.com/photos/snow-covered-trees-during-daytime-qlU5_EZ6yMY
+                              (images.unsplash.com/photo-1610012157080-80a2c43b3fbb), 1600px. Service-area band background (darkened).
+  assets/story-street.jpg     "White and gray wooden house with US flag"
+                              https://unsplash.com/photos/white-and-gray-wooden-house-with-us-flag-li04pzk21LI
+                              (images.unsplash.com/photo-1517087799209-ffb8d2962f40), 1600px. Story section texture at 9% opacity, grayscale.
+
+NOT USED: the technician-in-red-shirt photos and product shots on their site (InstallService.jpg, InstallServiceFurnace.jpg, FurnAC.jpg, Thermostat.jpg) look like manufacturer/stock marketing images, not their crew. Manufacturer logos not used; brand names shown as text.
+Icons: hand-drawn inline SVG. Fonts: Archivo, Public Sans, Source Serif 4 (Google Fonts, OFL).

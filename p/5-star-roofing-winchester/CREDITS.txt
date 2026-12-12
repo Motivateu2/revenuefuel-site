@@ -1,0 +1,28 @@
+5 Star Roofing preview: image credits
+All images are 5 Star Roofing's own, downloaded 2026-12-12 from https://www.5starenterprisesky.com/resources/ . No stock images are used.
+
+assets/logo.png, assets/logo-white.png   Their logo, cut from "Website phone number.jpg" (home page header); phone line cropped off; white version recoloured
+assets/hero.jpg                          "Driftwood Winchester.jpg" (Gallery: Owens Corning Oakridge - "Driftwood" - Dimensional Shingles); cropped
+assets/og.jpg                            Built from the same photo plus their logo
+assets/ollie-rowe.jpg                    "Main Pic.jpg" (home page, above "Owner - Ollie Rowe")
+assets/ollie-rowe-roofing.jpg            "Ollie Roofing.jpg" (home page, above "Owner - Ollie Rowe")
+assets/customer-and-ollie.jpg             "Me & Coleman.jpg" (Testimonials page)
+assets/shingle-onyx-black.jpg            "Tabor After.jpg" (Gallery)
+assets/shingle-estate-grey.jpg           "Estate Grey Winchester.jpg" (Gallery); cropped to remove a yard sign
+assets/shingle-driftwood.jpg             "Brown Family Shingle Roof.jpg" (Gallery); cropped to remove a mailbox number and a truck
+assets/shingle-brownwood.jpg             "Country Cabin.jpg" (Gallery)
+assets/shingle-summer-harvest.jpg        "Cox Summer Harvest.jpg" (Gallery)
+assets/shingle-aged-copper.jpg           "Paris New Shingle Roof - Aged Copper.jpg" (Gallery)
+assets/metal-charcoal.jpg                "Rowe House.jpg" (Gallery / Metal Roofing page)
+assets/metal-black.jpg                   "Murphy Metal Roof Image.jpg" (Gallery)
+assets/metal-dark-red.jpg                "Cave Run Metal Roof.jpg" (Gallery / Metal Roofing page)
+assets/metal-forest-green.jpg            "After Skinner_with_border.jpg" (Gallery); black border trimmed
+assets/metal-copper-metallic.jpg         "Copper Metallic Cabin Roof.jpg" (Gallery)
+assets/metal-blue.jpg                    "Field Stone After border.jpg" (Gallery); border trimmed, cropped to remove a yard sign with an old phone number
+assets/before-sapphire-blue.jpg / after-sapphire-blue.jpg   "Kellwell Before/After_with_border.jpg" (Gallery slideshow); borders trimmed
+assets/before-forest-green.jpg / after-forest-green.jpg     "Snipes Before.jpg" / "Snipes After.jpg" (Gallery slideshow)
+assets/before-dark-red.jpg / after-dark-red.jpg             "Church Before/After_with_border.jpg" (Gallery slideshow); borders trimmed
+assets/emergency-tarp.jpg                "Emergency Tarp.jpg" (Blog, 2nd Post)
+assets/plywood-protection.jpg            "Using Plywood for Protection 3.jpg" (Blog, 1st Post)
+
+Fonts: Archivo, Figtree, IBM Plex Mono (Google Fonts, SIL Open Font License).

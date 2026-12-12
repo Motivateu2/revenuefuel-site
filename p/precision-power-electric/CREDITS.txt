@@ -1,0 +1,21 @@
+Precision Power Electric preview: image credits
+All photos and the logo are the business's own, downloaded 2026-12-12 from https://www.precisionpowerelectricinc.com/wp-content/uploads/ . No stock images are used.
+
+assets/logo.png                  2011/07/LOGO-WEB.png (their logo)
+assets/kitchen-lighting.jpg      2011/07/DSC058051.jpg  (project "Residential Electric Work"; also the hero background)
+assets/residential-panel.jpg     2011/07/IMG_26561-e1396444449268.jpg (project "Residential Electrical Panel")
+assets/meter-bank.jpg            2011/07/Commercial-Electrical.jpg (project "Commercial Electric Work"; only 297x170, shown small)
+assets/whole-house-generator.jpg 2011/07/IMG_2697.jpg (project "Whole House Generator Installation")
+assets/generator-pad.jpg         2011/07/IMG_2690.jpg (project "Generator Installation", portfolio page 2)
+assets/recessed-lighting.jpg     2011/07/IMG_2668.jpg (project "Residential Recessed Lighting")
+assets/commercial-lighting.jpg   2011/07/IMG_2648.jpg (project "Commercial Lighting")
+assets/led-security-light.jpg    2011/07/IMG_2652.jpg (project "Commercial LED Security Lighting")
+assets/hot-tub-disconnect.jpg    2014/04/IMG_2679.jpg (project "Hot Tub Disconnect Panel")
+assets/new-construction.jpg      2014/04/IMG_2665.jpg (project "New Construction Electrical")
+assets/vanity-light.jpg          2011/07/IMG_2673.jpg (project "Lighting Installations")
+assets/exhaust-fan.jpg           2011/07/IMG_2676.jpg (project "Bathroom Exhaust Fan")
+assets/service-call-switch.jpg   2011/07/IMG_2664.jpg (project "Electrical Service Calls")
+assets/about-panel.jpg           2011/07/photo-22-e1392996903360.jpg (the photo on their About page; no caption on their site, none added)
+assets/og.jpg                    made from kitchen-lighting.jpg with their name, city and phone
+
+Fonts: Barlow Condensed, IBM Plex Sans, IBM Plex Mono (Google Fonts, open licenses).

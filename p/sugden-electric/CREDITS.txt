@@ -1,0 +1,18 @@
+Sugden Electric preview: image credits
+
+THEIR OWN PHOTOS (from https://www.sugdenelectric.com/)
+- assets/emblem.jpg     Their "S" shield + lightning emblem. https://www.sugdenelectric.com/uploads/2/6/0/8/26087571/1390848895.jpg (117x130 original, used small: header, story signature, footer, og image).
+- assets/shop-van.jpg   Their shop with a Sugden Electric van out front. Cropped from their header image https://www.sugdenelectric.com/uploads/2/6/0/8/26087571/header_images/1438722412.jpg, upscaled 2x. Crop stops before a neighbouring store's sign.
+- assets/shop-sign.jpg  Their roadside sign ("Sugden Electric · Residential · Commercial · Industrial"), cropped from the same header image, upscaled 2x.
+
+UNSPLASH MOOD IMAGES (Unsplash License; backgrounds/texture only, no people, no other company's name)
+- assets/hero-lines.jpg      Power lines over flat farmland at sunset. https://images.unsplash.com/photo-1473341304170-971dccb5ac1e (hero background, darkened; og.jpg background)
+- assets/card-home.jpg       Snowy house at dusk. https://unsplash.com/photos/brown-and-white-house-near-trees-during-night-time-8uoxttsn3kg (images.unsplash.com/photo-1606879247964-21fce6c7031e) (Residential card background, cropped)
+- assets/card-panel.jpg      Breaker / DIN-rail panel close-up. https://images.unsplash.com/photo-1544724569-5f546fd6f2b5 (Commercial card background, cropped; darkened and blurred on the page so no maker labels read)
+- assets/card-insulators.jpg Insulators on a power transformer. https://unsplash.com/photos/electrical-insulators-on-power-transformer-dR3Fb6dBEc0 (images.unsplash.com/photo-1509390221805-d1c887a72a00) (Industrial card background)
+
+GENERATED
+- assets/og.jpg  1200x630, rendered from hero-lines.jpg + emblem.jpg + page text.
+- compare.jpg    before-mobile.png (their live site) next to preview-mobile.png.
+
+Fonts: Big Shoulders Display + Public Sans (Google Fonts, OFL).

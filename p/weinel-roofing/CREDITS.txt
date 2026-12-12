@@ -1,0 +1,22 @@
+Weinel Roofing preview: image credits
+
+All photos are from the business's own website, http://weinelroofing.com (folder /ref/), downloaded 2026-12-12. No stock photos are used. The hero shingle pattern is drawn in CSS/SVG (not a photo).
+
+assets/logo.jpg          ref/logo.jpg (their logo)
+assets/truck-door.jpg    crop of ref/roofing_collage.jpg (their truck door with logo)
+assets/nail-apron.jpg    crop of ref/roofing_collage.jpg (their nail apron, "WEINEL ROOFING 635-1247")
+assets/truck.jpg         ref/roofing_truck.jpg
+assets/dump-truck.jpg    ref/roofing_dumptruck.jpg
+assets/tool-truck.jpg    ref/roofing_tools.jpg
+assets/ladder.jpg        ref/roofing_ladder.jpg
+assets/nails-apron.jpg   ref/roofing_nails.jpg
+assets/nails.jpg         ref/nails.jpg (home page, "No Nail Guns?")
+assets/svc-shingle.jpg   ref/shingle_roof.jpg (their shingle roof page)
+assets/svc-metal.jpg     ref/metal_roofing.jpg (their metal roof page)
+assets/svc-flat.jpg      ref/roll_roofing.jpg (their flat/roll roof page; looks like a product photo)
+assets/svc-gutters.jpg   ref/gutter_screen.jpg (their gutters page; looks like a product photo)
+assets/svc-siding.jpg    ref/siding_trim.jpg (their siding & trim page)
+assets/svc-chimney.jpg   ref/chimney_cap.jpg (their chimney page; may be a product photo)
+assets/og.jpg            composed from logo.jpg + truck-door.jpg on a drawn background
+
+Fonts: Zilla Slab, Public Sans (Google Fonts, OFL).

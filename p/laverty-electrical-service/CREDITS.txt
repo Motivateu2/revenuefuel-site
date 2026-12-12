@@ -1,0 +1,16 @@
+Laverty Electrical Service preview: image credits
+
+All photos are the business's own, downloaded 2026-12-12 from lavertyelectric.com. No stock images are used.
+
+assets/logo.jpg              their logo            https://lavertyelectric.com/uploads/3/5/6/9/35690785/les-001wip003a_orig.jpg
+assets/bucket-truck.jpg      Bucket Truck Service  https://lavertyelectric.com/uploads/3/5/6/9/35690785/2017-12-15-14-16-50v001_orig.jpg
+assets/control-equipment.jpg Control Equipment     https://lavertyelectric.com/uploads/3/5/6/9/35690785/2017-08-23-11-25-34v001_orig.jpg
+assets/lighting-conduit.jpg  Lighting Controls     https://lavertyelectric.com/uploads/3/5/6/9/35690785/2017-07-12-12-46-56v001_orig.jpg
+assets/solar.jpg             Solar                 https://lavertyelectric.com/uploads/3/5/6/9/35690785/solar-laverty_orig.jpg
+assets/interior-lighting.jpg About Us page photo   https://lavertyelectric.com/uploads/3/5/6/9/35690785/4201318_orig.jpg
+assets/og.jpg                made from logo.jpg + bucket-truck.jpg
+
+Icons (building, generator, lightning bolt, phone) are drawn inline SVG.
+Fonts: Archivo, IBM Plex Sans, IBM Plex Mono (Google Fonts, SIL Open Font License).
+
+Not used from their site: lightning banner and strip-mall photo (both look like stock), Generac dealer badge and the customer-logo image (other companies' logos), contact icon strip.

@@ -1,0 +1,24 @@
+North Ridge Mechanical preview: image credits
+
+THEIR OWN (from their current site, http://www.northridgemechanical.com/):
+- assets/logo.png   Their red "North Ridge Mechanical" wordmark (matches the lettering on their truck).
+                    Source: http://www.northridgemechanical.com/publishImages/index~~element8.PNG (white trimmed to transparent).
+- assets/truck.jpg  Their lettered service truck (246x180, shown small in a framed print, not upscaled past 2x).
+                    Source: http://www.northridgemechanical.com/publishImages/about-hvac-harrisburg~~element35.jpg (About page).
+
+STOCK (Unsplash License, https://unsplash.com/license). Mood backgrounds only, darkened; NOT North Ridge Mechanical's work,
+no people, no other company's name or logo:
+- assets/ridge-evening.jpg  "Hazy mountain range with forested hills in warm evening light", Octavian (@heyoctavian), Shenandoah NP, VA.
+                            https://unsplash.com/photos/huBZGtIig1A (images.unsplash.com/photo-1785160589256-91f53140b045).
+                            Hero background + og.jpg background.
+- assets/ridge-dusk.jpg     "Silhouette of mountain during sunset", Yanny Mishchuk (@yannym).
+                            https://unsplash.com/photos/hUF0A4nTRXA (images.unsplash.com/photo-1594734562259-a9d5c68de745).
+                            Service-area band background.
+
+GENERATED:
+- assets/og.jpg  1200x630 share card built from ridge-evening.jpg + their logo + their phone number.
+
+NOT USED (template stock from their old site's Homestead "QuickSite" theme, not their work): condenser on pad, technician at an
+outdoor unit, condenser with gauge hoses, house + condenser banner, thermostat hand. Supplier brand logos (Bryant, Climate Master,
+Trane, Mitsubishi, Aeroseal) also not used as images.
+Icons: hand-drawn inline SVG.

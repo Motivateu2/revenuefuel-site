@@ -1,0 +1,12 @@
+PrimeRoof Solutions preview: image credits
+
+All photos and the logo are PrimeRoof Solutions' own, taken from their current website (http://www.primeroofsolutions.com/). No stock photos are used.
+
+assets/logo.png          cropped from http://www.primeroofsolutions.com/graphics/header.jpg
+assets/metal-roof.jpg    http://www.primeroofsolutions.com/graphics/commercial1.jpg (their caption: "A recently replaced Metal Roof by PrimeRoof Solutions")
+assets/prime-before.jpg  http://www.primeroofsolutions.com/graphics/roof_repair_before.jpg (labeled BEFORE by them)
+assets/prime-during.jpg  http://www.primeroofsolutions.com/graphics/roof_repair_during1.jpg (labeled DURING by them)
+assets/prime-after.jpg   http://www.primeroofsolutions.com/graphics/Roof_repair_after.jpg (labeled AFTER by them)
+assets/og.jpg            made for this preview from their logo and text
+Hero roof-plan drawing   inline SVG drawn for this preview
+Fonts                    Archivo, Public Sans, IBM Plex Mono (Google Fonts, open licence)

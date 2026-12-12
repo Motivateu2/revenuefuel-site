@@ -1,0 +1,16 @@
+Image credits: AMP Electrical & Mechanical preview
+
+All photos come from AMP Companies' own website (ampelectrical.weebly.com). No stock images are used.
+Base: https://ampelectrical.weebly.com/uploads/2/4/3/1/24318867/
+
+assets/logo.png            AMP Companies logo: published/new-logo-companies-tbg-no-phone-smaller.png (header on every page)
+assets/truck.jpg           AMP service truck: published/new-logo-truck-edited_1.png (home page banner)
+assets/conduit-service.jpg Electrical service + conduit: o-brien-service-conduit-orig_orig.jpg (electrical.html)
+assets/conduit-floor.jpg   Plant floor conduit: ep-cat-conduit-1-orig_orig.jpg (electrical.html)
+assets/conduit-ceiling.jpg Overhead conduit (218x388, used small): published/6027639-orig.jpg (electrical.html)
+assets/control-panel.jpg   Custom control panel: panel-resized2-3856745720_orig.jpg (panel.html, "photographs of custom control panels we have designed")
+assets/network-rack.jpg    Network rack, patch cabling: image2_orig.jpeg (communications.html); origin not stated on their site
+assets/crew-strut.jpg      Electrician in AMP shirt (304x324, used small): adam-carl-sandburg-1_orig.jpg (electrical.html); filename suggests it may be a Carl Sandburg College photo
+assets/og.jpg              Social card built from logo.png + conduit-floor.jpg
+
+Icons: inline SVG drawn for this page. Fonts: Archivo and JetBrains Mono (Google Fonts, OFL).

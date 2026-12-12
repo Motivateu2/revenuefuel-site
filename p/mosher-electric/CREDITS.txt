@@ -1,0 +1,12 @@
+Mosher Electric preview · image credits
+
+All photos are Mosher Electric's own, from their current website mosherelectric.com:
+- Extracted from the home-page Flash slideshow (https://www.mosherelectric.com/images/slideshow.swf), resized to max 1600px:
+  footbridge-night.jpg (hero, og.jpg background), bridge-arc-night.jpg, downtown-night.jpg, alley-night.jpg,
+  ballfield-night.jpg, control-panels.jpg, tank-disconnect.jpg, disconnects.jpg, plant-panels.jpg,
+  conduit-runs.jpg, switchgear.jpg, outdoor-enclosure.jpg, plant-ductwork.jpg
+- nameplate.jpg: https://www.mosherelectric.com/images/nameplate.jpg (their logo banner, unchanged)
+- og.jpg: rendered from footbridge-night.jpg with text.
+
+No stock images used. The lightning-bolt, phone, clock and mail icons are simple inline SVGs drawn for this page.
+Fonts: Big Shoulders Display, Public Sans (Google Fonts, OFL).

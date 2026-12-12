@@ -1,0 +1,19 @@
+New Beginnings Restoration preview: image credits
+
+All photos are from the business's own website, http://www.newbeginningsrestoration.com/ (downloaded 2026-12-12). No stock photos are used. The hero sunrise and roofline is an SVG drawn for this page.
+
+assets/logo.png              their logo: /images/logoRev2.png
+assets/team.jpg              their About Us photo, captioned "New Beginnings Team": /images/newImage/pictures/family picture.png
+assets/ba-before.jpg         left half of their Gallery image /images/ba/dd5.jpg (before)
+assets/ba-after.jpg          right half of their Gallery image /images/ba/dd5.jpg (after)
+assets/siding-before.jpg     top-left panel of their Gallery image /images/ba/p3.jpg (before)
+assets/siding-after.jpg      top-right panel of their Gallery image /images/ba/p3.jpg (after)
+assets/g-r1.jpg g-r2.jpg g-r3.jpg g-r4.jpg     Gallery: /images/ba/r1.jpg to r4.jpg
+assets/g-d1.jpg g-d2.jpg g-d4.jpg g-d5.jpg g-d6.jpg   Gallery: /images/ba/d1, d2, d4, d5, d6.jpg
+assets/g-a3.jpg              Gallery: /images/ba/a3.jpg
+assets/g-dd1.jpg g-dd3.jpg   Gallery: /images/ba/dd1.jpg, dd3.jpg
+assets/g-td1.jpg g-td2.jpg   Gallery: /images/ba/td1.jpg, td2.jpg
+assets/g-p1.jpg g-p2.jpg     Gallery: /images/ba/p1.jpg, p2.jpg (their display booth)
+assets/og.jpg                made for this page from their logo and drawn shapes
+
+Fonts: Zilla Slab and Figtree (Google Fonts, SIL Open Font License).

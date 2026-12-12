@@ -1,0 +1,13 @@
+THEIRS (from markconnerelectric.com)
+  assets/logo.png   Mark Conner Electric LLC logo, https://markconnerelectric.com/uploads/3/5/8/8/35882369/1455294595.png
+                    Header, footer, og.jpg
+
+STOCK (Unsplash License; used only as a dimmed grayscale background texture, never as their work, crew or shop)
+  assets/insulators.jpg  American Public Power Association, transformer insulators
+                         https://unsplash.com/photos/electrical-insulators-on-power-transformer-dR3Fb6dBEc0 (images.unsplash.com/photo-1509390221805-d1c887a72a00)
+                         Hero background (grayscale, ~35% opacity under navy) and og.jpg background
+
+GENERATED
+  assets/og.jpg     1200x630, built from logo + insulators.jpg
+  Hero "M" watermark is an inline SVG redrawn from their logo shapes.
+Fonts: Archivo, IBM Plex Sans, IBM Plex Mono (Google Fonts, OFL).

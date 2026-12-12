@@ -1,0 +1,17 @@
+Morris & Sons Roofing preview: image credits
+
+All photos and the logo are Morris & Sons Roofing's own, downloaded 2026-12-12 from http://www.morrisandsonsroofing.com/morris-sons-roofing-images/
+
+assets/logo.png            morris-sons-roofing-logo_LG.png (their logo)
+assets/tpo-1.jpg           TPO-Roof-Carlisle_LG.jpg (TPO Roofs page)
+assets/tpo-2.jpg           TPO-Roof-01_LG.jpg (TPO Roofs page)
+assets/tpo-3.jpg           TPO-Roof-EverGuard-SinglePly_LG.jpg (TPO Roofs page)
+assets/tpo-4.jpg           TPO-Roof-02_LG.jpg (TPO Roofs page)
+assets/epdm-1.jpg          EPDM-Roof-01_LG.jpg (EPDM Roofs page)
+assets/epdm-2.jpg          EPDM-Roof-02_LG.jpg (EPDM Roofs page)
+assets/restoration-1.jpg   metal-roof-restoration-01_LG.jpg (Metal Roof Restoration page)
+assets/restoration-2.jpg   metal-roof-restoration-02_LG.jpg (Metal Roof Restoration page)
+assets/og.jpg              made from tpo-1.jpg + their logo
+
+No stock photos used. Background textures are drawn in CSS.
+Fonts: Barlow Condensed, IBM Plex Sans (Google Fonts, OFL).

@@ -1,0 +1,9 @@
+Garvey Roark preview: image credits
+
+assets/logo.png   Garvey Roark, LLC. logo, from their own site: http://garveyroark.com/images/righthead.gif (converted GIF to PNG, shown below original size)
+assets/og.jpg     Screenshot of this preview's own hero (share image). No third-party imagery.
+
+Hero roof/parapet cross-section, layer diagram and all icons: drawn in inline SVG/CSS for this preview.
+No stock photos are used anywhere on the page.
+Their current site has no job, crew or people photos, so there is no gallery.
+Fonts: Jost and Public Sans (Google Fonts, SIL Open Font License).

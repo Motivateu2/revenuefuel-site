@@ -1,0 +1,15 @@
+Ace Plumbing preview: image credits
+
+THEIR OWN (from their current website)
+- assets/ace-van.jpg   The lettered Ace Plumbing service van. https://aceplumbingusa.com/Images/ace_plumbing_van.png (shown on their About page). Converted to JPG, original 300x179, not upscaled on the page. Also used small in og.jpg.
+
+STOCK (Unsplash License, https://unsplash.com/license). Mood/texture only, NOT Ace Plumbing's work:
+- assets/water.jpg     "Close-up of turbulent water with light reflecting" by Ben Wicks.
+                       https://unsplash.com/photos/close-up-of-turbulent-water-with-light-reflecting-liLOHtP_vS8
+                       (images.unsplash.com/photo-1758447967718-8ccd7bb0c4cf). Greyscaled, darkened hero and FAQ background, og.jpg background.
+
+GENERATED
+- assets/og.jpg        1200x630 share card built from the two images above plus type (Saira, Google Fonts).
+
+FONTS: Saira and Albert Sans (Google Fonts, SIL Open Font License).
+Icons: simple inline SVG drawn for this page.

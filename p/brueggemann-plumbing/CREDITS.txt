@@ -1,0 +1,18 @@
+Images, Brueggemann Plumbing preview
+
+THEIRS (from brueggemannplumb.com):
+- assets/logo.png, assets/logo-white.png, assets/mascot.png
+    from http://brueggemannplumb.com/images/logo-sm.jpg (background removed; white recolor; mascot crop)
+- assets/dave-van.jpg
+    from http://brueggemannplumb.com/images/dave.jpg (Dave Brueggemann with company van), shown at native size
+
+STOCK (Unsplash License, mood/background only, not shown as their work):
+- assets/bg-house.jpg  hero background (darkened, navy overlay)
+    https://unsplash.com/photos/white-and-gray-wooden-house-with-us-flag-li04pzk21LI  (images.unsplash.com/photo-1517087799209-ffb8d2962f40)
+- assets/bg-brass.jpg  promise band background (darkened)
+    https://unsplash.com/photos/water-drop-on-brass-pipe-n2ZufifTbSo  (images.unsplash.com/photo-1596394723269-b2cbca4e6313)
+
+GENERATED:
+- assets/og.jpg  screenshot of this preview's hero (1200x630)
+
+Fonts: Bricolage Grotesque, Figtree (Google Fonts, OFL). Icons: inline SVG drawn for this page.

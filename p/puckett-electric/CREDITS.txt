@@ -1,0 +1,28 @@
+Puckett Electric preview: image credits
+All photos and the logo are Puckett Electric's own, downloaded 2026-12-12 from their current site (files.secure.website / static.secure.website, the WebStarts host for puckettelectric.net). No stock images are used.
+
+assets/logo.png                 their logo, site header (all pages)
+assets/david-puckett.jpg        David Puckett portrait, http://www.puckettelectric.net/about
+assets/office.jpg               their office front, home page (cropped so the door number does not show)
+assets/hero-dean-builds.jpg     Dean Builds Offices, http://www.puckettelectric.net/jobs (hero background)
+assets/dean-1..4.jpg            Dean Builds Offices, /jobs
+assets/buck-run.jpg             Buck Run Church, /jobs and home
+assets/saint-luke-1..3.jpg      Saint Luke Church, /jobs
+assets/bca-1..3.jpg             Bourbon Christian Academy Gym, /jobs
+assets/brandsetter-1..4.jpg     Brandsetter Carol, /jobs
+assets/ccf-1..2.jpg             Capital Chevrolet Frankfort, /jobs
+assets/carnegie-1..3.jpg        Carnegie Center, /jobs
+assets/cls-1..4.jpg             Creative Lodging Solutions, /jobs
+assets/first-state-1..3.jpg     First State Financial, /jobs
+assets/jrenders-1..2.jpg        J. Renders, /jobs
+assets/morehead-1..3.jpg        Morehead College Park, /jobs
+assets/pepperpointe-1..4.jpg    Pepperpointe Partnership, /jobs
+assets/planet-1..3.jpg          Planet Fitness - London, /jobs
+assets/svc-uk-campus.jpg        home page service-department photos; captions are the site's own "Photo Description"
+assets/svc-ymca.jpg
+assets/svc-capital-chevrolet.jpg
+assets/svc-edward-jones.jpg
+assets/svc-ramsey.jpg
+assets/og.jpg                   made from hero-dean-builds.jpg (their photo) with a text overlay
+
+Fonts: Zilla Slab and Public Sans (Google Fonts, SIL Open Font License).

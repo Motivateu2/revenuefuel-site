@@ -1,0 +1,20 @@
+Jug Run Heating & Air preview: image credits
+
+THEIR OWN (from http://jugrun.com/)
+  assets/logo.png        Jug Run "Heating + Cooling" logo, http://jugrun.com/images/jugrun-logo.png (trimmed)
+  assets/flame.png       Jug Run flame/drop brand mark, http://jugrun.com/images/jugrunbrandflame-u11316-fr.png
+  Note: jugrun.com has no real photos of their people, trucks, jobs or shop (only stock/graphic art: a stock
+  model in a hard hat, tool flat-lays, manufacturer product shots). None of that was used.
+
+STOCK (Unsplash, free license; mood backgrounds only, never shown as their work or people)
+  assets/chimney.jpg       Smoke rising from a chimney on a frosty roof at sunrise. Hero background (darkened).
+                           https://unsplash.com/photos/smoke-coming-out-of-a-chimney-on-top-of-a-house-mk9kC-klh5o
+                           (images.unsplash.com/photo-1671438137297-b28c6927c274), resized to 1067x1600
+  assets/chimney-wide.jpg  Same photo, cropped wide, used only as the og.jpg background (darkened)
+  assets/house-night.jpg   Snowy house at night with lit windows. Contact section background (darkened).
+                           https://unsplash.com/photos/brown-and-white-house-near-trees-during-night-time-8uoxttsn3kg
+                           (images.unsplash.com/photo-1606879247964-21fce6c7031e), resized to 1067x1600
+
+GENERATED
+  assets/og.jpg          1200x630 share image: chimney-wide.jpg + their logo + text from their site
+  Icons are inline SVG drawn for this page. Fonts: Barlow Condensed, Barlow, Source Serif 4 (Google Fonts).

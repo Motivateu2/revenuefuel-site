@@ -1,0 +1,14 @@
+Elliott & Elliott Electric preview: image credits
+
+STOCK (Unsplash License, https://unsplash.com/license). Mood/background imagery only. NOT Elliott & Elliott Electric's work, homes, crew or customers.
+- assets/hero.jpg  Brick house at night with lit doorway and windows. Unsplash photo images.unsplash.com/photo-1763888597244-8eeb23043c53
+                   (https://unsplash.com/photos/dark-houses-with-illuminated-windows-at-night-z39wMR19EuQ). Hero background (darkened) + og.jpg background.
+- assets/dusk.jpg  Country house lit up at night, Marco Bianchetti. images.unsplash.com/photo-1642447260162-8d52ac4348ad
+                   (https://unsplash.com/photos/a-house-lit-up-at-night-with-lights-on-28RpzhHlLQ0). Service-area band background (darkened).
+- assets/og.jpg    Built for this preview from hero.jpg + page type (1200x630).
+
+THEIR OWN: none used. Every photo on electricianlexingtonkentucky.com is generic GoDaddy Website Builder stock
+(hard hats with blueprints, bedroom, kitchens, bulbs, "100% guarantee" seal), so none were carried over.
+Logo: their small orange bolt icon (63x76 px) was too small to reuse; the page uses a plain drawn bolt mark + typeset name instead.
+
+Icons: inline SVG drawn for this page. Fonts: Archivo, Instrument Sans, JetBrains Mono (Google Fonts, OFL).

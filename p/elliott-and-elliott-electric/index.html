@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Elliott &amp; Elliott Electric · Master Electricians · Lexington, KY</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Residential electrical repair, panel and service upgrades, and home wiring in Lexington and Central Kentucky. A master licensed electrician on every job.">
+<meta property="og:title" content="Elliott &amp; Elliott Electric · Residential electricians · Lexington, KY">
+<meta property="og:description" content="Licensed and insured master electricians handling residential repairs, panel upgrades and wiring across Lexington and Central Kentucky.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/elliott-and-elliott-electric/">
+<meta property="og:image" content="https://revenuefuel.ai/p/elliott-and-elliott-electric/assets/og.jpg">
+<meta name="theme-color" content="#0d141c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=Instrument+Sans:wght@400..700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#0d141c; --night2:#16212d; --line:#26364a;
+  --amber:#f2a33a; --amber2:#ffbf5e; --amberdk:#b86d0c;
+  --paper:#f4f0e8; --paper2:#ebe5d9; --ink:#141a22; --mute:#5b6572; --mute2:#9aa7b6;
+  --r:18px;
+  --head:"Archivo",system-ui,sans-serif; --body:"Instrument Sans",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--paper);font-size:17px;line-height:1.55;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-stretch:112%;line-height:1.04;margin:0;text-wrap:balance;letter-spacing:-.01em}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.mono{font-family:var(--mono);letter-spacing:.02em}
+
+/* ribbon */
+.ribbon{background:#000;color:#d9dee5;font-size:12.5px;text-align:center;padding:7px 12px;line-height:1.35}
+.ribbon b{color:var(--amber2);font-weight:600}
+
+/* header */
+header.top{position:sticky;top:0;z-index:40;background:rgba(13,20,28,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.07)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;min-width:0}
+.brand svg{flex:none}
+.brand .nm{font-family:var(--head);font-weight:850;font-stretch:118%;font-size:16.5px;line-height:1;letter-spacing:.005em;white-space:nowrap}
+.brand .nm small{display:block;font-family:var(--mono);font-weight:500;font-size:10px;letter-spacing:.14em;color:var(--amber);margin-top:4px;font-stretch:100%}
+.top nav{display:none;gap:26px;font-size:15px}
+.top nav a{color:#c9d2dc;text-decoration:none}
+.top nav a:hover{color:#fff}
+.hcall{display:inline-flex;align-items:center;gap:8px;background:var(--amber);color:#1a1205;font-weight:700;text-decoration:none;border-radius:999px;padding:10px 15px;font-size:15px;white-space:nowrap}
+.hcall .t{display:none}
+
+/* hero */
+.hero{position:relative;color:#fff;background:var(--night);overflow:hidden;isolation:isolate}
+.hero .bg{position:absolute;inset:0;z-index:-2}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:52% 58%;filter:brightness(1.35) saturate(1.1)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(13,20,28,.35) 0%,rgba(13,20,28,.05) 28%,rgba(13,20,28,.7) 56%,#0d141c 92%)}
+.hero .wrap{padding:300px 0 40px;min-height:640px;display:flex;flex-direction:column;justify-content:flex-end}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--amber2)}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 4px rgba(242,163,58,.22),0 0 14px var(--amber)}
+.hero h1{font-size:clamp(42px,11.5vw,84px);font-weight:880;margin:16px 0 16px;max-width:13ch}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.hero p.lede{font-size:18.5px;color:#d7dee6;max-width:34ch;margin:0 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:14px;padding:16px 22px;font-weight:700;font-size:17px;text-decoration:none;border:0;cursor:pointer;font-family:var(--body);transition:transform .15s ease,background .15s}
+.btn:active{transform:scale(.98)}
+.btn.call{background:var(--amber);color:#1a1205;box-shadow:0 14px 30px -12px rgba(242,163,58,.75);flex:1 1 100%}
+.btn.call .num{font-family:var(--head);font-stretch:110%;font-weight:850;font-size:21px;letter-spacing:.01em}
+.btn.ghost{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.28);flex:1 1 100%}
+.btn.ghost:hover{background:rgba(255,255,255,.14)}
+.lic{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.lic span{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;color:#cdd6e0;border:1px solid rgba(255,255,255,.2);border-radius:8px;padding:6px 9px;background:rgba(13,20,28,.5)}
+.lic span b{color:var(--amber2);font-weight:700}
+
+/* section chrome */
+section{padding:76px 0}
+.kicker{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--amberdk);margin:0 0 12px}
+.dark .kicker{color:var(--amber)}
+h2{font-size:clamp(32px,8vw,52px);font-weight:850}
+.sub{color:var(--mute);max-width:56ch;margin:14px 0 0;font-size:17.5px}
+.dark{background:var(--night);color:#e8edf2}
+.dark .sub{color:var(--mute2)}
+
+/* breaker panel picker */
+.panelsec{background:linear-gradient(180deg,#0d141c 0%,#111b26 100%);padding-top:56px}
+.pgrid{display:grid;gap:28px;margin-top:30px}
+.box{background:linear-gradient(180deg,#3a4350,#2a313b);border-radius:22px;padding:14px;box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 40px 60px -30px rgba(0,0,0,.8)}
+.box-in{background:#1b2129;border-radius:12px;padding:16px 14px 18px;border:1px solid #0b0f14}
+.box-label{display:flex;justify-content:space-between;align-items:center;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;color:#8b97a5;margin-bottom:12px;padding:0 2px}
+.box-label b{color:var(--amber);font-weight:700}
+.breakers{display:grid;grid-template-columns:1fr;gap:8px}
+.brk{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:#e9e6df;border:0;border-radius:8px;padding:10px 12px 10px 10px;cursor:pointer;font-family:var(--body);color:#1b2129;box-shadow:inset 0 -2px 0 rgba(0,0,0,.12);transition:background .15s}
+.brk .no{font-family:var(--mono);font-size:11px;color:#7a8290;width:20px;flex:none}
+.brk .lb{flex:1;font-weight:600;font-size:15.5px;line-height:1.25}
+.tog{position:relative;width:46px;height:26px;border-radius:6px;background:#2b323c;flex:none;box-shadow:inset 0 2px 4px rgba(0,0,0,.5)}
+.tog::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:4px;background:linear-gradient(180deg,#f4f4f2,#c9ccd1);transition:transform .2s cubic-bezier(.3,1.4,.5,1)}
+.brk[aria-pressed="true"]{background:#fff4e0}
+.brk[aria-pressed="true"] .tog{background:var(--amber)}
+.brk[aria-pressed="true"] .tog::after{transform:translateX(20px)}
+.brk:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.readout{background:#0a1017;border:1px solid var(--line);border-radius:var(--r);padding:24px;min-height:220px;display:flex;flex-direction:column}
+.readout .st{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;color:#7f8b99;text-transform:uppercase}
+.led{width:10px;height:10px;border-radius:50%;background:#3a4452}
+.readout.on .led{background:#59d98e;box-shadow:0 0 10px #59d98e}
+.readout h3{font-size:26px;font-weight:800;color:#fff;margin:14px 0 10px}
+.readout ul{list-style:none;padding:0;margin:0 0 18px;display:grid;gap:7px}
+.readout li{display:flex;gap:10px;color:#c9d2dc;font-size:16px;line-height:1.35}
+.readout li::before{content:"";flex:none;width:6px;height:6px;margin-top:8px;border-radius:2px;background:var(--amber)}
+.readout .idle{color:var(--mute2);margin:14px 0 0}
+.readout .acts{margin-top:auto;display:flex;flex-wrap:wrap;gap:10px}
+.readout .btn{padding:13px 18px;font-size:15.5px;flex:1 1 auto}
+
+/* services */
+.svc{display:grid;gap:16px;margin-top:36px}
+.card{background:#fff;border-radius:var(--r);padding:26px 24px;box-shadow:0 1px 0 rgba(20,26,34,.06),0 18px 40px -28px rgba(20,26,34,.35);border:1px solid #e4ddcf;scroll-margin-top:90px;transition:box-shadow .3s,border-color .3s}
+.card.hit{border-color:var(--amber);box-shadow:0 0 0 3px rgba(242,163,58,.35),0 18px 40px -28px rgba(20,26,34,.35)}
+.card .ic{width:46px;height:46px;border-radius:12px;background:var(--night);display:grid;place-items:center;margin-bottom:16px}
+.card h3{font-size:23px;font-weight:800;margin-bottom:8px}
+.card p{margin:0 0 12px;color:var(--mute);font-size:16px}
+.card ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.card li{font-size:13.5px;background:var(--paper);border:1px solid #e4ddcf;border-radius:999px;padding:5px 11px;color:#2c3440}
+
+/* why */
+.why{position:relative;overflow:hidden}
+.why .wrap{display:grid;gap:40px}
+.pull{font-family:var(--head);font-stretch:108%;font-weight:750;font-size:clamp(27px,6.6vw,40px);line-height:1.15;color:#fff;margin:0;text-wrap:balance}
+.pull span{color:var(--amber)}
+.pull-src{font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;color:var(--mute2);margin-top:16px;text-transform:uppercase}
+.pts{display:grid;gap:14px}
+.pt{display:flex;gap:16px;padding:20px;border:1px solid var(--line);border-radius:var(--r);background:rgba(255,255,255,.025)}
+.pt .n{font-family:var(--mono);font-size:12px;color:var(--amber);padding-top:4px;flex:none}
+.pt h3{font-size:19px;font-weight:780;color:#fff;margin-bottom:5px;font-stretch:106%}
+.pt p{margin:0;color:var(--mute2);font-size:15.5px}
+
+/* area band */
+.area{position:relative;color:#fff;overflow:hidden;isolation:isolate;padding:96px 0}
+.area .bg{position:absolute;inset:0;z-index:-2}
+.area .bg img{width:100%;height:100%;object-fit:cover;object-position:72% 50%}
+.area::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(13,20,28,.92) 0%,rgba(13,20,28,.78) 55%,rgba(13,20,28,.45) 100%)}
+.area h2{max-width:16ch}
+.area .sub{color:#d0d8e1}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.tags span{border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:8px 14px;font-size:14.5px;background:rgba(13,20,28,.45)}
+.tags span b{color:var(--amber2)}
+
+/* contact */
+.contact .wrap{display:grid;gap:28px}
+.cbox{background:var(--night);color:#fff;border-radius:24px;padding:30px 24px;position:relative;overflow:hidden}
+.cbox::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(242,163,58,.32),transparent 70%)}
+.cbox h2{font-size:clamp(30px,7.4vw,44px)}
+.cbox .big{display:block;white-space:nowrap;font-family:var(--head);font-stretch:100%;font-weight:880;font-size:clamp(28px,8.4vw,52px);color:var(--amber);text-decoration:none;margin:18px 0 6px;letter-spacing:.005em}
+.cbox .line{color:var(--mute2);margin:0 0 22px;font-size:15.5px}
+.cbox .mail{color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.35);word-break:break-all}
+form.req{background:#fff;border:1px solid #e4ddcf;border-radius:24px;padding:26px 22px;display:grid;gap:14px}
+form.req h3{font-size:24px;font-weight:820}
+form.req p{margin:-4px 0 4px;color:var(--mute);font-size:15px}
+label{display:grid;gap:6px;font-size:14px;font-weight:600;color:#2c3440}
+input,select,textarea{font:inherit;font-weight:400;font-size:16px;padding:13px 14px;border:1px solid #d6cfc1;border-radius:12px;background:var(--paper);color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--amber);outline-offset:1px;border-color:var(--amber)}
+textarea{min-height:110px;resize:vertical}
+form.req .btn{background:var(--night);color:#fff;width:100%}
+
+/* footer */
+footer{background:#080d13;color:#9aa7b6;padding:44px 0 120px;font-size:14.5px}
+footer .wrap{display:grid;gap:22px}
+footer .fb{display:flex;align-items:center;gap:10px;color:#fff}
+footer .lics{font-family:var(--mono);font-size:12px;letter-spacing:.06em;line-height:1.9}
+footer a{color:#c9d2dc}
+footer .credit a{color:var(--amber2);text-decoration:none}
+
+/* sticky call bar */
+.sbar{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(8,13,19,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid rgba(255,255,255,.08);display:flex;gap:10px}
+.sbar a,.sbar button{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:12px;padding:14px 10px;font-weight:700;font-size:16px;text-decoration:none;border:0;font-family:var(--body);cursor:pointer}
+.sbar .c{background:var(--amber);color:#1a1205;flex:1.4}
+.sbar .r{background:#1d2834;color:#fff}
+
+/* dialog */
+dialog{border:0;border-radius:22px;padding:0;max-width:420px;width:calc(100% - 32px);box-shadow:0 40px 80px -20px rgba(0,0,0,.6)}
+dialog::backdrop{background:rgba(8,13,19,.66)}
+.dlg{padding:28px 24px 24px}
+.dlg .ic{width:48px;height:48px;border-radius:14px;background:var(--night);display:grid;place-items:center;margin-bottom:14px}
+.dlg h3{font-size:24px;font-weight:820;margin-bottom:8px}
+.dlg p{margin:0 0 18px;color:var(--mute);font-size:15.5px}
+.dlg .row{display:grid;gap:10px}
+.dlg .btn{width:100%}
+.dlg .btn.call{flex:none}
+.dlg .x{background:var(--paper2);color:var(--ink)}
+
+@media (min-width:640px){
+  .btn.call,.btn.ghost{flex:0 0 auto}
+  .breakers{grid-template-columns:1fr 1fr}
+  .svc{grid-template-columns:1fr 1fr}
+}
+@media (min-width:960px){
+  .top nav{display:flex}
+  .hcall .t{display:inline}
+  .hcall .m{display:none}
+  .hero h1{font-size:70px}
+  .hero .wrap{padding-top:80px}
+  .hero .wrap{min-height:min(calc(100vh - 96px),800px);padding-bottom:64px}
+  .hero::before{background:linear-gradient(90deg,rgba(13,20,28,.94) 0%,rgba(13,20,28,.72) 45%,rgba(13,20,28,.15) 100%)}
+  .hero .bg img{object-position:50% 62%}
+  .hero .wrap{justify-content:center}
+  section{padding:110px 0}
+  .pgrid{grid-template-columns:1.25fr 1fr;align-items:stretch}
+  .svc{grid-template-columns:repeat(3,1fr)}
+  .svc .card:last-child{grid-column:1/-1;display:grid;grid-template-columns:auto 1fr 1.4fr;gap:0 24px;align-items:center}
+  .svc .card:last-child .ic{margin:0}
+  .why .wrap{grid-template-columns:1fr 1.05fr;align-items:center;gap:70px}
+  .contact .wrap{grid-template-columns:1fr 1fr;align-items:start}
+  .cbox{padding:44px 40px}
+  form.req{padding:34px 32px}
+  .sbar{display:none}
+  footer{padding-bottom:48px}
+  footer .wrap{grid-template-columns:1.2fr 1fr 1fr;align-items:start}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script src="/rf-track.js" defer></script>
+</head>
+<body>
+
+<div class="ribbon">Free preview built for Elliott &amp; Elliott Electric by Revenue Fuel · Not live yet</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Elliott &amp; Elliott Electric home">
+      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="9" fill="#f2a33a"/><path d="M20.5 5 10 20h7l-2 11 11-16h-7.2z" fill="#0d141c"/></svg>
+      <span class="nm">ELLIOTT &amp; ELLIOTT<small>ELECTRIC · LEXINGTON KY</small></span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#panel">What's wrong?</a><a href="#services">Services</a><a href="#why">Why us</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="hcall" href="tel:8595363889" aria-label="Call (859) 536-3889">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+      <span class="t">(859) 536-3889</span><span class="m">Call</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="bg"><img src="assets/hero.jpg" alt="" fetchpriority="high"></div>
+  <div class="wrap">
+    <span class="eyebrow"><i></i>Residential · Lexington, KY</span>
+    <h1>A <em>master electrician</em> on every job.</h1>
+    <p class="lede">Repairs, panel and service upgrades, and full home wiring across Lexington and Central Kentucky. Licensed and insured.</p>
+    <div class="cta">
+      <a class="btn call" href="tel:8595363889">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+        Call <span class="num">(859) 536-3889</span>
+      </a>
+      <button class="btn ghost" type="button" data-open="">Request service</button>
+    </div>
+    <div class="lic">
+      <span>Master Electrician <b>ME1882</b></span>
+      <span>Contractor <b>CE38108</b></span>
+      <span>Licensed &amp; insured</span>
+    </div>
+  </div>
+</section>
+
+<section class="dark panelsec" id="panel">
+  <div class="wrap">
+    <p class="kicker">Start here</p>
+    <h2>What's going on at your house?</h2>
+    <p class="sub">Flip the breaker that matches. We'll show you the work that covers it, and you can send the request in one tap.</p>
+    <div class="pgrid">
+      <div class="box">
+        <div class="box-in">
+          <div class="box-label"><span>PANEL · E&amp;E</span><b>TAP ONE</b></div>
+          <div class="breakers" role="group" aria-label="Pick what's going on">
+            <button class="brk" type="button" aria-pressed="false" data-k="trip"><span class="no">01</span><span class="lb">Breaker keeps tripping or power's out in a room</span><span class="tog"></span></button>
+            <button class="brk" type="button" aria-pressed="false" data-k="panel"><span class="no">02</span><span class="lb">Old panel, or need more amps</span><span class="tog"></span></button>
+            <button class="brk" type="button" aria-pressed="false" data-k="light"><span class="no">03</span><span class="lb">New light, fan or outlet</span><span class="tog"></span></button>
+            <button class="brk" type="button" aria-pressed="false" data-k="appl"><span class="no">04</span><span class="lb">New appliance, hot tub or AC circuit</span><span class="tog"></span></button>
+            <button class="brk" type="button" aria-pressed="false" data-k="insp"><span class="no">05</span><span class="lb">The inspector flagged something</span><span class="tog"></span></button>
+            <button class="brk" type="button" aria-pressed="false" data-k="add"><span class="no">06</span><span class="lb">Building new or adding on</span><span class="tog"></span></button>
+            <button class="brk" type="button" aria-pressed="false" data-k="safe"><span class="no">07</span><span class="lb">Smoke, CO or shock protection</span><span class="tog"></span></button>
+            <button class="brk" type="button" aria-pressed="false" data-k="other"><span class="no">08</span><span class="lb">Something else electrical</span><span class="tog"></span></button>
+          </div>
+        </div>
+      </div>
+      <div class="readout" id="readout" aria-live="polite">
+        <div class="st"><span class="led"></span><span id="rs">Waiting for a breaker</span></div>
+        <div id="rbody"><p class="idle">Pick a breaker on the panel. If it's electrical and it's in your home, it's work we do.</p></div>
+        <div class="acts" id="racts" hidden>
+          <button class="btn call" type="button" id="rreq">Request this</button>
+          <a class="btn ghost" href="#services" id="rsee" style="border-color:rgba(255,255,255,.25)">See the service</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <p class="kicker">Residential services</p>
+    <h2>Everything from one outlet to a whole house.</h2>
+    <p class="sub">"No job is too big or too small," and that includes the small ones: ceiling fans, outlets, switches, breakers, bath fans and indoor or outdoor lighting.</p>
+    <div class="svc">
+      <article class="card" id="s-trip">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f2a33a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4M11 8v3l2 2"/></svg></div>
+        <h3>Troubleshooting &amp; repair</h3>
+        <p>We find the electrical problem quickly and repair it correctly.</p>
+        <ul><li>Troubleshooting &amp; repair</li><li>Faulty circuits</li><li>Breaker repairs</li><li>Doorbell troubleshooting</li><li>General repair</li></ul>
+      </article>
+      <article class="card" id="s-panel">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f2a33a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/></svg></div>
+        <h3>Panels, meters &amp; service upgrades</h3>
+        <p>The panel is the heart of your home's system. If it isn't working properly, your family may be in danger.</p>
+        <ul><li>Breaker panel upgrades &amp; repairs</li><li>Sub panel installation</li><li>200 &amp; 400 amp service upgrades</li><li>Meter upgrades</li></ul>
+      </article>
+      <article class="card" id="s-light">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f2a33a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></div>
+        <h3>Lighting, fans &amp; outlets</h3>
+        <p>All types of ceiling fans, down rods and light kits, on a switch or a remote. Outlets moved with minimal to no drywall damage whenever possible.</p>
+        <ul><li>Light fixtures</li><li>Recessed lighting</li><li>Under-cabinet lighting</li><li>Ceiling fans, install or remove</li><li>Outlets &amp; switches</li><li>Attic fan wiring</li><li>Doorbells</li></ul>
+      </article>
+      <article class="card" id="s-appl">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f2a33a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="13" r="4"/><path d="M8 6.5h.01M11 6.5h.01"/></svg></div>
+        <h3>Appliances &amp; dedicated circuits</h3>
+        <p>Wiring and circuits for all major appliances.</p>
+        <ul><li>Washer &amp; dryer</li><li>Dishwasher &amp; disposal</li><li>Heat / AC unit circuits</li><li>Spa &amp; Jacuzzi, indoor or outdoor</li><li>Sump pump</li></ul>
+      </article>
+      <article class="card" id="s-insp">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f2a33a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6l1 2h3v15H5V6h3z"/><path d="m9 13 2 2 4-4"/></svg></div>
+        <h3>Inspections &amp; code repairs</h3>
+        <p>Repairs for what a home or occupancy inspection turned up.</p>
+        <ul><li>Code violation repairs</li><li>Home inspection repairs</li><li>Occupancy inspection repairs</li><li>Inspections &amp; permits</li></ul>
+      </article>
+      <article class="card" id="s-add">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f2a33a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10M10 20v-6h4v6"/></svg></div>
+        <h3>New homes &amp; additions</h3>
+        <p>Complete wiring of homes and additions. Every electrician can handle anything from one outlet to an entire home.</p>
+        <ul><li>New-home wiring</li><li>Addition wiring</li><li>Home updates</li></ul>
+      </article>
+      <article class="card" id="s-safe">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f2a33a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6z"/><path d="M12.5 8 10 12.5h4L11.5 16"/></svg></div>
+        <h3>Safety &amp; protection</h3>
+        <p>The quiet work that keeps a house safe.</p>
+        <ul><li>Smoke detectors</li><li>Carbon monoxide detectors</li><li>Grounding for shock protection</li><li>Arc fault protection</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="dark why" id="why">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Why Elliott &amp; Elliott</p>
+      <p class="pull">"We guarantee that a <span>Master licensed electrician</span> will be on each and every job."</p>
+      <p class="pull-src">From Elliott &amp; Elliott Electric</p>
+    </div>
+    <div class="pts">
+      <div class="pt"><span class="n">01</span><div><h3>Licensed, certified, insured</h3><p>Every electrician is licensed and certified, with years of residential experience. Master Electrician Lic# ME1882, Contractor Electrician Lic# CE38108.</p></div></div>
+      <div class="pt"><span class="n">02</span><div><h3>Small jobs welcome</h3><p>Ceiling fans, outlets, switches, wiring, breakers, bath fans and lighting. In their words, "we specialize in small jobs."</p></div></div>
+      <div class="pt"><span class="n">03</span><div><h3>Accurate estimates</h3><p>Experience lets them assess your electrical needs quickly and accurately, at a competitive price.</p></div></div>
+      <div class="pt"><span class="n">04</span><div><h3>No cut corners, little mess</h3><p>"We never cut corners on a job, and we never will." Minimal to no drywall damage whenever possible.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="area">
+  <div class="bg"><img src="assets/dusk.jpg" alt="" loading="lazy"></div>
+  <div class="wrap">
+    <p class="kicker" style="color:var(--amber)">Service area</p>
+    <h2>Lexington and the surrounding counties.</h2>
+    <p class="sub">Home electrical work for homeowners across Central Kentucky.</p>
+    <div class="tags"><span><b>●</b> Lexington, KY</span><span>Surrounding counties</span><span>Servicing Central KY</span></div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="cbox">
+      <p class="kicker" style="color:var(--amber)">Schedule an appointment</p>
+      <h2>Talk to a master electrician.</h2>
+      <a class="big" href="tel:8595363889">(859) 536-3889</a>
+      <p class="line">Lexington, Kentucky · Residential</p>
+      <p class="line" style="margin-bottom:0">Email <a class="mail" href="mailto:elliottelliottelectric@gmail.com">elliottelliottelectric@gmail.com</a></p>
+    </div>
+    <form class="req" id="reqform" novalidate>
+      <h3>Request an estimate</h3>
+      <p>Tell us what's going on. Form requests get a reply within 48 to 72 hours; call for anything sooner.</p>
+      <label>Name<input name="name" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+      <label>What do you need?
+        <select name="need" id="need">
+          <option value="">Choose one</option>
+          <option>Troubleshooting &amp; repair</option>
+          <option>Panels, meters &amp; service upgrades</option>
+          <option>Lighting, fans &amp; outlets</option>
+          <option>Appliances &amp; dedicated circuits</option>
+          <option>Inspections &amp; code repairs</option>
+          <option>New homes &amp; additions</option>
+          <option>Safety &amp; protection</option>
+          <option>Something else</option>
+        </select>
+      </label>
+      <label>Details<textarea name="msg" placeholder="Which room, what happens, anything you've noticed"></textarea></label>
+      <button class="btn" type="submit">Send request</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="fb">
+        <svg width="30" height="30" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="9" fill="#f2a33a"/><path d="M20.5 5 10 20h7l-2 11 11-16h-7.2z" fill="#0d141c"/></svg>
+        <strong style="font-family:var(--head);font-stretch:115%;font-weight:850">Elliott &amp; Elliott Electric</strong>
+      </div>
+      <p style="margin:12px 0 0">Residential electricians · Lexington, Kentucky</p>
+    </div>
+    <div class="lics">MASTER ELECTRICIAN LIC# ME1882<br>CONTRACTOR ELECTRICIAN LIC# CE38108<br>LICENSED &amp; INSURED</div>
+    <div>
+      <a href="tel:8595363889">(859) 536-3889</a><br>
+      <a href="mailto:elliottelliottelectric@gmail.com">elliottelliottelectric@gmail.com</a>
+      <p class="credit" style="margin:16px 0 0"><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></p>
+    </div>
+  </div>
+</footer>
+
+<div class="sbar">
+  <a class="c" href="tel:8595363889"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(859) 536-3889</a>
+  <button class="r" type="button" data-open="">Request</button>
+</div>
+
+<dialog id="dlg">
+  <div class="dlg">
+    <div class="ic"><svg width="24" height="24" viewBox="0 0 36 36" aria-hidden="true"><path d="M20.5 5 10 20h7l-2 11 11-16h-7.2z" fill="#f2a33a"/></svg></div>
+    <h3 id="dt">This is a preview</h3>
+    <p id="dp">Online requests aren't switched on yet, so nothing was sent. For now, please call (859) 536-3889.</p>
+    <div class="row">
+      <a class="btn call" href="tel:8595363889">Call (859) 536-3889</a>
+      <button class="btn x" type="button" id="dclose">Close</button>
+    </div>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  var DATA={
+    trip:{t:"Troubleshooting & repair",s:"s-trip",o:"Troubleshooting & repair",l:["Electrical troubleshooting & repair","Faulty circuits and breaker repairs","Found quickly, repaired correctly"]},
+    panel:{t:"Panels, meters & service upgrades",s:"s-panel",o:"Panels, meters & service upgrades",l:["Breaker panel upgrades & repairs","200 & 400 amp service upgrades","Meter upgrades and sub panels"]},
+    light:{t:"Lighting, fans & outlets",s:"s-light",o:"Lighting, fans & outlets",l:["Light fixtures, recessed and under-cabinet lighting","Ceiling fans on a switch or remote","Outlets & switches added or moved"]},
+    appl:{t:"Appliances & dedicated circuits",s:"s-appl",o:"Appliances & dedicated circuits",l:["Wiring for all major appliances","Heat / AC unit dedicated circuits","Spa & Jacuzzi wiring, indoor or outdoor"]},
+    insp:{t:"Inspections & code repairs",s:"s-insp",o:"Inspections & code repairs",l:["Code violation repairs","Home and occupancy inspection repairs","Inspections & permits"]},
+    add:{t:"New homes & additions",s:"s-add",o:"New homes & additions",l:["Complete wiring of new homes","Wiring for additions","Home updates"]},
+    safe:{t:"Safety & protection",s:"s-safe",o:"Safety & protection",l:["Smoke & carbon monoxide detectors","Grounding for shock protection","Arc fault protection"]},
+    other:{t:"General electrical work",s:"s-trip",o:"Something else",l:["General repair, installation & wiring","Bath fans, doorbells, attic fans","If it's electrical and it's in your home, call"]}
+  };
+  var cur=null, dlg=document.getElementById('dlg');
+  var brks=document.querySelectorAll('.brk'), ro=document.getElementById('readout');
+  function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+  brks.forEach(function(b){b.addEventListener('click',function(){
+    var k=b.dataset.k, on=b.getAttribute('aria-pressed')!=='true';
+    brks.forEach(function(x){x.setAttribute('aria-pressed','false')});
+    if(!on){cur=null;ro.classList.remove('on');document.getElementById('rs').textContent='Waiting for a breaker';document.getElementById('rbody').innerHTML='<p class="idle">Pick a breaker on the panel. If it\'s electrical and it\'s in your home, it\'s work we do.</p>';document.getElementById('racts').hidden=true;return;}
+    b.setAttribute('aria-pressed','true'); cur=DATA[k]; ro.classList.add('on');
+    document.getElementById('rs').textContent='Circuit '+b.querySelector('.no').textContent+' · matched';
+    document.getElementById('rbody').innerHTML='<h3>'+esc(cur.t)+'</h3><ul>'+cur.l.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>';
+    document.getElementById('racts').hidden=false;
+    document.getElementById('rsee').setAttribute('href','#'+cur.s);
+  })});
+  document.getElementById('rsee').addEventListener('click',function(){
+    if(!cur)return; var c=document.getElementById(cur.s); if(!c)return;
+    document.querySelectorAll('.card.hit').forEach(function(x){x.classList.remove('hit')});
+    c.classList.add('hit'); setTimeout(function(){c.classList.remove('hit')},2600);
+  });
+  function openDlg(topic){
+    document.getElementById('dt').textContent= topic ? 'Request: '+topic : 'This is a preview';
+    document.getElementById('dp').textContent= (topic? 'We pre-filled "'+topic+'" for you. ':'')+"Online requests aren't switched on yet in this preview, so nothing was sent. For now, please call (859) 536-3889.";
+    if(dlg.showModal)dlg.showModal(); else dlg.setAttribute('open','');
+  }
+  document.getElementById('rreq').addEventListener('click',function(){
+    if(cur){document.getElementById('need').value=cur.o;}
+    openDlg(cur?cur.t:'');
+  });
+  document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',function(){openDlg('')})});
+  document.getElementById('reqform').addEventListener('submit',function(e){e.preventDefault();var n=document.getElementById('need').value;openDlg(n && n!=='Something else'?n:'')});
+  document.getElementById('dclose').addEventListener('click',function(){dlg.close?dlg.close():dlg.removeAttribute('open')});
+  dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
+})();
+</script>
+</body>
+</html>

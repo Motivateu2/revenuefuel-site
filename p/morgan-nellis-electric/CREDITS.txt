@@ -1,0 +1,22 @@
+Morgan & Nellis Electric preview: image credits
+
+All images belong to the business. They were downloaded from its website, http://mnelectricinc.com/images/
+assets/logo.png                   images/logo.png
+assets/owners.jpg                 images/morgannellispic.jpg (Brian Morgan & Mike Nellis)
+assets/panel-basement.jpg         images/1.jpg
+assets/panel-exterior.jpg         images/17.jpg
+assets/service-mast.jpg           images/32.jpg
+assets/new-home-stone.jpg         images/3.jpg
+assets/new-home-brick.jpg         images/18.jpg
+assets/new-home-brick-2.jpg       images/30.jpg
+assets/basement-recessed.jpg      images/12.jpg
+assets/basement-bar-window.jpg    images/13.jpg
+assets/theater-sconces.jpg        images/26.jpg
+assets/theater-screen.jpg         images/27.jpg
+assets/landscape-path-lights.jpg  images/24.jpg
+assets/landscape-tree-uplight.jpg images/25.jpg
+assets/kitchen-undercabinet.jpg   images/5.jpg (also the hero background)
+assets/og.jpg                     made from kitchen-undercabinet.jpg + logo.png
+
+No stock images used.
+Fonts: Barlow Condensed, Public Sans, JetBrains Mono (Google Fonts, SIL OFL).

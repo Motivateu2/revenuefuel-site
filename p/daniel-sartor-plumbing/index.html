@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Daniel Sartor Plumbing · Ohio Master Plumber · Rome, OH</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Daniel Sartor Plumbing: an Ohio master plumber serving homes and businesses in Lake, Ashtabula and Northern Geauga counties since 1983.">
+<meta property="og:title" content="Daniel Sartor Plumbing · Plumbing · Rome, OH">
+<meta property="og:description" content="Dan Sartor has run his family plumbing business in Northeast Ohio since 1983, serving Lake, Ashtabula and Northern Geauga counties.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/daniel-sartor-plumbing/">
+<meta property="og:image" content="https://revenuefuel.ai/p/daniel-sartor-plumbing/assets/og.jpg">
+<meta name="theme-color" content="#0c2340">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0c2340;--navy2:#123563;--blue:#2a63a8;--line:rgba(150,195,255,.14);
+  --red:#b8362b;--red2:#d24a3c;--paper:#f3f5f8;--ink:#0f1b2b;--mute:#566577;--steel:#c9d2dc;
+  --disp:"Barlow Condensed",system-ui,sans-serif;--body:"IBM Plex Sans",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 17px/1.6 var(--body);color:var(--ink);background:var(--paper);overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--disp);font-weight:700;line-height:1.02;letter-spacing:.005em;text-wrap:balance}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+
+/* ribbon */
+.ribbon{background:#07152a;color:#c7d6ea;font-size:12.5px;text-align:center;padding:7px 14px;line-height:1.4}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:30;background:rgba(12,35,64,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:62px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;min-width:0}
+.brand img{height:42px;width:auto;transform:rotate(28deg);filter:drop-shadow(0 2px 3px rgba(0,0,0,.4))}
+.brand b{font:700 21px/1 var(--disp);letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
+.brand b span{display:block;font:500 10.5px/1.4 var(--mono);letter-spacing:.16em;color:#9fb6d3;margin-top:3px}
+.nav-links{display:none;gap:26px;font-size:15px}
+.nav-links a{text-decoration:none;color:#d6e2f2}
+.nav-links a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;cursor:pointer;text-decoration:none;font:600 16px/1 var(--body);border-radius:12px;padding:16px 22px;transition:transform .15s,background .15s,box-shadow .15s}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 12px 26px -12px rgba(184,54,43,.8)}
+.btn-red:hover{background:var(--red2);transform:translateY(-1px)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:1.5px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+.nav .btn{padding:11px 14px;font-size:14px;border-radius:10px}
+.nav .btn .full{display:none}
+  @media (min-width:760px){.nav .btn .short{display:none}}
+
+/* hero */
+.hero{position:relative;color:#fff;overflow:hidden;background:var(--navy)}
+.hero-bg{position:absolute;inset:0;background:url(assets/house-dusk.jpg) center 40%/cover no-repeat;opacity:.42}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(12,35,64,.55) 0%,rgba(12,35,64,.82) 55%,var(--navy) 100%)}
+.grid{position:absolute;inset:0;z-index:1;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px),linear-gradient(rgba(150,195,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(150,195,255,.06) 1px,transparent 1px);background-size:96px 96px,96px 96px,24px 24px,24px 24px}
+.hero .wrap{position:relative;z-index:2;padding:54px 0 46px;display:grid;gap:34px}
+.hero-wrench{position:absolute;z-index:2;right:-38px;top:30px;height:360px;width:auto;opacity:.9;transform:rotate(14deg);filter:drop-shadow(0 20px 30px rgba(0,0,0,.5))}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#a9c4e6}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--red2);box-shadow:0 0 0 4px rgba(210,74,60,.22)}
+.hero h1{font-size:clamp(50px,13.5vw,96px);text-transform:uppercase;margin:16px 0 18px;max-width:11ch;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:#ff8a7b;display:block}
+.hero p.lede{font-size:18px;color:#d7e3f2;max-width:34ch}
+.cta{display:flex;flex-direction:column;gap:12px;margin-top:26px;max-width:360px}
+.cta .btn{width:100%;padding:18px 22px;font-size:17px}
+.cta .num{font:600 19px/1 var(--body);letter-spacing:.01em}
+.owner{display:flex;align-items:center;gap:16px;background:rgba(7,21,42,.62);border:1px solid rgba(160,200,255,.22);border-radius:18px;padding:14px 18px 14px 14px;max-width:420px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.owner img{width:84px;height:84px;object-fit:cover;object-position:40% 30%;border-radius:14px;border:2px solid rgba(255,255,255,.85);flex:none}
+.owner b{display:block;font:700 22px/1.05 var(--disp);letter-spacing:.02em}
+.owner span{display:block;font-size:14px;color:#c1d2e8;line-height:1.45;margin-top:4px}
+.owner .mono{font-size:10.5px;color:#ff9d90;margin-top:6px}
+
+/* spec strip */
+.specs{background:#07152a;color:#cfdced;border-top:1px solid var(--line)}
+.specs .wrap{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.spec{padding:18px 6px 18px 0;border-bottom:1px dashed rgba(160,200,255,.18)}
+.spec small{display:block;font:500 10.5px/1.3 var(--mono);letter-spacing:.14em;color:#7f9bbf;text-transform:uppercase}
+.spec:last-child{grid-column:1/-1}
+.spec b{display:block;font:700 23px/1.1 var(--disp);color:#fff;margin-top:4px;letter-spacing:.02em}
+
+/* sections */
+section{padding:72px 0}
+.kicker{color:var(--red);font:600 12px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.kicker::before{content:"";width:26px;height:2px;background:var(--red)}
+h2{font-size:clamp(38px,9vw,60px);text-transform:uppercase;margin:14px 0 14px;color:var(--navy)}
+.sub{color:var(--mute);max-width:56ch;font-size:17px}
+
+/* picker */
+.picker{background:#fff;border:1px solid #dde4ec;border-radius:22px;padding:22px;margin-top:30px;box-shadow:0 30px 60px -40px rgba(12,35,64,.45)}
+.picker h3{font-size:28px;text-transform:uppercase;color:var(--navy)}
+.picker p{color:var(--mute);font-size:15px;margin-top:4px}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}
+.chip{font:500 14px/1 var(--body);border:1.5px solid #cdd7e2;background:var(--paper);color:var(--ink);padding:11px 12px;border-radius:999px;cursor:pointer;transition:all .15s}
+.chip:hover{border-color:var(--blue)}
+.chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.answer{margin-top:18px;border-radius:16px;background:linear-gradient(135deg,#0c2340,#163e70);color:#fff;padding:20px;display:none;position:relative;overflow:hidden}
+.answer.on{display:block;animation:rise .35s ease}
+.answer .mono{color:#8fb0d8;font-size:11px}
+.answer h4{font:700 28px/1.05 var(--disp);text-transform:uppercase;margin:6px 0 8px}
+.answer p{color:#d5e1f0;font-size:15.5px}
+.answer .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.answer .btn{padding:14px 18px;font-size:15px}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* services */
+.svc-grid{display:grid;gap:16px;margin-top:34px}
+.svc{background:#fff;border:1px solid #dde4ec;border-radius:18px;padding:20px 20px 20px;position:relative;transition:box-shadow .2s,border-color .2s}
+.svc:target,.svc.hl{border-color:var(--red);box-shadow:0 0 0 3px rgba(184,54,43,.16),0 24px 50px -30px rgba(12,35,64,.5)}
+.svc .tag{position:absolute;top:20px;right:20px;font:600 11px/1 var(--mono);letter-spacing:.12em;color:#8b9aab}
+.svc .ic{width:46px;height:46px;border-radius:12px;background:#e9eff7;color:var(--navy);display:grid;place-items:center}
+.svc .ic svg{width:24px;height:24px}
+.svc h3{font-size:28px;text-transform:uppercase;color:var(--navy);margin:12px 0 6px}
+.svc p{color:var(--mute);font-size:15.5px}
+.svc ul{list-style:none;margin-top:14px;display:flex;flex-wrap:wrap;gap:7px}
+.svc li{font-size:13.5px;background:var(--paper);border:1px solid #e1e7ee;border-radius:8px;padding:6px 10px;color:#2c3b4e}
+.svc.feature{background:var(--navy);color:#fff;border:0;overflow:hidden;padding:0}
+.svc.feature .pic{height:170px;background:url(assets/copper.jpg) center/cover;position:relative}
+.svc.feature .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,35,64,0) 30%,var(--navy))}
+.svc.feature .in{padding:4px 22px 24px}
+.svc.feature h3{color:#fff;margin-top:6px}
+.svc.feature p{color:#cbd9ea}
+.svc.feature .tag{color:#9fb8d8;z-index:2}
+.svc.feature li{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.16);color:#e3ecf7}
+.badge{display:inline-block;font:600 11px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;background:var(--red);color:#fff;padding:7px 10px;border-radius:6px}
+.both{margin-top:22px;font-size:15px;color:var(--mute)}
+.both b{color:var(--navy)}
+
+/* promise */
+.promise{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.promise .grid{z-index:0}
+.promise .wrap{position:relative;z-index:1}
+.promise h2{color:#fff}
+.promise blockquote{font:600 clamp(28px,6.6vw,42px)/1.15 var(--disp);letter-spacing:.01em;max-width:24ch;margin-top:8px;text-wrap:balance}
+.promise blockquote span{color:#ff8a7b}
+.promise cite{display:block;font:500 12px/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#8fb0d8;margin-top:18px;font-style:normal}
+.points{display:grid;gap:14px;margin-top:38px}
+.point{border-top:1px solid rgba(160,200,255,.22);padding-top:16px}
+.point b{font:700 22px/1.1 var(--disp);text-transform:uppercase;letter-spacing:.03em}
+.point p{color:#c7d6e8;font-size:15.5px;margin-top:6px}
+
+/* story */
+.story-grid{display:grid;gap:36px;margin-top:10px}
+.album{position:relative;max-width:330px}
+.album img{width:100%;height:auto;filter:drop-shadow(0 26px 30px rgba(12,35,64,.28))}
+.album figcaption{margin-top:12px;font:500 12px/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.album figcaption b{color:var(--navy);font-weight:600}
+.timeline{list-style:none;position:relative;margin-top:26px}
+.timeline::before{content:"";position:absolute;left:52px;top:8px;bottom:8px;width:2px;background:repeating-linear-gradient(#b9c6d6 0 6px,transparent 6px 11px)}
+.timeline li{display:grid;grid-template-columns:52px 1fr;gap:22px;padding:0 0 22px;position:relative}
+.timeline li::after{content:"";position:absolute;left:47px;top:7px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--blue)}
+.timeline li.now::after{border-color:var(--red);background:var(--red)}
+.timeline time{font:700 20px/1.2 var(--disp);color:var(--navy);letter-spacing:.02em}
+.timeline p{font-size:16px;color:#33445a}
+.timeline p b{color:var(--ink)}
+.trucks{margin-top:10px;background:#fff;border-left:4px solid var(--red);border-radius:0 14px 14px 0;padding:16px 18px;font-size:16px;color:#33445a;box-shadow:0 18px 40px -32px rgba(12,35,64,.5)}
+
+/* brands */
+.brands{background:#fff;border-block:1px solid #dde4ec;padding:52px 0}
+.brand-row{display:flex;flex-wrap:wrap;gap:10px 10px;margin-top:22px}
+.brand-row span{font:600 19px/1 var(--disp);letter-spacing:.06em;text-transform:uppercase;color:#3b4b60;border:1.5px solid #d8e0ea;border-radius:10px;padding:11px 14px;background:var(--paper)}
+.brand-row span.hot{border-color:var(--red);color:var(--red)}
+
+/* area */
+.area-card{margin-top:30px;background:var(--navy);color:#fff;border-radius:22px;padding:26px 22px;position:relative;overflow:hidden}
+.area-card .grid{z-index:0}
+.area-card>*{position:relative;z-index:1}
+.counties{display:flex;flex-wrap:wrap;gap:8px}
+.counties b{font:700 20px/1 var(--disp);text-transform:uppercase;letter-spacing:.04em;background:var(--red);padding:10px 14px;border-radius:9px}
+.towns{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.towns span{font-size:15px;border:1px solid rgba(160,200,255,.3);border-radius:999px;padding:8px 13px;color:#dbe6f4}
+.home-base{margin-top:18px;font-size:14px;color:#9fb6d3}
+
+/* contact */
+.contact{background:linear-gradient(180deg,var(--paper),#e6ecf3)}
+.c-grid{display:grid;gap:18px;margin-top:30px}
+.c-card{background:#fff;border:1px solid #dde4ec;border-radius:18px;padding:22px}
+.c-card .mono{color:#7d8ca0;font-size:11px}
+.c-card a.big{display:block;font:700 34px/1.05 var(--disp);color:var(--navy);text-decoration:none;margin-top:8px;letter-spacing:.02em}
+.c-card a.mail{display:block;font-weight:600;color:var(--navy);margin-top:8px;word-break:break-all;text-decoration:none}
+.hours{display:flex;justify-content:space-between;align-items:center;margin-top:8px;font-size:16px}
+.status{font:600 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:7px 10px;border-radius:999px;background:#e8eef5;color:#41536a;white-space:nowrap}
+.status.open{background:#e3f4e8;color:#1e7a3c}
+form{display:grid;gap:12px}
+label{font-size:13px;font-weight:600;color:#33445a;display:grid;gap:6px}
+input,select,textarea{font:400 16px/1.4 var(--body);padding:13px 14px;border:1.5px solid #cfd8e3;border-radius:11px;background:#fbfcfd;color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(42,99,168,.15)}
+textarea{min-height:96px;resize:vertical}
+form .btn{width:100%}
+
+/* footer */
+footer{background:#07152a;color:#9fb2ca;padding:44px 0 120px;font-size:14px}
+footer .f-top{display:flex;align-items:center;gap:12px}
+footer .f-top img{height:46px;width:auto;transform:rotate(28deg)}
+footer b{font:700 22px/1 var(--disp);color:#fff;text-transform:uppercase;letter-spacing:.04em}
+footer p{margin-top:14px;line-height:1.7}
+footer .credit{margin-top:22px;padding-top:18px;border-top:1px solid rgba(160,200,255,.14);font-size:13px}
+footer .credit a{color:#c7d6ea}
+
+/* sticky call bar */
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1.35fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(7,21,42,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.callbar .btn{padding:15px 10px;font-size:15.5px;border-radius:11px}
+
+/* dialog */
+dialog{border:0;border-radius:20px;padding:0;width:min(420px,calc(100% - 32px));box-shadow:0 40px 90px -20px rgba(0,0,0,.6);color:var(--ink)}
+dialog::backdrop{background:rgba(7,21,42,.62)}
+.dlg{padding:26px 24px 22px}
+.dlg h3{font-size:30px;text-transform:uppercase;color:var(--navy)}
+.dlg p{color:var(--mute);font-size:15.5px;margin-top:10px}
+.dlg .row{display:flex;flex-direction:column;gap:10px;margin-top:20px}
+.dlg .row .btn{width:100%}
+.btn-plain{background:var(--paper);color:var(--navy);border:1px solid #d5dde7}
+
+@media (min-width:760px){
+  .nav-links{display:flex}
+  .nav .btn .full{display:inline}
+  .hero .wrap{grid-template-columns:1.25fr .9fr;align-items:end;padding:96px 0 84px}
+  .hero-wrench{right:12%;top:52px;height:470px;opacity:.95}
+  .hero h1{max-width:15ch;font-size:clamp(60px,6.6vw,92px)}
+  .hero-bg{opacity:.55}
+  .cta{flex-direction:row;max-width:none}
+  .cta .btn{width:auto}
+  .specs .wrap{grid-template-columns:repeat(4,1fr)}
+  .spec{border-bottom:0;border-right:1px dashed rgba(160,200,255,.18);padding:22px 18px}
+  .spec:first-child{padding-left:0}.spec:last-child{border-right:0;grid-column:auto}
+  section{padding:100px 0}
+  .svc-grid{grid-template-columns:repeat(2,1fr)}
+  .svc.feature{grid-row:span 2}
+  .svc.feature .pic{height:240px}
+  .points{grid-template-columns:repeat(3,1fr);gap:30px}
+  .story-grid{grid-template-columns:.8fr 1.2fr;align-items:start;gap:60px}
+  .album{max-width:none;position:sticky;top:100px}
+  .album img{max-width:420px}
+  .c-grid{grid-template-columns:1fr 1.15fr;grid-template-rows:min-content 1fr;align-items:start}
+  .c-card.form{grid-column:2;grid-row:1/span 2}
+  .callbar{display:none}
+  footer{padding-bottom:50px}
+  .picker{padding:30px}
+}
+@media (min-width:1040px){
+  .svc-grid{grid-template-columns:repeat(3,1fr)}
+  .owner{justify-self:end}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script src="/rf-track.js" defer></script>
+</head>
+<body>
+
+<div class="ribbon">Free preview built for Daniel Sartor Plumbing by Revenue Fuel · Not live yet</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Daniel Sartor Plumbing home">
+      <img src="assets/wrench.png" alt="" width="174" height="693">
+      <b>Daniel Sartor<span>PLUMBING · SINCE 1983</span></b>
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#services">Services</a><a href="#about">About Dan</a><a href="#area">Service area</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-red" href="tel:4404748259" aria-label="Call (440) 474-8259">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+      <span class="full">(440) 474-8259</span><span class="short">Call</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="grid" aria-hidden="true"></div>
+  <img class="hero-wrench" src="assets/wrench.png" alt="" width="174" height="693">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow mono"><i></i>Ohio Master Plumber · Northeast Ohio</span>
+      <h1>Quality &amp; dependable service <em>since 1983.</em></h1>
+      <p class="lede">Residential and commercial plumbing across Lake, Ashtabula and Northern Geauga counties, from a family business that's licensed, bonded and insured.</p>
+      <div class="cta">
+        <a class="btn btn-red" href="tel:4404748259">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          <span>Call <span class="num">(440) 474-8259</span></span>
+        </a>
+        <button class="btn btn-ghost" type="button" data-open="Service request">Request service</button>
+      </div>
+    </div>
+    <div class="owner">
+      <img src="assets/dan.jpg" alt="Dan Sartor, owner of Daniel Sartor Plumbing" width="158" height="141">
+      <div>
+        <b>Dan Sartor</b>
+        <span>Owner &amp; master plumber. Available Monday to Friday, 8 am to 5 pm.</span>
+        <div class="mono">OH Plumbing License 14813</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="specs">
+  <div class="wrap">
+    <div class="spec"><small>In business</small><b>Since May 1983</b></div>
+    <div class="spec"><small>Credential</small><b>Master Plumber</b></div>
+    <div class="spec"><small>Ohio license</small><b>No. 14813</b></div>
+    <div class="spec"><small>Coverage</small><b>Licensed · Bonded · Insured</b></div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="kicker">Services</div>
+    <h2>What's going on at your place?</h2>
+    <p class="sub">Full-service residential and commercial plumbing. Tap what you're dealing with and we'll point you to the right service.</p>
+
+    <div class="picker" id="picker">
+      <h3>Pick your problem</h3>
+      <p>One tap. Then call Dan or send a request.</p>
+      <div class="chips" role="group" aria-label="Plumbing problems">
+        <button class="chip" type="button" aria-pressed="false" data-k="drain">Clogged drain</button>
+        <button class="chip" type="button" aria-pressed="false" data-k="leak">A leak</button>
+        <button class="chip" type="button" aria-pressed="false" data-k="heater">No hot water</button>
+        <button class="chip" type="button" aria-pressed="false" data-k="tankless">Endless hot water</button>
+        <button class="chip" type="button" aria-pressed="false" data-k="water">Iron or hard water</button>
+        <button class="chip" type="button" aria-pressed="false" data-k="line">Water line</button>
+        <button class="chip" type="button" aria-pressed="false" data-k="fixture">Toilet, faucet, sink</button>
+        <button class="chip" type="button" aria-pressed="false" data-k="backflow">Backflow test</button>
+        <button class="chip" type="button" aria-pressed="false" data-k="remodel">Remodel or new build</button>
+      </div>
+      <div class="answer" id="answer" aria-live="polite">
+        <div class="mono" id="a-tag"></div>
+        <h4 id="a-title"></h4>
+        <p id="a-text"></p>
+        <div class="row">
+          <a class="btn btn-red" href="tel:4404748259">Call (440) 474-8259</a>
+          <button class="btn btn-ghost" type="button" id="a-req">Request this</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="svc-grid">
+      <article class="svc feature" id="s-tankless">
+        <div class="pic" aria-hidden="true"></div>
+        <span class="tag">P-01</span>
+        <div class="in">
+          <span class="badge">Authorized Rinnai dealer</span>
+          <h3>Tankless water heaters</h3>
+          <p>Tired of running out of hot water? Dan is certified to install Rinnai tankless water heaters, which heat water only when you need it, with no standing pilot light. Satisfaction guaranteed.</p>
+          <ul><li>Whole-house hot water</li><li>Up to 8.5 GPM</li><li>Remote temperature control</li><li>Compact, quiet</li></ul>
+        </div>
+      </article>
+      <article class="svc" id="s-drain">
+        <span class="tag">P-02</span>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><path d="M12 4v16M4 12h16"/></svg></div>
+        <h3>Drain cleaning</h3>
+        <p>Clogged and slow drains cleared, and drain lines repaired, done right the first time.</p>
+        <ul><li>Drain cleaning</li><li>Drain lines</li></ul>
+      </article>
+      <article class="svc" id="s-heater">
+        <span class="tag">P-03</span>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="6" y="3" width="12" height="18" rx="3"/><path d="M12 9c-1.5 1.6-1.5 3 0 4.5 1.5-1.5 1.5-2.9 0-4.5z"/></svg></div>
+        <h3>Water heaters</h3>
+        <p>Water heater sales, service and replacement.</p>
+        <ul><li>Sales &amp; service</li><li>Replacement</li></ul>
+      </article>
+      <article class="svc" id="s-line">
+        <span class="tag">P-04</span>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 8h8a3 3 0 0 1 3 3v10M14 15h7"/><path d="M18 4c-1.3 1.6-1.3 2.8 0 4 1.3-1.2 1.3-2.4 0-4z"/></svg></div>
+        <h3>Water lines &amp; leaks</h3>
+        <p>Basic and advanced water line repair, installation and replacement for your home, plus leaks fixed and pipework done properly.</p>
+        <ul><li>Water line replacement</li><li>Pipe bursting repair</li><li>Fixing leaks</li><li>Pipework</li></ul>
+      </article>
+      <article class="svc" id="s-water">
+        <span class="tag">P-05</span>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3c-4 5-6 8-6 11a6 6 0 0 0 12 0c0-3-2-6-6-11z"/><path d="M9 15a3 3 0 0 0 3 3"/></svg></div>
+        <h3>Water treatment</h3>
+        <p>Iron in your water, or just want purified water at your fingertips? Solutions for homes and small businesses.</p>
+        <ul><li>Water softeners</li><li>Reverse osmosis</li><li>Dirt, sediment &amp; iron filters</li></ul>
+      </article>
+      <article class="svc" id="s-fixture">
+        <span class="tag">P-06</span>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 10h14M8 10V7a4 4 0 0 1 8 0"/><path d="M6 10l1 9h10l1-9"/></svg></div>
+        <h3>Fixtures &amp; appliances</h3>
+        <p>Installed and repaired, from the bathroom to the kitchen.</p>
+        <ul><li>Faucets</li><li>Sinks</li><li>Toilets</li><li>Shower heads</li><li>Disposals</li><li>Dishwashers</li></ul>
+      </article>
+      <article class="svc" id="s-backflow">
+        <span class="tag">P-07</span>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 12h5l2-3 2 6 2-3h5"/><rect x="3" y="5" width="18" height="14" rx="3"/></svg></div>
+        <h3>Backflow testing</h3>
+        <p>Licensed backflow testing and repair.</p>
+        <ul><li>Testing</li><li>Repair</li></ul>
+      </article>
+      <article class="svc" id="s-remodel">
+        <span class="tag">P-08</span>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 21h18M5 21V10l7-6 7 6v11"/><path d="M10 21v-6h4v6"/></svg></div>
+        <h3>New construction &amp; remodeling</h3>
+        <p>Plumbing for new bathrooms and kitchens, and for remodels.</p>
+        <ul><li>Bathrooms</li><li>Kitchens</li><li>Remodeling</li></ul>
+      </article>
+    </div>
+    <p class="both"><b>Homes and businesses.</b> Daniel Sartor Plumbing is a full-service residential and commercial plumbing company.</p>
+  </div>
+</section>
+
+<section class="promise">
+  <div class="grid" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="kicker" style="color:#ff8a7b">Our promise</div>
+    <blockquote>"We guarantee you a positive service experience. Dan will treat you and <span>your home with respect.</span>"</blockquote>
+    <cite>Daniel Sartor Plumbing</cite>
+    <div class="points">
+      <div class="point"><b>Right the first time</b><p>The problem gets fixed properly, so there's no shoddy workmanship and no temporary fix.</p></div>
+      <div class="point"><b>Trucks fully stocked</b><p>Each of Dan's trucks is stocked right from his home warehouse.</p></div>
+      <div class="point"><b>Responsive</b><p>Dan is responsive to your needs and gets the job done in a timely, efficient way.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap story-grid">
+    <figure class="album">
+      <img src="assets/dan-family.png" alt="Snapshots of Dan Sartor with his family" width="287" height="310">
+      <figcaption><b>Dan Sartor</b> and family</figcaption>
+    </figure>
+    <div>
+      <div class="kicker">About Dan</div>
+      <h2>A family business, built one job at a time.</h2>
+      <p class="sub">Dan grew up in Euclid and graduated from St. Joseph High School in Cleveland. He has helped to build up the community he lives in, always striving to better serve his customers.</p>
+      <ol class="timeline">
+        <li><time>1977</time><p>Starts his <b>plumber's apprenticeship</b> in October.</p></li>
+        <li><time>1982</time><p>Earns his <b>journeyman's license</b>.</p></li>
+        <li><time>1983</time><p>In May, Dan <b>officially starts his business</b>.</p></li>
+        <li><time>1985</time><p>Earns his <b>Cleveland master plumber's license</b> in June.</p></li>
+        <li class="now"><time>Today</time><p>Still owning and running the family business, and <b>still proudly serving the community</b>.</p></li>
+      </ol>
+      <div class="trucks">His professionalism and friendliness have earned him the best of reputations in Northeast Ohio.</div>
+    </div>
+  </div>
+</section>
+
+<div class="brands">
+  <div class="wrap">
+    <div class="kicker">Brands we work with every day</div>
+    <div class="brand-row">
+      <span class="hot">Rinnai</span><span>Delta</span><span>Kohler</span><span>Moen</span><span>American Standard</span><span>Gerber</span><span>Toto</span><span>Sterling</span><span>A.O. Smith</span><span>Navien</span><span>Weil-McLain</span><span>Elkay</span><span>Blanco</span><span>Basco</span><span>Aker</span><span>Lasco</span><span>Sloan</span>
+    </div>
+  </div>
+</div>
+
+<section id="area">
+  <div class="wrap">
+    <div class="kicker">Service area</div>
+    <h2>Lake, Ashtabula &amp; Northern Geauga.</h2>
+    <p class="sub">Dan provides plumbing service for these major areas in Northeast Ohio.</p>
+    <div class="area-card">
+      <div class="grid" aria-hidden="true"></div>
+      <div class="counties"><b>Lake County</b><b>Ashtabula County</b><b>Northern Geauga</b></div>
+      <div class="towns">
+        <span>Madison</span><span>Mentor</span><span>Concord</span><span>Chardon</span><span>Kirtland</span><span>Roaming Shores</span><span>Willoughby</span><span>Willoughby Hills</span><span>Painesville</span>
+      </div>
+      <p class="home-base mono">Based in Rome, Ohio</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="kicker">Contact</div>
+    <h2>Call Dan.</h2>
+    <p class="sub">Questions or concerns? Reach Dan by phone or email, or send a service request.</p>
+    <div class="c-grid">
+      <div class="c-card">
+        <div class="mono">Office</div>
+        <a class="big" href="tel:4404748259">(440) 474-8259</a>
+        <div class="hours"><span>Mon–Fri, 8 am–5 pm</span><span class="status" id="status">Hours</span></div>
+      </div>
+      <div class="c-card">
+        <div class="mono">Email</div>
+        <a class="mail" href="mailto:Dan@DanielSartorPlumbing.com">Dan@DanielSartorPlumbing.com</a>
+        <p style="color:var(--mute);font-size:14.5px;margin-top:10px">Serving Lake, Ashtabula and Northern Geauga counties from Rome, Ohio.</p>
+      </div>
+      <div class="c-card form">
+        <div class="mono" style="margin-bottom:14px">Service request</div>
+        <form id="req">
+          <label>Name<input name="n" autocomplete="name"></label>
+          <label>Phone<input name="p" type="tel" autocomplete="tel"></label>
+          <label>What do you need?
+            <select name="s" id="svc-select">
+              <option>Drain cleaning</option><option>Leak or water line</option><option>Water heater</option><option>Rinnai tankless water heater</option><option>Water treatment</option><option>Toilet, faucet, sink</option><option>Backflow testing</option><option>New construction or remodel</option><option>Something else</option>
+            </select>
+          </label>
+          <label>Details<textarea name="d" placeholder="Tell Dan what's going on"></textarea></label>
+          <button class="btn btn-red" type="submit">Send request</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-top"><img src="assets/wrench.png" alt="" width="174" height="693"><b>Daniel Sartor Plumbing</b></div>
+    <p>Ohio Master Plumber · OH Plumbing License 14813<br>Licensed · Bonded · Insured<br>Rome, Ohio · Serving Lake, Ashtabula &amp; Northern Geauga counties<br><a href="tel:4404748259">(440) 474-8259</a> · Mon–Fri 8 am–5 pm</p>
+    <div class="credit"><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></div>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-red" href="tel:4404748259"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call Dan</a>
+  <button class="btn btn-ghost" type="button" data-open="Service request">Request</button>
+</div>
+
+<dialog id="dlg">
+  <div class="dlg">
+    <div class="kicker">This is a preview</div>
+    <h3 id="dlg-title">Service request</h3>
+    <p>Once this site goes live, requests here go straight to Dan. For now nothing is sent, so please call the office.</p>
+    <div class="row">
+      <a class="btn btn-red" href="tel:4404748259">Call (440) 474-8259</a>
+      <button class="btn btn-plain" type="button" id="dlg-close">Close</button>
+    </div>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  var D={
+    drain:["P-02 · Drain cleaning","Drain cleaning","Dan clears clogged and slow drains and repairs drain lines.","s-drain",0],
+    leak:["P-04 · Water lines & leaks","Fixing leaks","Leaks fixed and pipework done properly, right the first time, with no temporary fix.","s-line",1],
+    heater:["P-03 · Water heaters","Water heaters","Water heater sales, service and replacement. Ask about a Rinnai tankless upgrade too.","s-heater",2],
+    tankless:["P-01 · Authorized Rinnai dealer","Rinnai tankless","Endless hot water that's heated only when you need it. Dan is certified to install Rinnai tankless water heaters.","s-tankless",3],
+    water:["P-05 · Water treatment","Water treatment","Water softeners, reverse osmosis, and dirt, sediment and iron filters for homes and small businesses.","s-water",4],
+    line:["P-04 · Water lines","Water line repair","Basic and advanced water line repair, installation and replacement, including pipe bursting repair.","s-line",1],
+    fixture:["P-06 · Fixtures","Fixtures & appliances","Faucets, sinks, toilets, shower heads, disposals and dishwashers, installed and repaired.","s-fixture",5],
+    backflow:["P-07 · Backflow","Backflow testing","Licensed backflow testing and repair.","s-backflow",6],
+    remodel:["P-08 · New construction","Remodel or new build","Plumbing for new bathrooms and kitchens, and for remodeling.","s-remodel",7]
+  };
+  var ans=document.getElementById('answer'),cur=null,chips=document.querySelectorAll('.chip');
+  chips.forEach(function(c){c.addEventListener('click',function(){
+    chips.forEach(function(x){x.setAttribute('aria-pressed','false')});
+    c.setAttribute('aria-pressed','true');
+    var d=D[c.dataset.k];cur=d;
+    document.getElementById('a-tag').textContent=d[0];
+    document.getElementById('a-title').textContent=d[1];
+    document.getElementById('a-text').textContent=d[2];
+    ans.classList.remove('on');void ans.offsetWidth;ans.classList.add('on');
+    document.querySelectorAll('.svc').forEach(function(s){s.classList.remove('hl')});
+    document.getElementById(d[3]).classList.add('hl');
+  })});
+  var dlg=document.getElementById('dlg');
+  function openD(t){document.getElementById('dlg-title').textContent=t||'Service request';if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','')}
+  document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',function(){openD(b.dataset.open)})});
+  document.getElementById('a-req').addEventListener('click',function(){
+    if(cur){document.getElementById('svc-select').selectedIndex=cur[4];openD('Request: '+cur[1])}
+  });
+  document.getElementById('dlg-close').addEventListener('click',function(){dlg.close()});
+  dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
+  document.getElementById('req').addEventListener('submit',function(e){e.preventDefault();openD('Service request')});
+  try{
+    var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'})),d=n.getDay(),h=n.getHours();
+    var st=document.getElementById('status'),open=d>=1&&d<=5&&h>=8&&h<17;
+    st.textContent=open?'Open now':'Closed now';if(open)st.classList.add('open');
+  }catch(e){}
+})();
+</script>
+</body>
+</html>

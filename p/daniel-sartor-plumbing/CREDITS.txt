@@ -1,0 +1,18 @@
+Daniel Sartor Plumbing preview: image credits
+
+THEIR OWN (from http://www.danielsartorplumbing.com/)
+  assets/wrench.png       Red pipe-wrench artwork from their site (styles/images/Wrench.png), used as the brand mark and hero graphic
+  assets/dan.jpg          Dan Sartor headshot, straightened and cropped from styles/images/DanielSartorPictures.png (2x of source pixels)
+  assets/dan-family.png   Dan's photo collage, unchanged (styles/images/DanielSartorPictures.png, 287x310), About section
+
+STOCK MOOD IMAGES (Unsplash License; used only as backgrounds and texture, never shown as their work)
+  assets/house-dusk.jpg   Snowy house at dusk, darkened background for the hero and og image
+                          https://unsplash.com/photos/brown-and-white-house-near-trees-during-night-time-8uoxttsn3kg
+                          (images.unsplash.com/photo-1606879247964-21fce6c7031e), resized to 1067x1600
+  assets/copper.jpg       Copper pipes on blue (a render), header of the tankless card
+                          https://unsplash.com/photos/copper-pipes-forming-a-cross-shape-on-blue-background-h5If_bg7898
+                          (images.unsplash.com/photo-1769376695235-d3253548a5d7), resized to 1600x900
+
+MADE FOR THIS PAGE
+  assets/og.jpg           1200x630 share image: house-dusk background, their wrench art and typeset text
+  Icons: inline SVG drawn for this page. Fonts: Barlow Condensed, IBM Plex Sans, IBM Plex Mono (Google Fonts, OFL).

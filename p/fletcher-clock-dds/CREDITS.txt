@@ -1,0 +1,8 @@
+Images (all from the practice's own website, clockdental.com):
+- assets/dr-fletcher-clock.jpg: https://clockdental.com/wp-content/uploads/2026/12/kettering-dentist-dr-fletcher.jpg (Dr. Carrie Fletcher-Clock headshot, unmodified, 299x263)
+- assets/office-building.jpg: https://clockdental.com/wp-content/uploads/2015/12/office25.jpg (their office building; 24px dark frame cropped off)
+- assets/logo-mark.png: icon cropped from https://clockdental.com/wp-content/uploads/2022/06/logo1.png
+- assets/og.jpg: composed for this preview from the doctor headshot and logo mark above
+- Clock dial line art: drawn in SVG for this preview
+No stock photography used.
+Fonts: Young Serif, Figtree (Google Fonts, OFL).

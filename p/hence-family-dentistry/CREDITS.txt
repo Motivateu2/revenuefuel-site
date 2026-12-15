@@ -1,0 +1,7 @@
+Images (all from the practice's own website; no stock images used)
+- assets/team.jpg: http://www.hencefamilydentistry.com/family_010_800x533.jpg (services.html "Our Experience" page); camera date stamp cropped off
+- assets/staff.jpg: http://www.hencefamilydentistry.com/family_007_800x533.jpg (contact.html); date stamp cropped off
+- assets/operatory.jpg: http://www.hencefamilydentistry.com/family_002_op_620x413.jpg (testimonials.html "Patient Page"); date stamp cropped off
+- assets/og.jpg: composed by Revenue Fuel from assets/team.jpg
+Not used: their clip-art and generic stock images (toothbrush glass, dentistry emblem, smiling-people collage, couple photo, crowns, mirror clip-art).
+Icons: hand-drawn inline SVG. Fonts: Petrona and Manrope (Google Fonts, OFL).

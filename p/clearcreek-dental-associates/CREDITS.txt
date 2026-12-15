@@ -1,0 +1,15 @@
+Image credits: Clearcreek Dental Associates preview
+All images are the practice's own, downloaded from their current website. No stock photos used.
+
+assets/logo.png             http://clearcreek.dental/images/logo.jpg (their logo)
+assets/office-building.jpg  http://clearcreek.dental/images/aboutbg.jpg (their office building; the "25" house number on the porch was painted out so no street address shows)
+assets/dr-greg-mcdonald.jpg http://clearcreek.dental/images/drmcdonald.jpg (Dr. Greg McDonald headshot, About page)
+assets/jungle-room.jpg      http://clearcreek.dental/images/jungleroombg.jpg (the Jungle Room, jungle.php)
+assets/animal-tiger.jpg     http://clearcreek.dental/images/tiger.jpg (jungle.php)
+assets/animal-bear.jpg      http://clearcreek.dental/images/bear.jpg (jungle.php)
+assets/animal-lioness.jpg   http://clearcreek.dental/images/lioness.jpg (jungle.php)
+assets/animal-gater.jpg     http://clearcreek.dental/images/gater.jpg (jungle.php)
+assets/animal-cub.jpg       http://clearcreek.dental/images/cub.jpg (jungle.php)
+assets/animal-lion.jpg      http://clearcreek.dental/images/lion.jpg (home page Jungle Room tile)
+assets/og.jpg               built from office-building.jpg + text
+Fonts: Cormorant Garamond, DM Sans (Google Fonts, OFL)

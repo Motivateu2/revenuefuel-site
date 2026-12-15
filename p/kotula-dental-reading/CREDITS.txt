@@ -1,0 +1,8 @@
+Images (all from the practice's own website, kotuladental.com):
+- assets/logo.png — logo, http://kotuladental.com/uploads/3/4/4/2/34424334/7509403.jpg (about-us.html)
+- assets/ned-comics.jpg, ned-monument.jpg, ned-gator.jpg — cropped from header photo strip http://kotuladental.com/uploads/3/4/4/2/34424334/header_images/1347913931.jpg (all pages). Monument photo also appears beside Dr. Ned's bio on meet-the-staff.html
+- assets/ned-shark.jpg — http://kotuladental.com/uploads/3/4/4/2/34424334/1345577304.jpg (about-us.html)
+- assets/office-entrance.jpg — http://kotuladental.com/uploads/3/4/4/2/34424334/2993057.jpg (home page)
+- assets/og.jpg — composed by Revenue Fuel from the images above
+No stock images used. CEREC illustration is inline SVG drawn for this page.
+Fonts: Lexend, Nunito Sans (Google Fonts, OFL).

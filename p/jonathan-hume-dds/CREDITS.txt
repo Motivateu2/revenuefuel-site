@@ -1,0 +1,14 @@
+Image credits: Jonathan L. Hume DDS preview (all images are the practice's own, from drjhume.com; no stock used)
+
+assets/house-today.jpg           https://www.drjhume.com/images/4.jpg  (Building History page, "Present")
+assets/house-today-2.jpg         https://www.drjhume.com/images/5.jpg  (Building History page, "Present")
+assets/house-1898.jpg            https://www.drjhume.com/images/1.jpg  (captioned on their site "Circa 1898 - Courtesy McLean County Museum of History")
+assets/house-1908.jpg            https://www.drjhume.com/images/2.jpg  (Building History page, "1908")
+assets/house-murray-memorial.jpg https://www.drjhume.com/images/3.jpg  (Building History page, "Murray Memorial Home")
+assets/team-danyielle.jpg        https://www.drjhume.com/images/danielle.jpg (staff.htm, Danyielle, Front Office)
+assets/team-kerry.jpg            https://www.drjhume.com/images/kerry_fixed.jpg (staff.htm, Kerry, Dental Hygienist)
+assets/team-nicole.jpg           https://www.drjhume.com/images/kerry.jpg (staff.htm, shown beside "Nicole, Dental Hygienist {Adjunct}")
+assets/og.jpg                    Built from house-today.jpg + text (Pillow)
+
+Fonts: Young Serif, Figtree (Google Fonts, OFL). Icons: hand-drawn inline SVG.
+Not used: home-page family photo, mobile-page model photo, smile-gallery and service images (vendor stock hosted on solution21.net), courthouse/Normal Theater images.

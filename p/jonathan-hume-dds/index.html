@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Jonathan L. Hume, D.D.S. · Family Dentistry · Bloomington, IL</title>
+<meta name="description" content="Gentle, family-oriented dental care for adults and children in Bloomington, Illinois, from Jonathan L. Hume, D.D.S.">
+<meta property="og:title" content="Jonathan L. Hume DDS · Dentist · Bloomington, IL">
+<meta property="og:description" content="Gentle, family-oriented dental care for adults and children in a Bloomington house built around 1898.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/jonathan-hume-dds/">
+<meta property="og:image" content="https://revenuefuel.ai/p/jonathan-hume-dds/assets/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1d2533;--slate:#2e4870;--slate-2:#4e6a9a;--mist:#e4e9f1;
+  --awning:#8b2a33;--awning-2:#a8414b;--cream:#f7f2e9;--paper:#fffdf9;--line:#e3dccf;--muted:#5b6576;
+  --head:"Young Serif",Georgia,serif;--body:"Figtree",system-ui,-apple-system,sans-serif;
+  --r:18px;--shadow:0 18px 40px -22px rgba(29,37,51,.45);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font:400 17px/1.6 var(--body);color:var(--ink);background:var(--paper);overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1.12;margin:0;text-wrap:balance;letter-spacing:-.005em}
+h2{font-size:clamp(30px,6.4vw,46px)}
+h3{font-size:21px}
+p{margin:0 0 1em}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+.eyebrow{font:700 12.5px/1.2 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--awning)}
+.lead{font-size:18.5px;color:var(--muted)}
+section{padding:76px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border-radius:999px;font:700 17px/1 var(--body);text-decoration:none;border:0;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}
+.btn:active{transform:scale(.98)}
+.btn-call{background:var(--awning);color:#fff;box-shadow:0 14px 28px -14px rgba(139,42,51,.9)}
+.btn-call:hover{background:var(--awning-2)}
+.btn-ghost{background:#fff;color:var(--slate);box-shadow:inset 0 0 0 2px var(--slate)}
+.btn-ghost:hover{background:var(--mist)}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* ribbon + header */
+.ribbon{background:var(--ink);color:#e9edf4;font:500 12.5px/1.35 var(--body);text-align:center;padding:7px 14px;letter-spacing:.01em}
+header.top{position:sticky;top:0;z-index:40;background:rgba(255,253,249,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:66px}
+.mark{display:flex;flex-direction:column;text-decoration:none;line-height:1.1}
+.mark b{font:400 20px/1.1 var(--head);color:var(--slate)}
+.mark span{font:600 11px/1.3 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--awning);margin-top:3px}
+.top nav{display:none;gap:26px;font-weight:600;font-size:15px}
+.top nav a{text-decoration:none;color:var(--ink)}
+.top nav a:hover{color:var(--awning)}
+.top .tcall{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px;text-decoration:none;color:#fff;background:var(--slate);padding:10px 16px;border-radius:999px;white-space:nowrap}
+.top .tcall svg{width:16px;height:16px}
+
+/* hero */
+.hero{position:relative;padding:40px 0 64px;background:
+  repeating-linear-gradient(180deg,transparent 0 21px,rgba(46,72,112,.055) 21px 22px),
+  linear-gradient(180deg,var(--cream),#f3ede2);overflow:hidden}
+.hero .wrap{display:grid;gap:34px}
+.hero h1{font-size:clamp(38px,9.6vw,66px);color:var(--ink)}
+.hero h1 em{font-style:normal;color:var(--awning)}
+.hero .eyebrow{margin-bottom:16px}
+.hero .lead{margin:18px 0 26px;max-width:34ch}
+.cta{display:flex;flex-direction:column;gap:12px}
+.cta .btn{width:100%}
+.hours-chip{display:inline-flex;align-items:center;gap:10px;margin-top:20px;font-size:15px;color:var(--muted)}
+.dot{width:10px;height:10px;border-radius:50%;background:#9aa3b1;flex:none;box-shadow:0 0 0 4px rgba(154,163,177,.22)}
+.dot.open{background:#2f8a57;box-shadow:0 0 0 4px rgba(47,138,87,.2)}
+.postcard{position:relative;justify-self:center;width:min(100%,380px);background:#fff;padding:12px 12px 16px;border-radius:6px;box-shadow:var(--shadow);transform:rotate(-1.6deg)}
+.postcard img{width:100%;aspect-ratio:358/287;object-fit:cover;border-radius:3px}
+.postcard figcaption{display:flex;justify-content:space-between;gap:10px;font:600 13px/1.3 var(--body);color:var(--muted);margin-top:12px;letter-spacing:.02em}
+.postcard figcaption b{color:var(--slate);font-family:var(--head);font-weight:400;font-size:16px}
+.stamp{position:absolute;top:-16px;right:-8px;width:86px;height:86px;border-radius:50%;background:var(--awning);color:#fff;display:grid;place-items:center;text-align:center;font:700 10.5px/1.25 var(--body);letter-spacing:.12em;text-transform:uppercase;transform:rotate(9deg);box-shadow:0 10px 20px -10px rgba(0,0,0,.6);outline:2px dashed rgba(255,255,255,.5);outline-offset:-7px}
+.stamp b{display:block;font:400 22px/1 var(--head);letter-spacing:0;margin:4px 0 2px;text-transform:none}
+
+/* picker */
+.picker{background:var(--slate);color:#fff;padding:44px 0}
+.picker h2{font-size:clamp(26px,5.6vw,36px);color:#fff}
+.picker p{color:#cfd8e6;margin:8px 0 20px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{font:600 15.5px/1.2 var(--body);color:#fff;background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.35);padding:12px 16px;border-radius:999px;cursor:pointer;transition:.15s}
+.chip:hover,.chip[aria-pressed="true"]{background:#fff;color:var(--slate);border-color:#fff}
+.pick-out{margin-top:18px;min-height:0;font-size:16px;color:#e8eef7}
+.pick-out[hidden]{display:none}
+.pick-out .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.pick-out .btn{min-height:48px;font-size:15.5px;padding:0 20px}
+.pick-out .btn-ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.7)}
+
+/* doctor */
+.doc{display:grid;gap:30px}
+.doc-card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px;box-shadow:var(--shadow)}
+.mono{width:84px;height:84px;border-radius:50%;display:grid;place-items:center;background:var(--slate);color:#fff;font:400 32px/1 var(--head);margin-bottom:18px;box-shadow:0 0 0 6px var(--mist)}
+.doc-card h3{font-size:27px}
+.doc-card .cred{font-weight:600;color:var(--awning);margin:6px 0 18px}
+.facts{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.facts li{display:grid;grid-template-columns:22px 1fr;gap:10px;font-size:16px;line-height:1.45}
+.facts li::before{content:"";width:10px;height:10px;margin-top:7px;border-radius:2px;background:var(--slate-2);transform:rotate(45deg)}
+.facts small{display:block;color:var(--muted);font-size:14px}
+.cols3{display:grid;gap:18px}
+.mini h4{font:700 12.5px/1.2 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--slate-2);margin:0 0 10px}
+.mini ul{margin:0;padding-left:18px;font-size:15.5px;line-height:1.5;color:var(--ink)}
+.mini li{margin-bottom:6px}
+.ask{margin-top:22px;padding:18px 20px;border-radius:14px;background:var(--mist);font-size:15.5px}
+.ask a{font-weight:700;color:var(--slate);word-break:break-all}
+
+/* team */
+.team{background:var(--cream)}
+.team-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:30px}
+.person{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 10px 26px -20px rgba(29,37,51,.6);border:1px solid var(--line)}
+.person img{width:100%;aspect-ratio:176/220;object-fit:cover;object-position:center 22%}
+.person div{padding:12px 14px 14px}
+.person b{display:block;font:400 19px/1.2 var(--head);color:var(--ink)}
+.person span{font-size:14px;color:var(--muted)}
+.person.noimg{display:flex;flex-direction:column;justify-content:flex-end;background:linear-gradient(160deg,var(--slate),#22385a);color:#fff;border:0;min-height:100%}
+.person.noimg .ini{flex:1;display:grid;place-items:center;font:400 54px/1 var(--head);color:rgba(255,255,255,.9);min-height:150px}
+.person.noimg b{color:#fff}.person.noimg span{color:#cdd7e6}
+.quote{margin:30px 0 0;padding:22px 24px;border-left:4px solid var(--awning);background:#fff;border-radius:0 14px 14px 0;font:400 20px/1.45 var(--head);color:var(--slate)}
+.quote cite{display:block;font:600 14px/1.3 var(--body);color:var(--muted);font-style:normal;margin-top:10px}
+
+/* new patients */
+.np-grid{display:grid;gap:16px;margin-top:30px}
+.np{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.np .ic{width:46px;height:46px;border-radius:12px;background:var(--mist);display:grid;place-items:center;margin-bottom:14px;color:var(--slate)}
+.np .ic svg{width:24px;height:24px}
+.np h3{margin-bottom:8px}
+.np p{font-size:16px;color:var(--muted);margin:0}
+.hours{width:100%;border-collapse:collapse;font-size:16px;margin-top:4px}
+.hours td{padding:7px 0;border-bottom:1px dashed var(--line)}
+.hours td:last-child{text-align:right;font-weight:600}
+.hours tr.today td{color:var(--awning)}
+.forms{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.forms a{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px;color:var(--slate);text-decoration:none;padding:10px 14px;border-radius:10px;background:var(--mist)}
+
+/* services */
+.svc{background:linear-gradient(180deg,var(--paper),var(--cream))}
+.groups{display:grid;gap:18px;margin-top:30px}
+.grp{background:#fff;border-radius:var(--r);padding:26px;border:1px solid var(--line);scroll-margin-top:90px;transition:box-shadow .3s,border-color .3s}
+.grp.flash{border-color:var(--awning);box-shadow:0 0 0 4px rgba(139,42,51,.15),var(--shadow)}
+.grp .tag{font:700 12px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--awning)}
+.grp h3{font-size:24px;margin:10px 0 10px}
+.grp p{font-size:16px;color:var(--muted)}
+.grp ul{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.grp li{font-size:14.5px;font-weight:600;padding:7px 12px;border-radius:999px;background:var(--mist);color:var(--slate)}
+
+/* office */
+.office{display:grid;gap:30px;align-items:center}
+.office-pics{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:28px}
+.office-pics img{border-radius:12px;aspect-ratio:358/287;object-fit:cover;box-shadow:var(--shadow)}
+.ticks{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:12px}
+.ticks li{display:grid;grid-template-columns:28px 1fr;gap:10px;font-size:16.5px}
+.ticks svg{width:22px;height:22px;color:var(--awning);margin-top:2px}
+
+/* story / timeline */
+.story{background:var(--ink);color:#e9edf4}
+.story h2{color:#fff}
+.story .lead{color:#b9c3d3}
+.story .eyebrow{color:#e7a3a9}
+.tl-tabs{display:flex;gap:8px;overflow-x:auto;margin:28px -22px 0;padding:0 22px 6px;scrollbar-width:none}
+.tl-tabs::-webkit-scrollbar{display:none}
+.tl-tab{flex:none;font:600 15px/1 var(--body);color:#cfd8e6;background:transparent;border:1.5px solid rgba(255,255,255,.25);padding:12px 16px;border-radius:999px;cursor:pointer}
+.tl-tab[aria-selected="true"]{background:#fff;color:var(--ink);border-color:#fff}
+.tl-stage{display:grid;gap:22px;margin-top:22px;align-items:center}
+.tl-photo{position:relative;border-radius:14px;overflow:hidden;background:#111;aspect-ratio:358/287;max-width:520px;box-shadow:0 30px 60px -30px #000}
+.tl-photo img{width:100%;height:100%;object-fit:cover;transition:opacity .35s}
+.tl-photo.textonly{display:grid;place-items:center;background:linear-gradient(150deg,var(--slate),#1a2b45)}
+.tl-photo.textonly span{font:400 64px/1 var(--head);color:rgba(255,255,255,.92)}
+.tl-text .yr{font:400 40px/1 var(--head);color:#fff;margin-bottom:12px}
+.tl-text p{color:#c9d2e0;font-size:17px;max-width:46ch}
+.tl-text small{display:block;color:#8e9ab0;font-size:13.5px;margin-top:6px}
+
+/* location + contact */
+.loc{display:grid;gap:22px}
+.loc-card{border-radius:var(--r);padding:28px;background:var(--mist);align-self:start}
+.loc-card h3{font-size:24px;margin-bottom:10px}
+.loc-card p{color:var(--muted);font-size:16px}
+.contact{background:var(--slate);color:#fff;text-align:center}
+.contact h2{color:#fff}
+.contact p{color:#d3dbe8;max-width:44ch;margin:14px auto 26px}
+.contact .cta{max-width:420px;margin:0 auto}
+.contact .btn-ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.75)}
+.contact .mail{display:inline-block;margin-top:20px;color:#fff;font-weight:600;word-break:break-all}
+footer{background:#141a25;color:#9aa6b9;font-size:14px;padding:34px 0 110px;text-align:center}
+footer a{color:#dfe6f0}
+footer p{margin:6px 0}
+
+/* sticky bar */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,253,249,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.bar .btn{flex:1;min-height:52px;font-size:16px;padding:0 12px}
+.bar .btn-ghost{flex:.8}
+
+/* dialog */
+dialog{border:0;border-radius:22px;padding:0;width:min(440px,calc(100vw - 28px));box-shadow:0 40px 80px -20px rgba(0,0,0,.5);color:var(--ink)}
+dialog::backdrop{background:rgba(20,26,37,.55)}
+.dlg{padding:26px 22px 22px}
+.dlg h3{font-size:25px;margin-bottom:6px}
+.dlg p.sub{color:var(--muted);font-size:15px;margin-bottom:16px}
+.dlg label{display:block;font-weight:600;font-size:14px;margin:12px 0 6px}
+.dlg input,.dlg select,.dlg textarea{width:100%;font:400 16px/1.3 var(--body);padding:12px 13px;border-radius:12px;border:1.5px solid var(--line);background:#fff;color:var(--ink)}
+.dlg textarea{min-height:80px;resize:vertical}
+.dlg .row2{display:flex;gap:10px;margin-top:18px}
+.dlg .row2 .btn{flex:1;min-height:50px;font-size:16px}
+.x{position:absolute;top:12px;right:12px;width:38px;height:38px;border-radius:50%;border:0;background:var(--mist);font-size:22px;line-height:1;cursor:pointer;color:var(--ink)}
+.done{display:none;text-align:center;padding:10px 0}
+.done.show{display:block}
+.done .ok{width:60px;height:60px;border-radius:50%;margin:6px auto 14px;background:var(--mist);display:grid;place-items:center;color:var(--slate)}
+
+@media (min-width:760px){
+  .cta{flex-direction:row}.cta .btn{width:auto}
+  .team-grid{grid-template-columns:repeat(4,1fr)}
+  .np-grid{grid-template-columns:repeat(2,1fr)}
+  .groups{grid-template-columns:repeat(2,1fr)}
+  .cols3{grid-template-columns:repeat(3,1fr)}
+  .loc{grid-template-columns:1.2fr 1fr}
+}
+@media (min-width:980px){
+  section{padding:104px 0}
+  .top nav{display:flex}
+  .hero{padding:72px 0 96px}
+  .hero .wrap{grid-template-columns:1.1fr .9fr;align-items:center;gap:56px}
+  .postcard{width:min(100%,460px)}
+  .doc{grid-template-columns:.85fr 1.15fr;align-items:start}
+  .np-grid{grid-template-columns:repeat(4,1fr)}
+  .office{grid-template-columns:1fr 1fr;gap:60px}
+  .tl-stage{grid-template-columns:1fr 1fr;gap:50px}
+  .bar{display:none}
+  footer{padding-bottom:40px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script src="/rf-track.js" defer></script>
+</head>
+<body>
+
+<div class="ribbon">Free preview built for Jonathan L. Hume DDS by Revenue Fuel · Not live yet</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="#top"><b>Jonathan L. Hume, D.D.S.</b><span>Family Dentistry</span></a>
+    <nav aria-label="Main">
+      <a href="#doctor">Dr. Hume</a><a href="#team">Team</a><a href="#new-patients">New patients</a><a href="#services">Care</a><a href="#story">Our house</a>
+    </nav>
+    <a class="tcall" href="tel:3098281395"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(309) 828-1395</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Personal dental care for Bloomington-Normal</div>
+      <h1>Gentle family dentistry in a <em>Bloomington house</em> built around 1898.</h1>
+      <p class="lead">Dr. Jonathan Hume and his team care for the adults and children of this community, with a focus on comprehensive, preventive care.</p>
+      <div class="cta">
+        <a class="btn btn-call" href="tel:3098281395"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (309) 828-1395</a>
+        <button class="btn btn-ghost" type="button" data-open>Request an appointment</button>
+      </div>
+      <div class="hours-chip"><span class="dot" id="dot"></span><span id="status">Mon to Thu 8 to 5 · Fri 8 to 4</span></div>
+    </div>
+    <figure class="postcard" style="margin:0">
+      <div class="stamp"><span>Built<b>c.1898</b></span></div>
+      <img src="assets/house-today.jpg" alt="Dr. Hume's dental office: a restored white Victorian house with red awnings" width="358" height="287">
+      <figcaption><b>Our office today</b><span>Bloomington, IL</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="picker" aria-labelledby="pick-h">
+  <div class="wrap">
+    <h2 id="pick-h">What brings you in?</h2>
+    <p>Tap one and we'll show you where to start.</p>
+    <div class="chips" id="chips">
+      <button class="chip" type="button" data-go="g-prevent" data-why="Checkup and cleaning">Checkup and cleaning</button>
+      <button class="chip" type="button" data-go="g-restore" data-why="A tooth that hurts">A tooth that hurts</button>
+      <button class="chip" type="button" data-go="g-cosmetic" data-why="A brighter smile">A brighter smile</button>
+      <button class="chip" type="button" data-go="g-replace" data-why="Replacing a missing tooth">Replacing a missing tooth</button>
+      <button class="chip" type="button" data-go="g-prevent" data-why="My child's visit">My child's visit</button>
+    </div>
+    <div class="pick-out" id="pickOut" hidden>
+      <span id="pickTxt"></span>
+      <div class="row">
+        <button class="btn btn-call" type="button" id="pickAppt">Request this visit</button>
+        <a class="btn btn-ghost" href="#services" id="pickSee">See the care</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="doctor">
+  <div class="wrap doc">
+    <div>
+      <div class="eyebrow">Meet the doctor</div>
+      <h2 style="margin:12px 0 16px">Jonathan L. Hume, D.D.S.</h2>
+      <p class="lead">A Bloomington-Normal dentist trained in Illinois, with a master's in anatomy from Illinois State and a dental degree from the University of Illinois College of Dentistry in Chicago.</p>
+      <div class="ask"><b>Already a patient?</b> Dr. Hume is happy to answer a clinically oriented question by email: <a href="mailto:drhumeonline@gmail.com">drhumeonline@gmail.com</a></div>
+    </div>
+    <div class="doc-card">
+      <div class="mono" aria-hidden="true">JH</div>
+      <h3>Jonathan L. Hume</h3>
+      <div class="cred">D.D.S.</div>
+      <ul class="facts">
+        <li><span>University of Illinois College of Dentistry, Chicago<small>D.D.S., 1998</small></span></li>
+        <li><span>Illinois State University<small>M.S. Biological Sciences (Anatomy), 1994</small></span></li>
+        <li><span>Eastern Illinois University<small>Zoology, 1993</small></span></li>
+      </ul>
+      <div class="cols3" style="margin-top:24px">
+        <div class="mini"><h4>Recognition</h4><ul>
+          <li>University of Illinois, Dr. Robert Savage Memorial Award, American Academy of Oral and Maxillofacial Pathology</li>
+          <li>McLean County Dental Society, President's Award 2003 - 2004</li>
+          <li>The Baby Fold, Founder's Day Community Partner Award, 2008</li>
+        </ul></div>
+        <div class="mini"><h4>Teaching &amp; service</h4><ul>
+          <li>Head &amp; Neck Anatomy tutor, U of I College of Dentistry, 1994 - 1998</li>
+          <li>ISU Graduate Teaching Award, 1993, 1994</li>
+          <li>McLean County Health Department adult dental clinic, 2001 - 2012</li>
+        </ul></div>
+        <div class="mini"><h4>Member</h4><ul>
+          <li>American Dental Association</li>
+          <li>Illinois State Dental Society</li>
+          <li>McLean County Dental Society</li>
+        </ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="team" id="team">
+  <div class="wrap">
+    <div class="eyebrow">The people you'll meet</div>
+    <h2 style="margin-top:12px">Kind, friendly and caring.</h2>
+    <p class="lead" style="margin-top:14px;max-width:52ch">Our team's goal is to communicate well with every patient and make each visit a pleasant one.</p>
+    <div class="team-grid">
+      <figure class="person" style="margin:0"><img src="assets/team-danyielle.jpg" alt="Danyielle, Front Office" width="176" height="248" loading="lazy"><div><b>Danyielle</b><span>Front Office</span></div></figure>
+      <figure class="person" style="margin:0"><img src="assets/team-kerry.jpg" alt="Kerry, Dental Hygienist" width="176" height="248" loading="lazy"><div><b>Kerry</b><span>Dental Hygienist</span></div></figure>
+      <figure class="person" style="margin:0"><img src="assets/team-nicole.jpg" alt="Nicole, Dental Hygienist (Adjunct)" width="176" height="248" loading="lazy"><div><b>Nicole</b><span>Dental Hygienist (Adjunct)</span></div></figure>
+      <div class="person noimg"><div class="ini" aria-hidden="true">S</div><div><b>Sandra</b><span>Dental Assistant</span></div></div>
+    </div>
+    <blockquote class="quote">"Smile when you can . . . it's contagious and it just may brighten someone else's day!"<cite>Danyielle, Front Office</cite></blockquote>
+  </div>
+</section>
+
+<section id="new-patients">
+  <div class="wrap">
+    <div class="eyebrow">New patients</div>
+    <h2 style="margin-top:12px">Everything you need before your first visit.</h2>
+    <div class="np-grid">
+      <div class="np">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div>
+        <h3>Insurance</h3>
+        <p>We accept most insurance plans, including most PPO and indemnity plans. Call and we'll answer any questions you have.</p>
+      </div>
+      <div class="np">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19M6.5 15h4"/></svg></div>
+        <h3>Ways to pay</h3>
+        <p>All major credit cards, ATM cards, cash and personal checks, plus a third-party payment plan.</p>
+      </div>
+      <div class="np">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <h3>Office hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>8:00 - 5:00</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>8:00 - 5:00</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>8:00 - 5:00</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>8:00 - 5:00</td></tr>
+          <tr data-d="5"><td>Friday</td><td>8:00 - 4:00</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="np">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></div>
+        <h3>Patient forms</h3>
+        <p>Print the form, fill it out and bring it to your first appointment.</p>
+        <div class="forms">
+          <a href="https://www.drjhume.com/client/adultform.pdf">Adult form (PDF)</a>
+          <a href="https://www.drjhume.com/client/childform.pdf">Child form (PDF)</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="svc" id="services">
+  <div class="wrap">
+    <div class="eyebrow">Care for the whole family</div>
+    <h2 style="margin-top:12px">General and cosmetic dentistry, under one roof.</h2>
+    <div class="groups">
+      <article class="grp" id="g-prevent">
+        <span class="tag">Checkups &amp; prevention</span>
+        <h3>Keep healthy smiles healthy</h3>
+        <p>Our team emphasizes comprehensive quality care and preventive dentistry, for adults and children alike.</p>
+        <ul><li>Cleanings and deep cleanings</li><li>Fluoride and decay prevention</li><li>Dental sealants</li><li>Brushing and flossing help</li></ul>
+      </article>
+      <article class="grp" id="g-restore">
+        <span class="tag">Restorative</span>
+        <h3>Repair what's hurting</h3>
+        <p>From a small filling to a root canal, ask us what's right for your tooth. We also work with periodontal and endodontic specialists when you need one.</p>
+        <ul><li>Tooth-colored fillings</li><li>Crowns and bridges</li><li>Inlays and onlays</li><li>Root canal treatment</li><li>Gum treatment</li><li>Extractions and wisdom teeth</li><li>TMJ treatment</li></ul>
+      </article>
+      <article class="grp" id="g-cosmetic">
+        <span class="tag">Cosmetic</span>
+        <h3>A brighter, more confident smile</h3>
+        <p>Professional whitening, in the office in one session or with custom take-home trays, and thin porcelain or resin veneers to change the shape, shade and position of teeth.</p>
+        <ul><li>Teeth whitening</li><li>Veneers and laminates</li></ul>
+      </article>
+      <article class="grp" id="g-replace">
+        <span class="tag">Replacing teeth</span>
+        <h3>Fill the gap</h3>
+        <p>Dentures, bridges and dental implants are all options. Dr. Hume can tell you if you're a candidate for implants, and we work with implant specialists.</p>
+        <ul><li>Dental implants</li><li>Dentures</li><li>Crowns and bridges</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="office">
+  <div class="wrap office">
+    <div class="office-pics">
+      <img src="assets/house-today-2.jpg" alt="Front of the office with its porch and red awnings" width="358" height="287" loading="lazy">
+      <img src="assets/house-today.jpg" alt="Side view of the office" width="358" height="287" loading="lazy" style="transform:translateY(22px)">
+    </div>
+    <div>
+      <div class="eyebrow">Our office</div>
+      <h2 style="margin:12px 0 14px">A historic house with state-of-the-art equipment.</h2>
+      <p class="lead">We're proud of our office, and of the details most patients never see.</p>
+      <ul class="ticks">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>A modern sterilization system that surpasses OSHA requirements.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Distilled (bottled) water feeds our dental units, not regular tap water.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Gentle, family-oriented care for adults and children.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>We work with specialists in periodontics, implant dentistry and endodontics when you need one.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="story" id="story">
+  <div class="wrap">
+    <div class="eyebrow">Our house</div>
+    <h2 style="margin-top:12px">One house, many lives.</h2>
+    <p class="lead" style="margin-top:14px;max-width:56ch">Long before it was a dental office, our building was a family home, a sorority house and a funeral home. Tap through its history.</p>
+    <div class="tl-tabs" role="tablist" id="tlTabs"></div>
+    <div class="tl-stage">
+      <div class="tl-photo" id="tlPhoto"><img id="tlImg" src="assets/house-1898.jpg" alt="" width="358" height="287"></div>
+      <div class="tl-text" aria-live="polite"><div class="yr" id="tlYr"></div><p id="tlTxt"></p><small id="tlCred"></small></div>
+    </div>
+  </div>
+</section>
+
+<section id="location">
+  <div class="wrap loc">
+    <div>
+      <div class="eyebrow">Where to find us</div>
+      <h2 style="margin:12px 0 14px">Just north of downtown Bloomington.</h2>
+      <p class="lead">We're a few blocks north of downtown Bloomington, one block from Illinois Wesleyan, and easy to reach from all major roads. We serve Bloomington-Normal and the surrounding areas.</p>
+      <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Jonathan+L+Hume+DDS+Bloomington+IL">Get directions</a>
+    </div>
+    <div class="loc-card">
+      <h3>Office hours</h3>
+      <p style="margin:0">Monday to Thursday, <span style="white-space:nowrap">8:00 AM to 5:00 PM</span><br>Friday, <span style="white-space:nowrap">8:00 AM to 4:00 PM</span><br>Saturday, closed</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="eyebrow" style="color:#f0b9be">Bloomington, Illinois</div>
+    <h2 style="margin-top:12px">Ready when you are.</h2>
+    <p>Call to make an appointment, or send a request and we'll get back to you. Questions are always welcome.</p>
+    <div class="cta">
+      <a class="btn btn-call" href="tel:3098281395">Call (309) 828-1395</a>
+      <button class="btn btn-ghost" type="button" data-open>Request an appointment</button>
+    </div>
+    <a class="mail" href="mailto:drhumeonline@gmail.com">drhumeonline@gmail.com</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>Jonathan L. Hume, D.D.S. · Family Dentistry · Bloomington, IL</p>
+  <p><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></p>
+</footer>
+
+<div class="bar">
+  <a class="btn btn-call" href="tel:3098281395">Call now</a>
+  <button class="btn btn-ghost" type="button" data-open>Book a visit</button>
+</div>
+
+<dialog id="dlg" aria-labelledby="dlgH">
+  <form class="dlg" method="dialog" id="dlgForm" style="position:relative">
+    <button class="x" type="button" id="dlgX" aria-label="Close">&times;</button>
+    <div id="dlgBody">
+      <h3 id="dlgH">Request an appointment</h3>
+      <p class="sub">Tell us a little about your visit and we'll be in touch.</p>
+      <label for="fWhy">What brings you in?</label>
+      <select id="fWhy">
+        <option>Checkup and cleaning</option>
+        <option>A tooth that hurts</option>
+        <option>A brighter smile</option>
+        <option>Replacing a missing tooth</option>
+        <option>My child's visit</option>
+        <option>Something else</option>
+      </select>
+      <label for="fName">Your name</label>
+      <input id="fName" autocomplete="name">
+      <label for="fTel">Phone</label>
+      <input id="fTel" type="tel" autocomplete="tel">
+      <label for="fWhen">Days and hours you prefer</label>
+      <textarea id="fWhen"></textarea>
+      <div class="row2">
+        <button class="btn btn-call" type="button" id="dlgSend">Send request</button>
+      </div>
+    </div>
+    <div class="done" id="dlgDone">
+      <div class="ok"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+      <h3>This is a preview</h3>
+      <p class="sub">Nothing was sent. On the live site this request goes straight to the office. For now, please call <a href="tel:3098281395">(309) 828-1395</a>.</p>
+      <div class="row2"><button class="btn btn-ghost" type="button" id="dlgOk">Close</button></div>
+    </div>
+  </form>
+</dialog>
+
+<script>
+(function(){
+  // live open/closed from the hours on the practice's site (Central time)
+  var hrs={1:[8,17],2:[8,17],3:[8,17],4:[8,17],5:[8,16]};
+  try{
+    var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+    var o={};p.forEach(function(x){o[x.type]=x.value});
+    var d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(o.weekday),h=(+o.hour%24)+(+o.minute)/60;
+    var row=document.querySelector('#hours tr[data-d="'+d+'"]');if(row)row.className='today';
+    var s=document.getElementById('status'),dot=document.getElementById('dot');
+    if(hrs[d]&&h>=hrs[d][0]&&h<hrs[d][1]){dot.classList.add('open');s.textContent='Open now · until '+(hrs[d][1]-12)+':00 PM today';}
+    else if(d>=1&&d<=6){s.textContent='Closed now · Mon to Thu 8 to 5 · Fri 8 to 4';}
+  }catch(e){}
+
+  // appointment dialog (preview only, sends nothing)
+  var dlg=document.getElementById('dlg'),why=document.getElementById('fWhy');
+  function openDlg(reason){
+    document.getElementById('dlgBody').style.display='';document.getElementById('dlgDone').classList.remove('show');
+    if(reason){for(var i=0;i<why.options.length;i++){if(why.options[i].text===reason)why.selectedIndex=i;}}
+    if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','');
+  }
+  function closeDlg(){if(dlg.close)dlg.close();else dlg.removeAttribute('open');}
+  document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',function(){openDlg()})});
+  document.getElementById('dlgX').onclick=closeDlg;document.getElementById('dlgOk').onclick=closeDlg;
+  document.getElementById('dlgSend').onclick=function(){document.getElementById('dlgBody').style.display='none';document.getElementById('dlgDone').classList.add('show');};
+  dlg.addEventListener('click',function(e){if(e.target===dlg)closeDlg();});
+
+  // "What brings you in?" picker
+  var msgs={
+    'Checkup and cleaning':'Preventive care is the heart of our practice. A cleaning and exam is the place to start.',
+    'A tooth that hurts':"Call us so we can find the cause. Fillings, crowns and root canal treatment are all part of our care.",
+    'A brighter smile':'Ask about professional whitening (in-office or take-home trays) and veneers.',
+    'Replacing a missing tooth':"Dentures, bridges and implants are all options. Dr. Hume can tell you if implants are right for you.",
+    "My child's visit":"We care for children as well as adults. Print the child patient form and bring it along."
+  };
+  var chosen=null,target=null;
+  document.querySelectorAll('.chip').forEach(function(c){
+    c.addEventListener('click',function(){
+      document.querySelectorAll('.chip').forEach(function(x){x.setAttribute('aria-pressed','false')});
+      c.setAttribute('aria-pressed','true');chosen=c.dataset.why;target=c.dataset.go;
+      document.getElementById('pickTxt').textContent=msgs[chosen];
+      document.getElementById('pickSee').setAttribute('href','#'+target);
+      document.getElementById('pickOut').hidden=false;
+    });
+  });
+  document.getElementById('pickAppt').onclick=function(){openDlg(chosen)};
+  document.getElementById('pickSee').addEventListener('click',function(){
+    var g=document.getElementById(target);if(!g)return;
+    setTimeout(function(){g.classList.add('flash');setTimeout(function(){g.classList.remove('flash')},1800)},350);
+  });
+
+  // house timeline (from the practice's Building History page)
+  var tl=[
+    {k:'c. 1898',img:'assets/house-1898.jpg',t:'Built as a residence for George Agle, of George Agle and Sons, dealers in leather, hides, wool and feed.',c:'Photo courtesy McLean County Museum of History'},
+    {k:'1908',img:'assets/house-1908.jpg',t:'The house as it stood in 1908. It later became a sorority house for Illinois Wesleyan University.',c:''},
+    {k:'Funeral home',img:'assets/house-murray-memorial.jpg',t:'For several decades it served as a funeral home. Pictured: the Murray Memorial Home.',c:''},
+    {k:'1983 - 84',img:'',t:'Massively remodeled into a dental office for Dr. David J. Hume and Dr. D. Scott Hume.',c:''},
+    {k:'Today',img:'assets/house-today-2.jpg',t:"A 2003 remodel of the front facade mimics the original columns and porch removed earlier in the house's history.",c:''}
+  ];
+  var tabs=document.getElementById('tlTabs'),ph=document.getElementById('tlPhoto'),im=document.getElementById('tlImg');
+  function show(i){
+    var s=tl[i];
+    tabs.querySelectorAll('button').forEach(function(b,j){b.setAttribute('aria-selected',j===i?'true':'false')});
+    document.getElementById('tlYr').textContent=s.k;document.getElementById('tlTxt').textContent=s.t;document.getElementById('tlCred').textContent=s.c;
+    var old=ph.querySelector('span');if(old)old.remove();
+    if(s.img){ph.classList.remove('textonly');im.style.display='';im.src=s.img;im.alt='The house, '+s.k;}
+    else{ph.classList.add('textonly');im.style.display='none';var sp=document.createElement('span');sp.textContent='DDS';ph.appendChild(sp);}
+  }
+  tl.forEach(function(s,i){var b=document.createElement('button');b.className='tl-tab';b.type='button';b.setAttribute('role','tab');b.textContent=s.k;b.onclick=function(){show(i)};tabs.appendChild(b);});
+  show(0);
+})();
+</script>
+</body>
+</html>

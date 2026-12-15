@@ -1,0 +1,13 @@
+Chris Coleman DDS preview: image credits
+
+All images are the practice's own, from https://www.chriscolemandds.com/ (no stock photos used):
+- assets/logo.png, assets/logo-white.png: practice logo, https://www.chriscolemandds.com/Portals/0/Images/Chris-Coleman-DDS-Logo.jpg (white background keyed to transparent, 2x resample; white version recolored for dark footer)
+- assets/dr-chris-coleman.jpg: Dr. Chris Coleman headshot, https://www.chriscolemandds.com/portals/0/ChrisColmanDDS.jpg (from /About/Dr-Coleman)
+- assets/dr-davern-holloway.jpg: Dr. Davern Holloway headshot, https://www.chriscolemandds.com/portals/0/davernholloway.jpg (from /About/Dr-Davern-Holloway)
+- assets/office-waynesville.jpg: office building, https://www.chriscolemandds.com/portals/0/Dentist-Waynesvile-Office.jpg (from /Contact)
+- assets/og.jpg: composed for this preview from the logo and two headshots above
+
+Icons and the tooth-arch line drawing are hand-drawn inline SVG.
+Fonts: Gelasio, Red Hat Text, Cinzel (Google Fonts, SIL OFL).
+
+Not used: the stock family/patient photos on the current site (home banner, service cards), since they are stock people.

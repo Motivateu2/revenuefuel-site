@@ -1,0 +1,16 @@
+Avon Lake & Sandusky Dentistry preview: image credits
+
+THEIRS (from their own site, http://www.wecareaboutsmiles.org/)
+- assets/dr-sam-daoud.jpg: Dr. Sam Daoud headshot, http://www.wecareaboutsmiles.org/images/samdaoud.jpg (140x170 original, shown at native size)
+- assets/team.jpg: team group photo, http://www.wecareaboutsmiles.org/images/staff-photo.jpg (588x291 original; on about.html, no names given)
+- assets/logo-navy.png, assets/logo-white.png: "We Care" heart logo, cut from their header background http://www.wecareaboutsmiles.org/images/page-bg.jpg (sky background removed, recolored navy/white; letterforms unchanged)
+
+NOT USED
+- images/smiles-01.jpg (the five colored face tiles in their nav) are stock models, not their patients or staff; left out.
+
+STOCK
+- none. Hero sky, sun glow and lake waves are CSS/SVG drawn in the page.
+
+GENERATED
+- assets/og.jpg: screenshot of this preview's hero (1200x630)
+- before-*.png / compare.jpg: screenshots of http://www.wecareaboutsmiles.org/ and of this preview

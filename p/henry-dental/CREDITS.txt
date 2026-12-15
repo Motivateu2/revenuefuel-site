@@ -1,0 +1,14 @@
+Henry Dental preview: image credits
+
+THEIRS
+- assets/logo-dark.png, assets/logo-light.png: Henry Dental logo from their own site, http://henrydental.com/uploads/3/4/4/3/34436350/published/user-clipart.png (striped background removed, recolored dark/white; letterforms unchanged)
+
+STOCK (Unsplash License, background/texture only; not shown as their office, people or work)
+- assets/fern-texture.jpg: fern foliage, https://unsplash.com/photos/ef046c08a56e (images.unsplash.com/photo-1497250681960-ef046c08a56e), hero background at low opacity
+- assets/plant.jpg: potted plant on white, https://unsplash.com/photos/b39e6451bec6 (images.unsplash.com/photo-1501004318641-b39e6451bec6), decorative in "Green Office" band
+
+GENERATED
+- assets/og.jpg: screenshot of this preview's hero (1200x630)
+- before-*.png / compare.jpg: screenshots of http://henrydental.com/index.html and of this preview
+
+No people photos are used: their site has none, and their Facebook (personal profile) could not be fetched without signing in.

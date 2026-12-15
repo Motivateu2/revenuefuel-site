@@ -1,0 +1,21 @@
+Palm Family Dental preview: image credits
+
+All images are the practice's own, downloaded from https://palmfamilydental.com/ (no stock photos used).
+
+assets/logo.png            - logo cropped from https://palmfamilydental.com/images/top1_1.jpg (site header)
+assets/office-sign.jpg     - https://palmfamilydental.com/images/palm-dental-building-2025.jpg (home page; building number on fascia painted out)
+assets/office-front.jpg    - https://palmfamilydental.com/images/palm-dental-building2-2025.jpg (home page)
+assets/office-winter.jpg   - https://palmfamilydental.com/images/Royal-Oak-Dental-Office.jpg (contact.php)
+assets/dr-william-palm.jpg - https://palmfamilydental.com/images/Dr_William_Palm.jpg (staff.php)
+assets/dr-savannah-banas.jpg - https://palmfamilydental.com/images/Dentist-Savannah-Banas.jpg (staff.php)
+assets/dr-daisy-barajas.jpg  - https://palmfamilydental.com/images/Dentist-Barajas.jpg (staff.php)
+assets/dr-jacob-zerka.jpg    - https://palmfamilydental.com/images/Dentist-Jacob-Zerka.jpg (staff.php)
+assets/laurie.jpg          - https://palmfamilydental.com/images/Laurie-Heussner.jpg (staff.php)
+assets/brittany.jpg        - https://palmfamilydental.com/images/Brittany-Lindamood.jpg (staff.php)
+assets/danielle.jpg        - https://palmfamilydental.com/images/Danielle-Way.jpg (staff.php)
+assets/whitney.jpg         - https://palmfamilydental.com/images/Whitney-Standhardt.jpg (staff.php)
+assets/katelyn.jpg         - https://palmfamilydental.com/images/Katelyn-Oatley.jpg (staff.php)
+assets/og.jpg              - composed from logo.png + office-sign.jpg
+
+Not used: stock family photos in the site header (top1_2/top1_3, Mobile/images/palm-family-dental-huntington-woods.jpg).
+Fonts: Young Serif + Onest (Google Fonts, OFL).

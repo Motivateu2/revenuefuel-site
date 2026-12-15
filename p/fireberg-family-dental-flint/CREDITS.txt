@@ -1,0 +1,19 @@
+Fireberg Family Dental preview: image credits
+
+THEIR OWN IMAGES (from their current site, http://www.firebergdds.com/meet-the-doctor/)
+- assets/diploma-umich.jpg      Photo of Dr. David Fireberg's University of Michigan Doctor of Dental Surgery diploma
+                                (source: //C2-preview.prosites.com/170758/wy/images/Certificate_b.jpg). Shown small, framed, at native size.
+- assets/diploma-residency.jpg  Photo of his St. Luke's-Roosevelt Hospital Center (New York) Resident in General Practice certificate
+                                (source: //C2-preview.prosites.com/170758/wy/images/Certificate_a.jpg). Shown small, framed, at native size.
+
+STOCK (Unsplash License, https://unsplash.com/license). Mood backgrounds only; NOT their office, team or patients:
+- assets/hero.jpg   Calm lake with a wooden dock and pines at morning. images.unsplash.com/photo-1439066615861-d1af74d74000
+                    Used as the hero background, the "Where we are" band background (faint) and the base of og.jpg.
+- assets/plant.jpg  Potted plant on white. images.unsplash.com/photo-1501004318641-b39e6451bec6
+                    Faint circular texture behind the "Our practice" section.
+
+GENERATED
+- assets/og.jpg     1200x630 share image rendered from hero.jpg + text (practice name, city, phone).
+
+No people appear in any image. The family photo on their current site is a ProSites template stock image and was NOT used.
+Fonts: Fraunces and Mulish (Google Fonts, SIL Open Font License).

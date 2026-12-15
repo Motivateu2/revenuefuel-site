@@ -1,0 +1,8 @@
+All photos are the practice's own, from their current website:
+- assets/front-office.jpg: http://www.drcramerdmd.com/ (index_files/image307.jpg, "Front Office")
+- assets/waiting-room.jpg: http://www.drcramerdmd.com/ (index_files/image310.jpg, "Front Office 2")
+- assets/dr-sam-cramer-large.jpg: http://www.drcramerdmd.com/ (index_files/image301.jpg). The same photo is on the team page, captioned "Dr Sam Cramer working on a Patient"
+- assets/dorothy.jpg: http://www.drcramerdmd.com/Meet%20our%20TEAM%20at%20Dr.%20Cramers%20Office.htm ("Dorothy at work", captioned "Dorothy assisting Dr. Cramer")
+- assets/bonnie.jpg: http://www.drcramerdmd.com/Meet%20our%20TEAM%20at%20Dr.%20Cramers%20Office.htm ("Bonnie", captioned "Say hi to Bonnie")
+- assets/og.jpg: composed from front-office.jpg plus text
+No stock images used. Fonts: Newsreader and Figtree (Google Fonts, OFL). Icons: inline SVG.

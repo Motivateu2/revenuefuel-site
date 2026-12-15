@@ -1,0 +1,17 @@
+All photos are the practice's own, from hilliardblankdds.com (no stock images used):
+assets/waiting-room.jpg        https://hilliardblankdds.com/wp-content/gallery/gallery/office-pic2.jpg
+assets/lobby-windows.jpg       https://hilliardblankdds.com/wp-content/gallery/gallery/office-pic1.jpg
+assets/front-desk.jpg          https://hilliardblankdds.com/wp-content/gallery/gallery/DSC_0055.JPG
+assets/operatory.jpg           https://hilliardblankdds.com/wp-content/gallery/gallery/DSCN3254.JPG
+assets/hallway.jpg             https://hilliardblankdds.com/wp-content/gallery/gallery/DSCN3252.JPG
+assets/dr-blank-dr-lindley.jpg https://hilliardblankdds.com/wp-content/gallery/gallery/docs2.JPG
+assets/team-hygienists.jpg     https://hilliardblankdds.com/wp-content/gallery/gallery/hygiene.JPG
+assets/team-assistants.jpg     https://hilliardblankdds.com/wp-content/gallery/gallery/dentassistant.JPG
+assets/team-front-desk.jpg     https://hilliardblankdds.com/wp-content/gallery/gallery/frontdesk.JPG
+assets/team-all.jpg            https://hilliardblankdds.com/wp-content/gallery/gallery/officeanna.JPG
+assets/dr-blank.jpg            https://hilliardblankdds.com/wp-content/gallery/our-staff/3.png (cropped)
+assets/dr-lindley.jpg          https://hilliardblankdds.com/wp-content/gallery/our-staff/Dr.CodyLindleyDDS.jpg
+assets/paulina-chavez.jpg, marisol-martinez.jpg, giselle-villa-bucio.jpg, krystal-loeza.jpg, anna-blanchard.jpg
+                               https://hilliardblankdds.com/wp-content/gallery/our-staff/4staff.jpg ... 8staff.jpg (cropped)
+assets/og.jpg                  screenshot of this preview
+Fonts: Newsreader, Figtree (Google Fonts, OFL). Icons: inline SVG drawn for this page.

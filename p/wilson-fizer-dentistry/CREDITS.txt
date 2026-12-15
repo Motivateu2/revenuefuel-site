@@ -1,0 +1,24 @@
+Image credits: Wilson & Fizer Dentistry preview
+All photos are the practice's own, downloaded from https://fizerdentistry.com/ (no stock images used).
+
+assets/logo.png             - https://fizerdentistry.com/images/Logo2026.jpg (white background made transparent)
+assets/team.jpg             - https://fizerdentistry.com/images/Home%20page%20team%20photo2024.jpg (cropped to remove the burned-in caption)
+assets/dr-wilson.jpg        - https://fizerdentistry.com/images/Dr.%20Jack%20Wilson2024.jpg (meetteam.htm)
+assets/dr-fizer.jpg         - https://fizerdentistry.com/images/Dr.%20Laura%20Fizer2024.jpg (meetteam.htm)
+assets/susie.jpg            - https://fizerdentistry.com/images/Susie-hygienist2024.jpg (meetteam.htm)
+assets/paige.jpg            - https://fizerdentistry.com/images/Paige-%20hygienist2024.jpg (meetteam.htm)
+assets/naila.jpg            - https://fizerdentistry.com/images/Naila-%20Expanded%20Duty%20Dental%20Assistant2024.jpg (meetteam.htm)
+assets/shena.jpg            - https://fizerdentistry.com/images/Shena-%20Insurance%20and%20Billing%20Coordinator2024.jpg (meetteam.htm)
+assets/drs-together.jpg     - https://fizerdentistry.com/images/DrsSedationPage2019.jpg (sedation.htm; cropped to remove caption)
+assets/office-door.jpg      - https://fizerdentistry.com/images/OTdoor.jpg (tour.htm)
+assets/office-reception.jpg - https://fizerdentistry.com/images/OTreception.jpg (tour.htm)
+assets/office-op1.jpg       - https://fizerdentistry.com/images/OfficeTourPage01_2024.jpg (tour.htm)
+assets/office-op2.jpg       - https://fizerdentistry.com/images/OfficeTourPage04_2024.jpg (tour.htm)
+assets/office-photos.jpg    - https://fizerdentistry.com/images/OTfish.jpg (tour.htm)
+assets/office-hall.jpg      - https://fizerdentistry.com/images/OThall.jpg (tour.htm)
+assets/smile-BondingBefore.jpg, smile-BondingAfter.jpg - https://fizerdentistry.com/images/BondingBefore.jpg, https://fizerdentistry.com/images/BondingAfter.jpg (cosmetic.htm)
+assets/smile-200728Before.jpg, smile-200728After.jpg   - https://fizerdentistry.com/images/SmileGallery200728Before.jpg, https://fizerdentistry.com/images/SmileGallery200728After.jpg (beforeandafter.htm)
+assets/og.jpg               - composed from team.jpg + logo.png
+Lotus line motif: inline SVG drawn for this preview, inspired by their logo.
+Fonts: Urbanist, Source Serif 4 (Google Fonts, OFL).
+Not used: OfficeTourPage07.jpg (Baptist Health sign = another company's signage), OfficeTourPage09_2024.jpg (building showing street number), LouisvilleMag.jpg (2011 magazine cover), Family2020.jpg (Dr. Fizer's personal family photo).

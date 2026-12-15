@@ -1,0 +1,17 @@
+All photos are Applegate Family Dentistry's own, downloaded from their current website (http://www.applegatefamilydentist.com/). No stock images used.
+Base: http://www.applegatefamilydentist.com/wp-content/uploads
+
+assets/office-exterior.jpg   - office building, home page: /2014/09/10351381_678062942242869_5555060725647855012_n1.jpg
+assets/dr-greg-applegate.jpg - Dr. Greg Applegate, Our Staff page: /2014/09/10698601_10203945667657066_750071977112191637_n.jpg
+assets/madison.jpg           - Madison, Our Staff page: /2025/07/IMG_0790-scaled.jpg
+assets/tasha.jpg             - Tasha, Our Staff page: /2014/09/unnamed-2.jpg
+assets/dejuania.jpg          - DeJuania, Our Staff page (cropped to remove a collage-app watermark): /2014/09/IMG_5720.jpg
+assets/ellexsis.jpg          - Ellexsis, Our Staff page: /2025/07/IMG_7617-1-scaled.jpeg
+assets/front-desk.jpg (014), waiting-room.jpg (015), lobby.jpg (016), entry.jpg (017), coffee-bar.jpg (018), hallway.jpg (019),
+guest-room-1.jpg (020), guest-room-2.jpg (021), guest-room-3.jpg (022), consult-room.jpg (024)
+                             - Facilities page slideshow: /2014/09/0NN.jpg
+assets/smile-before.jpg      - blog post "Check out our AMAZING transformation!" (Mar 31 2016): /2016/03/IMG_7802.jpg (cropped)
+assets/smile-after.jpg       - same post: /2016/03/4.jpg
+assets/og.jpg                - composed for this preview from office-exterior.jpg
+Apple mark in header: simple SVG drawn for this preview (nod to their apple logo).
+Fonts: Bricolage Grotesque, Public Sans, Literata (Google Fonts, OFL).

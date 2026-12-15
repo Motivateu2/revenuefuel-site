@@ -1,0 +1,14 @@
+Zemencik Family Dental preview: image credits
+All photos are the practice's own, downloaded from their current website (http://zemencik.com/). No stock images used.
+
+assets/building.jpg        Storefront photo (IMG_2251.JPG) from the home page http://zemencik.com/ ; resized to 1600px, street number on the door blurred.
+assets/doctors.jpg         Portrait of James F Zemencik DMD and Michelle Haja Zemencik DMD (IMG_1409.JPG) from http://zemencik.com/about/
+assets/stanley-cup-2016.jpg  The doctors with the Stanley Cup ("2016 Stanley Cup.jpg") from http://zemencik.com/about/
+assets/office-1416.jpg     Waiting area (img_1416.jpg) from the Photos gallery http://zemencik.com/photos/
+assets/office-1418.jpg     Front desk (img_1418.jpg) from http://zemencik.com/photos/
+assets/office-1419.jpg     Treatment room (img_1419.jpg) from http://zemencik.com/photos/
+assets/office-1423.jpg     Treatment room (img_1423.jpg) from http://zemencik.com/photos/
+assets/og.jpg              Built from assets/building.jpg with text overlay (Revenue Fuel).
+
+Fonts: Newsreader and Figtree via Google Fonts (SIL Open Font License).
+New patient form links point to the practice's own PDFs on zemencik.com.

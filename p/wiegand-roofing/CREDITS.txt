@@ -1,0 +1,15 @@
+Wiegand Roofing preview: image credits
+
+All photos are from Wiegand Roofing's own website (http://www.wiegandroofing.com/). No stock photos are used.
+- assets/logo.png: http://www.wiegandroofing.com/Wiegand%20Roofing%20Logo.png (white background made transparent and trimmed)
+- assets/trucks.jpg: http://www.wiegandroofing.com/ResizedImage951374111339229Wbrsz.jpg (home page, fleet of red trucks)
+- assets/truck-door.jpg: http://www.wiegandroofing.com/0717131950aWebRsz.jpg (home page)
+- assets/shop-sign.jpg: http://www.wiegandroofing.com/0717131812WebRsz.jpg (home page)
+- assets/yard-sign.jpg: http://www.wiegandroofing.com/Wiegand%20Roofing%20Sign.jpg (home page)
+- assets/yard-sign-roadside.jpg: http://www.wiegandroofing.com/AUT_0231.jpg (Services page)
+- assets/shingle-roof-2.jpg, assets/shingle-roof-3.jpg:
+  http://www.wiegandroofing.com/House%20Image%202.jpg and House%20Image%203.jpg (About Us page). Captioned only as "Shingle roofs, from the Wiegand Roofing website";
+  NOT claimed as Wiegand jobs (they may be Owens Corning marketing images).
+- assets/og.jpg: composed from logo.png and trucks.jpg.
+- Background shingle-course texture: CSS/SVG drawn in the page, no image.
+Fonts: Saira Condensed and Libre Franklin (Google Fonts, SIL Open Font License).

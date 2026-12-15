@@ -1,0 +1,12 @@
+All images are the practice's own, downloaded from http://smithelliottdental.com/ on 2026-12-15. No stock images used.
+assets/logo.png        - images/logo02.jpg (site header logo)
+assets/team.jpg        - images/office.jpg (team photo, office.html)
+assets/dr-smith.jpg    - images/DrTom.jpg (drsmith.html)
+assets/dr-elliott.jpg  - images/DrElliott.jpg (drelliott.html)
+assets/regina.jpg, kelly.jpg, caitlyn.jpg, cindy.jpg, mindy.jpg, vickie.jpg, julie.jpg, karen.jpg, laura.jpg, maryann.jpg, susan.jpg - images/<name>200.jpg (staff.html)
+assets/office-1.jpg    - images/office01.jpg (waiting room, office.html)
+assets/office-2.jpg    - images/office02.jpg (kids corner, office.html)
+assets/office-3.jpg    - images/office03.jpg (treatment room, office.html)
+assets/building.jpg    - crop of images/big_image2c.jpg (home page banner: window sign; street number cropped out)
+assets/og.jpg          - composed from team.jpg plus text
+Fonts: Marcellus, Figtree (Google Fonts, SIL OFL).

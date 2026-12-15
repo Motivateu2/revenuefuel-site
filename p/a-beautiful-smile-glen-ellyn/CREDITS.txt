@@ -1,0 +1,20 @@
+A Beautiful Smile (Glen Ellyn, IL) preview: image credits
+
+THEIRS (from their own website)
+- assets/dr-mccarthy.jpg  Portrait of Dr. Declan McCarthy, 225x323 original, never shown above ~1.3x.
+  Source: http://abeautifulsmile.org/mediac/450_0/media/780afbc9b1f83366ffff8240ffffe906.jpg (on http://abeautifulsmile.org/21722.html "Meet Declan McCarthy")
+  Used in: hero (desktop card / mobile chip), Meet your dentist, team strip, og.jpg.
+
+STOCK (Unsplash License, https://unsplash.com/license). Background/texture only; NOT their office, people or work.
+- assets/bg-interior.jpg  Bright white interior with plants, no people. images.unsplash.com/photo-1519710164239-da123dc03ef4
+  Used as a faint tinted texture behind the hero, the Location card and og.jpg.
+- assets/plant.jpg  Potted plant on white. images.unsplash.com/photo-1501004318641-b39e6451bec6
+  Faint decoration in the Treatments section.
+
+GENERATED
+- assets/og.jpg  1200x630, composed with Pillow from the images above plus text.
+- Header logo mark: a simple SVG smile-in-a-circle drawn for this preview (their site has no logo file, only a template banner).
+
+SCREENSHOTS
+- before-mobile.png / before-desktop.png: headless Chrome captures of http://abeautifulsmile.org/ on 2026-12-15.
+- compare.jpg: before-mobile.png (left) vs preview-mobile.png (right), top ~1.6 phone screens.

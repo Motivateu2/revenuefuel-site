@@ -1,0 +1,32 @@
+Peters' Roofing preview: image credits
+
+All photos below are Peters' Roofing's own images, downloaded from their current website
+(GoDaddy Website Builder, hosted on nebula.wsimg.com), resized to max 1600px. No stock images are used.
+
+From the home page slideshow, http://www.petersroofingohio.com/
+  assets/job-steel-chalet.jpg   (hero, og.jpg, gallery)
+  assets/job-colonial.jpg
+  assets/job-aerial-cupola.jpg
+  assets/job-farmhouse.jpg
+  assets/job-dormers.jpg
+  assets/job-stone-gables.jpg
+  assets/shingle-detail.jpg
+  assets/job-brick-ranch.jpg
+  assets/job-black-steel.jpg
+  assets/job-black-wide.jpg
+  assets/job-aerial-steel.jpg
+  assets/job-stone-manor.jpg
+  assets/job-brick-georgian.jpg
+  assets/job-courtyard.jpg
+  assets/chimney-flashing.jpg
+  assets/crew-on-roof.jpg       (crew tearing off a roof; the people are not named on their site)
+From the home page "Insurance claims" block:
+  assets/hail-damage.jpg (304x238 original, used small)
+From http://www.petersroofingohio.com/services.html
+  assets/flat-roof-coating.jpg (243x212 original, used as a card image)
+From http://www.petersroofingohio.com/contact.html
+  assets/truck.jpg (their lettered pickup, 432x300 original)
+
+assets/og.jpg: composed from job-steel-chalet.jpg with text.
+Not used: Owens Corning, CertainTeed and BBB badge logos (trademarks; credentials shown as text only).
+Fonts: Barlow Condensed and Figtree, Google Fonts (SIL Open Font License).

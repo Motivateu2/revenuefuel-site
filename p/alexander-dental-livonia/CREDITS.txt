@@ -1,0 +1,14 @@
+Alexander Dental PC preview: image credits
+
+All photos are the practice's own, downloaded from https://www.alexanderpc.com/ (GoDaddy image host nebula.wsimg.com):
+- assets/building.jpg: office exterior (home + about pages, id 7ae65707...), cropped, house number blurred, 2x resize
+- assets/front-desk.jpg: front desk (home page, id 2f7a3d24...)
+- assets/operatory-1.jpg: treatment room (home/about, id 016730c1...)
+- assets/operatory-2.jpg: treatment room (home, id 25d2da1d...)
+- assets/waiting-room.jpg: waiting room (about, id bf16c389...)
+- assets/no-cavity-club.jpg: "No Cavity Club" wall (home, id cb80261a...)
+- assets/xray-room.jpg: X-ray room (services, id e530cc32...)
+- assets/og.jpg: composed from building.jpg + front-desk.jpg
+
+No stock photos. Their site shows no photos of people; the team is shown by name with initials.
+Fonts: Young Serif, Albert Sans (Google Fonts, OFL). Icons: inline SVG drawn for this page.

@@ -1,0 +1,15 @@
+All photos are the practice's own, from http://www.angelabetharmsteaddds.com/ (cropped to remove the old gold frames). No stock images used.
+assets/team-group.png      <- Image/Group_S_Break/Gruop_Layout_creater_01-03.png (three strips stacked back into one cutout; home page)
+assets/team-beth.jpg       <- Image/MS/Beth.jpg (Dr. Angela Beth Armstead, AboutUs.html)
+assets/team-shelley.jpg    <- Image/MS/Shelley.jpg (Shelley McKinney, RDH, BS)
+assets/team-leslie.jpg     <- Image/MS/Leslie.jpg (Lesley Cruickshank, RDH, BS)
+assets/team-debbie.jpg     <- Image/MS/Debbie.jpg (Debbie Mays, CDA)
+assets/team-jennifer.jpg   <- Image/MS/Jennifer.jpg (Jennifer Siders, CDA)
+assets/team-angi.jpg       <- Image/MS/Angi.jpg (Angi Cossin)
+assets/chairside-model.jpg <- Image/WebPhoto_Technology_II.jpg (DentalTopics.html)
+assets/operatory-xray.jpg  <- Image/WebPhoto_DRA_II.jpg (Technology.html)
+assets/hygiene-visit.jpg   <- Image/AboutUs_1.png
+assets/treatment-room.jpg  <- Image/information_1.png
+assets/office-exterior.jpg <- Image/Office.png (contact.html)
+assets/og.jpg              <- composed from team-group.png plus text
+Fonts: Spectral, Outfit, Playfair Display (Google Fonts, OFL).

@@ -1,0 +1,20 @@
+Image credits: Melissa Mullane Padgett, DDS preview
+
+All photos belong to the practice and come from its current website, https://www.melissapadgettdental.com/
+No stock photos are used anywhere on the page.
+
+assets/logo.png: cropped from https://www.melissapadgettdental.com/images/header.jpg (background made transparent)
+assets/team/dr-melissa.jpg: https://www.melissapadgettdental.com/images/content-image-about.jpg (About page, alt "Dr. Melissa")
+assets/team/*.jpg (34 headshots): https://www.melissapadgettdental.com/images/staff/<same filename> (About page, each beside the person's name)
+  andrea, megan, nania (Dr. Naina Navalgund), drorly, lauren, mandy, ashley, renee, kasey, georgie, maddy, lacey,
+  amber, kristin, christina, carrie, harley, kayla, jamie (Jamie S), saniya, alicia, jamiem (Jamie M), kirstie, brelyn,
+  alex (Alexa), lauren2 (Lauren, Office Manager), yahsminn, kara, nicole, abby, nancy, kristen, natalie, kari
+assets/office/news-room-1..10.jpg: https://www.melissapadgettdental.com/images/news-room-N.jpg (News page, themed rooms)
+assets/office/news.jpg, news1.jpg, news2.jpg, news3.jpg: https://www.melissapadgettdental.com/images/content-image-news*.jpg (News page)
+assets/office/news-squishy-fishy2.jpg: News page (Katie demonstrating the Isolite)
+assets/office/news-nitrous-mask-1.jpg: News page (Katie, age 7, wearing the nitrous nose)
+assets/office/first-visit-knee-to-knee.jpg: First Visit page (downloaded, not used on the page)
+assets/og.jpg: composed by Revenue Fuel from the logo and the headshots above
+
+Not used: the stock-style images on the Home, First Visit, Insurance, FAQs, Forms and Emergencies pages (content-image-*.jpg), since they don't appear to show the practice's own people.
+Fonts: Baloo 2 and Nunito Sans (Google Fonts, SIL Open Font License).

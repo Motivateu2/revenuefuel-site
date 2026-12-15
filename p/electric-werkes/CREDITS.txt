@@ -1,0 +1,23 @@
+Electric Werkes preview: image credits
+
+All images below are Electric Werkes' own photos, downloaded from their current site http://www.electricwerkes.com/ (Dec 15, 2026). No stock images are used.
+
+assets/logo.jpg          <- http://www.electricwerkes.com/Ltd_logo_op_640x97b.jpg (their logo)
+assets/truck.jpg         <- http://www.electricwerkes.com/Trunck_Side1small.jpg (home page, their service van)
+assets/crew-fixture.jpg  <- http://www.electricwerkes.com/files/Photos/Action_Photo2.jpg (Details page)
+assets/crew-panel.jpg    <- http://www.electricwerkes.com/files/Photos/Panel_Check.jpg (Details page)
+assets/crew-consult.jpg  <- http://www.electricwerkes.com/files/Photos/Sale_Photo1.jpg (Details page)
+assets/airplane-fan.jpg  <- http://www.electricwerkes.com/files/Photos/Air_Plane_Fan_001.jpg (Residential page)
+assets/car-lights.jpg    <- http://www.electricwerkes.com/files/Photos/Car_lites2.jpg (Residential page)
+assets/garage-shop.jpg   <- http://www.electricwerkes.com/files/Photos/Garage.jpg (Residential page)
+assets/woodshop.jpg      <- http://www.electricwerkes.com/files/Photos/Woodshop.jpg (Residential page)
+assets/motor.jpg         <- http://www.electricwerkes.com/files/Photos/New_Siemens_Motor.jpg (Industrial page)
+assets/slate-lite.jpg    <- http://www.electricwerkes.com/files/Photos/Slate_lite.jpg (Lite Werkes page)
+assets/tri-lamp.jpg      <- http://www.electricwerkes.com/files/Photos/Tri_Lamp2.jpg (Lite Werkes page)
+assets/lite-head.jpg     <- http://www.electricwerkes.com/files/Photos/head.jpg (Lite Werkes page)
+assets/cable-lights.jpg  <- http://www.electricwerkes.com/files/Photos/cable_lights1_005.jpg (Lite Werkes page)
+assets/kids-room.jpg     <- http://www.electricwerkes.com/files/Photos/Kids_room_010.jpg (Lite Werkes page)
+assets/og.jpg            composed from logo.jpg + truck.jpg (above)
+
+Not used on purpose: manufacturer/vendor logos and product shots on their old site (Casablanca, Leviton, Lutron, Broan, Decora, PowerTran, Nordson, Rockwell, Siemens logo art, ASI, BTM, Sys-T-Mation, Technitron, WTC robot/transformer/power-supply catalog images, Kuka sealer, exit-light and fluorescent product photos) and Cat_lite.jpg (artwork of a cartoon-style character).
+Fonts: Archivo, Public Sans, IBM Plex Mono (Google Fonts, OFL).

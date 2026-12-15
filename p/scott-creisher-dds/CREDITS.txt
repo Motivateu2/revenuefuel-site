@@ -1,0 +1,10 @@
+Scott A. Creisher, DDS preview: image credits
+
+Their images: none used. The current site (lancasterdentistpa.com) has no photos of the doctor, team or office; its banner photos are stock models and its smile gallery is the web vendor's generic set, so neither was used. Team shown by name only (from team.htm). "SC" monogram is a typographic mark drawn in CSS, not their logo.
+
+Stock (Unsplash License, backgrounds/texture only, not presented as their office or work):
+- assets/bg-field.jpg  Wheat field at sunrise, images.unsplash.com/photo-1500382017468-9049fed747ef. Darkened hero background; also base of og.jpg.
+- assets/bg-plant.jpg  Potted plant on white, images.unsplash.com/photo-1501004318641-b39e6451bec6. Faint circle texture behind Reviews.
+- assets/og.jpg  Composed from bg-field.jpg + text (rendered locally).
+
+Fonts: Brygada 1918, Be Vietnam Pro, Playfair Display (Google Fonts, OFL).

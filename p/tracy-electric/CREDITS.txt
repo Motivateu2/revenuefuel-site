@@ -1,0 +1,22 @@
+Tracy Electric Service preview: image credits
+
+THEIR OWN IMAGES (downloaded from their current site, http://www.tracyelectric.com/)
+- assets/logo.png             Tracy Electric light-bulb logo. http://www.tracyelectric.com/images/tracy%20electric%20logo%20v2%20red%20trans.png
+- assets/motor-rewind-1.jpg   Motor rewind, their motor shop page. http://www.tracyelectric.com/Motorshop/Repair1.jpg (182x243, shown small)
+- assets/motor-repair-2.jpg   Motor rotor work. http://www.tracyelectric.com/Motorshop/Repair2.jpg (252x189)
+- assets/motor-repair-3.jpg   Motor shop work. http://www.tracyelectric.com/Motorshop/Repair3.jpg (253x190)
+- assets/ductwork-1.jpg       Duct/sheet-metal work, their HVAC page. http://www.tracyelectric.com/hvac/tek1.jpg (178x199)
+- assets/ductwork-2.jpg       Duct fabrication, their HVAC page. http://www.tracyelectric.com/hvac/tek2.jpg (151x113)
+- assets/rotary-closed.jpg    TP rotary converter. http://www.tracyelectric.com/tpelectric/Closed%20Rotary%20Converter%20Black%20Background.jpg
+- assets/rotary-open.jpg      TP rotary converter, open. http://www.tracyelectric.com/tpelectric/Open%20Rotary%20Converter%20Black%20Background.jpg
+- assets/static-closed.jpg    TP static converter. http://www.tracyelectric.com/tpelectric/Closed%20Static%20Converter%20White%20Background.jpg
+- assets/static-open.jpg      TP static converter, open. http://www.tracyelectric.com/tpelectric/Open%20Static%20Converter%20White%20Background.jpg
+
+STOCK (Unsplash License, https://unsplash.com/license). Mood/background only. NOT Tracy Electric's work, crew or customers.
+- assets/hero-lines.jpg       Power lines over flat farmland at sunset. https://images.unsplash.com/photo-1473341304170-971dccb5ac1e (hero background, darkened; og.jpg background)
+- assets/bg-insulators.jpg    Electrical insulators on a power transformer. https://unsplash.com/photos/electrical-insulators-on-power-transformer-dR3Fb6dBEc0 (images.unsplash.com/photo-1509390221805-d1c887a72a00). Grayscale, darkened, 16% opacity texture behind the converter sizer.
+
+GENERATED
+- assets/og.jpg               1200x630 share image: their logo + hero-lines.jpg background + text, built with Pillow.
+
+FONTS: Barlow Condensed, Barlow, IBM Plex Mono (Google Fonts, SIL Open Font License).

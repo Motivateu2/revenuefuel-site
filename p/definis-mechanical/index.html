@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DeFinis Mechanical Contractors · Commercial Plumbing &amp; Site Utilities · Pittsburgh, PA</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="DeFinis Mechanical Contractors builds complete commercial plumbing systems and site utilities across western Pennsylvania.">
+<meta property="og:title" content="DeFinis Mechanical Contractors · Commercial Plumbing · Pittsburgh, PA">
+<meta property="og:description" content="Complete commercial plumbing systems and site utilities for western Pennsylvania projects, since October 2006.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/definis-mechanical/">
+<meta property="og:image" content="https://revenuefuel.ai/p/definis-mechanical/assets/og.jpg">
+<meta name="theme-color" content="#0e0f12">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0e0f12;--ink2:#1b1d22;--paper:#f2f0eb;--paper2:#e8e5de;--line:#d3cfc6;--red:#d3232c;--red2:#b01b23;--navy:#1f3577;--muted:#5d5f66;--disp:"Archivo",system-ui,sans-serif;--body:"IBM Plex Sans",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--body);overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--disp);font-stretch:112%;line-height:1.02;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.mono{font-family:var(--mono);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase}
+/* ribbon + nav */
+.ribbon{background:var(--ink);color:#d9d9dc;font:500 12px/1.35 var(--body);text-align:center;padding:7px 14px}
+.ribbon b{color:#fff;font-weight:600}
+.nav{position:sticky;top:0;z-index:40;background:rgba(242,240,235,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:66px}
+.nav img{height:42px;width:auto}
+.nav ul{display:none;list-style:none;margin:0;padding:0;gap:26px;font-weight:500;font-size:15px}
+.nav ul a{text-decoration:none}
+.nav ul a:hover{color:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:4px;font:700 16px/1 var(--disp);font-stretch:108%;letter-spacing:.01em;text-decoration:none;cursor:pointer;padding:17px 22px;transition:transform .15s,background .15s}
+.btn:active{transform:translateY(1px)}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 10px 24px -12px rgba(211,35,44,.8)}
+.btn-red:hover{background:var(--red2)}
+.btn-ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.btn-ink{background:var(--ink);color:#fff}
+.nav .btn{padding:11px 14px;font-size:14px}
+.ic{width:18px;height:18px;flex:none}
+/* hero */
+.hero{position:relative;background:var(--ink);color:#fff;overflow:hidden}
+.hero-img{position:absolute;inset:0}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:50% 60%;opacity:.9}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,15,18,.55) 0%,rgba(14,15,18,.25) 35%,rgba(14,15,18,.92) 78%,#0e0f12 100%)}
+.hero>.wrap{position:relative;z-index:2;padding:150px 0 34px}
+.tag{display:inline-flex;align-items:center;gap:9px;color:#fff;background:rgba(14,15,18,.55);border:1px solid rgba(255,255,255,.25);border-radius:3px;padding:7px 10px}
+.tag i{width:8px;height:8px;background:var(--red);border-radius:50%;box-shadow:0 0 0 4px rgba(211,35,44,.25)}
+.hero h1{font-size:clamp(40px,10.5vw,84px);font-weight:900;font-stretch:118%;margin:18px 0 16px;max-width:14ch}
+.hero h1 em{font-style:normal;color:#ff4b52}
+.hero p.lead{font-size:18px;line-height:1.5;color:#e4e4e7;max-width:34em;margin:0 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.cta .btn{flex:1 1 220px}
+.hero-cap{margin-top:26px;color:#a9abb2;display:flex;gap:8px;align-items:center}
+.hero-cap::before{content:"";width:22px;height:1px;background:#a9abb2}
+.specs{position:relative;z-index:2;border-top:1px solid rgba(255,255,255,.14);background:#0e0f12}
+.specs .wrap{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.spec{padding:20px 14px 20px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.spec:nth-child(odd){border-right:1px solid rgba(255,255,255,.1)}
+.spec:nth-child(even){padding-left:16px}
+.spec b{display:block;font:800 26px/1 var(--disp);font-stretch:115%;color:#fff;margin-bottom:6px}
+.spec span{font-size:13.5px;color:#b5b7bd;line-height:1.35;display:block}
+/* sections */
+section{padding:78px 0}
+.eyebrow{color:var(--red);display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--red)}
+h2{font-size:clamp(32px,7.6vw,54px);font-weight:850}
+.intro{color:var(--muted);max-width:40em;margin:16px 0 0}
+/* services */
+.svc-grid{display:grid;gap:18px;margin-top:38px}
+.svc{background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 20px 40px -32px rgba(14,15,18,.5)}
+.svc figure{margin:0;position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--paper2)}
+.svc figure img{width:100%;height:100%;object-fit:cover}
+.svc figure figcaption{position:absolute;left:10px;bottom:10px;background:rgba(14,15,18,.78);color:#fff;padding:5px 8px;border-radius:3px;font-size:11px}
+.svc .body{padding:24px 22px 26px}
+.svc .num{color:var(--red)}
+.svc h3{font-size:28px;font-weight:850;margin:8px 0 10px}
+.svc p{margin:0 0 16px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:7px;list-style:none;margin:0;padding:0}
+.chips li{font-size:14px;font-weight:500;padding:6px 10px;border:1px solid var(--line);border-radius:3px;background:var(--paper)}
+/* builder picker */
+.picker{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.picker::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:28px 28px;pointer-events:none}
+.picker .wrap{position:relative}
+.picker .intro{color:#b5b7bd}
+.types{display:flex;flex-wrap:wrap;gap:8px;margin:30px 0 26px}
+.types button{font:600 15px/1 var(--body);color:#fff;background:transparent;border:1.5px solid rgba(255,255,255,.28);border-radius:40px;padding:12px 16px;cursor:pointer;transition:.15s}
+.types button:hover{border-color:#fff}
+.types button[aria-pressed="true"]{background:var(--red);border-color:var(--red)}
+.ledger{border-top:1px solid rgba(255,255,255,.18)}
+.row{display:grid;grid-template-columns:34px 1fr;gap:4px 12px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.1);transition:opacity .25s,background .25s}
+.row .n{color:#7d8088;padding-top:3px}
+.row .p{font-weight:600;font-size:16px;line-height:1.35}
+.row .l{grid-column:2;color:#a9abb2;font-size:14px}
+.row.dim{opacity:.28}
+.row.hit{background:linear-gradient(90deg,rgba(211,35,44,.18),transparent 70%)}
+.row.hit .n{color:#ff6b70}
+.pick-note{min-height:28px;margin:0 0 18px;color:#fff;font-weight:500}
+.pick-note b{color:#ff6b70}
+.pick-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.pick-cta .btn{flex:1 1 220px}
+.ledger-more{display:none}
+.ledger.open .ledger-more{display:block}
+.toggle{background:none;border:0;color:#fff;font:600 15px var(--body);text-decoration:underline;text-underline-offset:4px;cursor:pointer;padding:16px 0 0}
+/* gallery */
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;margin:30px 0 14px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;font:600 14px/1 var(--body);border:1.5px solid var(--line);background:#fff;border-radius:3px;padding:11px 14px;cursor:pointer;color:var(--ink)}
+.tabs button[aria-selected="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.shots figure{margin:0;position:relative;border-radius:4px;overflow:hidden;background:var(--paper2);aspect-ratio:4/3}
+.shots figure:first-child{grid-column:1/-1;aspect-ratio:3/2}
+.shots img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.shots figure:hover img{transform:scale(1.03)}
+.shot-cap{display:flex;justify-content:space-between;gap:10px;margin-top:12px;color:var(--muted)}
+/* story */
+.story{background:var(--paper2)}
+.story-grid{display:grid;gap:34px}
+.story-photo{position:relative;border-radius:6px;overflow:hidden;aspect-ratio:4/3}
+.story-photo img{width:100%;height:100%;object-fit:cover}
+.story-photo span{position:absolute;left:10px;bottom:10px;background:rgba(14,15,18,.78);color:#fff;padding:5px 8px;border-radius:3px;font-size:11px}
+.timeline{list-style:none;margin:26px 0 0;padding:0;border-left:2px solid var(--ink)}
+.timeline li{position:relative;padding:0 0 20px 22px}
+.timeline li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;background:var(--paper2);border:2px solid var(--red);border-radius:50%}
+.timeline b{display:block;font-family:var(--disp);font-stretch:110%;font-size:19px;line-height:1.2;margin-bottom:2px}
+.timeline span{color:var(--muted);font-size:15.5px}
+blockquote{margin:30px 0 0;padding:26px 24px;background:var(--ink);color:#fff;border-radius:6px;position:relative}
+blockquote p{margin:0;font-size:18px;line-height:1.55}
+blockquote cite{display:block;margin-top:14px;font-style:normal;color:#ff6b70}
+/* creds + area */
+.creds{display:grid;gap:14px;margin-top:34px}
+.cred{background:#fff;border:1px solid var(--line);border-left:4px solid var(--red);border-radius:4px;padding:20px 20px}
+.cred b{font-family:var(--disp);font-stretch:110%;font-size:20px;display:block;line-height:1.2;margin-bottom:6px}
+.cred span{color:var(--muted);font-size:15px}
+.clients{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:28px;padding-top:22px;border-top:1px solid var(--line);font:800 17px/1.3 var(--disp);font-stretch:105%;color:#33353b}
+.clients .mono{width:100%;color:var(--muted);font-weight:500}
+.area-grid{display:grid;gap:26px;margin-top:34px}
+.towns{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.towns li{background:#fff;border:1px solid var(--line);border-radius:30px;padding:8px 14px;font-weight:500;font-size:15px}
+.towns li::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--navy);margin-right:8px;vertical-align:1px}
+.region{background:var(--navy);color:#fff;border-radius:6px;padding:26px 22px}
+.region h3{font-size:26px;margin-bottom:8px}
+.region p{margin:0;color:#d5dbef}
+/* contact */
+.contact{background:var(--ink);color:#fff}
+.contact .intro{color:#b5b7bd}
+.c-grid{display:grid;gap:14px;margin-top:30px}
+.c-card{display:block;text-decoration:none;border:1px solid rgba(255,255,255,.18);border-radius:6px;padding:22px 20px;transition:.15s}
+.c-card:hover{border-color:#fff}
+.c-card .mono{color:#a9abb2}
+.c-card b{display:block;font:800 clamp(24px,6.6vw,30px)/1.15 var(--disp);font-stretch:108%;margin-top:6px;word-break:break-word}
+.c-card b.em{font-size:clamp(16px,4.4vw,22px);font-stretch:96%;white-space:nowrap;word-break:normal}
+.c-card.red{background:var(--red);border-color:var(--red)}
+.c-card.red .mono{color:#ffd9db}
+footer{background:#08090b;color:#8d9097;font-size:14px;padding:30px 0 110px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;align-items:center}
+footer a{color:#fff}
+/* sticky call bar */
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1.35fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(14,15,18,.96);border-top:1px solid rgba(255,255,255,.12)}
+.callbar .btn{padding:15px 10px;font-size:15px}
+.callbar .btn-ghost{box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.4)}
+/* dialog */
+dialog{border:0;border-radius:8px;padding:0;width:min(520px,calc(100% - 24px));max-height:calc(100% - 24px);box-shadow:0 40px 80px -20px rgba(0,0,0,.6);color:var(--ink)}
+dialog::backdrop{background:rgba(14,15,18,.7)}
+.dlg-head{background:var(--ink);color:#fff;padding:20px 22px;display:flex;justify-content:space-between;align-items:start;gap:10px}
+.dlg-head h3{font-size:24px}
+.dlg-head button{background:none;border:0;color:#fff;font-size:28px;line-height:1;cursor:pointer;padding:0 4px}
+form.bid{padding:20px 22px 24px;display:grid;gap:12px}
+label{display:grid;gap:5px;font-size:13.5px;font-weight:600}
+input,select,textarea{font:400 16px var(--body);padding:12px;border:1.5px solid var(--line);border-radius:4px;background:#fff;color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--red);outline-offset:0;border-color:var(--red)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sent{display:none;padding:26px 22px 28px}
+.sent p{margin:0 0 16px;color:var(--muted)}
+@media (min-width:760px){
+  .nav ul{display:flex}
+  .nav img{height:48px}
+  .hero>.wrap{padding:110px 0 56px}
+  .hero h1{font-size:68px;max-width:17ch}
+  .cta .btn{flex:0 0 auto;min-width:240px}
+  .hero-img img{object-position:50% 80%}
+  .specs .wrap{grid-template-columns:repeat(4,1fr)}
+  .spec,.spec:nth-child(even){padding:26px 20px;border-right:1px solid rgba(255,255,255,.1);border-bottom:0}
+  .spec:first-child{padding-left:0}.spec:last-child{border-right:0}
+  .svc-grid{grid-template-columns:1.25fr 1fr 1fr}
+  .shots{grid-template-columns:repeat(4,1fr)}
+  .shots figure:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+  .story-grid{grid-template-columns:1fr 1.1fr;align-items:start}
+  .story-photo{position:sticky;top:96px;aspect-ratio:4/5}
+  .creds{grid-template-columns:repeat(3,1fr)}
+  .area-grid{grid-template-columns:1.4fr 1fr;align-items:start}
+  .c-grid{grid-template-columns:repeat(3,1fr)}
+  .callbar{display:none}
+  footer{padding-bottom:30px}
+  .ledger{columns:2;column-gap:40px}
+  .row{break-inside:avoid}
+  .ledger-more{display:block}
+  .toggle{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script src="/rf-track.js" defer></script>
+</head>
+<body>
+<div class="ribbon">Free preview built for DeFinis Mechanical Contractors by Revenue Fuel · Not live yet</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="#top" aria-label="DeFinis Mechanical Contractors home"><img src="assets/dmc-logo.png" alt="DMC · DeFinis Mechanical Contractors" width="700" height="330"></a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn btn-red" href="tel:4127618300"><svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>(412) 761-8300</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="hero-img"><img src="assets/hero-mellon-night.jpg" alt="Mellon Square fountains lit at night in downtown Pittsburgh" width="1200" height="800"></div>
+  <div class="wrap">
+    <span class="tag mono"><i></i>Commercial plumbing · Site utilities</span>
+    <h1>Plumbing systems for <em>western Pennsylvania</em> builds.</h1>
+    <p class="lead">Complete commercial plumbing and underground site utilities for hospitals, schools, labs, offices, hotels and green buildings. Work built to exceed industry standards.</p>
+    <div class="cta">
+      <a class="btn btn-red" href="tel:4127618300"><svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Call (412) 761-8300</a>
+      <button class="btn btn-ghost" type="button" data-open>Invite us to bid</button>
+    </div>
+    <div class="hero-cap mono">Our project · Mellon Square fountains, Downtown Pittsburgh</div>
+  </div>
+  <div class="specs">
+    <div class="wrap">
+      <div class="spec"><b>2006</b><span>Founded in October 2006 in Pittsburgh</span></div>
+      <div class="spec"><b>Local 27</b><span>Founder came up through the Plumbers Local Union 27 apprenticeship</span></div>
+      <div class="spec"><b>LBC</b><span>Living Building Challenge plumbing at Phipps Conservatory</span></div>
+      <div class="spec"><b>DOT</b><span>On Columbia Gas of PA's DOT-qualified plumbers list</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="eyebrow mono">What we build</div>
+    <h2>Two scopes. Done complete.</h2>
+    <p class="intro">For general contractors, facility managers and building owners who need one plumbing contractor to carry a system from the street to the fixture.</p>
+    <div class="svc-grid">
+      <article class="svc">
+        <figure><img src="assets/noble-2.jpg" alt="Multi-story office building at Southpointe" loading="lazy" width="1200" height="800"><figcaption class="mono">Noble Energy · Southpointe</figcaption></figure>
+        <div class="body">
+          <span class="num mono">01 · Commercial plumbing systems</span>
+          <h3>Complete plumbing systems</h3>
+          <p>Full building plumbing for many kinds of projects, including:</p>
+          <ul class="chips"><li>Hospitals</li><li>Schools</li><li>Office buildings</li><li>Apartments</li><li>Laboratories</li><li>Renovations</li><li>Hotels</li><li>Restaurants</li><li>Strip malls</li></ul>
+        </div>
+      </article>
+      <article class="svc">
+        <figure><img src="assets/phipps-site-utilities.jpg" alt="Open trench and site utility work in progress at Phipps" loading="lazy" width="1600" height="1200"><figcaption class="mono">Site work · Phipps</figcaption></figure>
+        <div class="body">
+          <span class="num mono">02 · Site utilities</span>
+          <h3>Underground site utilities</h3>
+          <p>The lines that feed the building, run and tied in:</p>
+          <ul class="chips"><li>Underground water</li><li>Sanitary</li><li>Storm</li><li>Natural gas</li></ul>
+        </div>
+      </article>
+      <article class="svc">
+        <figure><img src="assets/frick-cistern.jpg" alt="Rainwater cistern at the Frick Environmental Center" loading="lazy" width="1200" height="800"><figcaption class="mono">Frick Environmental Center</figcaption></figure>
+        <div class="body">
+          <span class="num mono">03 · Environmental green projects</span>
+          <h3>Green building plumbing</h3>
+          <p>Plumbing for sustainable building projects, including:</p>
+          <ul class="chips"><li>Living Building Challenge</li><li>Storm water harvesting</li></ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="picker" id="projects">
+  <div class="wrap">
+    <div class="eyebrow mono">Completed projects</div>
+    <h2>What are you building?</h2>
+    <p class="intro">Pick your project type to see the jobs we've completed like it. Then send us the bid.</p>
+    <div class="types" role="group" aria-label="Project type">
+      <button type="button" data-type="all" aria-pressed="true">All projects</button>
+      <button type="button" data-type="hospital" aria-pressed="false">Hospitals</button>
+      <button type="button" data-type="school" aria-pressed="false">Schools</button>
+      <button type="button" data-type="lab" aria-pressed="false">Laboratories</button>
+      <button type="button" data-type="office" aria-pressed="false">Office buildings</button>
+      <button type="button" data-type="hotel" aria-pressed="false">Hotels</button>
+      <button type="button" data-type="food" aria-pressed="false">Restaurants</button>
+      <button type="button" data-type="green" aria-pressed="false">Green buildings</button>
+      <button type="button" data-type="site" aria-pressed="false">Site utilities</button>
+      <button type="button" data-type="apartments" aria-pressed="false">Apartments</button>
+      <button type="button" data-type="reno" aria-pressed="false">Renovations</button>
+      <button type="button" data-type="strip" aria-pressed="false">Strip malls</button>
+    </div>
+    <p class="pick-note" id="pickNote" aria-live="polite">27 completed projects from our list, in and around Pittsburgh.</p>
+    <div class="ledger" id="ledger"></div>
+    <button class="toggle" type="button" id="more">Show all projects</button>
+    <div class="pick-cta">
+      <button class="btn btn-red" type="button" data-open id="pickBid">Invite us to bid</button>
+      <a class="btn btn-ghost" href="tel:4127618300">Call (412) 761-8300</a>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <div class="eyebrow mono">Project gallery</div>
+    <h2>Our work, on site.</h2>
+    <p class="intro">Photos from DMC projects around Pittsburgh and Southpointe.</p>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="shots" id="shots"></div>
+    <div class="shot-cap mono"><span id="shotName"></span><span id="shotLoc"></span></div>
+  </div>
+</section>
+
+<section class="story" id="about">
+  <div class="wrap story-grid">
+    <div class="story-photo"><img src="assets/meadows.jpg" alt="Multi-level concrete structure under construction on a DMC job" loading="lazy" width="1600" height="1200"><span class="mono">DMC job site</span></div>
+    <div>
+      <div class="eyebrow mono">About DMC</div>
+      <h2>A plumber's son who built a contractor.</h2>
+      <p class="intro">Craig DeFinis was born and raised in Bellevue, PA, the son of a plumber of 55 years. He spent 24 years in the field before starting his own company.</p>
+      <ol class="timeline">
+        <li><b>Plumbers Local Union 27</b><span>After Northgate High School, Craig attended CCAC and the Local 27 apprenticeship program.</span></li>
+        <li><b>24 years in the trade</b><span>Journeyman plumber, foreman, outside superintendent, project manager, draftsman and division manager.</span></li>
+        <li><b>October 2006</b><span>Craig created DeFinis Mechanical Contractors.</span></li>
+        <li><b>One employee to as many as 18</b><span>Growth over the company's first ten years, on work known throughout western Pennsylvania.</span></li>
+      </ol>
+      <blockquote>
+        <p>"Our mission is to insure quality, service, and value in all areas of mechanical construction. We will strive to create and maintain a bond based on integrity, respect, and professionalism."</p>
+        <cite class="mono">DMC mission statement</cite>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="area">
+  <div class="wrap">
+    <div class="eyebrow mono">Credentials &amp; reach</div>
+    <h2>Where we've built.</h2>
+    <div class="creds">
+      <div class="cred"><b>Est. October 2006</b><span>DeFinis Mechanical Contractors LLC, Pittsburgh, PA.</span></div>
+      <div class="cred"><b>Columbia Gas DOT-qualified</b><span>Listed on Columbia Gas of Pennsylvania's DOT-qualified plumbers list (December 2026).</span></div>
+      <div class="cred"><b>Union-trained leadership</b><span>Founder trained through the Plumbers Local Union 27 apprenticeship.</span></div>
+    </div>
+    <div class="area-grid">
+      <div>
+        <p class="intro" style="margin:0 0 16px">Completed projects in and around:</p>
+        <ul class="towns"><li>Downtown Pittsburgh</li><li>Oakland</li><li>Southpointe</li><li>Cranberry</li><li>Kennedy Township</li><li>Leetsdale</li><li>Export</li><li>Bridgeville</li></ul>
+      </div>
+      <div class="region"><h3>Western Pennsylvania</h3><p>A mechanical contracting company serving the western Pennsylvania area from Pittsburgh.</p></div>
+    </div>
+    <div class="clients"><span class="mono">Clients include</span><span>Phipps</span><span>Crown Castle</span><span>Noble Energy</span><span>Bridgeville Public Library</span><span>Petersen Events Center</span></div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="eyebrow mono">Contact</div>
+    <h2>Bidding a project? Talk to DMC.</h2>
+    <p class="intro">Send drawings, a scope or a bid date. We'll take it from there.</p>
+    <div class="c-grid">
+      <a class="c-card red" href="tel:4127618300"><span class="mono">Call the office</span><b>(412) 761-8300</b></a>
+      <a class="c-card" href="mailto:craig@definismechanical.com"><span class="mono">Email</span><b class="em">craig@definismechanical.com</b></a>
+      <button class="c-card" type="button" data-open style="background:none;color:#fff;text-align:left;font:inherit;cursor:pointer;width:100%"><span class="mono">Bid invitation</span><b>Send project details →</b></button>
+    </div>
+    <p class="intro" style="margin-top:26px">Pittsburgh, PA · Serving western Pennsylvania</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© DeFinis Mechanical Contractors LLC · Pittsburgh, PA</span>
+    <a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-red" href="tel:4127618300"><svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Call (412) 761-8300</a>
+  <button class="btn btn-ghost" type="button" data-open>Invite to bid</button>
+</div>
+
+<dialog id="dlg" aria-labelledby="dlgTitle">
+  <div class="dlg-head"><div><span class="mono" style="color:#ff6b70">Bid invitation</span><h3 id="dlgTitle">Tell us about the project</h3></div><button type="button" aria-label="Close" data-close>&times;</button></div>
+  <form class="bid" id="bidForm">
+    <div class="two"><label>Your name<input name="name" autocomplete="name" required></label><label>Company<input name="company" autocomplete="organization"></label></div>
+    <label>Project type<select name="type" id="typeSel"><option>Hospital</option><option>School</option><option>Laboratory</option><option>Office building</option><option>Hotel</option><option>Restaurant</option><option>Green building</option><option>Site utilities</option><option>Apartments</option><option>Renovation</option><option>Strip mall</option><option>Other</option></select></label>
+    <div class="two"><label>Project location<input name="loc" placeholder="City or township"></label><label>Bid date<input name="date" type="date"></label></div>
+    <label>Phone or email<input name="contact" required></label>
+    <label>Scope / notes<textarea name="msg" rows="3"></textarea></label>
+    <button class="btn btn-red" type="submit">Send to DMC</button>
+  </form>
+  <div class="sent" id="sent"><h3 style="font-size:24px;margin-bottom:10px">This is a preview</h3><p>On the live site, this request goes straight to DeFinis Mechanical. Nothing was sent. To reach DMC today, call the office.</p><a class="btn btn-red" href="tel:4127618300" style="width:100%">Call (412) 761-8300</a></div>
+</dialog>
+
+<script>
+const P=[
+["The Hilton Gardens","Downtown Pittsburgh, PA",["hotel"]],
+["VA Hospital","Oakland, PA",["hospital"]],
+["Mellon Square Fountains","Downtown Pittsburgh, PA",[]],
+["Frick Environmental Center: Frick Park","Pittsburgh, PA",["green"]],
+["Frick Environmental Center: Site Utilities","Pittsburgh, PA",["site","green"]],
+["Allegheny County Jail","Pittsburgh, PA",[]],
+["26 on Brix (2600 East Carson Street)","Pittsburgh, PA",[]],
+["Victory Church","Cranberry, PA",[]],
+["Phipps Conservatory, Living Building Challenge","Pittsburgh, PA",["green"]],
+["ESI PA Pharmacy","",[]],
+["Crown Castle Office Building 2000","Southpointe, PA",["office"]],
+["Crown Castle Connector","Southpointe, PA",[]],
+["Town Square Office Building","Southpointe, PA",["office"]],
+["Howl at the Moon","Pittsburgh, PA",[]],
+["E.A. Fischione","Export, PA",[]],
+["2501 Three Crossings: Office Building","Pittsburgh, PA",["office"]],
+["Friendship Circle","Pittsburgh, PA",[]],
+["2555 Smallman Street","Pittsburgh, PA",[]],
+["Ohio Valley Hospital","Kennedy Township, PA",["hospital"]],
+["Bayer Area 700 & 800","",[]],
+["Nordstrom Rack","Pittsburgh, PA",[]],
+["Saks","Pittsburgh, PA",[]],
+["Aetna Cafeteria","Pittsburgh, PA",["food"]],
+["Leetsdale Industrial Park Building 180","Leetsdale, PA",[]],
+["Perry High School Science Labs","Pittsburgh, PA",["school","lab"]],
+["Suburban General Hospital","Pittsburgh, PA",["hospital"]],
+["Petersen Events Center: Food Court","Pittsburgh, PA",["food"]]];
+const SEL={hospital:"Hospital",school:"School",lab:"Laboratory",office:"Office building",hotel:"Hotel",food:"Restaurant",green:"Green building",site:"Site utilities",apartments:"Apartments",reno:"Renovation",strip:"Strip mall"};
+const ledger=document.getElementById('ledger'),note=document.getElementById('pickNote');
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function render(){let h='';P.forEach((p,i)=>{const r=`<div class="row" data-i="${i}"><span class="n mono">${String(i+1).padStart(2,'0')}</span><span class="p">${esc(p[0])}</span>${p[1]?`<span class="l">${p[1]}</span>`:''}</div>`;h+= i===8?'<div class="ledger-more">'+r:r});ledger.innerHTML=h+'</div>'}
+render();
+let cur='all';
+document.querySelectorAll('.types button').forEach(b=>b.addEventListener('click',()=>{
+  cur=b.dataset.type;document.querySelectorAll('.types button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  const rows=ledger.querySelectorAll('.row');let n=0;
+  rows.forEach(r=>{const t=P[r.dataset.i][2];const hit=cur!=='all'&&t.includes(cur);r.classList.toggle('hit',hit);r.classList.toggle('dim',cur!=='all'&&!hit);if(hit)n++});
+  if(cur==='all'){note.textContent='27 completed projects from our list, in and around Pittsburgh.';return}
+  const label=b.textContent;
+  if(n){note.innerHTML=`<b>${n}</b> completed ${SEL[cur].toLowerCase()} project${n>1?'s':''} highlighted below.`;ledger.classList.add('open');document.getElementById('more').textContent='Show fewer projects';
+    const first=ledger.querySelector('.row.hit');if(first&&window.innerWidth<760)first.scrollIntoView({behavior:'smooth',block:'center'})}
+  else note.innerHTML=`<b>${label}</b> are on our services list. Call or send the bid and ask about the work.`;
+}));
+document.getElementById('more').addEventListener('click',e=>{const o=ledger.classList.toggle('open');e.target.textContent=o?'Show fewer projects':'Show all projects'});
+/* gallery */
+const G=[
+["Mellon Square Park","Downtown Pittsburgh",["mellon-cascade","mellon-fountain","mellon-jets","mellon-pools","hero-mellon-night"]],
+["Phipps Conservatory","Oakland, Pittsburgh",["phipps-1","phipps-2","phipps-3","phipps-site-utilities"]],
+["Frick Environmental Center","Frick Park, Pittsburgh",["frick-1","frick-cistern-2","frick-fountain","frick-2","frick-cistern"]],
+["Crown Castle","Southpointe",["crown-2","crown-1"]],
+["Noble Energy","Southpointe",["noble-1","noble-2"]],
+["Southpointe Towncenter","Southpointe",["southpointe-1","southpointe-2","southpointe-3"]],
+["The Block Northway","Pittsburgh",["block-2","block-1","block-3"]],
+["Bridgeville","Bridgeville, PA",["bridgeville"]]];
+const DIR="assets"+"/";
+const tabs=document.getElementById('tabs'),shots=document.getElementById('shots');
+G.forEach((g,i)=>{const b=document.createElement('button');b.type='button';b.role='tab';b.textContent=g[0];b.setAttribute('aria-selected',i===0);b.onclick=()=>show(i);tabs.appendChild(b)});
+function show(i){const g=G[i];[...tabs.children].forEach((b,j)=>b.setAttribute('aria-selected',j===i));
+  shots.innerHTML=g[2].slice(0,5).map((s,k)=>`<figure><img src="${DIR}${s}.jpg" alt="${g[0]} project photo ${k+1}" loading="lazy"></figure>`).join('');
+  document.getElementById('shotName').textContent=g[0];document.getElementById('shotLoc').textContent=g[1]}
+show(0);
+/* dialog */
+const dlg=document.getElementById('dlg'),form=document.getElementById('bidForm'),sent=document.getElementById('sent');
+document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>{form.style.display='grid';sent.style.display='none';
+  if(SEL[cur])document.getElementById('typeSel').value=SEL[cur];
+  if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','')}));
+document.querySelector('[data-close]').onclick=()=>dlg.close();
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+form.addEventListener('submit',e=>{e.preventDefault();form.style.display='none';sent.style.display='block'});
+</script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+All photos are DeFinis Mechanical Contractors' own, downloaded from http://www.definismechanical.com/wp-content/uploads/ (still served live). No stock images used.
+assets/dmc-logo.png ........ 2025/10/Asset-5-100.jpg (white knocked out)
+assets/hero-mellon-night.jpg  photo-gallery/IMG_0647.jpg (Mellon Square Park)
+assets/mellon-cascade.jpg ... photo-gallery/IMG_0618.jpg
+assets/mellon-fountain.jpg .. photo-gallery/IMG_0584.jpg
+assets/mellon-jets.jpg ...... photo-gallery/IMG_0644.jpg
+assets/mellon-pools.jpg ..... photo-gallery/IMG_0446.jpg
+assets/phipps-1/2/3.jpg ..... photo-gallery/IMG_0758, IMG_0761, IMG_0755 (Phipps Conservatory)
+assets/phipps-site-utilities.jpg 2016/01/Phipps4.jpg
+assets/frick-1.jpg .......... photo-gallery/IMG_0365 (Frick Environmental Center)
+assets/frick-cistern.jpg .... photo-gallery/IMG_0337
+assets/frick-cistern-2.jpg .. photo-gallery/IMG_0339
+assets/frick-fountain.jpg ... photo-gallery/IMG_0344
+assets/frick-2.jpg .......... photo-gallery/IMG_0348
+assets/crown-1/2.jpg ........ photo-gallery/IMG_0690, IMG_0694 (Crown Castle)
+assets/noble-1/2.jpg ........ photo-gallery/IMG_0745, IMG_0753 (Noble Energy)
+assets/southpointe-1/2/3.jpg  photo-gallery/IMG_0737, IMG_0741, IMG_0730 (Southpointe Towncenter)
+assets/block-1/2/3.jpg ...... photo-gallery/IMG_0516 (1), IMG_0520 (1), IMG_0530 (1) (The Block - Northway)
+assets/bridgeville.jpg ...... 2017/09/Bridgeville2B_Slide.jpg
+assets/meadows.jpg .......... 2016/01/Meadows8.jpg
+assets/og.jpg ............... composite of IMG_0647 + their logo
+Fonts: Archivo, IBM Plex Sans, IBM Plex Mono (Google Fonts, OFL).

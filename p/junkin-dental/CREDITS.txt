@@ -1,0 +1,6 @@
+Junkin Dental Associates preview: image credits
+- assets/jda-logo.png: their JDA logo, from http://junkindental.com/images/jda-logo.png
+- assets/office-sign.jpg: their office sign photo, from http://junkindental.com/images/junkin-dental-associates-sign.gif (cropped above the street number)
+- assets/readers-choice.jpg: Montgomery Media Reader's Choice badge as shown on their site, from http://junkindental.com/images/montgomery-media-readers-choice.gif
+- assets/og.jpg: composed from their logo and sign photo
+No stock images used. Fonts: EB Garamond and Instrument Sans (Google Fonts, SIL Open Font License).

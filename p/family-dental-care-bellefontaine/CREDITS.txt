@@ -1,0 +1,7 @@
+Family Dental Care (Hamid Rashidi, DDS) - preview image credits
+
+assets/bg-interior.jpg  Unsplash (free license), images.unsplash.com/photo-1519710164239-da123dc03ef4 - bright white interior with plants, no people. Used only as a faint grayscale texture behind the "Our Practice" section. Not presented as their office.
+assets/og.jpg           Screenshot of this preview (social share image).
+
+No photos of the practice, doctor or team exist on hamidrashididds.com (no headshot on Meet the Doctor; Smile Gallery thumbnails are 178px template images). The doctor card uses a drawn tooth icon, not a photo.
+Icons: hand-drawn inline SVG. Fonts: Young Serif + Figtree (Google Fonts, OFL).

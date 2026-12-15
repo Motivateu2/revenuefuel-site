@@ -1,0 +1,12 @@
+Images in assets/ (all from Valley Electric Company's own website, http://valleyelectriccompany.com/, unless noted)
+- logo.png: their header logo (images/VEC-logo.jpg), cropped
+- electrician-site.jpg: images/electrical_pix2.jpg (electrical.html), electrician in Valley-logo shirt on a job site; resized 1.5x
+- crew-pole-base.jpg: images/aerial-installation.jpg (aerial.html), captioned on their site "Valley Electric field electricians installing a pole base for parking lot lights"; resized 2x
+- bucket-truck.jpg: images/Bucket-truck.jpg (home page "What's Current?" new bucket truck); resized 2x
+- ccss-building.jpg: left half of images/CCSS.jpg (client_ccss.html), City Center Self Storage building (client project)
+- primanti.jpg: images/clients_Primanti.jpg (clients.html), Primanti Bros. project; resized 2x
+- project-guardian.jpg: images/client-Guardian.jpg (clients.html), Guardian Storage project; resized 2x
+- project-adc.jpg: images/client-ADC.jpg (clients.html), ADC project; resized 2x
+- og.jpg: composed from logo.png + electrician-site.jpg + crew-pole-base.jpg
+No stock photography is used. Their site's stock-looking banners (sparking wires, hard-hat/blueprint people, excavator, cable tray, blueprints, fire pull station, camera on brick, parking-lot pole) were deliberately NOT used. Background grid/map are CSS/SVG drawn.
+Fonts: Barlow Condensed, IBM Plex Sans, IBM Plex Mono (Google Fonts, OFL).

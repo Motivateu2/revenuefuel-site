@@ -1,0 +1,11 @@
+Images for the Preston Dental Care preview (all from the practice's own website unless noted)
+
+assets/team.jpg       Team group photo: https://www.prestondentalcare.com/images/Office%20Staff%20Group%20Photo.jpg (Dental Staff page)
+assets/dr-preston.jpg Dr. Preston headshot: https://www.prestondentalcare.com/images/Dr.%20Preston%20Bio%20Pic.jpg (Dentist page). Cropped to remove the baked-in name caption; upscaled 2x.
+assets/lesa.jpg       https://www.prestondentalcare.com/images/Lesa%20Burgess.jpg (Dental Staff page), upscaled 2x
+assets/michele.jpg    https://www.prestondentalcare.com/images/Michele%20Gray.jpg (Dental Staff page), upscaled 2x
+assets/ashlie.jpg     https://www.prestondentalcare.com/images/Ashlie%20Crum.jpg (Dental Staff page), upscaled 2x
+assets/og.jpg         Built from assets/team.jpg plus text (1200x630)
+
+No stock photos used. The stock smile/slider/category photos on the current site were deliberately NOT reused.
+Fonts: Young Serif and Figtree (Google Fonts, OFL). Icons: hand-drawn inline SVG.

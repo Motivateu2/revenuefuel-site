@@ -1,0 +1,15 @@
+Image credits: Juan J. Galvan, DDS (preview for galvan-dental-mentor)
+
+All images are the practice's own, from their current website (galvandental.net). No stock images used.
+
+assets/office-sign.jpg   - office building + "Juan J. Galvan DDS Inc. Family Dentistry" sign. Source: home page, https://C3-preview.prosites.com/237796/wy/images/galvan3.jpg (resized from 4320px to 1600px). Used as hero, "why" photo and og.jpg base.
+assets/team-group.jpg    - Dr. Galvan with team in office. Source: Our Practice page, https://C3-preview.prosites.com/237796/wy/images/galvan5.png (black frame cropped)
+assets/team-scrubs.jpg   - four team members in blue scrubs. Source: Meet The Team page, https://C3-preview.prosites.com/237796/wy/images/g5.jpg
+assets/dr-galvan.jpg     - Dr. Juan J. Galvan headshot. Source: home page, https://C3-preview.prosites.com/237796/wy/images/galvan1.jpg
+(dr-galvan-2.jpg from Meet The Doctor page not used)
+assets/sue.jpg           - Sue, Office Manager. Source: Meet The Team, .../PageMeetTheTeam/1703a7d5-4ee0-45ff-aa88-7eccbd39cd62_lg.jpg
+assets/chrissy.jpg       - Chrissy, Dental Assistant. Source: Meet The Team, .../PageMeetTheTeam/3ce8b610-6b0e-4113-8801-b1c8fe15a56f_lg.jpg
+assets/patti.jpg         - Patti, Dental Hygienist. Source: Meet The Team, .../PageMeetTheTeam/576b3595-97b3-4183-be22-ce786e8cb0fc_lg.jpg
+assets/og.jpg            - built with Pillow from office-sign.jpg.
+
+Fonts: Castoro, Karla, Playfair Display (Google Fonts, SIL OFL).

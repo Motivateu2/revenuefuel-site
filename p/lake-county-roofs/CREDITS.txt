@@ -1,0 +1,28 @@
+Lake County Roofs preview: image credits
+
+THEIR OWN PHOTOS (from https://www.lakecountyroofs.com/gallery.php and the home-page banner rotator; Lake County Roofs' own job photos, not resized up)
+- assets/roof-ranch.jpg      https://www.lakecountyroofs.com/Pictures/New_Gallery/Roofing-by-Darin-(4).jpg   (Residential roofing card + gallery)
+- assets/grayslake-roof.jpg  https://www.lakecountyroofs.com/Pictures/New_Gallery/Grayslake-Roof-Job-002.jpg (Why-us figure, "A Grayslake roof job")
+- assets/skylights.jpg       https://www.lakecountyroofs.com/Pictures/New_Gallery/7-5-09-077.jpg              (Repairs & storm card)
+- assets/tearoff.jpg         https://www.lakecountyroofs.com/Pictures/New_Gallery/5-2010-076.jpg              (gallery)
+- assets/colonial.jpg        https://www.lakecountyroofs.com/Pictures/New_Gallery/Built-by-Darin-(14).jpg     (gallery)
+- assets/two-story.jpg       https://www.lakecountyroofs.com/Pictures/New_Gallery/Built-by-Darin-(3).jpg      (gallery)
+- assets/siding-split.jpg    https://www.lakecountyroofs.com/Pictures/New_Gallery/Siding-by-Darin-(3).jpg     (gallery)
+- assets/siding-garage.jpg   https://www.lakecountyroofs.com/Pictures/New_Gallery/Siding-by-Darin-(4).jpg     (Siding card)
+- assets/windows.jpg         https://www.lakecountyroofs.com/Pictures/New_Gallery/All-New-Windows-by-Darin.jpg (Windows card + gallery)
+- assets/siding-tall.jpg     https://www.lakecountyroofs.com/Pictures/New_Gallery/IMG_9634.jpg                (gallery)
+- assets/cape.jpg            https://www.lakecountyroofs.com/Pictures/New_Gallery/Jobs-done-013.jpg           (Gutters card)
+- assets/raised-ranch.jpg    https://www.lakecountyroofs.com/Pictures/New_Gallery/Raised-Ranch-New-Siding-by-Darin-(5).jpg (gallery)
+- assets/addition.jpg        https://www.lakecountyroofs.com/Pictures/New_Gallery/Built-by-Darin-(4).jpg      (gallery)
+- assets/band1.jpg           https://www.lakecountyroofs.com/Banner_Images/roof_image1.jpg (gallery)
+- assets/band4.jpg           https://www.lakecountyroofs.com/Banner_Images/roof_image4.jpg (darkened background of storm band)
+Photos showing a truck lettered "Darin Varsek's Custom Home Improvements" were deliberately not used.
+
+STOCK (Unsplash License, https://unsplash.com/license). Mood background only, NOT Lake County Roofs' work, home or customers:
+- assets/hero-m.jpg, assets/hero-d.jpg  Snow-covered house at night,
+  https://unsplash.com/photos/brown-and-white-house-near-trees-during-night-time-8uoxttsn3kg
+  (images.unsplash.com/photo-1606879247964-21fce6c7031e). Cropped and darkened hero background.
+
+DRAWN FOR THIS PREVIEW (SVG/CSS): roofline wordmark icon, hero roofline divider, commercial buildings illustration, icons.
+assets/og.jpg: screenshot of this preview's own hero.
+Fonts: Big Shoulders Display + Public Sans (Google Fonts, OFL).

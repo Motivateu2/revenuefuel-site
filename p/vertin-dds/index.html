@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Vertin Family Dentistry · Matthew J. Vertin, D.D.S. · Dearborn Heights, MI</title>
+<meta name="description" content="Family and cosmetic dentistry in Dearborn Heights, Michigan with Dr. Matthew J. Vertin, D.D.S.">
+<meta property="og:title" content="Matthew J. Vertin, DDS · Dentist · Dearborn Heights, MI">
+<meta property="og:description" content="Family and cosmetic dentistry in Dearborn Heights with Dr. Matthew J. Vertin, from checkups and kids' visits to Invisalign, crowns and implant restorations.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/vertin-dds/">
+<meta property="og:image" content="https://revenuefuel.ai/p/vertin-dds/assets/og.jpg">
+<meta name="theme-color" content="#1d2a31">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1d2a31;--ink-2:#3b4a52;--muted:#62707a;
+  --stone:#f3eee7;--stone-2:#e8e0d5;--paper:#fbf9f6;
+  --teal:#2c6b6f;--teal-d:#1f5155;--brass:#a87d4f;
+  --line:rgba(29,42,49,.12);
+  --display:"Marcellus",Georgia,serif;--body:"Figtree",system-ui,-apple-system,sans-serif;
+  --r:20px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 17px/1.6 var(--body);color:var(--ink);background:var(--paper);overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.12;letter-spacing:.005em;text-wrap:balance}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.eyebrow{font:700 12.5px/1.3 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--teal)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 24px;border-radius:999px;font:700 16.5px/1 var(--body);text-decoration:none;border:0;cursor:pointer;transition:transform .15s,background .15s,box-shadow .15s}
+.btn:active{transform:scale(.98)}
+.btn-call{background:var(--teal);color:#fff;box-shadow:0 14px 30px -14px rgba(31,81,85,.75)}
+.btn-call:hover{background:var(--teal-d)}
+.btn-ghost{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:#fff}
+.btn svg{width:19px;height:19px;flex:none}
+
+/* ribbon + header */
+.ribbon{background:var(--ink);color:#e9e3da;font:500 12.5px/1.35 var(--body);text-align:center;padding:7px 14px;letter-spacing:.01em}
+header.top{position:sticky;top:0;z-index:40;background:rgba(251,249,246,.92);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:66px}
+.mark{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+.mark b{font:400 25px/1 var(--display);letter-spacing:.2em}
+.mark span{font:600 10.5px/1 var(--body);letter-spacing:.32em;text-transform:uppercase;color:var(--muted);margin-top:5px}
+.top nav{display:none;gap:26px;font-weight:600;font-size:15px}
+.top nav a{text-decoration:none;color:var(--ink-2)}
+.top nav a:hover{color:var(--teal)}
+.top .tcall{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;font-size:15px;color:#fff;background:var(--teal);padding:10px 16px;border-radius:999px}
+.top .tcall svg{width:16px;height:16px}
+.tcall .num{display:none}
+
+/* hero */
+.hero{position:relative;background:var(--stone);overflow:hidden;padding:34px 0 46px}
+.hero::before{content:"";position:absolute;right:-120px;top:-160px;width:520px;height:520px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.85),rgba(255,255,255,0));pointer-events:none}
+.hero::after{content:"";position:absolute;left:-40%;bottom:-1px;width:180%;height:90px;background:var(--paper);border-radius:50% 50% 0 0/100% 100% 0 0}
+.hero .wrap{position:relative;z-index:1;display:grid;gap:30px}
+.hero h1{font-size:clamp(36px,9.6vw,66px);margin:14px 0 16px}
+.hero h1 em{font-style:normal;color:var(--teal)}
+.hero .lede{font-size:18px;color:var(--ink-2);max-width:34ch}
+.hero .acts{display:flex;flex-direction:column;gap:12px;margin-top:24px}
+.hero .acts .btn{width:100%}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.facts span{display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,.75);border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:14px;font-weight:600;color:var(--ink-2)}
+.dot{width:8px;height:8px;border-radius:50%;background:#9aa4aa;flex:none}
+.dot.open{background:#2f9e6b;box-shadow:0 0 0 4px rgba(47,158,107,.18)}
+.portrait{position:relative;justify-self:center;width:min(250px,70vw)}
+.arch{border-radius:999px 999px 22px 22px;overflow:hidden;background:#d9d2c8;box-shadow:0 40px 60px -34px rgba(29,42,49,.55);border:8px solid #fff}
+.arch img{width:100%;aspect-ratio:353/440;object-fit:cover;object-position:50% 0}
+.plate{position:absolute;left:50%;bottom:-22px;transform:translateX(-50%);white-space:nowrap;background:var(--ink);color:#fff;border-radius:14px;padding:11px 18px;text-align:center;box-shadow:0 16px 30px -16px rgba(0,0,0,.6)}
+.plate b{display:block;font:400 17px/1.15 var(--display);letter-spacing:.03em}
+.plate small{font-size:12.5px;color:#cfd6da;letter-spacing:.04em}
+
+/* picker */
+.picker{padding:46px 0 10px}
+.picker h2{font-size:clamp(28px,7vw,40px);margin:8px 0 18px}
+.chips{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.chip{display:flex;flex-direction:column;align-items:flex-start;gap:8px;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:14px 14px 15px;font:600 15.5px/1.25 var(--body);color:var(--ink);cursor:pointer;transition:border-color .15s,transform .15s,box-shadow .15s}
+.chip:hover,.chip:focus-visible{border-color:var(--teal);box-shadow:0 12px 24px -18px rgba(31,81,85,.8);outline:none}
+.chip .ic{width:34px;height:34px;border-radius:10px;background:var(--stone);display:grid;place-items:center;color:var(--teal)}
+.chip .ic svg{width:19px;height:19px}
+.pick-note{margin-top:12px;font-size:14px;color:var(--muted)}
+
+section{scroll-margin-top:80px}
+.sec{padding:64px 0}
+.sec h2{font-size:clamp(30px,7.4vw,48px);margin:10px 0 16px}
+.sec .intro{color:var(--ink-2);max-width:60ch}
+
+/* doctor */
+.doc{display:grid;gap:28px}
+.creds{list-style:none;display:grid;gap:10px;margin-top:22px}
+.creds li{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.creds li b{display:block;font-weight:700}
+.creds li span{color:var(--muted);font-size:15px}
+.creds .yr{flex:none;width:48px;height:48px;border-radius:12px;background:var(--stone);display:grid;place-items:center;font:400 15px/1 var(--display);color:var(--teal)}
+.quote{margin-top:24px;padding:22px 22px 22px 24px;border-left:3px solid var(--brass);background:var(--stone);border-radius:0 16px 16px 0;font:400 22px/1.35 var(--display)}
+.quote small{display:block;margin-top:8px;font:600 13px/1.3 var(--body);color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+
+/* team */
+.team{background:var(--ink);color:#eef0ef;position:relative;overflow:hidden}
+.team .eyebrow{color:#9fd0cf}
+.team h2{color:#fff}
+.team .intro{color:#c3ccd1}
+.team-grid{display:grid;gap:16px;margin-top:26px}
+.ph{position:relative;border-radius:var(--r);overflow:hidden;background:#2a3840}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph figcaption{position:absolute;left:12px;bottom:12px;background:rgba(15,22,26,.78);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:#fff;font-size:13.5px;font-weight:600;padding:7px 12px;border-radius:999px}
+.ph.main{aspect-ratio:321/173}
+.ph.side{aspect-ratio:321/173}
+
+/* services */
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 12px;margin:22px -2px 0;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:10px 16px;font:700 14.5px/1 var(--body);color:var(--ink-2);cursor:pointer}
+.tab[aria-selected="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.panel{display:none;margin-top:10px}
+.panel.on{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.panel-head{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
+.panel-head h3{font-size:27px}
+.panel-head p{color:var(--ink-2)}
+.cards{display:grid;gap:12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 18px 19px;position:relative}
+.card h4{font:700 17px/1.3 var(--body);margin-bottom:5px}
+.card p{font-size:15.5px;color:var(--ink-2);line-height:1.55}
+.card .tag{display:inline-block;margin-top:10px;font-size:12.5px;font-weight:700;letter-spacing:.04em;color:var(--brass);text-transform:uppercase}
+.card.hl{border-color:var(--teal);box-shadow:0 0 0 3px rgba(44,107,111,.16)}
+.panel .book{margin-top:16px}
+
+/* tech */
+.tech{background:var(--stone)}
+.techlist{display:grid;gap:12px;margin-top:24px}
+.techlist div{display:flex;gap:14px;align-items:flex-start;background:var(--paper);border-radius:16px;padding:16px}
+.techlist .n{flex:none;font:400 26px/1 var(--display);color:var(--brass);width:34px}
+.techlist b{display:block;font-weight:700;margin-bottom:2px}
+.techlist span{font-size:15.5px;color:var(--ink-2)}
+
+/* new patients */
+.np{display:grid;gap:14px;margin-top:24px}
+.np .box{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px}
+.np .box h3{font-size:23px;margin-bottom:8px}
+.np .box p,.np .box li{font-size:15.5px;color:var(--ink-2)}
+.np .box ul{list-style:none;display:grid;gap:8px;margin-top:6px}
+.np .box li{display:flex;gap:10px}
+.np .box li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--teal);margin-top:9px}
+.np .box a.lnk{display:inline-flex;align-items:center;gap:6px;margin-top:12px;font-weight:700;color:var(--teal);text-decoration:none;border-bottom:1.5px solid rgba(44,107,111,.35);padding-bottom:2px}
+.np .box.accent{background:var(--ink);color:#fff;border-color:var(--ink)}
+.np .box.accent h3{color:#fff}
+.np .box.accent p{color:#cfd7db}
+.big{font:400 44px/1 var(--display);color:#fff;margin:4px 0 6px}
+
+/* office */
+.office-grid{display:grid;gap:14px;margin-top:24px}
+.office-grid .ph.wide{aspect-ratio:688/294}
+.office-grid .ph.bld{aspect-ratio:256/188}
+.bldrow{display:grid;grid-template-columns:46% 1fr;gap:16px;align-items:center}
+.bldrow p{font-size:15px;color:var(--ink-2)}
+.bldrow p b{display:block;font:400 22px/1.2 var(--display);color:var(--ink);margin-bottom:4px}
+
+/* hours */
+.hours{display:grid;gap:18px;margin-top:24px}
+.hrs{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.hrs .status{display:flex;align-items:center;gap:10px;padding:16px 18px;background:var(--stone);font-weight:700}
+.hrs table{width:100%;border-collapse:collapse}
+.hrs td{padding:13px 18px;border-top:1px solid var(--line);font-size:16px}
+.hrs td:last-child{text-align:right;color:var(--ink-2);font-variant-numeric:tabular-nums}
+.hrs tr.today td{background:rgba(44,107,111,.08);font-weight:700;color:var(--ink)}
+.hnote{font-size:15px;color:var(--ink-2);background:var(--stone);border-radius:16px;padding:16px 18px}
+.where{background:var(--ink);color:#fff;border-radius:18px;padding:22px;position:relative;overflow:hidden}
+.where::after{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;border:1.5px solid rgba(255,255,255,.12);box-shadow:0 0 0 30px rgba(255,255,255,.03),0 0 0 60px rgba(255,255,255,.025)}
+.where h3{font-size:26px;margin-bottom:6px}
+.where p{color:#cbd3d7;font-size:15.5px}
+
+/* contact */
+.contact{background:var(--stone)}
+.cgrid{display:grid;gap:14px;margin-top:24px}
+.cline{display:flex;align-items:center;gap:14px;background:#fff;border-radius:16px;padding:16px 18px;text-decoration:none;border:1px solid var(--line)}
+.cline .ci{flex:none;width:44px;height:44px;border-radius:12px;background:var(--teal);color:#fff;display:grid;place-items:center}
+.cline .ci svg{width:20px;height:20px}
+.cline small{display:block;font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.cline b{font-size:17.5px;word-break:break-word}
+.emerg{background:#fff;border-radius:16px;padding:16px 18px;border:1px dashed rgba(168,125,79,.6);font-size:15px;color:var(--ink-2)}
+.emerg b{color:var(--ink)}
+.formcard{background:#fff;border-radius:20px;padding:22px;border:1px solid var(--line);box-shadow:0 30px 50px -40px rgba(29,42,49,.6)}
+.formcard h3{font-size:25px;margin-bottom:4px}
+.formcard p{font-size:15px;color:var(--muted);margin-bottom:14px}
+label{display:block;font-size:13.5px;font-weight:700;color:var(--ink-2);margin:12px 0 6px}
+input,select,textarea{width:100%;font:500 16px/1.3 var(--body);color:var(--ink);background:var(--paper);border:1.5px solid var(--line);border-radius:12px;padding:13px 14px}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--teal)}
+textarea{min-height:84px;resize:vertical}
+.formcard .btn{width:100%;margin-top:16px}
+
+footer{background:#141d22;color:#aab5bb;padding:40px 0 120px;font-size:14px}
+footer .mark b{color:#fff}
+footer .mark span{color:#8c999f}
+footer .fl{display:grid;gap:14px}
+footer a{color:#dfe5e8}
+footer .disc{font-size:12.5px;color:#7f8c92;max-width:80ch}
+
+/* sticky bar (phones) */
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(251,249,246,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+.callbar .btn{flex:1;min-height:50px;padding:0 12px;font-size:15.5px}
+.callbar .btn-ghost{flex:.8}
+
+/* dialog */
+dialog{border:0;border-radius:22px;padding:0;width:min(440px,calc(100% - 28px));max-height:calc(100dvh - 28px);color:var(--ink);background:#fff;box-shadow:0 40px 80px -30px rgba(0,0,0,.55)}
+dialog::backdrop{background:rgba(20,29,34,.55);backdrop-filter:blur(3px)}
+.dlg{padding:24px 22px 22px}
+.dlg h3{font-size:26px;margin-bottom:4px}
+.dlg .sub{font-size:15px;color:var(--muted)}
+.dlg .x{position:absolute;right:12px;top:12px;width:38px;height:38px;border-radius:50%;border:0;background:var(--stone);font-size:20px;cursor:pointer;color:var(--ink)}
+.dlg .btn{width:100%;margin-top:16px}
+.sent{display:none;text-align:center;padding:10px 0 4px}
+.sent .tick{width:58px;height:58px;border-radius:50%;background:var(--stone);display:grid;place-items:center;margin:4px auto 12px;color:var(--teal)}
+.sent p{color:var(--ink-2);font-size:15.5px;margin-top:6px}
+
+@media (min-width:760px){
+  .hero{padding:60px 0 90px}
+  .hero .wrap{grid-template-columns:1.25fr .9fr;align-items:center;gap:56px}
+  .hero .acts{flex-direction:row}
+  .hero .acts .btn{width:auto}
+  .portrait{width:340px}
+  .chips{grid-template-columns:repeat(3,1fr)}
+  .doc{grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  .team-grid{grid-template-columns:1.6fr 1fr}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .techlist{grid-template-columns:repeat(2,1fr)}
+  .np{grid-template-columns:repeat(3,1fr)}
+  .office-grid{grid-template-columns:2.2fr 1fr}
+  .bldrow{grid-template-columns:1fr;align-content:start}
+  .hours{grid-template-columns:1.1fr 1fr}
+  .cgrid{grid-template-columns:1fr 1.1fr;align-items:start}
+  .callbar{display:none}
+  footer{padding-bottom:40px}
+  footer .fl{grid-template-columns:1fr 2fr;align-items:start}
+  .sec{padding:88px 0}
+}
+@media (min-width:1000px){
+  .top nav{display:flex}
+  .tcall .num{display:inline}
+  .chips{grid-template-columns:repeat(6,1fr)}
+  .cards{grid-template-columns:repeat(3,1fr)}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script src="/rf-track.js" defer></script>
+</head>
+<body>
+
+<div class="ribbon">Free preview built for Matthew J. Vertin, DDS by Revenue Fuel · Not live yet</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="Vertin Family Dentistry home"><b>VERTIN</b><span>Family Dentistry</span></a>
+    <nav aria-label="Main">
+      <a href="#doctor">Dr. Vertin</a><a href="#services">Services</a><a href="#new-patients">New patients</a><a href="#hours">Hours</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="tcall" href="tel:3135627212"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span>Call</span><span class="num">&nbsp;(313) 562-7212</span></a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Family &amp; cosmetic dentistry · Dearborn Heights, MI</div>
+      <h1>Helping you maintain a <em>healthy, attractive smile.</em></h1>
+      <p class="lede">Dr. Matthew J. Vertin and his team care for the whole family: children ages 2–10, checkups and cleanings, crowns, whitening and Invisalign®.</p>
+      <div class="acts">
+        <a class="btn btn-call" href="tel:3135627212"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call (313) 562-7212</a>
+        <button class="btn btn-ghost" type="button" data-book="">Request an appointment</button>
+      </div>
+      <div class="facts">
+        <span><i class="dot" id="hdot"></i><em id="hstat" style="font-style:normal">Office hours Mon–Thu</em></span>
+        <span>Most PPO plans</span>
+        <span>Kids ages 2–10</span>
+      </div>
+    </div>
+    <figure class="portrait">
+      <div class="arch"><img src="assets/dr-vertin.jpg" alt="Dr. Matthew J. Vertin standing at the front desk of his Dearborn Heights office" width="353" height="487"></div>
+      <figcaption class="plate"><b>Matthew J. Vertin, D.D.S.</b><small>Your dentist · Detroit native</small></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="picker" aria-labelledby="pick-h">
+  <div class="wrap">
+    <div class="eyebrow">Start here</div>
+    <h2 id="pick-h">What brings you in?</h2>
+    <div class="chips">
+      <button class="chip" data-go="care" data-card="c-clean" data-reason="Checkup and cleaning"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-3-2-8-1-8 4 0 4 2 6 2.5 10S8 22 9 22s1.5-4 3-4 2 4 3 4 2-1 2.5-5S20 11 20 7c0-5-5-6-8-4z"/></svg></span>Checkup &amp; cleaning</button>
+      <button class="chip" data-go="emerg" data-card="c-emerg" data-reason="Toothache or broken tooth"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>Toothache or broken tooth</button>
+      <button class="chip" data-go="cosmetic" data-card="c-white" data-reason="A brighter smile (whitening, bonding, veneers)"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg></span>A brighter smile</button>
+      <button class="chip" data-go="cosmetic" data-card="c-invis" data-reason="Straighter teeth (Invisalign)"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9c2 3 14 3 16 0M4 15c2-3 14-3 16 0"/></svg></span>Straighter teeth</button>
+      <button class="chip" data-go="kids" data-card="c-kids" data-reason="My child's visit (ages 2-10)"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="3.2"/><path d="M6 21v-2a6 6 0 0 1 12 0v2"/></svg></span>My child's visit</button>
+      <button class="chip" data-go="sleep" data-card="c-snore" data-reason="Snoring consultation"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></span>Snoring</button>
+    </div>
+    <p class="pick-note">Tap one to see how Dr. Vertin can help. We'll fill in your reason for the visit.</p>
+  </div>
+</section>
+
+<section class="sec" id="doctor" aria-labelledby="doc-h">
+  <div class="wrap doc">
+    <div>
+      <div class="eyebrow">Meet your dentist</div>
+      <h2 id="doc-h">Dr. Matthew J. Vertin, D.D.S.</h2>
+      <p class="intro">A Detroit native, Dr. Vertin trained at Michigan State University and the University of Detroit School of Dentistry, then completed a one-year General Practice Residency at Sinai Hospital in Detroit. He offers a wide range of care himself, and refers patients who need specialized care to skilled specialists in the region.</p>
+      <div class="quote">“Helping you maintain a healthy, attractive smile.”<small>Vertin Family Dentistry</small></div>
+    </div>
+    <ul class="creds">
+      <li><span class="yr">MSU</span><div><b>Michigan State University</b><span>Undergraduate training</span></div></li>
+      <li><span class="yr">’89</span><div><b>University of Detroit School of Dentistry</b><span>Graduated 1989</span></div></li>
+      <li><span class="yr">GPR</span><div><b>Sinai Hospital, Detroit</b><span>One-year General Practice Residency</span></div></li>
+      <li><span class="yr">ADA</span><div><b>American Dental Association</b><span>Member</span></div></li>
+      <li><span class="yr">MDA</span><div><b>Michigan Dental Association</b><span>Member</span></div></li>
+      <li><span class="yr">AGD</span><div><b>Academy of General Dentistry</b><span>Member</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec team" aria-labelledby="team-h">
+  <div class="wrap">
+    <div class="eyebrow">The people you'll meet</div>
+    <h2 id="team-h">Dr. Vertin and our Dearborn Heights team</h2>
+    <p class="intro">The team you'll see at the front desk and chairside. Visits for you and your family can be arranged at the same time.</p>
+    <div class="team-grid">
+      <figure class="ph main"><img src="assets/team-2019.jpg" alt="Dr. Vertin seated with his dental team" width="321" height="173" loading="lazy"><figcaption>Dr. Vertin and our dental staff</figcaption></figure>
+      <figure class="ph side"><img src="assets/reception.jpg" alt="Our receptionist at the front desk" width="321" height="173" loading="lazy"><figcaption>Our receptionist</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="services" aria-labelledby="svc-h">
+  <div class="wrap">
+    <div class="eyebrow">Services</div>
+    <h2 id="svc-h">Care for every smile in the family</h2>
+    <p class="intro">General, cosmetic and children's dentistry under one roof.</p>
+    <div class="tabs" role="tablist" aria-label="Service groups">
+      <button class="tab" role="tab" id="t-care" aria-controls="care" aria-selected="true">Checkups &amp; gums</button>
+      <button class="tab" role="tab" id="t-restore" aria-controls="restore" aria-selected="false">Repair &amp; replace</button>
+      <button class="tab" role="tab" id="t-cosmetic" aria-controls="cosmetic" aria-selected="false">Cosmetic</button>
+      <button class="tab" role="tab" id="t-kids" aria-controls="kids" aria-selected="false">Kids</button>
+      <button class="tab" role="tab" id="t-sleep" aria-controls="sleep" aria-selected="false">Snoring</button>
+      <button class="tab" role="tab" id="t-emerg" aria-controls="emerg" aria-selected="false">Emergencies</button>
+    </div>
+
+    <div class="panel on" id="care" role="tabpanel" aria-labelledby="t-care">
+      <div class="panel-head"><h3>Checkups, cleanings &amp; healthy gums</h3><p>Healthy gums are the foundation for your teeth. Bleeding gums are often the first warning sign of gum disease.</p></div>
+      <div class="cards">
+        <div class="card" id="c-clean"><h4>Checkups &amp; ultrasonic cleaning</h4><p>Our ultrasonic scaler removes stain and deposits from behind and between teeth in less time than hand scaling.</p></div>
+        <div class="card"><h4>Healthy gums</h4><p>Prevention and early detection are your best defenses against gum disease. If you need gum treatment, we'll explain what is right for your case.</p></div>
+        <div class="card"><h4>Digital x-rays &amp; intraoral camera</h4><p>Large on-screen images so you can see what we see, using less radiation than film.</p></div>
+      </div>
+    </div>
+
+    <div class="panel" id="restore" role="tabpanel" aria-labelledby="t-restore">
+      <div class="panel-head"><h3>Repair &amp; replace</h3><p>Saving your natural teeth whenever possible, and natural-looking replacements when not.</p></div>
+      <div class="cards">
+        <div class="card"><h4>Fillings</h4><p>Tooth-colored white fillings, silver fillings, and lab-made inlays and onlays.</p></div>
+        <div class="card"><h4>Crowns &amp; bridges</h4><p>Crowns cover, protect and strengthen a weakened tooth. A permanent bridge replaces one or more missing teeth.</p></div>
+        <div class="card"><h4>Root canal therapy</h4><p>Endodontic treatment to save an infected or abscessed tooth.</p></div>
+        <div class="card"><h4>Extractions</h4><p>Removal of a tooth that can't be saved, done in our office or referred to an oral surgeon when needed.</p></div>
+        <div class="card"><h4>Dental implants</h4><p>Dr. Vertin works with a multispecialty group: the specialist places the implant, and we complete the crown, bridge or overdenture here.</p><span class="tag">Implant restorations</span></div>
+      </div>
+    </div>
+
+    <div class="panel" id="cosmetic" role="tabpanel" aria-labelledby="t-cosmetic">
+      <div class="panel-head"><h3>Cosmetic dentistry</h3><p>Even a subtle change can make a big difference in the way you look and feel.</p></div>
+      <div class="cards">
+        <div class="card" id="c-white"><h4>Teeth whitening</h4><p>In-office BriteSmile light-activated whitening, or a take-home whitening system from your dentist.</p></div>
+        <div class="card"><h4>Bonding</h4><p>Tooth-colored composite that fills in gaps, such as a space between the front teeth.</p></div>
+        <div class="card"><h4>Enamel shaping</h4><p>Smooths rough edges and corrects minor crowding or overlap. No anesthesia is necessary.</p></div>
+        <div class="card"><h4>Porcelain veneers</h4><p>Thin custom facings that whiten, close spaces, or repair chipped and worn teeth.</p></div>
+        <div class="card" id="c-invis"><h4>Invisalign®</h4><p>Clear aligners for adults with mild to moderate crowding, spacing and bite concerns, without braces.</p></div>
+      </div>
+    </div>
+
+    <div class="panel" id="kids" role="tabpanel" aria-labelledby="t-kids">
+      <div class="panel-head"><h3>Children's dentistry</h3><p>Dr. Vertin sees children ages 2 to 10, so the whole family can come to one office.</p></div>
+      <div class="cards">
+        <div class="card" id="c-kids"><h4>Pediatric dentistry, ages 2–10</h4><p>Checkups and care for young smiles. Family visits can be arranged at the same time.</p></div>
+              </div>
+    </div>
+
+    <div class="panel" id="sleep" role="tabpanel" aria-labelledby="t-sleep">
+      <div class="panel-head"><h3>Snoring &amp; oral sleep appliances</h3><p>Snoring disrupts the sleep of the whole household, and in the case of sleep apnea can be a sign of a serious health problem.</p></div>
+      <div class="cards">
+        <div class="card" id="c-snore"><h4>Snore prevention mouthpiece</h4><p>A simple mouthpiece, similar to a sports guard, holds the lower jaw in position so the airway stays open.</p></div>
+        <div class="card"><h4>Book a consultation</h4><p>If someone is snoring in your house, make an appointment for a consultation.</p></div>
+      </div>
+    </div>
+
+    <div class="panel" id="emerg" role="tabpanel" aria-labelledby="t-emerg">
+      <div class="panel-head"><h3>Dental emergencies</h3><p>Toothache, a broken or cracked tooth, or an accident? Call the office.</p></div>
+      <div class="cards">
+        <div class="card" id="c-emerg"><h4>Call us first</h4><p>Call (313) 562-7212 during office hours. After hours, use our emergency line, (313) 407-0440.</p></div>
+        <div class="card"><h4>Broken, chipped or cracked teeth</h4><p>A cracked tooth or a large broken-down filling often needs a crown to hold it together and prevent further damage.</p></div>
+      </div>
+    </div>
+
+    <button class="btn btn-call book" type="button" data-book="" id="svc-book">Request an appointment</button>
+  </div>
+</section>
+
+<section class="sec tech" aria-labelledby="tech-h">
+  <div class="wrap">
+    <div class="eyebrow">In our office</div>
+    <h2 id="tech-h">Modern tools, a relaxed visit</h2>
+    <div class="techlist">
+      <div><span class="n">01</span><p><b>Digital radiography</b><span>Kodak RVG 6100 sensors send x-rays straight to the screen, faster and with less radiation than film.</span></p></div>
+      <div><span class="n">02</span><p><b>Intraoral camera</b><span>A tiny wand takes clear photos inside your mouth so you see what we see.</span></p></div>
+      <div><span class="n">03</span><p><b>OralCDx brush biopsy</b><span>A computer-assisted test that helps detect oral cancer at an early stage.</span></p></div>
+      <div><span class="n">04</span><p><b>Headphones in every room</b><span>All of our treatment rooms have headphones for your relaxation.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="new-patients" aria-labelledby="np-h">
+  <div class="wrap">
+    <div class="eyebrow">New patients</div>
+    <h2 id="np-h">Insurance &amp; payment</h2>
+    <div class="np">
+      <div class="box">
+        <h3>Insurance</h3>
+        <ul>
+          <li>We participate with all fee-for-service insurance programs and most PPOs.</li>
+          <li>We bill your insurance for its portion. The balance is due at the time of service.</li>
+          <li>Please tell us about any change in your coverage.</li>
+        </ul>
+        <a class="lnk" href="https://www.vertindds.com/ADAHealthHistory2022.pdf" target="_blank" rel="noopener">New patient health history form (PDF) →</a>
+      </div>
+      <div class="box">
+        <h3>Payment</h3>
+        <ul>
+          <li>Visa and MasterCard accepted.</li>
+          <li>Financing can be arranged through our office before treatment.</li>
+          <li>Questions about your plan? Call us or email the office.</li>
+        </ul>
+        <a class="lnk" href="https://bestcardteam.com/Payments/?Profile=vertinfamilydentWEB" target="_blank" rel="noopener">Pay a bill online →</a>
+      </div>
+      <div class="box accent">
+        <h3>Seniors save</h3>
+        <div class="big">10%</div>
+        <p>Senior discount for patients 62 and older. Our fees are reasonable and customary.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0" aria-labelledby="off-h">
+  <div class="wrap">
+    <div class="eyebrow">Our office</div>
+    <h2 id="off-h">Our Dearborn Heights office</h2>
+    <div class="office-grid">
+      <figure class="ph wide"><img src="assets/office-interior.jpg" alt="Reception area of Vertin Family Dentistry" width="688" height="294" loading="lazy"><figcaption>Our reception area</figcaption></figure>
+      <div class="bldrow"><figure class="ph bld"><img src="assets/building.jpg" alt="The Vertin Family Dentistry building in Dearborn Heights" width="256" height="188" loading="lazy" style="object-position:30% 50%"></figure><p><b>Our building</b>Look for the Vertin Family Dentistry sign out front.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="hours" style="padding-top:0" aria-labelledby="hrs-h">
+  <div class="wrap">
+    <div class="eyebrow">Hours &amp; location</div>
+    <h2 id="hrs-h">Early mornings, evenings &amp; Saturdays</h2>
+    <div class="hours">
+      <div class="hrs">
+        <div class="status"><i class="dot" id="sdot"></i><span id="stext">Office hours</span></div>
+        <table>
+          <tr data-d="1"><td>Monday</td><td>8:00 a.m. – 3:00 p.m.</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>8:00 a.m. – 5:00 p.m.</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>8:00 a.m. – 5:00 p.m.</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>10:00 a.m. – 7:00 p.m.</td></tr>
+          <tr data-d="5"><td>Friday</td><td>By appointment</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>By appointment</td></tr>
+        </table>
+      </div>
+      <div style="display:grid;gap:14px;align-content:start">
+        <p class="hnote">Our office hours can accommodate your schedule. We're open early mornings, evenings and every other Saturday. Short-notice cancellations create scheduling problems and could incur a charge.</p>
+        <div class="where"><h3>Dearborn Heights, Michigan</h3><p>Family and cosmetic dentistry near Detroit. Call us for directions.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec contact" id="contact" aria-labelledby="ct-h">
+  <div class="wrap">
+    <div class="eyebrow">Contact</div>
+    <h2 id="ct-h">We'd love to see you</h2>
+    <div class="cgrid">
+      <div style="display:grid;gap:12px">
+        <a class="cline" href="tel:3135627212"><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span><small>Call the office</small><b>(313) 562-7212</b></span></a>
+        <a class="cline" href="mailto:info@vertindds.com"><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><small>Email</small><b>info@vertindds.com</b></span></a>
+        <p class="emerg"><b>After-hours emergency line:</b> (313) 407-0440<br>Email isn't encrypted, so please don't send personal or medical details by email. Call us instead.</p>
+      </div>
+      <form class="formcard" id="cform" novalidate>
+        <h3>Request an appointment</h3>
+        <p>Tell us what works for you and the office will call to confirm.</p>
+        <label for="f-name">Your name</label><input id="f-name" autocomplete="name">
+        <label for="f-phone">Phone</label><input id="f-phone" type="tel" autocomplete="tel">
+        <label for="f-reason">Reason for visit</label>
+        <select id="f-reason">
+          <option>Checkup and cleaning</option><option>Toothache or broken tooth</option><option>A brighter smile (whitening, bonding, veneers)</option><option>Straighter teeth (Invisalign)</option><option>My child's visit (ages 2-10)</option><option>Crown, bridge or implant restoration</option><option>Snoring consultation</option><option>Something else</option>
+        </select>
+        <label for="f-when">Best days</label>
+        <select id="f-when"><option>Any day</option><option>Early morning</option><option>Thursday evening</option><option>Saturday</option></select>
+        <button class="btn btn-call" type="submit">Send request</button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap fl">
+    <a class="mark" href="#top"><b>VERTIN</b><span>Family Dentistry</span></a>
+    <div style="display:grid;gap:10px">
+      <p>Matthew J. Vertin, DDS, PC · Dearborn Heights, MI · <a href="tel:3135627212">(313) 562-7212</a> · <a href="mailto:info@vertindds.com">info@vertindds.com</a></p>
+      <p class="disc">The information on this site is meant to help you understand dental conditions and procedures. It is not a substitute for dental care. If you have specific questions or concerns, contact your health care provider.</p>
+      <p><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></p>
+    </div>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-call" href="tel:3135627212"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call (313) 562-7212</a>
+  <button class="btn btn-ghost" type="button" data-book="">Book a visit</button>
+</div>
+
+<dialog id="dlg" aria-labelledby="dlg-h">
+  <div class="dlg" style="position:relative">
+    <button class="x" type="button" aria-label="Close" data-close>×</button>
+    <div id="dform">
+      <h3 id="dlg-h">Request an appointment</h3>
+      <p class="sub">Leave your number and the office will call you back.</p>
+      <label for="d-name">Your name</label><input id="d-name" autocomplete="name">
+      <label for="d-phone">Phone</label><input id="d-phone" type="tel" autocomplete="tel">
+      <label for="d-reason">Reason for visit</label><input id="d-reason">
+      <button class="btn btn-call" type="button" id="dsend">Send request</button>
+    </div>
+    <div class="sent" id="dsent">
+      <div class="tick"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></div>
+      <h3>This is a preview</h3>
+      <p>This form isn't connected yet, so nothing was sent. Once the site is live, requests will go straight to the office.</p>
+      <a class="btn btn-call" href="tel:3135627212">Call (313) 562-7212</a>
+    </div>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  var dlg=document.getElementById('dlg'),dform=document.getElementById('dform'),dsent=document.getElementById('dsent'),dr=document.getElementById('d-reason');
+  function openDlg(reason,sent){
+    dform.style.display=sent?'none':'block';dsent.style.display=sent?'block':'none';
+    if(reason!==undefined)dr.value=reason||'';
+    if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','');
+  }
+  document.querySelectorAll('[data-book]').forEach(function(b){b.addEventListener('click',function(){openDlg(b.getAttribute('data-book'));});});
+  document.querySelector('[data-close]').addEventListener('click',function(){dlg.close();});
+  dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close();});
+  document.getElementById('dsend').addEventListener('click',function(){openDlg(undefined,true);});
+  document.getElementById('cform').addEventListener('submit',function(e){e.preventDefault();openDlg(undefined,true);});
+
+  /* tabs */
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  function show(id){
+    tabs.forEach(function(t){var on=t.getAttribute('aria-controls')===id;t.setAttribute('aria-selected',on);if(on)t.scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'});});
+    document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id===id);});
+  }
+  tabs.forEach(function(t){t.addEventListener('click',function(){show(t.getAttribute('aria-controls'));});});
+
+  /* picker */
+  var svcBook=document.getElementById('svc-book');
+  document.querySelectorAll('.chip').forEach(function(c){c.addEventListener('click',function(){
+    show(c.dataset.go);
+    document.querySelectorAll('.card.hl').forEach(function(x){x.classList.remove('hl');});
+    var card=document.getElementById(c.dataset.card);if(card)card.classList.add('hl');
+    svcBook.setAttribute('data-book',c.dataset.reason);
+    svcBook.textContent='Request an appointment: '+c.dataset.reason.split(' (')[0];
+    var fr=document.getElementById('f-reason');[].forEach.call(fr.options,function(o){if(o.text===c.dataset.reason)fr.value=o.value;});
+    document.getElementById('services').scrollIntoView({behavior:'smooth'});
+  });});
+
+  /* live hours (Detroit time) */
+  var H={1:[8,15],2:[8,17],3:[8,17],4:[10,19]};
+  try{
+    var now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Detroit'}));
+    var d=now.getDay(),h=now.getHours()+now.getMinutes()/60,r=H[d],open=r&&h>=r[0]&&h<r[1];
+    var row=document.querySelector('tr[data-d="'+d+'"]');if(row)row.classList.add('today');
+    var txt;
+    if(open){txt='Open now · until '+(r[1]>12?r[1]-12:r[1])+':00 p.m.';}
+    else if(d===5||d===6){txt='Today: by appointment';}
+    else{txt='Closed now · call to schedule';}
+    ['hdot','sdot'].forEach(function(i){document.getElementById(i).classList.toggle('open',!!open);});
+    document.getElementById('stext').textContent=txt;
+    document.getElementById('hstat').textContent=open?'Open now':txt.split(' · ')[0];
+  }catch(e){}
+})();
+</script>
+</body>
+</html>

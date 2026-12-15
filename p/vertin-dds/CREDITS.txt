@@ -1,0 +1,8 @@
+All photos are the practice's own, from https://www.vertindds.com/ (images folder), lightly cropped to remove baked-in borders/shadows:
+- assets/dr-vertin.jpg      <- https://www.vertindds.com/images/DrVertin2013crop.jpg (Dr. Matthew Vertin)
+- assets/team-2019.jpg      <- https://www.vertindds.com/images/Staff2019.jpg ("Our Dearborn Heights Dental Staff", no names on site)
+- assets/reception.jpg      <- https://www.vertindds.com/images/Reception2013crop.jpg ("Our Receptionist", no name on site)
+- assets/office-interior.jpg <- https://www.vertindds.com/images/BldgInterior.jpg
+- assets/building.jpg       <- https://www.vertindds.com/images/BldgExterior.jpg (cropped to drop the street number)
+- assets/og.jpg             composed from dr-vertin.jpg + type
+No stock images used. Fonts: Marcellus, Figtree (Google Fonts, OFL).

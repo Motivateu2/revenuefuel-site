@@ -1,0 +1,11 @@
+Farkas Dental preview: image credits
+
+All photos are the practice's own, downloaded from their current site (http://www.farkasdental.com/, GoDaddy Website Builder image host nebula.wsimg.com):
+- assets/marius-farkas.jpg  headshot shown above the Marius Farkas bio on http://www.farkasdental.com/about-us.html (92x107, shown at 96x112 CSS)
+- assets/reception.jpg      front desk / hallway photo, home page http://www.farkasdental.com/ (518x386)
+- assets/operatory.jpg      treatment room photo, http://www.farkasdental.com/services.html (416x344)
+- assets/hallway.jpg        hallway with plants, http://www.farkasdental.com/services.html (283x349)
+- assets/og.jpg             built with Pillow from assets/reception.jpg + text
+
+No stock photos used. Not reused: the "tiny workers in a mouth" hero, lips/mirror and cartoon-tooth images on their site (stock/clip art, not theirs).
+Icons: inline SVG drawn for this page. Fonts: Young Serif + Figtree (Google Fonts, OFL).

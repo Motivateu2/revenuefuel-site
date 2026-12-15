@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Farkas Dental · General Dentistry in Lincoln Square, Chicago</title>
+<meta name="description" content="Farkas Dental is an independent general dentistry practice in Chicago, founded in 2007 by Marius Farkas, DMD. We speak English, Romanian and Spanish.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Farkas Dental · Dentist · Chicago, IL">
+<meta property="og:description" content="An independent general dentistry practice in Chicago, founded in 2007 by Marius Farkas, DMD, where we speak English, Romanian and Spanish.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/farkas-dental-chicago/">
+<meta property="og:image" content="https://revenuefuel.ai/p/farkas-dental-chicago/assets/og.jpg">
+<meta name="theme-color" content="#2A1C14">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --esp:#2A1C14;      /* espresso: their nav bar brown, refined */
+  --esp-2:#3B2A1F;
+  --apri:#E8892B;     /* apricot: their orange, calmed */
+  --apri-2:#C96E16;
+  --apri-soft:#FBE7D1;
+  --cream:#FBF6EF;
+  --paper:#FFFDF9;
+  --sage:#5E7A68;
+  --sage-soft:#E3ECE5;
+  --line:#EADFD1;
+  --ink:#2A1C14;
+  --muted:#6B5B4E;
+  --on-dark:#E9DCCD;
+  --serif:"Young Serif", Georgia, serif;
+  --sans:"Figtree", system-ui, -apple-system, sans-serif;
+  --r:22px;
+  --shadow:0 1px 2px rgba(42,28,20,.06),0 18px 40px -22px rgba(42,28,20,.35);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--cream);font-size:17px;line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.12;letter-spacing:-.01em;text-wrap:balance;margin:0}
+p{margin:0}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.eyebrow{font:700 12.5px/1.2 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--apri-2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 24px;border-radius:999px;font:700 16.5px/1 var(--sans);text-decoration:none;border:0;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease,background .15s}
+.btn:active{transform:scale(.98)}
+.btn-call{background:var(--apri);color:#2A1C14;box-shadow:0 10px 24px -10px rgba(201,110,22,.8)}
+.btn-call:hover{background:#F09A43}
+.btn-ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px rgba(42,28,20,.28)}
+.btn-ghost:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* ribbon + header */
+.ribbon{background:var(--esp);color:var(--on-dark);font:600 12.5px/1.35 var(--sans);text-align:center;padding:8px 14px;letter-spacing:.01em;text-wrap:balance}
+header.top{position:sticky;top:0;z-index:40;background:rgba(251,246,239,.92);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:66px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none}
+.mark{width:38px;height:38px;border-radius:12px;background:var(--esp);display:grid;place-items:center;flex:none}
+.mark svg{width:22px;height:22px}
+.brand b{display:block;font:400 21px/1 var(--serif)}
+.brand small{display:block;font:600 11px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+nav.links{display:none;gap:26px;font-weight:600;font-size:15px}
+nav.links a{text-decoration:none;color:var(--muted)}
+nav.links a:hover{color:var(--ink)}
+.top .btn{min-height:44px;padding:0 18px;font-size:15px}
+.top .btn span.full{display:none}
+
+/* hero */
+.hero{position:relative;padding:34px 0 46px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-30% -20% auto auto;width:620px;height:620px;border-radius:50%;background:radial-gradient(closest-side,rgba(232,137,43,.22),rgba(232,137,43,0));pointer-events:none}
+.hero .wrap{position:relative;display:grid;gap:30px}
+.hero h1{font-size:clamp(38px,9.6vw,66px);margin:14px 0 16px}
+.hero h1 em{font-style:normal;color:var(--apri-2)}
+.hero .lede{font-size:18.5px;color:var(--muted);max-width:34em}
+.langs{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 24px}
+.langs span{display:inline-flex;align-items:center;gap:7px;padding:8px 13px;border-radius:999px;background:var(--paper);box-shadow:inset 0 0 0 1px var(--line);font:600 14px/1 var(--sans)}
+.langs i{width:7px;height:7px;border-radius:50%;background:var(--sage);display:block}
+.cta{display:flex;flex-direction:column;gap:12px}
+.cta .btn{width:100%}
+.cta-note{font-size:14px;color:var(--muted);margin-top:12px}
+.hero-photo{margin:0;position:relative;border-radius:28px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/3;background:#e9dccd}
+.hero-photo img{width:100%;height:100%;object-fit:cover}
+.hero-photo figcaption{position:absolute;left:14px;bottom:14px;background:rgba(42,28,20,.82);color:#fff;font:600 13px/1.2 var(--sans);padding:9px 13px;border-radius:999px}
+.since{position:absolute;right:14px;top:14px;background:var(--paper);border-radius:18px;padding:12px 14px;text-align:center;box-shadow:var(--shadow)}
+.since b{display:block;font:400 28px/1 var(--serif);color:var(--apri-2)}
+.since span{display:block;font:700 10.5px/1.25 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+
+/* people */
+section{padding:62px 0}
+.sec-head{max-width:640px;margin-bottom:30px}
+.sec-head h2{font-size:clamp(31px,7vw,46px);margin-top:10px}
+.sec-head p{color:var(--muted);margin-top:12px}
+.people{background:var(--paper);border-block:1px solid var(--line)}
+.ppl{display:grid;gap:16px}
+.person{display:flex;gap:18px;align-items:center;background:var(--cream);border-radius:var(--r);padding:20px;box-shadow:inset 0 0 0 1px var(--line)}
+.person .ph{width:96px;height:112px;border-radius:18px;overflow:hidden;flex:none;background:var(--apri-soft);box-shadow:0 8px 20px -12px rgba(42,28,20,.6)}
+.person .ph img{width:100%;height:100%;object-fit:cover}
+.person .mono{width:96px;height:112px;border-radius:18px;flex:none;display:grid;place-items:center;background:linear-gradient(160deg,var(--sage) 0%,#46604F 100%);color:#fff;font:400 34px/1 var(--serif)}
+.person h3{font-size:24px}
+.person .role{font-weight:700;color:var(--apri-2);font-size:14.5px;margin-top:4px}
+.person ul{margin:10px 0 0;padding:0;list-style:none;font-size:14.5px;color:var(--muted)}
+.person li{margin-top:3px;padding-left:14px;position:relative}
+.person li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--line)}
+.quote-line{margin-top:22px;font:400 21px/1.4 var(--serif);color:var(--esp-2);max-width:32em}
+
+/* picker */
+.picker{background:var(--esp);color:#fff;border-radius:30px;padding:30px 22px;position:relative;overflow:hidden}
+.picker::after{content:"";position:absolute;right:-90px;bottom:-110px;width:300px;height:300px;border-radius:50%;background:radial-gradient(closest-side,rgba(232,137,43,.35),rgba(232,137,43,0))}
+.picker h2{font-size:clamp(29px,6.6vw,42px);position:relative}
+.picker > p{color:var(--on-dark);margin-top:8px;position:relative}
+.chips{display:grid;gap:10px;margin-top:22px;position:relative;z-index:1}
+.chip{display:flex;align-items:center;gap:12px;text-align:left;width:100%;padding:15px 16px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);color:#fff;font:600 16.5px/1.3 var(--sans);cursor:pointer;transition:background .15s,border-color .15s}
+.chip:hover,.chip[aria-pressed="true"]{background:rgba(232,137,43,.18);border-color:var(--apri)}
+.chip .ic{width:36px;height:36px;border-radius:11px;background:rgba(232,137,43,.2);display:grid;place-items:center;flex:none;font-size:18px}
+.chip .ar{margin-left:auto;opacity:.6}
+.answer{position:relative;z-index:1;margin-top:16px;background:var(--paper);color:var(--ink);border-radius:20px;padding:20px;display:none}
+.answer.show{display:block;animation:pop .25s ease}
+@keyframes pop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.answer h3{font-size:22px}
+.answer p{color:var(--muted);margin-top:8px;font-size:15.5px}
+.answer .row{display:flex;flex-direction:column;gap:10px;margin-top:16px}
+.answer .btn{width:100%;min-height:50px}
+
+/* services */
+.svc-grid{display:grid;gap:16px}
+.svc{background:var(--paper);border-radius:var(--r);padding:24px 22px;box-shadow:inset 0 0 0 1px var(--line);scroll-margin-top:90px;transition:box-shadow .3s}
+.svc.flash{box-shadow:inset 0 0 0 2px var(--apri),0 20px 40px -24px rgba(201,110,22,.7)}
+.svc .tag{display:inline-block;font:700 11.5px/1 var(--sans);letter-spacing:.13em;text-transform:uppercase;padding:7px 10px;border-radius:999px;background:var(--apri-soft);color:var(--apri-2)}
+.svc.sage .tag{background:var(--sage-soft);color:#46604F}
+.svc h3{font-size:25px;margin-top:14px}
+.svc ul{margin:12px 0 0;padding:0;list-style:none}
+.svc li{padding:9px 0;border-top:1px solid var(--line);font-size:16px}
+.svc li:first-child{border-top:0}
+.svc li small{display:block;color:var(--muted);font-size:14px}
+.refer{margin-top:16px;color:var(--muted);font-size:15.5px}
+
+/* tech */
+.tech{background:var(--esp);color:#fff}
+.tech .sec-head p{color:var(--on-dark)}
+.tech .eyebrow{color:var(--apri)}
+.tgrid{display:grid;gap:12px}
+.t{border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:20px;background:rgba(255,255,255,.04)}
+.t b{display:block;font:400 21px/1.2 var(--serif);color:#fff}
+.t span{display:block;color:var(--on-dark);font-size:15px;margin-top:6px}
+.t .n{font:700 12px/1 var(--sans);letter-spacing:.14em;color:var(--apri);margin-bottom:12px;display:block}
+
+/* new patients */
+.np{display:grid;gap:16px}
+.card{background:var(--paper);border-radius:var(--r);padding:24px 22px;box-shadow:inset 0 0 0 1px var(--line)}
+.card h3{font-size:23px;margin:12px 0 10px}
+.card p,.card li{color:var(--muted);font-size:15.5px}
+.card ul{margin:0;padding-left:18px}
+.card li{margin-top:6px}
+.card .ic{width:44px;height:44px;border-radius:14px;background:var(--apri-soft);display:grid;place-items:center}
+.card .ic svg{width:22px;height:22px;stroke:var(--apri-2)}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin-top:14px}
+.days div{text-align:center;padding:10px 0;border-radius:11px;font:700 13px/1 var(--sans);background:var(--sage-soft);color:#3D5545}
+.days div.off{background:#F1E9DF;color:#A3907F;text-decoration:line-through}
+.days div.na{background:transparent;box-shadow:inset 0 0 0 1px var(--line);color:var(--muted)}
+.days-key{font-size:13.5px;color:var(--muted);margin-top:10px}
+.pay{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.pay span{font:700 13px/1 var(--sans);padding:9px 12px;border-radius:10px;background:var(--cream);box-shadow:inset 0 0 0 1px var(--line);color:var(--ink)}
+
+/* story */
+.story .wrap{display:grid;gap:34px}
+.tl{list-style:none;margin:0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:62px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.tl li{display:grid;grid-template-columns:52px 1fr;gap:22px;padding:11px 0;position:relative}
+.tl .y{font:700 14px/1.4 var(--sans);color:var(--apri-2);text-align:right}
+.tl .d{font-size:15.5px;position:relative}
+.tl .d::before{content:"";position:absolute;left:-17px;top:7px;width:10px;height:10px;border-radius:50%;background:var(--paper);box-shadow:inset 0 0 0 2.5px var(--apri)}
+.tl li.now .d{font-weight:700}
+.tl li.now .d::before{background:var(--apri)}
+.mem{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.mem span{font:600 14px/1.2 var(--sans);padding:10px 13px;border-radius:12px;background:var(--paper);box-shadow:inset 0 0 0 1px var(--line)}
+.welcome{background:var(--apri-soft);border-radius:var(--r);padding:24px;margin-top:22px}
+.welcome p{font:400 20px/1.45 var(--serif);color:var(--esp-2)}
+.welcome small{display:block;margin-top:10px;font-size:13.5px;color:var(--muted)}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.gal figure{margin:0;border-radius:20px;overflow:hidden;position:relative;background:#e9dccd;box-shadow:var(--shadow)}
+.gal figure img{width:100%;height:100%;object-fit:cover}
+.gal figure:first-child{grid-column:1/-1;aspect-ratio:4/3}
+.gal figure:not(:first-child){aspect-ratio:4/5}
+.gal figcaption{position:absolute;left:10px;bottom:10px;background:rgba(255,253,249,.92);font:600 12.5px/1 var(--sans);padding:8px 11px;border-radius:999px}
+
+/* contact */
+.contact{background:var(--paper);border-top:1px solid var(--line)}
+.cgrid{display:grid;gap:18px}
+.cbox{background:var(--esp);color:#fff;border-radius:28px;padding:28px 22px}
+.cbox h2{font-size:clamp(30px,7vw,44px)}
+.cbox p{color:var(--on-dark);margin-top:10px}
+.cbox .bigtel{display:block;font:400 clamp(30px,8.6vw,40px)/1.1 var(--serif);color:#fff;text-decoration:none;margin:20px 0 6px}
+.cbox .btn{width:100%;margin-top:14px}
+.cbox .btn-ghost{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.35)}
+.facts{list-style:none;margin:22px 0 0;padding:0;border-top:1px solid rgba(255,255,255,.14)}
+.facts li{display:flex;gap:12px;justify-content:space-between;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.14);font-size:15px}
+.facts li span:first-child{color:var(--on-dark)}
+.facts li span:last-child{text-align:right;font-weight:600}
+.facts a{color:#fff;word-break:break-all}
+form.req{background:var(--cream);border-radius:28px;padding:26px 22px;box-shadow:inset 0 0 0 1px var(--line)}
+form.req h3{font-size:26px}
+form.req p{color:var(--muted);font-size:15px;margin-top:6px}
+label{display:block;font:700 13.5px/1.2 var(--sans);margin:16px 0 7px}
+input,select,textarea{width:100%;font:500 16px/1.3 var(--sans);padding:14px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--apri)}
+textarea{min-height:96px;resize:vertical}
+form.req .btn{width:100%;margin-top:18px}
+
+footer{background:var(--esp);color:var(--on-dark);padding:36px 0 120px;font-size:14px}
+footer .wrap{display:grid;gap:14px}
+footer b{font:400 22px/1 var(--serif);color:#fff}
+footer a{color:#fff}
+
+/* sticky call bar */
+.callbar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:50;display:grid;grid-template-columns:1.25fr 1fr;gap:8px;padding:8px;border-radius:999px;background:rgba(42,28,20,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 18px 40px -14px rgba(0,0,0,.6)}
+.callbar .btn{min-height:50px;font-size:15.5px;padding:0 12px}
+.callbar .btn-ghost{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.3)}
+
+/* dialog */
+dialog{border:0;border-radius:26px;padding:0;width:min(440px,calc(100% - 28px));box-shadow:0 40px 80px -20px rgba(0,0,0,.5);color:var(--ink);background:var(--paper)}
+dialog::backdrop{background:rgba(42,28,20,.55);backdrop-filter:blur(3px)}
+.dlg{padding:26px 22px 22px}
+.dlg h3{font-size:25px}
+.dlg p{color:var(--muted);font-size:15.5px;margin-top:10px}
+.dlg .reason{margin-top:14px;padding:12px 14px;border-radius:14px;background:var(--apri-soft);font-weight:600;font-size:15px;display:none}
+.dlg .reason.show{display:block}
+.dlg .row{display:flex;flex-direction:column;gap:10px;margin-top:20px}
+.dlg .btn{width:100%}
+
+@media (min-width:720px){
+  .cta{flex-direction:row;flex-wrap:wrap}
+  .cta .btn{width:auto}
+  .ppl{grid-template-columns:1fr 1fr}
+  .svc-grid{grid-template-columns:1fr 1fr}
+  .tgrid{grid-template-columns:1fr 1fr}
+  .np{grid-template-columns:1fr 1fr}
+  .chips{grid-template-columns:1fr 1fr}
+  .answer .row{flex-direction:row}
+  .answer .btn{width:auto}
+  .gal{grid-template-columns:2fr 1fr 1fr}
+  .gal figure:first-child{grid-column:auto;aspect-ratio:auto}
+  .top .btn span.full{display:inline}.top .btn span.short{display:none}
+}
+@media (min-width:980px){
+  body{font-size:17.5px}
+  nav.links{display:flex}
+  .hero{padding:64px 0 80px}
+  .hero .wrap{grid-template-columns:1.08fr .92fr;align-items:center;gap:60px}
+  section{padding:92px 0}
+  .picker{padding:44px}
+  .chips{grid-template-columns:repeat(3,1fr)}
+  .svc-grid{grid-template-columns:repeat(3,1fr)}
+  .tgrid{grid-template-columns:repeat(4,1fr)}
+  .np{grid-template-columns:repeat(3,1fr)}
+  .story .wrap{grid-template-columns:1fr 1fr;gap:70px}
+  .cgrid{grid-template-columns:1fr 1fr;align-items:start}
+  .callbar{display:none}
+  footer{padding-bottom:40px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script src="/rf-track.js" defer></script>
+</head>
+<body>
+
+<div class="ribbon">Free preview built for Farkas Dental by Revenue Fuel · Not live yet</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Farkas Dental home">
+      <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#E8892B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 3.5c-2.6 0-4 2-4 4.6 0 2.4 1 4 1.6 6.2.6 2.4.9 6.2 2.6 6.2 1.6 0 1.6-4.4 3.3-4.4h2c1.7 0 1.7 4.4 3.3 4.4 1.7 0 2-3.8 2.6-6.2.6-2.2 1.6-3.8 1.6-6.2 0-2.6-1.4-4.6-4-4.6-1.8 0-2.7 1-4.5 1s-2.7-1-4.5-1z"/></svg></span>
+      <span><b>Farkas Dental</b><small>General dentistry</small></span>
+    </a>
+    <nav class="links" aria-label="Sections">
+      <a href="#people">Our team</a>
+      <a href="#services">Services</a>
+      <a href="#new-patients">New patients</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-call" href="tel:7733104883" data-rf="call-header">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2z"/></svg>
+      <span class="short">Call</span><span class="full">(773) 310-4883</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" aria-label="Welcome">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">General dentistry · Lincoln Square, Chicago</span>
+      <h1>An enjoyable dental experience, <em>for you.</em></h1>
+      <p class="lede">A beautiful smile brightens every day and gives you the confidence you deserve. Marius Farkas, DMD has owned and run this Chicago practice since 2007.</p>
+      <div class="langs" aria-label="Languages we speak">
+        <span><i></i>We speak English</span>
+        <span><i></i>Vorbim românește</span>
+        <span><i></i>Hablamos español</span>
+      </div>
+      <div class="cta">
+        <a class="btn btn-call" href="tel:7733104883" data-rf="call-hero">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2z"/></svg>
+          Call (773) 310-4883
+        </a>
+        <button class="btn btn-ghost" type="button" data-open="Appointment request" data-rf="request-hero">Request an appointment</button>
+      </div>
+      <p class="cta-note">New patient with an emergency? Say so when you call.</p>
+    </div>
+    <figure class="hero-photo">
+      <img src="assets/reception.jpg" alt="The front desk and hallway at Farkas Dental" width="518" height="386">
+      <div class="since"><b>2007</b><span>Our practice<br>founded</span></div>
+      <figcaption>Our front desk</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="people" id="people" aria-labelledby="people-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">The people you'll meet</span>
+      <h2 id="people-h">Meet our team.</h2>
+      <p>We understand you don't want to trust your smile to just anyone.</p>
+    </div>
+    <div class="ppl">
+      <article class="person">
+        <div class="ph"><img src="assets/marius-farkas.jpg" alt="Marius Farkas, DMD" width="92" height="107"></div>
+        <div>
+          <h3>Marius Farkas, DMD</h3>
+          <div class="role">Dentist and owner</div>
+          <ul>
+            <li>Dental school graduate, 1994, Univ. of Targu-Mures, Romania</li>
+            <li>International Dentist program, Univ. of Illinois at Chicago</li>
+          </ul>
+        </div>
+      </article>
+      <article class="person">
+        <div class="mono" aria-hidden="true">SF</div>
+        <div>
+          <h3>Sorina Farkas</h3>
+          <div class="role">Dental Hygienist and Office Coordinator</div>
+          <ul>
+            <li>Graduate of Dentistry 1994, Univ. of Targu Mures, Romania</li>
+            <li>Dental Hygiene School 2005–2007, Univ. of Illinois at Chicago</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+    <p class="quote-line">We want you and your kids to have everything in the world to smile about: unabashed, confident, and beautiful.</p>
+  </div>
+</section>
+
+<section aria-labelledby="pick-h">
+  <div class="wrap">
+    <div class="picker">
+      <span class="eyebrow" style="color:var(--apri)">Start here</span>
+      <h2 id="pick-h" style="margin-top:10px">What brings you in?</h2>
+      <p>Tap one and we'll show you how we can help.</p>
+      <div class="chips" role="group" aria-label="Reasons for a visit">
+        <button class="chip" type="button" data-key="clean"><span class="ic" aria-hidden="true">🪥</span>A checkup and cleaning<span class="ar" aria-hidden="true">→</span></button>
+        <button class="chip" type="button" data-key="emerg"><span class="ic" aria-hidden="true">⚡</span>A toothache or emergency<span class="ar" aria-hidden="true">→</span></button>
+        <button class="chip" type="button" data-key="white"><span class="ic" aria-hidden="true">✨</span>A brighter smile<span class="ar" aria-hidden="true">→</span></button>
+        <button class="chip" type="button" data-key="fix"><span class="ic" aria-hidden="true">🦷</span>A cavity, cracked or missing tooth<span class="ar" aria-hidden="true">→</span></button>
+        <button class="chip" type="button" data-key="denture"><span class="ic" aria-hidden="true">😊</span>Dentures<span class="ar" aria-hidden="true">→</span></button>
+        <button class="chip" type="button" data-key="new"><span class="ic" aria-hidden="true">👋</span>I'm a new patient<span class="ar" aria-hidden="true">→</span></button>
+      </div>
+      <div class="answer" id="answer" aria-live="polite">
+        <h3 id="a-h"></h3>
+        <p id="a-p"></p>
+        <div class="row">
+          <a class="btn btn-call" href="tel:7733104883" data-rf="call-picker">Call (773) 310-4883</a>
+          <button class="btn btn-ghost" type="button" id="a-req" data-rf="request-picker">Request this visit</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services" aria-labelledby="svc-h" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Services</span>
+      <h2 id="svc-h">Our menu of services.</h2>
+      <p>We are a general dentistry practice, so there are many different procedures we can perform for you.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc sage" id="svc-clean">
+        <span class="tag">Checkups and cleanings</span>
+        <h3>Healthy gums, clean teeth</h3>
+        <ul>
+          <li>Cleanings</li>
+          <li>Deep cleaning<small>When needed for the health of your gums</small></li>
+          <li>New-patient consultation<small>We evaluate your teeth and plan the right solutions</small></li>
+        </ul>
+      </article>
+      <article class="svc" id="svc-fix">
+        <span class="tag">Restorative</span>
+        <h3>Repair and restore</h3>
+        <ul>
+          <li>Fillings for cavities</li>
+          <li>Root canal (endodontic) treatment</li>
+          <li>Crowns and bridges<small>On natural teeth and on implants</small></li>
+          <li id="svc-denture">Removable dentures</li>
+        </ul>
+      </article>
+      <article class="svc" id="svc-white">
+        <span class="tag">Cosmetic and surgery</span>
+        <h3>Whitening and extractions</h3>
+        <ul>
+          <li>ZOOM® tooth whitening</li>
+          <li>Dental extractions</li>
+          <li>Minor oral surgery</li>
+        </ul>
+      </article>
+    </div>
+    <p class="refer">Need more advanced care? We refer you to specialists we network with.</p>
+  </div>
+</section>
+
+<section class="tech" aria-labelledby="tech-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Technology</span>
+      <h2 id="tech-h">Advanced tools for diagnosis and treatment.</h2>
+      <p>Technology that meets today's demanding standard of care, to name just a few.</p>
+    </div>
+    <div class="tgrid">
+      <div class="t"><span class="n">01</span><b>Magnification</b><span>Surgical loupes and a clinical microscope during your treatment.</span></div>
+      <div class="t"><span class="n">02</span><b>ISOLITE</b><span>Better visibility, comfort and safety during demanding procedures.</span></div>
+      <div class="t"><span class="n">03</span><b>ZOOM® whitening</b><span>Advanced in-office tooth whitening.</span></div>
+      <div class="t"><span class="n">04</span><b>Dental lasers</b><span>BIOLASE, and PICASSO, a diode laser for soft tissue, for selected cases.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="new-patients" aria-labelledby="np-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">New patients</span>
+      <h2 id="np-h">Thank you for choosing us.</h2>
+      <p>Our goal is to understand your needs and wishes, then deliver your care efficiently, with clinical excellence and courtesy.</p>
+    </div>
+    <div class="np">
+      <article class="card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
+        <h3>Your first visit</h3>
+        <ul>
+          <li>A consultation to check your teeth and plan the right solutions.</li>
+          <li>After an exam and any needed X-rays, we go over your treatment plan in detail.</li>
+          <li>Written and/or video explanations of most procedures are available.</li>
+          <li>Your questions are answered before treatment begins.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></div>
+        <h3>Insurance and payment</h3>
+        <p>Simple financial arrangements. If you have dental insurance, we send a pre-estimate to your carrier so you know your portion.</p>
+        <div class="pay"><span>VISA</span><span>MasterCard</span><span>CareCredit</span></div>
+        <p style="margin-top:12px">No card transaction fee for you. For bigger procedures, an interest-free third-party loan (up to 12 months) can be arranged through CareCredit.</p>
+      </article>
+      <article class="card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <h3>Appointment days</h3>
+        <p>Morning and afternoon appointments, by appointment.</p>
+        <div class="days" aria-label="Appointment days">
+          <div>Mon</div><div>Tue</div><div>Wed</div><div class="off">Thu</div><div>Fri</div><div class="na">Sat</div><div class="off">Sun</div>
+        </div>
+        <p class="days-key">Usually closed Thursdays and Sundays. Call to ask about Saturday.</p>
+      </article>
+      <article class="card" id="svc-emerg" style="scroll-margin-top:90px">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg></div>
+        <h3>Dental emergencies</h3>
+        <p>If you have a dental emergency, we will make every effort to see you at once. New patient? Please say so when you call. For a same-day visit, call early in the day for the best chance at an open spot.</p>
+      </article>
+      <article class="card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="4"/><path d="M3 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><path d="M16 3.1a4 4 0 0 1 0 7.8M21 21v-2a4 4 0 0 0-3-3.9"/></svg></div>
+        <h3>Bring the family</h3>
+        <p>We welcome the little ones. Please keep an eye on your children while you're here, since our staff can't supervise them.</p>
+      </article>
+      <article class="card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+        <h3>Reaching us</h3>
+        <p>We take calls during business hours. If you get voicemail, leave your full name, number and a short description of the problem. Calls are answered on a priority basis.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="story" aria-labelledby="story-h" style="background:var(--paper);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Our story</span>
+      <h2 id="story-h" style="font-size:clamp(31px,7vw,46px);margin-top:10px">From Targu-Mures to Lincoln Square.</h2>
+      <p style="color:var(--muted);margin-top:14px">Marius Farkas trained in Romania, ran his own office there, then completed two intensive years in the International Dentist program at the University of Illinois at Chicago before opening this practice in 2007.</p>
+      <div class="welcome">
+        <p>We welcome you as a patient and always strive to offer the best in care and comfort.</p>
+      </div>
+      <h3 style="font-size:21px;margin-top:28px">Memberships</h3>
+      <div class="mem">
+        <span>American Dental Association</span>
+        <span>Illinois Dental Society</span>
+        <span>Chicago Dental Society</span>
+        <span>Academy of General Dentistry</span>
+      </div>
+    </div>
+    <ol class="tl" aria-label="Marius Farkas, DMD: background">
+      <li><span class="y">1994</span><span class="d">Graduates dental school, Univ. of Targu-Mures, Romania</span></li>
+      <li><span class="y">1996</span><span class="d">Advanced training in general dentistry, Univ. of Timisoara, Romania (1996–1998)</span></li>
+      <li><span class="y">1997</span><span class="d">Owner of his own dental office in Romania (1997–1999)</span></li>
+      <li><span class="y">2001</span><span class="d">Intensive board preparation course, Univ. of California Los Angeles (2001 and 2002)</span></li>
+      <li><span class="y">2003</span><span class="d">International Dentist program, Univ. of Illinois at Chicago (2003–2005)</span></li>
+      <li><span class="y">2005</span><span class="d">Associate practice in Chicago (2005–2007)</span></li>
+      <li class="now"><span class="y">2007</span><span class="d">Founds Farkas Dental, the practice he owns to this day</span></li>
+    </ol>
+  </div>
+</section>
+
+<section aria-labelledby="gal-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Our office</span>
+      <h2 id="gal-h">Come on in.</h2>
+    </div>
+    <div class="gal">
+      <figure><img src="assets/reception.jpg" alt="Front desk at Farkas Dental" loading="lazy" width="518" height="386"><figcaption>Front desk</figcaption></figure>
+      <figure><img src="assets/operatory.jpg" alt="A treatment room at Farkas Dental" loading="lazy" width="416" height="344"><figcaption>Treatment room</figcaption></figure>
+      <figure><img src="assets/hallway.jpg" alt="Hallway with plants at Farkas Dental" loading="lazy" width="283" height="349"><figcaption>Hallway</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="c-h">
+  <div class="wrap cgrid">
+    <div class="cbox">
+      <span class="eyebrow" style="color:var(--apri)">Book your visit</span>
+      <h2 id="c-h" style="margin-top:10px">Call or leave a message.</h2>
+      <p>For information or to book your appointment, call us or leave a message.</p>
+      <a class="bigtel" href="tel:7733104883" data-rf="call-contact">(773) 310-4883</a>
+      <a class="btn btn-call" href="tel:7733104883" data-rf="call-contact-btn">Tap to call</a>
+      <button class="btn btn-ghost" type="button" data-open="Appointment request" data-rf="request-contact">Request an appointment</button>
+      <ul class="facts">
+        <li><span>Location</span><span>Lincoln Square, Chicago, IL</span></li>
+        <li><span>Appointment days</span><span>Mon, Tue, Wed, Fri</span></li>
+        <li><span>Usually closed</span><span>Thursday and Sunday</span></li>
+        <li><span>Email</span><span><a href="mailto:fmarius1@sbcglobal.net">fmarius1@sbcglobal.net</a></span></li>
+        <li><span>Languages</span><span>English · Română · Español</span></li>
+      </ul>
+    </div>
+    <form class="req" id="req" novalidate>
+      <h3>Request an appointment</h3>
+      <p>Tell us what you need and the best way to reach you.</p>
+      <label for="f-name">Your name</label>
+      <input id="f-name" name="name" autocomplete="name">
+      <label for="f-phone">Phone</label>
+      <input id="f-phone" name="phone" type="tel" autocomplete="tel">
+      <label for="f-reason">Reason for your visit</label>
+      <select id="f-reason" name="reason">
+        <option>Checkup and cleaning</option>
+        <option>Toothache or emergency</option>
+        <option>Tooth whitening</option>
+        <option>Filling, crown, bridge or root canal</option>
+        <option>Dentures</option>
+        <option>New-patient consultation</option>
+        <option>Something else</option>
+      </select>
+      <label for="f-msg">Anything we should know?</label>
+      <textarea id="f-msg" name="msg"></textarea>
+      <button class="btn btn-call" type="submit" data-rf="form-submit">Send request</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>Farkas Dental</b>
+    <div>Marius Farkas, DMD · General dentistry · Lincoln Square, Chicago, IL</div>
+    <div><a href="tel:7733104883">(773) 310-4883</a> · <a href="mailto:fmarius1@sbcglobal.net">fmarius1@sbcglobal.net</a></div>
+    <div><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></div>
+  </div>
+</footer>
+
+<div class="callbar" role="region" aria-label="Quick contact">
+  <a class="btn btn-call" href="tel:7733104883" data-rf="call-sticky">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2z"/></svg>
+    Call now
+  </a>
+  <button class="btn btn-ghost" type="button" data-open="Appointment request" data-rf="request-sticky">Book</button>
+</div>
+
+<dialog id="dlg" aria-labelledby="dlg-h">
+  <div class="dlg">
+    <span class="eyebrow">This is a preview</span>
+    <h3 id="dlg-h" style="margin-top:10px">Appointment requests will arrive here.</h3>
+    <div class="reason" id="dlg-reason"></div>
+    <p>On the live site, this form sends your request straight to the office. Nothing was sent from this preview. To book today, please call.</p>
+    <div class="row">
+      <a class="btn btn-call" href="tel:7733104883" data-rf="call-dialog">Call (773) 310-4883</a>
+      <button class="btn btn-ghost" type="button" id="dlg-close">Close</button>
+    </div>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  var dlg=document.getElementById('dlg'),rs=document.getElementById('dlg-reason');
+  function openDlg(reason){
+    if(reason){rs.textContent='Reason: '+reason;rs.classList.add('show')}else{rs.classList.remove('show')}
+    if(dlg.showModal){dlg.showModal()}else{dlg.setAttribute('open','')}
+  }
+  document.getElementById('dlg-close').addEventListener('click',function(){dlg.close?dlg.close():dlg.removeAttribute('open')});
+  dlg.addEventListener('click',function(e){if(e.target===dlg){dlg.close()}});
+  document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',function(){openDlg('')})});
+  document.getElementById('req').addEventListener('submit',function(e){e.preventDefault();openDlg(document.getElementById('f-reason').value)});
+
+  var A={
+    clean:{h:'A checkup and cleaning',p:'We offer cleanings, and a deep cleaning when your gums need it. New patients start with a consultation to check your teeth and plan your care.',t:'svc-clean',r:'Checkup and cleaning'},
+    emerg:{h:'A toothache or emergency',p:'Call us. If you have a dental emergency, we will make every effort to see you at once. New patients: please say it is an emergency when you call, and call early in the day for the best chance at a same-day spot.',t:'svc-emerg',r:'Toothache or emergency'},
+    white:{h:'A brighter smile',p:'We offer advanced in-office tooth whitening with ZOOM®.',t:'svc-white',r:'Tooth whitening'},
+    fix:{h:'A cavity, cracked or missing tooth',p:'We do fillings, root canal treatment, and crowns and bridges on natural teeth and on implants. For more advanced care, we refer you to specialists we network with.',t:'svc-fix',r:'Filling, crown, bridge or root canal'},
+    denture:{h:'Dentures',p:'We make removable dentures. Your first visit starts with a consultation so we can plan the right solution for you.',t:'svc-fix',r:'Dentures'},
+    'new':{h:'Welcome, new patient',p:'Your first visit is a consultation: we check your teeth, take any needed X-rays, and go over your treatment plan in detail. We speak English, Romanian and Spanish.',t:'new-patients',r:'New-patient consultation'}
+  };
+  var ans=document.getElementById('answer'),cur=null;
+  document.querySelectorAll('.chip').forEach(function(c){
+    c.addEventListener('click',function(){
+      document.querySelectorAll('.chip').forEach(function(x){x.setAttribute('aria-pressed','false')});
+      c.setAttribute('aria-pressed','true');
+      cur=A[c.dataset.key];
+      document.getElementById('a-h').textContent=cur.h;
+      document.getElementById('a-p').textContent=cur.p;
+      ans.classList.add('show');
+      var t=document.getElementById(cur.t);
+      if(t){t.classList.add('flash');setTimeout(function(){t.classList.remove('flash')},2600)}
+      var sel=document.getElementById('f-reason');
+      for(var i=0;i<sel.options.length;i++){if(sel.options[i].text===cur.r){sel.selectedIndex=i}}
+      ans.scrollIntoView({behavior:'smooth',block:'nearest'});
+    });
+  });
+  document.getElementById('a-req').addEventListener('click',function(){openDlg(cur?cur.r:'')});
+})();
+</script>
+</body>
+</html>

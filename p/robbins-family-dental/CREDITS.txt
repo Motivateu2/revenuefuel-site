@@ -1,0 +1,10 @@
+Robbins Family Dental preview: image credits (all images are the practice's own; no stock used)
+
+assets/dr-elizabeth-robbins.jpg  Dr. Elizabeth Robbins portrait, from https://www.robbinsfamilydental.com/meet-the-team/ (https://C2-preview.prosites.com/220691/wy/images/Dr%20Liz%20Option%202.jpg), resized
+assets/dr-michael-robbins.jpg    Dr. Michael Robbins portrait, from https://www.robbinsfamilydental.com/meet-the-team/ (https://C2-preview.prosites.com/220691/wy/images/Dr%20Mike.jpg), resized
+assets/team-lauren.jpg ... team-tara.jpg  11 staff portraits from https://www.robbinsfamilydental.com/meet-the-team/ (c2-preview.prosites.com/220691/ed/PageMeetTheTeam/*_lg.jpg), used at native 275px width.
+  Mapping (page order): Lauren 336fc4d8, Mary 710833f8, Jennifer 57842bc5, Kelly 132bfcf2, Lacie 11b2cfd1, Shianne fdf38ffb, Abigail 4525d888, Karen 06786a99, Amber 91d32654, Taelor 9cf7dbcd, Tara 1f4ae3d2
+assets/og.jpg  composed from the two doctor portraits above + text
+
+Not used: ProSites template slider images (panel1-3.jpg, stock models) and the text-only header graphic.
+Fonts: Literata + Manrope (Google Fonts, OFL). Icons: hand-drawn inline SVG.

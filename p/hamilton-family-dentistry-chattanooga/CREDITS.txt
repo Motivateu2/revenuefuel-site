@@ -1,0 +1,16 @@
+Image credits: Hamilton Family Dentistry preview
+All photos are the practice's own, downloaded from their current website (http://bradleybrewerdds.com). No stock images used.
+
+assets/logo.png                 http://bradleybrewerdds.com/images/logo_brewer.png
+assets/dr-brewer.jpg            http://bradleybrewerdds.com/images/photos/DrBillings.jpg (photo on their Meet the Doctor page; same man appears in the home-page "MEET DR. BREWER" callout, http://bradleybrewerdds.com/images/callout_3.jpg)
+assets/dr-brewer-wide.jpg       http://bradleybrewerdds.com/images/background8.jpg (home-page slider)
+assets/exterior-dusk.jpg        http://bradleybrewerdds.com/images/gallery/fullsize_2.jpg (hero, og.jpg)
+assets/team-front-office.jpg    http://bradleybrewerdds.com/images/gallery/fullsize_4b.jpg
+assets/reception.jpg            http://bradleybrewerdds.com/images/gallery/fullsize_7.jpg
+assets/waiting-room.jpg         http://bradleybrewerdds.com/images/gallery/fullsize_8.jpg
+assets/corridor.jpg             http://bradleybrewerdds.com/images/gallery/fullsize_9.jpg
+assets/front-desk-team.jpg      http://bradleybrewerdds.com/images/gallery/fullsize_10.jpg
+assets/hygienist-chairside.jpg  http://bradleybrewerdds.com/images/gallery/fullsize_14.jpg
+assets/operatory.jpg            http://bradleybrewerdds.com/images/gallery/fullsize_15.jpg
+assets/og.jpg                   built from exterior-dusk.jpg with Pillow
+Fonts: Spectral and Figtree (Google Fonts, SIL Open Font License).

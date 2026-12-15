@@ -1,0 +1,18 @@
+Image credits: Lindsey Dentistry preview
+
+THEIR OWN IMAGES (from lindseydentistry.com)
+- assets/logo.png, assets/logo-light.png: Lindsey Dentistry logo, cropped from
+  https://www.lindseydentistry.com/uploads/3/4/4/8/34485854/lindseydentistry1-ai-poweredcare-lowered_orig.png
+  (AI-badge and .COM removed, background made transparent; light version recolors the black "DENTISTRY" to white)
+- assets/dr-lindsey-george.jpg: Dr. Lindsey A. George D.D.S. headshot,
+  https://www.lindseydentistry.com/uploads/3/4/4/8/34485854/editor/018-george-visnic.jpg
+  (same person as her Healthgrades profile photo, https://www.healthgrades.com/dentist/dr-lindsey-george-3r9kd)
+- assets/metlife-spotlite.jpg: MetLife SpotLite on Oral Health 2024-2025 award badge shown on their home page,
+  https://www.lindseydentistry.com/uploads/3/4/4/8/34485854/published/metlifeslooh.png
+- assets/og.jpg: composed for this preview from the logo and headshot above.
+
+STOCK
+- None. Hero background, tooth-outline line art and icons are drawn in CSS/SVG.
+
+FONTS
+- Sora, Plus Jakarta Sans, Pinyon Script (Google Fonts, SIL Open Font License)

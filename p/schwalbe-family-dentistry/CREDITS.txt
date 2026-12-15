@@ -1,0 +1,27 @@
+Image credits: Schwalbe Family Dentistry preview
+All photos below are the practice's own, downloaded from their current website (http://www.schwalbefamilydentistry.com/). No stock images are used.
+
+assets/building.jpg            /publishImages/index~~element20.png (home page; cropped so the street number on the wall is out of frame)
+assets/building-garden.jpg     /publishImages/about~~element28.JPG (Our Office page)
+assets/logo.png                /SCHWALBE__3_.jpg (home page logo; white made transparent)
+assets/tooth-mark.png          cropped from the same logo
+assets/dr-anthea-schwalbe.jpg  /anthea_640x600.jpg (Meet the Staff)
+assets/dr-thomas-schwalbe.jpg  /dr_s__m__630x600.jpg (Meet the Staff)
+assets/kara.jpg                /publishImages/testimonials~~element31.JPG (Meet the Staff, beside Kara J.)
+assets/tori.jpg                /publishImages/testimonials~~element33.jpg (Meet the Staff, beside Tori T.)
+assets/crystal.jpg             /publishImages/testimonials~~element38.jpg (Meet the Staff, beside Crystal)
+assets/monica.jpg              /publishImages/testimonials~~element50.JPG (Meet the Staff, beside Monica D.)
+assets/kelly.jpg               /008_600x600.jpg (Meet the Staff, beside Kelly R.)
+assets/chrissy.jpg             /publishImages/testimonials~~element46.JPG (Meet the Staff, beside Chrissy Schwalbe)
+assets/waiting-room.jpg        /office_pics_072_800x551.jpg (Our Office, "Our waiting room.")
+assets/waiting-room-2.jpg      /waiting_room_1_800x537.jpg (Our Office)
+assets/waiting-room-3.jpg      /waiting_room_2_800x546.jpg (Our Office)
+assets/front-desk.jpg          /front_desk1_800x600.jpg (Our Office, "The front desk.")
+assets/treatment-room.jpg      /front_450x600.jpg (Our Office, "One of our eight state-of-the-art patient treatment rooms.")
+assets/treatment-room-2.jpg    /office_pics_006_450x600.jpg (Our Office, same caption)
+assets/treatment-room-3.jpg    /office_pics_007_450x600.jpg (Our Office, same caption)
+assets/chair-view.jpg          /roomview_800x600.jpg (Our Office, "We offer relaxing views from the chairs in our operatories.")
+assets/panoramic-xray.jpg      /pan_machine_472x600.jpg (Dental Services, "Our digital panoramic xray machine.")
+assets/og.jpg                  built from building.jpg with text set in Avenir Next
+
+Fonts: Lexend, Hanken Grotesk, Playfair Display (Google Fonts, SIL Open Font License).

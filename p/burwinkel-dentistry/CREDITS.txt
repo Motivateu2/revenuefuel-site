@@ -1,0 +1,9 @@
+All people photos are the practice's own, from http://www.burwinkeldentistry.com/meet-the-staff/ (ProSites image host C2-preview.prosites.com/130500/wy/images/...):
+assets/staff-tiffany.jpg  - Staff Pics/6.jpg (Tiffany)
+assets/staff-katie.jpg    - Staff Pics/7.jpg (Katie)
+assets/staff-beth.jpg     - Staff Pics/Beth Bailey Resized.jpg (Beth)
+assets/staff-brig.jpg     - Staff Pics/Brig W Resized.jpg (Brig)
+assets/staff-tristan.jpg  - Capture F.PNG (Tristan)
+assets/staff-triston.jpg  - tempsnip-Triston.png (Triston)
+assets/og.jpg - composed from the staff photos above plus page type.
+No stock images used. Icons are inline SVG drawn for this page. Fonts: Young Serif, Figtree (Google Fonts, OFL).

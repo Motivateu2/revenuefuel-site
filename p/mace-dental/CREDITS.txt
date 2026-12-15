@@ -1,0 +1,17 @@
+Mace Dental preview: image credits
+
+All photos and the logo are Mace Dental's own, downloaded from their current website (http://www.macedental.com/). No stock images are used.
+
+assets/logo.png                       Mace Dental logo (site header, all pages)
+assets/drs-zachary-danielle-mace.jpg  Dr. Zachary Mace and Dr. Danielle (Bishop) Mace, http://www.macedental.com/about-us.html (photographer credit strip cropped off the bottom edge)
+assets/dr-garrett-heck.jpg            Dr. Garrett Heck, http://www.macedental.com/about-us.html
+assets/exterior-entry.jpg             building entrance, home page slideshow, http://www.macedental.com/ (hero; also og.jpg)
+assets/exterior-dusk.jpg              building at dusk, home page slideshow
+assets/exterior-hill.jpg              building from the hill, home page slideshow (contact section background)
+assets/exterior-front.jpg, exterior-side.jpg, exterior-upper.jpg, exterior-wide.jpg  home page slideshow (downloaded, not used on page)
+assets/operatory-window.jpg, operatories.jpg, lobby-stone.jpg, hallway.jpg, sterilization.jpg, reception.jpg, clinical-hall.jpg  interior photos, home page slideshow
+  Note: the slideshow photos carry the photographer's "OMNI / omni411.com" watermark bar near the bottom; it was cropped off (bottom 16%) for the preview.
+assets/og.jpg                          built from exterior-entry.jpg + logo.png
+assets/new-patient-registration.pdf, assets/medical-history.pdf  their own new-patient forms, linked from http://www.macedental.com/new-patients.html
+
+Fonts: Sora, Hanken Grotesk, Literata (Google Fonts, OFL).

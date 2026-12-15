@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Ellis Dental · Dr. Mark Ellis, DMD · Downtown Chattanooga, TN</title>
+<meta name="description" content="Ellis Dental is Dr. Mark Ellis, DMD's family and cosmetic dental practice in Downtown Chattanooga, Tennessee.">
+<meta property="og:title" content="Ellis Dental · Dentist · Chattanooga, TN">
+<meta property="og:description" content="Dr. Mark Ellis, DMD cares for your whole family's teeth, from cleanings and fillings to crowns and veneers, in Downtown Chattanooga.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/ellis-dental-chattanooga/">
+<meta property="og:image" content="https://revenuefuel.ai/p/ellis-dental-chattanooga/assets/og.jpg">
+<meta name="theme-color" content="#004a5c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --teal:#005970;--deep:#003a4a;--ink:#0d2a33;--muted:#4d6870;
+  --lime:#b5be00;--lime-hi:#d7dc00;--lime-soft:#f3f6cf;
+  --mist:#eef6f7;--line:#d8e6e9;--white:#fff;
+  --head:"Outfit",system-ui,sans-serif;--body:"Figtree",system-ui,sans-serif;--accent:"Instrument Serif",Georgia,serif;
+  --r:22px;--shadow:0 24px 60px -30px rgba(0,58,74,.45);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--body);color:var(--ink);background:#fff;line-height:1.6;font-size:17px;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+a[href^="tel:"]{white-space:nowrap}
+h1,h2,h3{font-family:var(--head);line-height:1.08;letter-spacing:-.02em;text-wrap:balance;color:var(--deep)}
+em.acc{font-family:var(--accent);font-style:italic;font-weight:400;color:var(--teal);letter-spacing:0}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font:600 12.5px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--teal)}
+.eyebrow::before{content:"";width:22px;height:3px;border-radius:3px;background:var(--lime)}
+section{padding:84px 0}
+.sec-head{max-width:640px;margin-bottom:38px}
+.sec-head h2{font-size:clamp(32px,5vw,48px);margin:14px 0 12px}
+.sec-head p{color:var(--muted)}
+
+/* ribbon */
+.ribbon{background:var(--deep);color:#d9eef2;font-size:12.5px;text-align:center;padding:7px 14px;line-height:1.4}
+
+/* header */
+header.top{position:sticky;top:0;z-index:40;background:var(--teal);box-shadow:0 6px 24px -14px rgba(0,0,0,.5)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.top .logo img{height:46px;width:auto}
+.top nav{display:flex;gap:26px;font:500 15px var(--body)}
+.top nav a{color:#e3f1f4;text-decoration:none}
+.top nav a:hover{color:var(--lime-hi)}
+.top .call{display:inline-flex;align-items:center;gap:8px;background:var(--lime);color:var(--deep);font:700 15px var(--body);text-decoration:none;padding:11px 18px;border-radius:999px}
+.top .call svg{width:16px;height:16px}
+@media(max-width:900px){.top nav{display:none}.top .call .num{display:none}}
+
+/* hero */
+.hero{position:relative;padding:0;overflow:hidden;background:#fff}
+.hero .photo{position:relative;height:300px}
+.hero .photo img{width:100%;height:100%;object-fit:cover;object-position:78% 20%}
+.hero .photo::after{content:"";position:absolute;inset:auto 0 0 0;height:45%;background:linear-gradient(to bottom,rgba(255,255,255,0),#fff)}
+.hero .copy{position:relative;padding:4px 0 56px}
+.hero .loc{display:inline-flex;align-items:center;gap:8px;background:var(--lime-soft);color:#4e5300;font:600 13px var(--body);padding:7px 13px;border-radius:999px}
+.hero .loc i{width:8px;height:8px;border-radius:50%;background:var(--lime)}
+.hero h1{font-size:clamp(42px,9vw,76px);font-weight:600;margin:18px 0 16px}
+.hero h1 em.acc{display:inline-block}
+.hero .lead{font-size:18.5px;color:var(--muted);max-width:520px}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:700 17px var(--body);text-decoration:none;border-radius:16px;padding:17px 24px;border:0;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease}
+.btn:active{transform:translateY(1px)}
+.btn-call{background:var(--teal);color:#fff;box-shadow:0 16px 30px -14px rgba(0,89,112,.8)}
+.btn-call small{display:block;font:500 13px var(--body);opacity:.8}
+.btn-call svg{width:22px;height:22px;flex:none}
+.btn-ghost{background:#fff;color:var(--deep);border:2px solid var(--line)}
+.btn-ghost:hover{border-color:var(--teal)}
+.hero .facts{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:14.5px;color:var(--muted)}
+.hero .facts span{display:inline-flex;align-items:center;gap:7px}
+.hero .facts b{color:var(--deep);font-weight:600}
+.dot{width:9px;height:9px;border-radius:50%;background:#9aa;display:inline-block}
+.dot.open{background:#2bb673;box-shadow:0 0 0 4px rgba(43,182,115,.18)}
+@media(max-width:560px){.hero .actions .btn{width:100%}}
+@media(min-width:901px){
+  .hero{min-height:640px;display:flex;align-items:center}
+  .hero .photo{position:absolute;inset:0 0 0 38%;height:auto}
+  .hero .photo::after{inset:0 auto 0 0;width:45%;height:auto;background:linear-gradient(to right,#fff,rgba(255,255,255,0))}
+  .hero .copy{padding:80px 0;max-width:560px}
+}
+
+/* doctor */
+.doc{background:var(--mist)}
+.doc-grid{display:grid;gap:34px;align-items:center}
+.doc-photo{position:relative;border-radius:28px;overflow:hidden;background:#fff;box-shadow:var(--shadow);max-width:460px}
+.doc-photo img{width:100%;aspect-ratio:5/4;object-fit:cover;object-position:50% 10%}
+.doc-photo .tag{position:absolute;left:16px;bottom:16px;background:rgba(255,255,255,.94);border-radius:14px;padding:10px 14px;font:600 14px/1.3 var(--body);color:var(--deep);box-shadow:0 8px 20px -10px rgba(0,0,0,.3)}
+.doc-photo .tag span{display:block;font-weight:500;font-size:12.5px;color:var(--muted)}
+.doc h2{font-size:clamp(32px,5vw,48px);margin:14px 0 16px}
+.doc p{color:var(--muted);margin-bottom:14px}
+.timeline{list-style:none;margin:24px 0;display:grid;gap:0;border-left:3px solid var(--lime);padding-left:20px}
+.timeline li{position:relative;padding:0 0 16px}
+.timeline li::before{content:"";position:absolute;left:-28px;top:7px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--teal)}
+.timeline b{display:block;font:600 16px var(--head);color:var(--deep)}
+.timeline span{font-size:15px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:13.5px;font-weight:500;color:var(--deep)}
+@media(min-width:901px){.doc-grid{grid-template-columns:.9fr 1.1fr;gap:64px}.doc-photo img{aspect-ratio:1/1}}
+
+/* team strip */
+.team{padding:0;background:var(--mist)}
+.team-card{display:grid;gap:0;background:#fff;border-radius:28px;overflow:hidden;box-shadow:var(--shadow)}
+.team-card img{width:100%;height:100%;min-height:230px;object-fit:cover;object-position:50% 20%}
+.team-card .txt{padding:30px 26px 34px}
+.team-card h3{font-size:28px;margin:12px 0 10px}
+.team-card p{color:var(--muted)}
+@media(min-width:901px){.team-card{grid-template-columns:1.1fr 1fr;align-items:center}.team-card .txt{padding:44px}}
+.team-pad{padding-bottom:84px}
+
+/* services */
+.svc-tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:22px;scrollbar-width:none}
+.svc-tabs::-webkit-scrollbar{display:none}
+.svc-tabs button{flex:none;font:600 15px var(--body);border:2px solid var(--line);background:#fff;color:var(--deep);padding:11px 18px;border-radius:999px;cursor:pointer}
+.svc-tabs button[aria-selected="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
+.svc-panel{display:none}
+.svc-panel.on{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.svc-intro{display:grid;gap:22px;margin-bottom:8px}
+.svc-intro p{color:var(--muted);max-width:560px}
+.svc-list{display:grid;gap:12px;grid-template-columns:1fr}
+.svc{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px}
+.svc .ic{flex:none;width:42px;height:42px;border-radius:12px;background:var(--lime-soft);display:grid;place-items:center;color:#5d6300}
+.svc .ic svg{width:22px;height:22px}
+.svc b{display:block;font:600 17px/1.3 var(--head);color:var(--deep)}
+.svc span{font-size:14.5px;color:var(--muted)}
+@media(min-width:700px){.svc-list{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.svc-list{grid-template-columns:1fr 1fr 1fr}}
+.svc-cta{margin-top:22px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;color:var(--muted);font-size:15px}
+.linkbtn{font:700 15px var(--body);color:var(--teal);background:none;border:0;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+
+/* insurance */
+.ins{background:var(--deep);color:#d8ecf0;position:relative;overflow:hidden}
+.ins::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;right:-180px;top:-200px;background:radial-gradient(circle,rgba(181,190,0,.22),rgba(181,190,0,0) 70%)}
+.ins .sec-head h2{color:#fff}
+.ins .sec-head h2 em.acc{color:var(--lime-hi)}
+.ins .sec-head p{color:#b6d3d9}
+.ins .eyebrow{color:var(--lime-hi)}
+.checker{position:relative;background:#fff;color:var(--ink);border-radius:24px;padding:24px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6);max-width:640px}
+.checker label{font:600 15px var(--head);color:var(--deep)}
+.checker input{width:100%;margin-top:10px;font:500 17px var(--body);padding:15px 16px;border:2px solid var(--line);border-radius:14px;color:var(--ink);outline:none}
+.checker input:focus{border-color:var(--teal)}
+.result{margin-top:14px;min-height:52px;border-radius:14px;padding:13px 15px;font-size:15.5px;background:var(--mist);color:var(--deep)}
+.result.yes{background:#e7f6ee;color:#0d5a33}
+.result.no{background:#fff5e6;color:#6b4300}
+.result a{font-weight:700}
+.plans{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.plans button{font:500 13.5px var(--body);border:1px solid var(--line);background:#fff;color:var(--deep);padding:7px 12px;border-radius:999px;cursor:pointer}
+.plans button:hover,.plans button.hit{border-color:var(--teal);background:var(--mist)}
+.ins-grid{display:grid;gap:22px}
+.paycard{position:relative;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:24px;padding:24px}
+.paycard h3{color:#fff;font-size:22px;margin-bottom:10px}
+.paycard p{font-size:15.5px;color:#c4dde2;margin-bottom:10px}
+.paycard ul{list-style:none;display:grid;gap:8px;margin:12px 0}
+.paycard li{display:flex;gap:10px;font-size:15.5px;color:#e6f3f5}
+.paycard li::before{content:"";flex:none;margin-top:8px;width:8px;height:8px;border-radius:50%;background:var(--lime)}
+@media(min-width:901px){.ins-grid{grid-template-columns:1.3fr 1fr;align-items:start}}
+
+/* why / office */
+.why-grid{display:grid;gap:30px;align-items:center}
+.why-photo{border-radius:28px;overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.why-photo img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:60% 40%}
+.why-list{display:grid;gap:14px;margin-top:22px}
+.why-item{display:flex;gap:14px;padding:16px 0;border-top:1px solid var(--line)}
+.why-item .n{font:600 34px/1 var(--accent);color:var(--lime);font-style:italic;min-width:34px}
+.why-item b{display:block;font:600 18px var(--head);color:var(--deep);margin-bottom:2px}
+.why-item span{color:var(--muted);font-size:15.5px}
+@media(min-width:901px){.why-grid{grid-template-columns:1fr 1fr;gap:60px}}
+
+/* visit */
+.visit{background:var(--mist)}
+.visit-grid{display:grid;gap:20px}
+.card{background:#fff;border-radius:24px;padding:26px;border:1px solid var(--line)}
+.card h3{font-size:23px;margin-bottom:14px}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:10px 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;font-weight:600;color:var(--deep)}
+.hours tr.today td{color:var(--teal);font-weight:700}
+.status{display:inline-flex;align-items:center;gap:9px;margin-bottom:14px;font-weight:600;font-size:15px;color:var(--deep)}
+.steps{list-style:none;counter-reset:s;display:grid;gap:14px}
+.steps li{counter-increment:s;display:flex;gap:14px;font-size:15.5px;color:var(--muted)}
+.steps li::before{content:counter(s);flex:none;width:30px;height:30px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font:700 14px var(--body)}
+.steps b{color:var(--deep)}
+.area{display:flex;gap:14px;align-items:flex-start;color:var(--muted);font-size:15.5px}
+.area svg{flex:none;width:28px;height:28px;color:var(--teal)}
+@media(min-width:901px){.visit-grid{grid-template-columns:1fr 1fr 1fr}}
+
+/* contact */
+.contact{background:linear-gradient(160deg,var(--teal),var(--deep));color:#fff;text-align:center}
+.contact h2{color:#fff;font-size:clamp(34px,6vw,56px);margin:14px auto 14px;max-width:760px}
+.contact h2 em.acc{color:var(--lime-hi)}
+.contact p{color:#c8e2e7;max-width:560px;margin:0 auto}
+.contact .eyebrow{color:var(--lime-hi)}
+.contact .actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:30px}
+.contact .btn-call{background:var(--lime);color:var(--deep);box-shadow:0 16px 30px -14px rgba(0,0,0,.6)}
+.contact .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
+.contact .mini{margin-top:24px;font-size:14.5px;color:#a9cbd2}
+.contact .mini a{color:#fff}
+
+footer{background:#00303d;color:#9cbcc3;padding:40px 0 110px;font-size:14px}
+footer .wrap{display:grid;gap:18px}
+footer img{height:40px;width:auto}
+footer a{color:#e0f0f3}
+footer .row{display:flex;flex-wrap:wrap;gap:8px 22px}
+@media(min-width:901px){footer{padding-bottom:40px}footer .wrap{grid-template-columns:1fr auto;align-items:center}}
+
+/* sticky call bar */
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.callbar a,.callbar button{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:14px;padding:14px 8px;font:700 16px var(--body);text-decoration:none;border:0;cursor:pointer}
+.callbar .c{background:var(--teal);color:#fff;flex:1.25}
+.callbar .c svg{width:18px;height:18px}
+.callbar .a{background:var(--lime-soft);color:var(--deep)}
+@media(min-width:901px){.callbar{display:none}}
+
+/* dialog */
+dialog{border:0;border-radius:24px;padding:0;width:min(460px,calc(100% - 28px));box-shadow:0 40px 80px -30px rgba(0,0,0,.6);color:var(--ink)}
+dialog::backdrop{background:rgba(0,40,50,.55);backdrop-filter:blur(3px)}
+.dlg{padding:26px}
+.dlg h3{font-size:26px;margin-bottom:6px}
+.dlg .sub{color:var(--muted);font-size:15px;margin-bottom:16px}
+.dlg label{display:block;font:600 14px var(--body);color:var(--deep);margin-top:12px}
+.dlg input,.dlg select,.dlg textarea{width:100%;margin-top:6px;font:500 16px var(--body);padding:12px 13px;border:2px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+.dlg textarea{min-height:80px;resize:vertical}
+.dlg .row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.dlg .btn{width:100%;margin-top:18px}
+.dlg .x{position:absolute;top:12px;right:12px;width:38px;height:38px;border-radius:50%;border:0;background:var(--mist);font-size:22px;color:var(--deep);cursor:pointer}
+.dlg .done{display:none;text-align:center;padding:10px 0}
+.dlg.sent form{display:none}
+.dlg.sent .done{display:block}
+.done .ok{width:58px;height:58px;border-radius:50%;background:var(--lime-soft);display:grid;place-items:center;margin:0 auto 14px;color:#5d6300;font-size:28px}
+.done p{color:var(--muted);margin:8px 0 0}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script src="/rf-track.js" defer></script>
+<script src="/rf-interest.js" defer></script>
+</head>
+<body>
+
+<div class="ribbon">Free preview built for Ellis Dental by Revenue Fuel · Not live yet</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Ellis Dental home"><img src="assets/logo.png" alt="Ellis Dental" width="92" height="46"></a>
+    <nav aria-label="Main">
+      <a href="#dr-ellis">Dr. Ellis</a>
+      <a href="#services">Services</a>
+      <a href="#insurance">Insurance</a>
+      <a href="#visit">Hours</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="call" href="tel:4238057500"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>Call</span><span class="num">&nbsp;423-805-7500</span></a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="photo"><img src="assets/dr-ellis-office.jpg" alt="Dr. Mark Ellis in the Ellis Dental office" width="1040" height="600"></div>
+  <div class="wrap">
+    <div class="copy">
+      <span class="loc"><i></i>Downtown Chattanooga, TN</span>
+      <h1>Healthy smiles. <em class="acc">Friendly</em> service.</h1>
+      <p class="lead">Dr. Mark Ellis pairs the latest methods and technology with good old-fashioned, trustworthy care for your whole family, from cleanings to cosmetic dentistry.</p>
+      <div class="actions">
+        <a class="btn btn-call" href="tel:4238057500"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>Call 423-805-7500<small>Tap to call the office</small></span></a>
+        <button class="btn btn-ghost" type="button" data-appt>Request an appointment</button>
+      </div>
+      <div class="facts">
+        <span><i class="dot" id="heroDot"></i><b id="heroStatus">Mon–Thu 8am–5pm</b></span>
+        <span><b>CareCredit</b> financing</span>
+        <span><b>13</b> participating insurance plans</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="doc" id="dr-ellis">
+  <div class="wrap doc-grid">
+    <div class="doc-photo">
+      <img src="assets/dr-ellis.jpg" alt="Dr. Mark Ellis, DMD" width="600" height="600" loading="lazy">
+      <div class="tag">Dr. Mark Ellis, DMD<span>Your dentist at Ellis Dental</span></div>
+    </div>
+    <div>
+      <span class="eyebrow">Meet your dentist</span>
+      <h2>A former Navy dental officer caring for <em class="acc">your whole family</em></h2>
+      <p>Dr. Mark Ellis takes a comprehensive approach to caring for all your family's dental needs. Born in Clarksdale, Mississippi, he now lives on Signal Mtn. with his wife, Ellen, and their three daughters. When he isn't with his family, you'll probably find him playing golf.</p>
+      <ul class="timeline">
+        <li><b>Mississippi State University</b><span>Graduated before dental school</span></li>
+        <li><b>DMD, University of Mississippi</b><span>Doctor of Dental Medicine</span></li>
+        <li><b>U.S. Navy Dental Officer</b><span>Six years of service, then five years in the Naval Reserves</span></li>
+        <li><b>Private practice in Oxford, MS</b><span>Before making the move to Chattanooga</span></li>
+      </ul>
+      <div class="chips">
+        <span class="chip">American Dental Association</span>
+        <span class="chip">Tennessee Dental Association</span>
+        <span class="chip">Chattanooga Area Dental Society</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="team team-pad">
+  <div class="wrap">
+    <div class="team-card">
+      <img src="assets/team.jpg" alt="Dr. Ellis with the Ellis Dental team in their blue scrubs" width="780" height="440" loading="lazy">
+      <div class="txt">
+        <span class="eyebrow">The people you'll meet</span>
+        <h3>A team that genuinely cares</h3>
+        <p>Our skilled, knowledgeable staff help make sure you and your family get the best possible care in a comfortable, friendly setting. Always eager to answer your questions, they take pride in making sure your needs are met.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Our services</span>
+      <h2>Everything your family's <em class="acc">smile</em> needs, in one place</h2>
+      <p>From routine cleanings and fillings to root canals, crowns and veneers. Tap a group to see what we offer.</p>
+    </div>
+    <div class="svc-tabs" role="tablist" aria-label="Service groups">
+      <button role="tab" aria-selected="true" data-tab="prevent">Cleanings &amp; checkups</button>
+      <button role="tab" aria-selected="false" data-tab="restore">Repair &amp; restore</button>
+      <button role="tab" aria-selected="false" data-tab="cosmetic">Cosmetic</button>
+    </div>
+
+    <div class="svc-panel on" id="tab-prevent" role="tabpanel">
+      <div class="svc-list">
+        <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3c-3 0-6 1.5-6 5.5 0 3 1 5 1.5 8S9 21 10 21s1.2-2.5 2-5c.8 2.5 1 5 2 5s2-1.5 2.5-4.5S18 11.5 18 8.5C18 4.5 15 3 12 3z"/></svg></div><div><b>Cleanings for adults and children</b><span>Prophylaxis cleaning for the whole family</span></div></div>
+        <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M8 12h8M12 8v8"/></svg></div><div><b>Digital X-rays</b><span>Part of a thorough checkup</span></div></div>
+        <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/></svg></div><div><b>Sealants</b><span>Protective coating for chewing surfaces</span></div></div>
+        <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 10c0-3 3.5-5 8-5s8 2 8 5-3 7-8 7-8-4-8-7z"/><path d="M8 10h8"/></svg></div><div><b>Sports and TMJ mouth guards</b><span>Guards for sports and for TMJ</span></div></div>
+        <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 14c3-4 13-4 16 0"/><path d="M7 14v3M12 13v4M17 14v3"/></svg></div><div><b>Periodontal disease, 1st stage</b><span>Care for early gum disease</span></div></div>
+      </div>
+    </div>
+
+    <div class="svc-panel" id="tab-restore" role="tabpanel">
+      <div class="svc-list">
+        <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v8M8 12h8"/></svg></div><div><b>Tooth-colored fillings</b><span>Fillings that blend in with your smile</span></div></div>
+        <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 9l3-4 4 3 4-3 3 4v3H5z"/><path d="M6 12c0 4 2 8 3 8s1.5-3 3-3 2 3 3 3 3-4 3-8"/></svg></div><div><b>Crowns, gold and porcelain</b><span>Restore a tooth weakened by decay or trauma</span></div></div>
+        <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 9h18M6 9v6M18 9v6M10 9v4h4V9"/></svg></div><div><b>Bridges</b><span>Fill the gap left by a missing tooth</span></div></div>
+        <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3c-3 0-6 1.5-6 5.5 0 3 1 5 1.5 8S9 21 10 21s1.2-2.5 2-5c.8 2.5 1 5 2 5s2-1.5 2.5-4.5S18 11.5 18 8.5C18 4.5 15 3 12 3z"/><path d="M12 7v6"/></svg></div><div><b>Endodontics (root canal)</b><span>Root canal therapy</span></div></div>
+        <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 3h6l-1 6h-4z"/><path d="M10 9v3M14 9v3M9 12h6M10 15h4M11 18h2"/></svg></div><div><b>Restoration, including implants</b><span>Replace or rebuild missing teeth</span></div></div>
+        <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 10c0-3 3.5-5 8-5s8 2 8 5"/><path d="M6 10v3M10 10v3M14 10v3M18 10v3M4 13h16"/></svg></div><div><b>Dentures and partial dentures</b><span>Full and partial options</span></div></div>
+      </div>
+    </div>
+
+    <div class="svc-panel" id="tab-cosmetic" role="tabpanel">
+      <div class="svc-list">
+        <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg></div><div><b>Tooth whitening</b><span>A brighter smile</span></div></div>
+        <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 4h10v9a5 5 0 0 1-10 0z"/></svg></div><div><b>Porcelain veneers</b><span>Thin custom covers for stains, chips and gaps</span></div></div>
+        <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20l6-6M14 4l6 6-8 8-6-6z"/></svg></div><div><b>Bonding</b><span>Reshape and repair small flaws</span></div></div>
+        <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 10c2 5 12 5 14 0"/><circle cx="12" cy="12" r="9"/></svg></div><div><b>Cosmetic dentistry</b><span>Ask Dr. Ellis what fits your smile</span></div></div>
+      </div>
+    </div>
+
+    <div class="svc-cta">Not sure what you need? <button class="linkbtn" type="button" data-appt>Request an appointment</button> or call <a href="tel:4238057500"><b>423-805-7500</b></a></div>
+  </div>
+</section>
+
+<section class="ins" id="insurance">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Insurance &amp; payment</span>
+      <h2>Is my insurance <em class="acc">accepted?</em></h2>
+      <p>We're a participating provider for these plans. Type yours to check.</p>
+    </div>
+    <div class="ins-grid">
+      <div class="checker">
+        <label for="insq">Your dental insurance</label>
+        <input id="insq" type="text" placeholder="e.g. Delta Dental, Cigna, MetLife" autocomplete="off">
+        <div class="result" id="insr" aria-live="polite">Start typing, or tap a plan below.</div>
+        <div class="plans" id="plans"></div>
+      </div>
+      <div class="paycard">
+        <h3>Ways to pay</h3>
+        <ul>
+          <li>MasterCard, Visa and Discover</li>
+          <li>CareCredit financing</li>
+        </ul>
+        <p>Payment is due at the time of service. You're responsible for all fees regardless of insurance coverage.</p>
+        <p>Questions about your account? Call <a href="tel:4238057500" style="color:#fff;font-weight:700">423-805-7500</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap why-grid">
+    <div class="why-photo"><img src="assets/operatory.jpg" alt="A treatment room at Ellis Dental with a mountain view through the window" width="960" height="580" loading="lazy"></div>
+    <div>
+      <span class="eyebrow">Why Ellis Dental</span>
+      <h2 style="font-size:clamp(32px,5vw,46px);margin:14px 0 6px">Modern dentistry, <em class="acc">old-fashioned</em> service</h2>
+      <div class="why-list">
+        <div class="why-item"><span class="n">1</span><div><b>A truly comprehensive approach</b><span>General procedures, cleanings and cosmetic work under one roof.</span></div></div>
+        <div class="why-item"><span class="n">2</span><div><b>The latest methods and technology</b><span>Including digital X-rays, coupled with friendly, trustworthy care.</span></div></div>
+        <div class="why-item"><span class="n">3</span><div><b>Care for the whole family</b><span>Cleanings for adults and children, sealants and sports guards.</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Plan your visit</span>
+      <h2>Hours, first visit and <em class="acc">where we are</em></h2>
+    </div>
+    <div class="visit-grid">
+      <div class="card">
+        <h3>Office hours</h3>
+        <div class="status"><i class="dot" id="dot"></i><span id="stat">Mon–Thu 8am–5pm</span></div>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>8am–5pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>8am–5pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>8am–5pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>8am–5pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>Select Fridays</td></tr>
+        </table>
+      </div>
+      <div class="card">
+        <h3>Your first visit</h3>
+        <ol class="steps">
+          <li><span><b>Book</b> by phone or request a time online.</span></li>
+          <li><span><b>Fill out the new patient form</b> before you arrive: your info, medical history and insurance.</span></li>
+          <li><span><b>Bring your benefit card</b> if you have dental insurance.</span></li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3>Where we are</h3>
+        <div class="area"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>In <b style="color:var(--deep)">Downtown Chattanooga, Tennessee</b>. Tap below for directions.</span></div>
+        <div style="margin-top:18px"><a class="btn btn-ghost" style="width:100%" href="https://www.google.com/maps/place/ellis+dental/@35.04903,-85.322351,17z" target="_blank" rel="noopener">Get directions</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <span class="eyebrow">Ready when you are</span>
+    <h2>Let's get your next visit <em class="acc">on the calendar</em></h2>
+    <p>Call the office, request a time, or book online. We'll take it from there.</p>
+    <div class="actions">
+      <a class="btn btn-call" href="tel:4238057500"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="width:22px;height:22px"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 423-805-7500</a>
+      <button class="btn btn-ghost" type="button" data-appt>Request an appointment</button>
+    </div>
+    <p class="mini">Prefer to write? <a href="mailto:info@ellis-dental.com">info@ellis-dental.com</a> · <span style="white-space:nowrap">Fax 423-805-7501</span> · <a href="https://book.squareup.com/appointments/46dfa34c-dc36-45dc-9da6-d473bd0f01e7/location/ZBBZ1NNKT47KZ" target="_blank" rel="noopener">Book online</a></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <img src="assets/logo.png" alt="Ellis Dental" width="80" height="40" loading="lazy">
+      <p style="margin-top:12px">Dr. Mark Ellis, DMD · Downtown Chattanooga, TN · <a href="tel:4238057500">423-805-7500</a></p>
+      <div class="row" style="margin-top:8px"><a href="https://www.facebook.com/EllisDentalChattanooga" target="_blank" rel="noopener">Facebook</a><a href="#services">Services</a><a href="#insurance">Insurance</a><a href="#visit">Hours</a></div>
+    </div>
+    <div>© <span id="yr">2026</span> Ellis Dental · <a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></div>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="c" href="tel:4238057500"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call now</a>
+  <button class="a" type="button" data-appt>Appointment</button>
+</div>
+
+<dialog id="appt">
+  <div class="dlg" id="dlg">
+    <button class="x" type="button" aria-label="Close" data-close>&times;</button>
+    <form id="apptForm">
+      <h3>Request an appointment</h3>
+      <p class="sub">Tell us what works and the office will call you back to confirm.</p>
+      <div class="row2">
+        <label>Name<input name="n" required autocomplete="name"></label>
+        <label>Phone<input name="p" type="tel" required autocomplete="tel"></label>
+      </div>
+      <label>Reason for visit
+        <select name="r" id="reason">
+          <option>Cleaning and checkup</option>
+          <option>A filling, crown or other repair</option>
+          <option>Whitening, veneers or bonding</option>
+          <option>Dentures or implants</option>
+          <option>A mouth guard</option>
+          <option>Something else</option>
+        </select>
+      </label>
+      <label>Insurance (optional)<input name="i" id="dlgIns" autocomplete="off"></label>
+      <label>Best days and times<textarea name="t" placeholder="e.g. Tuesday mornings"></textarea></label>
+      <button class="btn btn-call" type="submit">Send request</button>
+    </form>
+    <div class="done">
+      <div class="ok">✓</div>
+      <h3>This is a preview</h3>
+      <p>On the live site, this request would go straight to the Ellis Dental front desk. Nothing was sent. To book today, call <a href="tel:4238057500"><b>423-805-7500</b></a>.</p>
+      <button class="btn btn-ghost" type="button" data-close style="margin-top:16px;width:100%">Close</button>
+    </div>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  // Plans exactly as listed on ellis-dental.com/financial.html
+  var PLANS=["Aetna","Ameritas","Assurant PPO","Assurant Tennessee State Employees DHMO","Blue Cross Blue Shield of Tennessee","Blue Cross Blue Shield Federal Employees","Cigna","Delta Dental","Dental Health Springs","Guardian","MetLife","United Health Care","United Concordia"];
+  var ALIAS={"bcbs":"Blue Cross","blue cross":"Blue Cross","uhc":"United Health","united healthcare":"United Health Care","met life":"MetLife","delta":"Delta Dental"};
+  var q=document.getElementById('insq'),r=document.getElementById('insr'),box=document.getElementById('plans');
+  PLANS.forEach(function(p){var b=document.createElement('button');b.type='button';b.textContent=p;b.onclick=function(){q.value=p;check();};box.appendChild(b);});
+  function norm(s){return s.toLowerCase().replace(/[^a-z0-9 ]/g,'').replace(/\s+/g,' ').trim();}
+  function check(){
+    var v=norm(q.value);Object.keys(ALIAS).forEach(function(k){if(v.indexOf(k)===0&&v.length<=k.length+2)v=norm(ALIAS[k]);});
+    var btns=box.querySelectorAll('button');btns.forEach(function(b){b.classList.remove('hit');});
+    if(v.length<2){r.className='result';r.textContent='Start typing, or tap a plan below.';return;}
+    var hits=PLANS.filter(function(p){var n=norm(p);return n.indexOf(v)>-1||v.indexOf(n)>-1;});
+    btns.forEach(function(b){if(hits.indexOf(b.textContent)>-1)b.classList.add('hit');});
+    if(hits.length){r.className='result yes';r.innerHTML='<b>Good news.</b> Ellis Dental is a participating provider for '+hits.join(', ')+'. <a href="#" data-appt-ins="'+hits[0]+'">Request an appointment</a>';}
+    else{r.className='result no';r.innerHTML='We don’t see that plan on our list. Call <a href="tel:4238057500">423-805-7500</a> and we’ll talk through your options, including CareCredit.';}
+  }
+  q.addEventListener('input',check);
+
+  // tabs
+  var tabs=document.querySelectorAll('.svc-tabs button');
+  tabs.forEach(function(t){t.addEventListener('click',function(){tabs.forEach(function(x){x.setAttribute('aria-selected',x===t?'true':'false');});document.querySelectorAll('.svc-panel').forEach(function(p){p.classList.toggle('on',p.id==='tab-'+t.dataset.tab);});});});
+
+  // dialog
+  var d=document.getElementById('appt'),dlg=document.getElementById('dlg');
+  function open(ins){dlg.classList.remove('sent');if(ins)document.getElementById('dlgIns').value=ins;if(d.showModal)d.showModal();else d.setAttribute('open','');}
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('[data-appt]');if(a){e.preventDefault();open();}
+    var ai=e.target.closest('[data-appt-ins]');if(ai){e.preventDefault();open(ai.getAttribute('data-appt-ins'));}
+    if(e.target.closest('[data-close]')){d.close();}
+  });
+  d.addEventListener('click',function(e){if(e.target===d)d.close();});
+  document.getElementById('apptForm').addEventListener('submit',function(e){e.preventDefault();dlg.classList.add('sent');});
+
+  // live open/closed (Chattanooga = US Eastern)
+  try{
+    var now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'}));
+    var day=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+    var row=document.querySelector('#hours tr[data-d="'+day+'"]');if(row)row.classList.add('today');
+    var open_=day>=1&&day<=4&&h>=8&&h<17,txt;
+    if(open_)txt='Open now · until 5pm';
+    else if(day===5)txt='Friday: select Fridays, call to check';
+    else if(day>=1&&day<=4&&h<8)txt='Closed now · opens 8am';
+    else txt='Closed now · Mon–Thu 8am–5pm';
+    ['dot','heroDot'].forEach(function(id){var el=document.getElementById(id);if(open_)el.classList.add('open');});
+    document.getElementById('stat').textContent=txt;document.getElementById('heroStatus').textContent=txt;
+    document.getElementById('yr').textContent=now.getFullYear();
+  }catch(e){}
+})();
+</script>
+</body>
+</html>

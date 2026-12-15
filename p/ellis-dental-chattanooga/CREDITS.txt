@@ -1,0 +1,12 @@
+Ellis Dental preview: image credits
+
+All photos are Ellis Dental's own, downloaded from their current website (cropped, not upscaled):
+- assets/dr-ellis-office.jpg  <- https://www.ellis-dental.com/img/hmpgSlide_Services.jpg (Dr. Mark Ellis in the office; hero)
+- assets/dr-ellis.jpg         <- https://www.ellis-dental.com/img/hmpgSlide_drEllis.jpg (Dr. Mark Ellis headshot, coat embroidered "Mark Ellis, DMD")
+- assets/team.jpg             <- https://www.ellis-dental.com/img/hmpgSlide_Team.jpg (Dr. Ellis and three team members; the site gives no names)
+- assets/operatory.jpg        <- https://www.ellis-dental.com/img/hmpgSlide_Facility.jpg (treatment room)
+- assets/logo.png             <- https://www.ellis-dental.com/img/logo_header_sm.png (their logo)
+- assets/og.jpg               screenshot of this preview's hero
+
+No stock photos used. Not used: hmpgSlide_Home_B.jpg (smile close-up, likely stock), celebrity photos on their blog.
+Icons: inline SVG drawn for this page. Fonts: Outfit, Instrument Serif, Figtree (Google Fonts, OFL).

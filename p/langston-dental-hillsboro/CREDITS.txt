@@ -1,0 +1,13 @@
+Image credits: Lesia Langston-McKenna, DMD preview (langston-dental-hillsboro)
+All photos are the practice's own, from its current website. No stock images used.
+
+assets/dr-lesia.jpg          Dr. Lesia Langston-McKenna headshot. http://www.langstondentalhillsboro.com/meet-the-doctor/ (c2-preview.prosites.com/199680/ed/PageMeetTheTeam/69263b14-cc20-42ad-9002-9f289abf381f_lg.jpg)
+assets/laura-ward.jpg        Laura Ward. http://www.langstondentalhillsboro.com/meet-the-team/ (7a97ca79-4726-4d03-adf5-81977098176c_lg.jpg)
+assets/tina-beverly.jpg      Tina Beverly. same page (4d310d22-317c-4791-9b9d-55125f96018a_lg.jpg)
+assets/tracey-davidson.jpg   Tracey Davidson. same page (18b85bc0-ff87-47a6-8e09-3909737f9f2d_lg.jpg)
+assets/crystal-mitchener.jpg Crystal Mitchener. same page (6ffaf085-f49b-45e0-ad9f-b667eee0fd6d_lg.jpg)
+assets/beth-wright.jpg       Beth Wright. same page (b3f57848-9a74-48b3-9a17-5399b855eb67_lg.jpg)
+assets/samantha-reffitt.jpg  Samantha Reffitt. same page (ea72d39a-5a7c-4a30-840c-6ba25a9cc2e4_lg.jpg)
+assets/office-garden.jpg     Garden and bench outside the office. http://www.langstondentalhillsboro.com/our-practice/ (C2-preview.prosites.com/199680/wy/images/OFFICE/photo.JPG)
+assets/og.jpg                Composed for this preview from the photos above.
+Fonts: Newsreader and Figtree (Google Fonts, SIL Open Font License).

@@ -1,0 +1,16 @@
+All photos are the practice's own, downloaded from their current website. No stock images are used.
+
+assets/team-group.jpg        - https://drhooksfamilydental.com/assets/images/IMG_9851.360192139_std.jpg (home page; captioned "Dr. Adriann L. Hooks, DMD and Dr. William E. Martin, DDS and staff")
+assets/dr-hooks-dr-martin.jpg - https://drhooksfamilydental.com/assets/images/IMG_9845.360192328_std.jpg (home page)
+assets/dr-adriann-hooks.jpg  - https://drhooksfamilydental.com/assets/images/IMG_9837.360200342_std.jpg (https://drhooksfamilydental.com/our_staff, next to "Dr. Adriann (Waltenbaugh) Hooks DMD")
+assets/dr-william-martin.jpg - https://drhooksfamilydental.com/assets/images/IMG_9829.360202827_std.jpg (our_staff, "Dr. William E. Martin DDS"; scrubs read "Dr. Martin")
+assets/rose-caratelli.jpg    - https://drhooksfamilydental.com/assets/images/IMG_9827.360200523_std.jpg (our_staff, "Rose Caratelli RDH")
+assets/heather-hooks.jpg     - https://drhooksfamilydental.com/assets/images/IMG_9806.360200904_std.jpg (our_staff, "Heather Hooks RDH")
+assets/rose-debnar.jpg       - https://drhooksfamilydental.com/assets/images/IMG_9821.360201236_std.jpg (our_staff, "Rose Debnar")
+assets/pam-levcik.jpg        - https://drhooksfamilydental.com/assets/images/IMG_9814.360201409_std.jpg (our_staff, "Pam Levcik")
+assets/carole-mikula.jpg     - https://drhooksfamilydental.com/assets/images/IMG_9818.360201540_std.jpg (our_staff, "Carole Mikula")
+assets/bethany-chesnutt.jpg  - https://drhooksfamilydental.com/assets/images/Bethany_Chesnutt.102184416_std.JPG (our_staff, "Bethany Chesnutt")
+assets/og.jpg                - composed from team-group.jpg + text.
+Logo: their logo file (hooksdentallogo, 101x100 px, a cropped fragment) is too small to use; replaced with a typeset "H" monogram.
+Fonts: Young Serif, Figtree (Google Fonts, OFL).
+Icons: hand-drawn inline SVG.

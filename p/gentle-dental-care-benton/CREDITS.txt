@@ -1,0 +1,16 @@
+Gentle Dental Care (Benton, KY) preview: image credits
+All images are the practice's own, downloaded from their current website. No stock photos used.
+
+assets/logo.png            - http://www.bentondentist.com/images/NavLogoUP.jpg + top of http://www.bentondentist.com/images/HeaderBottom.jpg (their logo, white made transparent)
+assets/logo-mark.png       - crop of the logo above (favicon)
+assets/team-2022.jpg       - http://www.bentondentist.com/images/HeaderBottom.jpg (team photo, header strip cropped off; same photo as http://www.bentondentist.com/mobile/images/GroupPic2022.jpg)
+assets/drprather2019lg.jpg - http://www.bentondentist.com/images/DrPrather2019LG.jpg (meet.htm)
+assets/christy2021.jpg     - http://www.bentondentist.com/images/Christy2021.jpg (meetstaff.htm)
+assets/destiny2021.jpg     - http://www.bentondentist.com/images/Destiny2021.jpg (meetstaff.htm)
+assets/kayla2021.jpg       - http://www.bentondentist.com/images/Kayla2021.jpg (meetstaff.htm)
+assets/jordan2021.jpg      - http://www.bentondentist.com/images/Jordan2021.jpg (meetstaff.htm)
+assets/angelica2021.jpg    - http://www.bentondentist.com/images/Angelica2021.jpg (meetstaff.htm)
+assets/ba01.jpg, ba04.jpg  - http://www.bentondentist.com/images/BA01.jpg, BA04.jpg (their smile gallery, gallery.htm)
+assets/community170213a.jpg, community170213c.jpg - http://www.bentondentist.com/images/Community170213a.jpg, Community170213c.jpg (community.htm, Feb 13 2017 kindergarten visit)
+assets/og.jpg              - built from team-2022.jpg + logo.png
+Fonts: Bricolage Grotesque, Nunito Sans (Google Fonts, OFL).

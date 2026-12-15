@@ -1,0 +1,14 @@
+Image credits: Michael Okun, DDS preview
+
+All photos are the practice's own, downloaded from their current website. No stock images are used.
+
+assets/dr-okun.jpg         Dr. Michael Okun headshot, 415x415. http://www.michaelokundds.com/images/page1_pic3.jpg (home page, "Your Family Dentist")
+assets/dr-okun-office.jpg  Dr. Michael Okun standing in an operatory, 200x297. http://www.michaelokundds.com/images/drOkunSm.jpg (about.asp)
+assets/dr-garlisi.jpg      Dr. Nancy Garlisi headshot, 200x287. http://www.michaelokundds.com/images/drGarlisi.jpg (about.asp)
+assets/mark.png            Toothbrush line-art mark cropped from their logo, recolored to ink. http://www.michaelokundds.com/images/logo2.jpg
+assets/mark-white.png      Same mark in white for the footer.
+assets/og.jpg              Composite built for this preview from dr-okun.jpg and dr-garlisi.jpg, with set type.
+
+Not used: images/page1_pic8.jpg (stock photo of a woman holding her jaw) and the stock father-and-son hero photo on their home page. Neither shows their people.
+Icons and the hills line are drawn in inline SVG for this preview.
+Fonts: Schibsted Grotesk, Albert Sans, Instrument Serif (Google Fonts, OFL).

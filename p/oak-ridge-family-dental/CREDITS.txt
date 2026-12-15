@@ -1,0 +1,8 @@
+Images
+- assets/drs-gaffney-hooding-day.jpg: Oak Ridge Family Dental's own photo (Dr. Colleen and Dr. Meghan Gaffney), https://www.oakridgefamilydental.com/Account_Data/Account_106/editor/original_img_2229.jpg (on office-news.html), resized.
+- assets/hood-moment.jpg: Oak Ridge Family Dental's own photo, https://www.oakridgefamilydental.com/Account_Data/Account_106/editor/original_img_2187.jpg (on office-news.html), cropped and resized.
+- assets/og.jpg: composed from drs-gaffney-hooding-day.jpg with text.
+- Oak-leaf mark and icons: hand-drawn inline SVG for this preview.
+No stock photography used.
+
+Fonts: Gloock, Public Sans, Playfair Display (Google Fonts, SIL OFL).

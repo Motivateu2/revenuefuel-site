@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Oak Ridge Family Dental · Family &amp; Cosmetic Dentist in Evergreen Park, IL</title>
+<meta name="description" content="Oak Ridge Family Dental in Evergreen Park, IL: family and cosmetic dentistry with Dr. Colleen Gaffney and Dr. Meghan Gaffney.">
+<meta property="og:title" content="Oak Ridge Family Dental · Dentist · Evergreen Park, IL">
+<meta property="og:description" content="Sisters Dr. Colleen Gaffney and Dr. Meghan Gaffney offer family and cosmetic dentistry in Evergreen Park, Illinois.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/oak-ridge-family-dental/">
+<meta property="og:image" content="https://revenuefuel.ai/p/oak-ridge-family-dental/assets/og.jpg">
+<meta name="theme-color" content="#1f3428">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Public+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --oak:#1f3428;--oak2:#2b4636;--sage:#9bb196;--sage-l:#dfe8da;--honey:#c8913f;--honey-d:#9a6a24;
+  --cream:#f7f2e7;--paper:#fffdf8;--ink:#1c231f;--mute:#56625a;--line:#e4dccb;
+  --head:"Gloock",Georgia,serif;--body:"Public Sans",system-ui,-apple-system,sans-serif;--acc:"Playfair Display",Georgia,serif;
+  --r:22px;--sh:0 24px 60px -28px rgba(31,52,40,.45);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--cream);line-height:1.6;font-size:17px;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.01em}
+em.acc{font-family:var(--acc);font-style:italic;font-weight:600;color:var(--honey)}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--honey-d)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 24px;border-radius:999px;font-weight:700;font-size:16.5px;text-decoration:none;border:0;cursor:pointer;font-family:var(--body);transition:transform .15s,box-shadow .15s,background .15s}
+.btn:active{transform:translateY(1px)}
+.btn-call{background:var(--honey);color:#1b140a;box-shadow:0 14px 30px -14px rgba(154,106,36,.9)}
+.btn-call:hover{background:#d49d4b}
+.btn-ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+.btn svg{width:19px;height:19px;flex:none}
+
+/* ribbon + header */
+.ribbon{background:#121e17;color:#d8e2d3;font-size:12.5px;text-align:center;padding:7px 14px;letter-spacing:.02em}
+header.top{position:sticky;top:0;z-index:40;background:rgba(247,242,231,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:68px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none}
+.brand svg{width:38px;height:38px;flex:none}
+.brand b{font-family:var(--head);font-weight:400;font-size:21px;line-height:1;display:block;color:var(--oak)}
+.brand small{display:block;font-size:11.5px;color:var(--mute);letter-spacing:.06em;margin-top:4px}
+nav.links{display:none;gap:26px;font-size:15px;font-weight:600}
+nav.links a{text-decoration:none;color:var(--oak2)}
+nav.links a:hover{color:var(--honey-d)}
+.top .btn{min-height:44px;padding:0 18px;font-size:15px}
+.top .btn .num{display:none;margin-left:-4px}
+
+/* hero */
+.hero{position:relative;background:var(--oak);color:#f3efe4;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(120% 80% at 100% 0%,rgba(155,177,150,.28),transparent 60%),radial-gradient(80% 60% at 0% 100%,rgba(200,145,63,.18),transparent 60%)}
+.hero .leaves{position:absolute;right:-60px;top:40px;width:340px;opacity:.09;pointer-events:none}
+.hero .wrap{position:relative;display:grid;gap:34px;padding:38px 0 54px}
+.hero .eyebrow{color:#e2bd7c}
+.hero h1{font-size:clamp(40px,10.5vw,74px);margin:14px 0 18px;color:#fbf7ee}
+.hero h1 em.acc{color:#e8b866}
+.hero p.lead{font-size:18px;color:#d3dccf;max-width:34em;margin:0 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.cta .btn{flex:1 1 230px}
+.hero .btn-ghost{color:#f3efe4}
+.status{display:inline-flex;align-items:center;gap:9px;margin-top:22px;font-size:14.5px;color:#cfd9cb;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);padding:8px 14px;border-radius:999px}
+.status i{width:9px;height:9px;border-radius:50%;background:#9aa39c;flex:none}
+.status.open i{background:#7fd27a;box-shadow:0 0 0 4px rgba(127,210,122,.2)}
+.arch{position:relative;justify-self:center;width:min(360px,86%)}
+.arch .frame{border-radius:999px 999px 26px 26px;overflow:hidden;aspect-ratio:3/4.1;box-shadow:0 0 0 8px rgba(255,255,255,.06),0 0 0 9px rgba(232,184,102,.35),var(--sh)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.arch figcaption{position:absolute;left:50%;bottom:-18px;transform:translateX(-50%);width:max-content;max-width:110%;background:var(--paper);color:var(--oak);border-radius:14px;padding:10px 16px;font-size:13.5px;font-weight:600;text-align:center;box-shadow:var(--sh);line-height:1.35}
+.arch figcaption span{display:block;font-weight:500;color:var(--mute);font-size:12.5px}
+
+/* quick strip */
+.strip{background:var(--paper);border-bottom:1px solid var(--line)}
+.strip .wrap{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line)}
+.strip div{background:var(--paper);padding:18px 14px;text-align:center}
+.strip b{display:block;font-family:var(--head);font-weight:400;font-size:21px;color:var(--oak)}
+.strip span{font-size:13.5px;color:var(--mute)}
+
+section{padding:74px 0}
+.sec-h{max-width:40em;margin-bottom:34px}
+.sec-h h2{font-size:clamp(32px,7.6vw,50px);margin:10px 0 12px;color:var(--oak)}
+.sec-h p{color:var(--mute);margin:0}
+
+/* doctors */
+.docs{display:grid;gap:22px}
+.doc{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:26px 24px;box-shadow:0 1px 0 rgba(0,0,0,.02)}
+.doc .mono{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:var(--sage-l);color:var(--oak);font-family:var(--head);font-size:22px;margin-bottom:16px}
+.doc h3{font-size:27px;color:var(--oak)}
+.doc .cred{font-size:14px;color:var(--honey-d);font-weight:700;letter-spacing:.04em;margin:6px 0 14px}
+.doc blockquote{margin:0 0 16px;padding-left:14px;border-left:3px solid var(--honey);font-family:var(--acc);font-style:italic;font-weight:500;font-size:18.5px;line-height:1.45;color:var(--oak2)}
+.doc ul{margin:0;padding:0;list-style:none;display:grid;gap:9px;font-size:15.5px;color:#36423b}
+.doc li{display:flex;gap:10px}
+.doc li::before{content:"";flex:none;width:7px;height:7px;margin-top:9px;border-radius:2px;background:var(--sage);transform:rotate(45deg)}
+.story{margin-top:26px;display:grid;gap:0;background:var(--oak);color:#eef1e8;border-radius:var(--r);overflow:hidden;box-shadow:var(--sh)}
+.story img{width:100%;height:230px;object-fit:cover;object-position:50% 25%}
+.story .txt{padding:26px 24px 28px}
+.story .eyebrow{color:#e2bd7c}
+.story h3{font-size:28px;margin:10px 0 10px;color:#fbf7ee}
+.story p{margin:0;color:#cdd8c9;font-size:16px}
+
+/* picker */
+.pick{background:linear-gradient(180deg,var(--sage-l),var(--cream))}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.chip{font:600 15px/1 var(--body);padding:13px 17px;border-radius:999px;border:1.5px solid #b9c8b3;background:var(--paper);color:var(--oak);cursor:pointer;transition:all .15s}
+.chip:hover{border-color:var(--oak)}
+.chip[aria-pressed="true"]{background:var(--oak);color:#fff;border-color:var(--oak)}
+.answer{background:var(--paper);border-radius:var(--r);padding:24px;border:1px solid var(--line);box-shadow:var(--sh);min-height:150px}
+.answer h3{font-size:24px;color:var(--oak);margin-bottom:8px}
+.answer p{margin:0 0 14px;color:var(--mute);font-size:15.5px}
+.answer .tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.answer .tags a{font-size:14px;font-weight:600;text-decoration:none;background:var(--cream);border:1px solid var(--line);padding:7px 12px;border-radius:10px;color:var(--oak2)}
+.answer .row{display:flex;flex-wrap:wrap;gap:10px}
+.answer .row .btn{flex:1 1 200px;min-height:50px}
+.answer .btn-ghost{color:var(--oak)}
+
+/* services */
+.groups{display:grid;gap:20px}
+.grp{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.grp header{display:flex;align-items:center;gap:14px;padding:20px 22px;background:var(--oak);color:#f4efe3}
+.grp header svg{width:34px;height:34px;flex:none;color:#e8b866}
+.grp header h3{font-size:24px}
+.grp header small{display:block;font-size:13px;color:#b9c8b3;font-family:var(--body)}
+.svc{padding:16px 22px;border-top:1px solid var(--line);scroll-margin-top:90px;transition:background .4s}
+.svc:first-of-type{border-top:0}
+.svc h4{margin:0 0 4px;font-size:17px;color:var(--oak)}
+.svc p{margin:0;font-size:15px;color:var(--mute)}
+.svc.flash{background:#fbefd9}
+
+/* practice values */
+.practice{background:var(--paper)}
+.vals{display:grid;gap:16px;counter-reset:v}
+.val{position:relative;padding:22px 22px 22px 70px;border-radius:var(--r);background:var(--cream);border:1px solid var(--line)}
+.val::before{counter-increment:v;content:counter(v,decimal-leading-zero);position:absolute;left:22px;top:20px;font-family:var(--head);font-size:26px;color:var(--honey)}
+.val h3{font-size:22px;color:var(--oak);margin-bottom:6px}
+.val p{margin:0;font-size:15.5px;color:var(--mute)}
+
+/* visit */
+.visit{display:grid;gap:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.card h3{font-size:24px;color:var(--oak);margin-bottom:14px}
+.hours{width:100%;border-collapse:collapse;font-size:15.5px}
+.hours td{padding:9px 0;border-bottom:1px dashed var(--line)}
+.hours td:last-child{text-align:right;font-weight:600}
+.hours tr.today td{color:var(--honey-d)}
+.hours tr.today td:first-child::after{content:" · today";font-weight:600;font-size:13px}
+.forms{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:8px}
+.forms li{display:flex;align-items:center;gap:10px;font-size:15.5px;padding:10px 12px;background:var(--cream);border-radius:12px}
+.forms svg{width:18px;height:18px;color:var(--honey-d);flex:none}
+.card p{margin:0;font-size:15px;color:var(--mute)}
+.steps{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.steps li{display:grid;grid-template-columns:34px 1fr;gap:12px;font-size:15.5px;color:#36423b}
+.steps b{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--sage-l);color:var(--oak);font-family:var(--head);font-weight:400;font-size:17px}
+
+/* area + contact */
+.contact{background:var(--oak);color:#eef1e8;position:relative;overflow:hidden}
+.contact .leaves{position:absolute;left:-80px;bottom:-40px;width:320px;opacity:.07}
+.contact .wrap{position:relative;display:grid;gap:28px}
+.contact h2{font-size:clamp(34px,8vw,54px);color:#fbf7ee;margin:10px 0 14px}
+.contact .eyebrow{color:#e2bd7c}
+.contact p{color:#cdd8c9;margin:0 0 20px}
+.cl{list-style:none;margin:0 0 24px;padding:0;display:grid;gap:12px}
+.cl li{display:flex;gap:12px;align-items:flex-start;font-size:16px}
+.cl svg{width:20px;height:20px;color:#e8b866;flex:none;margin-top:3px}
+.cl a{color:#fbf7ee;text-underline-offset:3px;word-break:break-all}
+form.req{background:var(--paper);color:var(--ink);border-radius:var(--r);padding:24px;display:grid;gap:12px;box-shadow:var(--sh)}
+form.req h3{font-size:24px;color:var(--oak)}
+label{font-size:13.5px;font-weight:700;color:var(--oak2);display:grid;gap:6px}
+input,select,textarea{font:16px var(--body);padding:13px 14px;border-radius:12px;border:1.5px solid var(--line);background:#fff;color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--honey);border-color:transparent}
+.two{display:grid;gap:12px}
+form.req .btn{width:100%;background:var(--oak);color:#fff}
+
+footer{background:#15231b;color:#9fb09a;padding:34px 0 110px;font-size:14px}
+footer .wrap{display:grid;gap:10px;text-align:center}
+footer b{font-family:var(--head);font-weight:400;font-size:20px;color:#e9eee4}
+footer a{color:#e2bd7c}
+
+/* sticky call bar */
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(21,35,27,.96);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.callbar .btn{flex:1.7;min-height:50px;font-size:15.5px;white-space:nowrap;padding:0 14px}
+.callbar .btn-ghost{color:#f3efe4;flex:1}
+
+/* dialog */
+dialog{border:0;border-radius:24px;padding:0;width:min(440px,calc(100% - 32px));box-shadow:0 40px 90px -30px rgba(0,0,0,.6)}
+dialog::backdrop{background:rgba(15,25,19,.6)}
+.dlg{padding:26px 24px 22px;display:grid;gap:12px}
+.dlg h3{font-size:26px;color:var(--oak)}
+.dlg p{margin:0;color:var(--mute);font-size:15px}
+.dlg .done{display:none;text-align:center;gap:10px}
+.dlg.sent .done{display:grid}
+.dlg.sent .ask{display:none}
+.dlg .ask{display:grid;gap:12px}
+.dlg .btn{width:100%}
+.dlg .x{justify-self:end;background:none;border:0;font-size:26px;line-height:1;color:var(--mute);cursor:pointer;margin:-10px -6px -4px 0}
+
+@media (min-width:720px){
+  .strip .wrap{grid-template-columns:repeat(4,1fr)}
+  .docs{grid-template-columns:1fr 1fr}
+  .story{grid-template-columns:300px 1fr;align-items:center}
+  .story img{height:100%;min-height:300px}
+  .groups{grid-template-columns:repeat(3,1fr);align-items:start}
+  .vals{grid-template-columns:1fr 1fr}
+  .visit{grid-template-columns:repeat(3,1fr)}
+  .two{grid-template-columns:1fr 1fr}
+}
+@media (min-width:980px){
+  nav.links{display:flex}
+  .top .btn .num{display:inline}
+  .hero .wrap{grid-template-columns:1.15fr .85fr;align-items:center;padding:70px 0 90px}
+  .hero .leaves{width:520px;right:-40px}
+  .contact .wrap{grid-template-columns:1fr 1fr;align-items:start}
+  .callbar{display:none}
+  footer{padding-bottom:40px}
+  section{padding:96px 0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+<script src="/rf-track.js" defer></script>
+</head>
+<body>
+<div class="ribbon">Free preview built for Oak Ridge Family Dental by Revenue Fuel · Not live yet</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Oak Ridge Family Dental home">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#1f3428"/><path d="M20 8c-1.6 2.2-4.6 2.4-5.2 5.1-.5 2.2 1.6 3 .6 4.9-.8 1.6-3.2 1.4-3.4 3.6-.2 2 2 2.6 1.8 4.4-.2 1.5-1.6 2 .1 3.3 1.5 1.1 3.6.3 4.8 1.4.6.6.9 1.8 1.3 3.3.4-1.5.7-2.7 1.3-3.3 1.2-1.1 3.3-.3 4.8-1.4 1.7-1.3.3-1.8.1-3.3-.2-1.8 2-2.4 1.8-4.4-.2-2.2-2.6-2-3.4-3.6-1-1.9 1.1-2.7.6-4.9C24.6 10.4 21.6 10.2 20 8Z" fill="#e8b866"/><path d="M20 12v21" stroke="#1f3428" stroke-width="1.3" stroke-linecap="round"/></svg>
+      <span><b>Oak Ridge</b><small>FAMILY DENTAL</small></span>
+    </a>
+    <nav class="links" aria-label="Main">
+      <a href="#doctors">Our doctors</a><a href="#services">Services</a><a href="#visit">Your visit</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-call" href="tel:7084222224"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8Z"/></svg>Call<span class="num">(708) 422-2224</span></a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <svg class="leaves" viewBox="0 0 200 200" aria-hidden="true"><g fill="#fff"><path d="M100 10c-8 11-23 12-26 26-2 11 8 15 3 25-4 8-16 7-17 18-1 10 10 13 9 22-1 8-8 10 .5 16.5 7.5 5.5 18 1.5 24 7 3 3 4.5 9 6.5 16.5 2-7.5 3.5-13.5 6.5-16.5 6-5.5 16.5-1.5 24-7 8.5-6.5 1.5-8.5.5-16.5-1-9 10-12 9-22-1-11-13-10-17-18-5-10 5-14 3-25-3-14-18-15-26-26Z"/><circle cx="58" cy="168" r="11"/><path d="M50 158c3-8 13-10 17-4-5 1-11 2-17 4Z"/></g></svg>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Family &amp; cosmetic dentistry · Evergreen Park, IL</div>
+      <h1>Two sisters. One family practice. <em class="acc">Your smile.</em></h1>
+      <p class="lead">Dr. Colleen Gaffney and Dr. Meghan Gaffney treat every patient as if they were family, from a routine checkup to a smile makeover.</p>
+      <div class="cta">
+        <a class="btn btn-call" href="tel:7084222224"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8Z"/></svg>Call (708) 422-2224</a>
+        <button class="btn btn-ghost" type="button" data-open="">Request an appointment</button>
+      </div>
+      <div class="status" id="status"><i></i><span>Open Monday to Thursday, 9:00 to 5:00</span></div>
+    </div>
+    <figure class="arch" style="margin:0 auto 30px">
+      <div class="frame"><img src="assets/drs-gaffney-hooding-day.jpg" alt="Dr. Colleen Gaffney and Dr. Meghan Gaffney in their doctoral robes" width="1033" height="1600"></div>
+      <figcaption>Dr. Colleen &amp; Dr. Meghan Gaffney<span>Dr. Colleen's dental school graduation, 2018</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap">
+    <div><b>2 doctors</b><span>Both D.D.S., Creighton</span></div>
+    <div><b>13 services</b><span>General &amp; cosmetic care</span></div>
+    <div><b>Mon to Thu</b><span>9:00 to 5:00</span></div>
+    <div><b>Invisalign®</b><span>Clear aligners offered</span></div>
+  </div>
+</div>
+
+<section id="doctors">
+  <div class="wrap">
+    <div class="sec-h">
+      <div class="eyebrow">Meet the doctors</div>
+      <h2>A big sister, a little sister, and <em class="acc">one standard of care</em></h2>
+      <p>Both doctors earned their Doctorate of Dental Surgery at Creighton University School of Dentistry, and both treat patients the way they'd treat their own family.</p>
+    </div>
+    <div class="docs">
+      <article class="doc">
+        <div class="mono" aria-hidden="true">MG</div>
+        <h3>Meghan E. Gaffney, D.D.S.</h3>
+        <div class="cred">Doctor of Dental Surgery · Creighton, 2012</div>
+        <blockquote>Passionate about building relationships with patients, and treats each and every patient as if they are family.</blockquote>
+        <ul>
+          <li>B.S. in Biology, cum laude, Creighton University (2008)</li>
+          <li>D.D.S., Creighton University School of Dentistry (2012)</li>
+          <li>Member: American Dental Association, Illinois Dental Society, Chicago Dental Society</li>
+        </ul>
+      </article>
+      <article class="doc">
+        <div class="mono" aria-hidden="true">CG</div>
+        <h3>Colleen T. Gaffney, D.D.S.</h3>
+        <div class="cred">Doctor of Dental Surgery · Creighton, 2018</div>
+        <blockquote>A compassionate, understanding approach, treating each patient as she would a member of her own family.</blockquote>
+        <ul>
+          <li>B.S. in Exercise Science, minor in Biology, Creighton University (2014)</li>
+          <li>D.D.S., Creighton University School of Dentistry (2018)</li>
+          <li>Member: American Dental Association, Illinois Dental Society, Chicago Dental Society</li>
+        </ul>
+      </article>
+    </div>
+    <div class="story">
+      <img src="assets/hood-moment.jpg" alt="Dr. Meghan Gaffney placing the doctoral hood on her sister, Dr. Colleen Gaffney" width="950" height="1090" loading="lazy">
+      <div class="txt">
+        <div class="eyebrow">May 2018</div>
+        <h3>Hooded by her big sister</h3>
+        <p>When Dr. Colleen graduated from Creighton University School of Dentistry, she received her doctoral hood from her greatest mentor and big sister, Dr. Meghan. That June, Oak Ridge welcomed Dr. Colleen to the practice.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pick" id="pick">
+  <div class="wrap">
+    <div class="sec-h">
+      <div class="eyebrow">Start here</div>
+      <h2>What brings you in?</h2>
+      <p>Tap one. We'll show you the matching care and start your appointment request.</p>
+    </div>
+    <div class="chips" role="group" aria-label="Reason for visit">
+      <button class="chip" type="button" data-k="check" aria-pressed="true">Checkup &amp; cleaning</button>
+      <button class="chip" type="button" data-k="gums" aria-pressed="false">Bleeding or tender gums</button>
+      <button class="chip" type="button" data-k="ache" aria-pressed="false">A toothache</button>
+      <button class="chip" type="button" data-k="broken" aria-pressed="false">A broken or missing tooth</button>
+      <button class="chip" type="button" data-k="bright" aria-pressed="false">A brighter smile</button>
+      <button class="chip" type="button" data-k="straight" aria-pressed="false">Straighter teeth</button>
+    </div>
+    <div class="answer" id="answer" aria-live="polite"></div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-h">
+      <div class="eyebrow">Services</div>
+      <h2>Everything from cleanings to <em class="acc">Invisalign®</em></h2>
+      <p>Thirteen treatments, under one roof in Evergreen Park.</p>
+    </div>
+    <div class="groups">
+      <div class="grp">
+        <header><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 5.5c-1.7-1.6-4.6-2.1-6.2-.6-1.8 1.7-1.3 5 0 7.6.9 1.9 1 4 1.4 6 .3 1.6 1.9 1.8 2.4.3l.9-3.2c.3-1 1.3-1 1.6 0l.9 3.2c.5 1.5 2.1 1.3 2.4-.3.4-2 .5-4.1 1.4-6 1.3-2.6 1.8-5.9 0-7.6-1.6-1.5-4.5-1-6.2.6Z"/></svg><div><h3>Checkups &amp; general care</h3><small>Keeping healthy teeth healthy</small></div></header>
+        <div class="svc" id="s-exams"><h4>Dental exams &amp; X-rays</h4><p>A careful look for cracked or decayed teeth and early problems.</p></div>
+        <div class="svc" id="s-clean"><h4>Dental cleanings</h4><p>Regular cleanings and checkups, typically 30 minutes to an hour.</p></div>
+        <div class="svc" id="s-deep"><h4>Scaling &amp; root planing</h4><p>Deep gum cleaning below the gum line for gum disease.</p></div>
+        <div class="svc" id="s-fill"><h4>Composite fillings</h4><p>Tooth-colored fillings matched to your natural teeth.</p></div>
+        <div class="svc" id="s-root"><h4>Root canal therapy</h4><p>Repairs and saves a tooth infected by a deep cavity or crack.</p></div>
+        <div class="svc" id="s-ext"><h4>Tooth extractions</h4><p>For a tooth damaged beyond practical repair.</p></div>
+      </div>
+      <div class="grp">
+        <header><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 9h16M6 9v8a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V9M9 5h6l1 4H8l1-4Z"/></svg><div><h3>Restore</h3><small>Rebuilding damaged or missing teeth</small></div></header>
+        <div class="svc" id="s-crown"><h4>Porcelain crowns</h4><p>A cap that covers a broken or decayed tooth fillings can't fix.</p></div>
+        <div class="svc" id="s-bridge"><h4>Dental bridges</h4><p>A false tooth anchored to its neighbors to fill a gap.</p></div>
+        <div class="svc" id="s-inlay"><h4>Inlays &amp; onlays</h4><p>A more conservative repair than a full crown for back teeth.</p></div>
+      </div>
+      <div class="grp">
+        <header><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3"/></svg><div><h3>Cosmetic</h3><small>Changing how your smile looks</small></div></header>
+        <div class="svc" id="s-white"><h4>Teeth whitening</h4><p>Brightens teeth that have yellowed over the years.</p></div>
+        <div class="svc" id="s-veneer"><h4>Dental veneers</h4><p>Thin, custom shells that improve color, shape or size.</p></div>
+        <div class="svc" id="s-bond"><h4>Dental bonding</h4><p>Tooth-colored resin for small cosmetic fixes, in one visit.</p></div>
+        <div class="svc" id="s-invis"><h4>Invisalign®</h4><p>Removable clear aligners for teens and adults, no brackets or wires.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="practice">
+  <div class="wrap">
+    <div class="sec-h">
+      <div class="eyebrow">Our practice</div>
+      <h2>What we hold ourselves to</h2>
+      <p>Four values, in our own words, condensed.</p>
+    </div>
+    <div class="vals">
+      <div class="val"><h3>Delivering results</h3><p>Your smile shapes how you look and feel. Training plus attention to detail is how we deliver quality dentistry.</p></div>
+      <div class="val"><h3>Commitment to service</h3><p>Lots of people are uneasy at the dentist. We've built a warm, relaxed office, and our friendly staff work to put you at ease.</p></div>
+      <div class="val"><h3>Patient education</h3><p>We keep an open dialogue: what we're doing, why, and all your options, so your treatment plan fits your needs.</p></div>
+      <div class="val"><h3>Staying current</h3><p>Our dentists and hygienists keep up through lectures, conferences and industry reading.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap">
+    <div class="sec-h">
+      <div class="eyebrow">Your visit</div>
+      <h2>Before you <em class="acc">come in</em></h2>
+    </div>
+    <div class="visit">
+      <div class="card">
+        <h3>Office hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>9:00 to 5:00</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>9:00 to 5:00</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>9:00 to 5:00</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>9:00 to 5:00</td></tr>
+          <tr data-d="5"><td>Friday</td><td>Closed</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>Closed</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="card">
+        <h3>Patient forms</h3>
+        <ul class="forms">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 3h7l5 5v13H7zM14 3v5h5"/></svg>Patient Information Form</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 3h7l5 5v13H7zM14 3v5h5"/></svg>Medical History</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 3h7l5 5v13H7zM14 3v5h5"/></svg>Dental History</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 3h7l5 5v13H7zM14 3v5h5"/></svg>Consent to Treatment</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 3h7l5 5v13H7zM14 3v5h5"/></svg>HIPAA Document</li>
+        </ul>
+        <p>Print and fill them out before your visit to save time.</p>
+      </div>
+      <div class="card">
+        <h3>Your checkup</h3>
+        <ol class="steps">
+          <li><b>1</b><span>The dentist examines your mouth for cracked or decayed teeth and early signs of trouble.</span></li>
+          <li><b>2</b><span>A dentist or trained hygienist cleans your teeth, usually in 30 minutes to an hour.</span></li>
+          <li><b>3</b><span>We talk through what we found, why it matters, and your options.</span></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <svg class="leaves" viewBox="0 0 200 200" aria-hidden="true"><path fill="#fff" d="M100 10c-8 11-23 12-26 26-2 11 8 15 3 25-4 8-16 7-17 18-1 10 10 13 9 22-1 8-8 10 .5 16.5 7.5 5.5 18 1.5 24 7 3 3 4.5 9 6.5 16.5 2-7.5 3.5-13.5 6.5-16.5 6-5.5 16.5-1.5 24-7 8.5-6.5 1.5-8.5.5-16.5-1-9 10-12 9-22-1-11-13-10-17-18-5-10 5-14 3-25-3-14-18-15-26-26Z"/></svg>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Evergreen Park, Illinois</div>
+      <h2>Your family dentist, <em class="acc">right here</em></h2>
+      <p>Caring for the Evergreen Park community and surrounding areas. Call with any question, or to book a visit.</p>
+      <ul class="cl">
+        <li><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8Z"/></svg><a href="tel:7084222224">(708) 422-2224</a></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:oakridge1029@aol.com">oakridge1029@aol.com</a></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Evergreen Park, IL</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Monday to Thursday, 9:00 to 5:00</span></li>
+      </ul>
+      <a class="btn btn-call" href="tel:7084222224">Call (708) 422-2224</a>
+    </div>
+    <form class="req" id="reqform">
+      <h3>Request an appointment</h3>
+      <div class="two">
+        <label>Name<input name="n" autocomplete="name" required></label>
+        <label>Phone<input name="p" type="tel" autocomplete="tel" required></label>
+      </div>
+      <label>Are you a current patient?<select name="c"><option>No, I'm new</option><option>Yes</option></select></label>
+      <label>Reason for visit<select name="r" id="reason">
+        <option>Routine checkup</option><option>Teeth cleaning</option><option>Toothache</option><option>Crown or bridge</option><option>Whitening</option><option>Cosmetic</option><option>Bleeding gums</option><option>Invisalign®</option><option>Other</option>
+      </select></label>
+      <label>Best time to call<select name="t"><option>Morning</option><option>Noon</option><option>Afternoon</option><option>Evening</option></select></label>
+      <button class="btn" type="submit">Send request</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>Oak Ridge Family Dental</b>
+    <span>Drs. Colleen Gaffney and Meghan Gaffney · Evergreen Park, IL · (708) 422-2224</span>
+    <span><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></span>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-call" href="tel:7084222224">Call (708) 422-2224</a>
+  <button class="btn btn-ghost" type="button" data-open="">Book</button>
+</div>
+
+<dialog id="dlg">
+  <div class="dlg" id="dlgbox">
+    <button class="x" type="button" aria-label="Close" data-close>&times;</button>
+    <div class="ask">
+      <h3>Request an appointment</h3>
+      <p id="dlgreason">Tell us a little and the office will call you to find a time.</p>
+      <label>Name<input id="dn" autocomplete="name"></label>
+      <label>Phone<input id="dp" type="tel" autocomplete="tel"></label>
+      <button class="btn btn-call" type="button" id="dsend">Send request</button>
+      <p style="font-size:13.5px;text-align:center">Rather talk? <a href="tel:7084222224">Call (708) 422-2224</a></p>
+    </div>
+    <div class="done">
+      <h3>This is a preview</h3>
+      <p>Requests aren't switched on yet, so nothing was sent. Once the site goes live, this form will reach the Oak Ridge front desk. For now, please call (708) 422-2224.</p>
+      <a class="btn btn-call" href="tel:7084222224">Call (708) 422-2224</a>
+      <button class="btn btn-ghost" type="button" data-close style="color:var(--oak)">Close</button>
+    </div>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  var dlg=document.getElementById('dlg'),box=document.getElementById('dlgbox'),reasonP=document.getElementById('dlgreason');
+  var current='';
+  function open(r){box.classList.remove('sent');reasonP.textContent=r?('Reason: '+r+'. Leave your name and number and the office will call you to find a time.'):'Tell us a little and the office will call you to find a time.';if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','');}
+  document.addEventListener('click',function(e){
+    var o=e.target.closest('[data-open]');if(o){e.preventDefault();open(o.getAttribute('data-open'));}
+    if(e.target.closest('[data-close]')){dlg.close?dlg.close():dlg.removeAttribute('open');}
+  });
+  dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close();});
+  document.getElementById('dsend').onclick=function(){box.classList.add('sent');};
+  document.getElementById('reqform').addEventListener('submit',function(e){e.preventDefault();open(document.getElementById('reason').value);box.classList.add('sent');});
+
+  var A={
+    check:{t:'Checkup & cleaning',p:'Regular exams and cleanings catch problems early, while they are easier to treat.',s:[['s-exams','Exams & X-rays'],['s-clean','Cleanings'],['s-fill','Composite fillings']],r:'Routine checkup'},
+    gums:{t:'Bleeding or tender gums',p:'Bleeding, swollen or tender gums can be signs of gum disease. A deep cleaning treats it below the gum line.',s:[['s-deep','Scaling & root planing'],['s-clean','Cleanings'],['s-exams','Exams & X-rays']],r:'Bleeding gums'},
+    ache:{t:'A toothache',p:'Give us a call and describe what you are feeling. Depending on the cause, care may include:',s:[['s-exams','Exams & X-rays'],['s-fill','Composite fillings'],['s-root','Root canal therapy'],['s-ext','Tooth extractions']],r:'Toothache'},
+    broken:{t:'A broken or missing tooth',p:'Damaged teeth can be rebuilt, and gaps can be filled.',s:[['s-crown','Porcelain crowns'],['s-inlay','Inlays & onlays'],['s-bridge','Dental bridges'],['s-bond','Bonding']],r:'Crown or bridge'},
+    bright:{t:'A brighter smile',p:'Whiten, reshape or cover stains and chips.',s:[['s-white','Teeth whitening'],['s-veneer','Veneers'],['s-bond','Bonding']],r:'Whitening'},
+    straight:{t:'Straighter teeth',p:'Invisalign® clear aligners straighten teeth for teens and adults, without brackets or wires. Start with a consultation.',s:[['s-invis','Invisalign®']],r:'Invisalign®'}
+  };
+  var ans=document.getElementById('answer');
+  function show(k){
+    var a=A[k];current=a.r;
+    ans.innerHTML='<h3>'+a.t.replace(/&/g,'&amp;')+'</h3><p>'+a.p+'</p><div class="tags">'+a.s.map(function(x){return '<a href="#'+x[0]+'" data-jump="'+x[0]+'">'+x[1].replace(/&/g,'&amp;')+' &rarr;</a>'}).join('')+'</div><div class="row"><button class="btn btn-call" type="button" data-open="'+a.r+'">Request this visit</button><a class="btn btn-ghost" href="tel:7084222224">Call (708) 422-2224</a></div>';
+    document.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed',c.dataset.k===k?'true':'false')});
+    var sel=document.getElementById('reason');for(var i=0;i<sel.options.length;i++){if(sel.options[i].text===a.r){sel.selectedIndex=i;}}
+  }
+  document.querySelectorAll('.chip').forEach(function(c){c.onclick=function(){show(c.dataset.k)}});
+  ans.addEventListener('click',function(e){var j=e.target.closest('[data-jump]');if(!j)return;var el=document.getElementById(j.dataset.jump);if(el){el.classList.add('flash');setTimeout(function(){el.classList.remove('flash')},1800);}});
+  show('check');
+
+  // live open/closed, office time (America/Chicago)
+  try{
+    var now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'}));
+    var d=now.getDay(),m=now.getHours()*60+now.getMinutes();
+    var row=document.querySelector('#hours tr[data-d="'+d+'"]');if(row)row.classList.add('today');
+    var st=document.getElementById('status'),sp=st.querySelector('span');
+    if(d>=1&&d<=4&&m>=540&&m<1020){st.classList.add('open');sp.textContent='Open now · until 5:00 today';}
+    else{var nx=(d>=1&&d<=3&&m>=1020)?'tomorrow at 9:00':(d>=1&&d<=4&&m<540)?'today at 9:00':'Monday at 9:00';sp.textContent='Closed now · opens '+nx;}
+  }catch(e){}
+})();
+</script>
+</body>
+</html>

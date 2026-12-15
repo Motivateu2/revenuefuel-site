@@ -1,0 +1,9 @@
+Image credits: Skippack Creek Family Dentistry preview
+
+assets/logo.png       Practice logo, from their current site: http://www.afloodofsmiles.com/assets/asset-1644259557352.png (unchanged)
+assets/dr-flood.jpg   Dr. Justin C. Flood, DMD headshot, from http://www.afloodofsmiles.com/our-practice.html (assets/Justin_Headshot51172.png), cropped to portrait
+assets/office.jpg     Office building exterior, from their current site footer: http://www.afloodofsmiles.com/assets/asset-1642566436362.png (396x271, shown at or below 2x)
+assets/og.jpg         Share image composed from the logo and headshot above, with page text
+
+No stock photos are used. Hero and section backgrounds are CSS gradients and an SVG creek line drawn for this page.
+Fonts: Young Serif and Onest (Google Fonts, SIL Open Font License).

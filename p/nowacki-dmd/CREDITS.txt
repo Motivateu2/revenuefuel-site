@@ -1,0 +1,19 @@
+Image credits: nowacki-dmd preview
+
+All photos are the practice's own, downloaded from their current website (http://drnowacki.com/). No stock images were used.
+
+assets/logo-mark.png            tooth mark cropped from their header banner: http://drnowacki.com/Images/Papyrus%20copy.jpg
+assets/dr-nowacki.jpg           Dr. Nowacki headshot, shown beside her bio on About: http://drnowacki.com/Images/Office%20pictures/DENTIST!%20031c.jpg (about.html)
+assets/temple-diploma.jpg       her Temple University DMD diploma ("click to enlarge"): http://drnowacki.com/Images/Office%20pictures/DENTIST!%20027_Large.jpg (about.html)
+assets/office-entrance.jpg      entrance with "Maria Nowacki, DMD" sign: http://drnowacki.com/Images/Office%20pictures/DENTIST!%20038.jpg (index.html)
+assets/office-reception-desk.jpg reception: http://drnowacki.com/Images/Office%20pictures/DENTIST!%20007c.jpg (index.html)
+assets/office-waiting-room.jpg  waiting room: http://drnowacki.com/Images/Office%20pictures/DENTIST!%20008.jpg (index.html)
+assets/office-sterilization.jpg clinical counter/sink: http://drnowacki.com/Images/Office%20pictures/DENTIST!%20021.jpg (about.html)
+assets/office-front-desk.jpg    front desk: http://drnowacki.com/Images/Office%20pictures/DENTIST!%20023.jpg (about.html)
+assets/office-hallway.jpg       hallway: http://drnowacki.com/Images/Office%20pictures/DENTIST!%20010.jpg (about.html)
+assets/office-operatory.jpg     treatment room: http://drnowacki.com/Images/Office%20pictures/DENTIST!%20035.jpg (treatments.html)
+assets/office-chairside.jpg     clinician at chairside (uncaptioned on their site, shown unnamed): http://drnowacki.com/Images/Office%20pictures/DENTIST!%20034.jpg (treatments.html)
+assets/og.jpg                   composed for this preview from the images above
+
+Fonts: Young Serif and Figtree (Google Fonts, SIL Open Font License).
+Icons: hand-drawn inline SVG.

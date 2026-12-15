@@ -1,0 +1,14 @@
+Image credits: Lawrence Finn, D.D.S., P.C. preview (all images are the practice's own; no stock used)
+
+assets/logo.png         Practice logo, cropped from site header masthead: http://dr-finn.com/wp-content/themes/dynamik/css/images/masthead-07.jpg
+assets/office.jpg       Office exterior, from Map & Directions page: http://dr-finn.com/wp-content/uploads/2026/03/FOHK7552.png (street number on the awning painted out)
+assets/dr-finn.jpg      Headshot shown (uncaptioned) on About Us page: http://dr-finn.com/wp-content/uploads/2026/03/OTUY4518.png (labelled Dr. Lawrence Finn in the preview; see research.md)
+assets/kristie.jpg      About Us page, captioned "Kristie": http://dr-finn.com/wp-content/uploads/2026/03/1E6A198F-196A-4C55-B9E1-E56D3C015595.png
+assets/kaylee.jpg       About Us page, captioned "Kaylee": http://dr-finn.com/wp-content/uploads/2026/03/IMG_8994.jpeg
+assets/laurie.jpg       About Us page, captioned "Laurie": http://dr-finn.com/wp-content/uploads/2026/03/IMG_8996.jpeg
+assets/tracy.jpg        About Us page, captioned "Tracy": http://dr-finn.com/wp-content/uploads/2026/03/IMG_8998.jpeg
+assets/smile-before.jpg Photo Gallery, Full Mouth Reconstruction "Before": http://dr-finn.com/wp-content/uploads/2026/03/6580A91A-3B46-4C6C-9583-9126C1AA5317-1.jpg
+assets/smile-after.jpg  Photo Gallery, Full Mouth Reconstruction "After": http://dr-finn.com/wp-content/uploads/2026/03/6580A91A-3B46-4C6C-9583-9126C1AA5317.jpg
+assets/og.jpg           Composite made from assets/office.jpg + text
+
+Fonts: Instrument Serif and Figtree (Google Fonts, SIL Open Font License).

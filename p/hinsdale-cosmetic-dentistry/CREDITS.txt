@@ -1,0 +1,6 @@
+Images in assets/ (all from the practice's own website, http://hinsdalesmiles.com/):
+- dr-alarcon.jpg  <- http://hinsdalesmiles.com/images/339_Ruben.jpg (aboutus.html)
+- case-1.jpg .. case-6.jpg  <- http://hinsdalesmiles.com/images/205_Gallery-1.jpg .. 205_Gallery-6.jpg (gallery.html; patient before/after, shown small)
+- case-invisalign.jpg  <- http://hinsdalesmiles.com/images/232_4.jpg (invisalign.html)
+- og.jpg  composed from dr-alarcon.jpg + text
+No stock photography used. The smile illustration and shade-tab motif are drawn in SVG/CSS. Fonts: Instrument Serif, Geist (Google Fonts, OFL).

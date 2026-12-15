@@ -1,0 +1,21 @@
+Image credits - dannin-dental preview
+
+THE PRACTICE'S OWN PHOTOS (patient before/after cases from their own Smile Gallery, shown small, never as a hero)
+Source pages: https://www.dannindental.com/smile-gallery/other-procedures/porcelain-crowns-caps/ (and the crowns-caps, dental-implants, dentures-partial-dentures pages)
+Files hosted at C2-preview.prosites.com/207352/ed/pageServicePhoto/<id>_lg.jpg
+  assets/sg-crown-before.jpg / sg-crown-after.jpg         ba5008e8 / f5163bc3  (tagged Crowns (Caps), Porcelain Crowns (Caps))
+  assets/sg-porcelain-before.jpg / sg-porcelain-after.jpg 127c2dcd / e12e3c2c  (tagged Porcelain Crowns (Caps))
+  assets/sg-implant-before.jpg / sg-implant-after.jpg     64d4b001 / f7f09b74  (tagged Crowns, Dental Implants, Porcelain Crowns)
+  assets/sg-partial1-before.jpg / sg-partial1-after.jpg   fda7dda1 / f67a8046  (tagged Crowns, Dental Implants, Dentures & Partial Dentures, Porcelain Crowns)
+  assets/sg-partial2-before.jpg / sg-partial2-after.jpg   c497c020 / a495a7e2  (same case set as partial1)
+Originals are ~260-275px wide; displayed at most ~1.3x.
+
+GENERATED
+  assets/og.jpg  Rendered from HTML/CSS (type + circles, no photos).
+  The "SD" doctor card and the three-circle hero are CSS graphics (no photo of Dr. Dannin exists on the site).
+
+STOCK
+  None. The old site's banner circles (bride and groom, older woman, etc.) are ProSites template stock and were NOT used.
+
+FONTS
+  Spectral and Outfit, Google Fonts (SIL Open Font License).

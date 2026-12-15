@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Amanda McCauley-Thornberry, D.M.D. · Dentist · Paris &amp; Cynthiana, KY</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Dentistry for patients of all ages in Paris and Cynthiana, Kentucky, with Dr. Thornberry and Dr. Cecil.">
+<meta property="og:title" content="Amanda McCauley-Thornberry DMD · Dentist · Paris, KY">
+<meta property="og:description" content="Dr. Thornberry and Dr. Cecil treat patients of all ages at two offices, in Paris and Cynthiana, Kentucky.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/mccauley-thornberry-dmd/">
+<meta property="og:image" content="https://revenuefuel.ai/p/mccauley-thornberry-dmd/assets/og.jpg">
+<meta name="theme-color" content="#13205a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#13205a; --navy-2:#0c1640; --blue:#406ab0; --mint:#4cc9b0; --mint-d:#16806c;
+  --cream:#f6f4ee; --paper:#fffdf8; --ink:#1a2140; --muted:#5a6180; --line:#e4e0d4;
+  --head:"DM Serif Display",Georgia,serif; --body:"Manrope",system-ui,-apple-system,sans-serif; --acc:"Playfair Display",Georgia,serif;
+  --r:22px; --shadow:0 24px 50px -28px rgba(19,32,90,.45);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--body);color:var(--ink);background:var(--cream);line-height:1.6;font-size:16.5px;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1.08;text-wrap:balance;letter-spacing:-.005em}
+h2{font-size:clamp(2rem,6.4vw,3.1rem);color:var(--navy)}
+h3{font-size:1.45rem;color:var(--navy)}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.eyebrow{font:800 .74rem/1 var(--body);letter-spacing:.18em;text-transform:uppercase;color:var(--mint-d);display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.eyebrow::before{content:"";width:26px;height:2px;background:currentColor}
+.lede{color:var(--muted);font-size:1.06rem;max-width:58ch;margin-top:14px}
+section{padding:78px 0}
+
+/* ribbon + nav */
+.ribbon{background:var(--navy-2);color:#cfe9e2;font:600 .74rem/1.35 var(--body);text-align:center;padding:7px 14px;letter-spacing:.02em}
+.nav{position:sticky;top:0;z-index:40;background:rgba(19,32,90,.96);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:14px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;min-width:0}
+.brand img{width:38px;height:38px}
+.brand b{font:400 1.12rem/1.05 var(--head);display:block;white-space:nowrap}
+.brand small{display:block;font:600 .66rem/1.2 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--mint)}
+.nav ul{display:none;list-style:none;gap:26px}
+.nav ul a{color:#dfe5f5;text-decoration:none;font-weight:600;font-size:.92rem}
+.nav ul a:hover{color:#fff}
+.nav .call-sm{flex:none;display:inline-flex;align-items:center;gap:8px;background:var(--mint);color:var(--navy-2);text-decoration:none;font-weight:800;font-size:.86rem;padding:9px 14px;border-radius:999px}
+.nav .call-sm span{display:none}
+
+/* hero */
+.hero{position:relative;background:radial-gradient(120% 80% at 85% 0%,#24367f 0%,var(--navy) 46%,var(--navy-2) 100%);color:#fff;padding:54px 0 0;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto -10% -40% auto;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(76,201,176,.22),transparent 65%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1;display:grid;gap:40px}
+.tag{font:italic 500 1.12rem/1.35 var(--acc);color:var(--mint);margin-bottom:16px}
+.hero h1{font-size:clamp(2.6rem,10.5vw,4.6rem);color:#fff}
+.hero h1 em{font-style:normal;color:var(--mint)}
+.hero p.sub{color:#c9d2ec;font-size:1.08rem;margin-top:16px;max-width:44ch}
+.cta{display:flex;flex-direction:column;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:16px;padding:16px 22px;font:800 1.02rem/1.15 var(--body);text-decoration:none;border:0;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease}
+.btn:active{transform:scale(.98)}
+.btn-call{background:var(--mint);color:var(--navy-2);box-shadow:0 18px 30px -16px rgba(76,201,176,.75);flex-direction:column;gap:2px;padding:15px 22px}
+.btn-call small{font:700 .72rem/1 var(--body);letter-spacing:.14em;text-transform:uppercase;opacity:.8}
+.btn-call strong{font-size:1.4rem;letter-spacing:.01em}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:1.5px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.btn-navy{background:var(--navy);color:#fff}
+.docs{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-self:end}
+.doc{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:16px 14px 14px;text-align:center}
+.doc .ph{width:104px;height:104px;margin:0 auto 12px;border-radius:50%;overflow:hidden;border:3px solid var(--mint);background:#24367f}
+.doc .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.doc b{font:400 1.18rem/1.1 var(--head);display:block}
+.doc span{display:block;font-size:.8rem;color:#b9c4e6;margin-top:4px;font-weight:600}
+.doc .city{display:inline-block;margin-top:8px;font:800 .66rem/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--navy-2);background:var(--mint);padding:5px 8px;border-radius:999px}
+/* four-board horse fence, Bourbon County */
+.fence{position:relative;z-index:1;margin-top:48px;height:64px;background:
+  linear-gradient(#fff,#fff) 0 8px/100% 5px no-repeat,
+  linear-gradient(#fff,#fff) 0 22px/100% 5px no-repeat,
+  linear-gradient(#fff,#fff) 0 36px/100% 5px no-repeat,
+  linear-gradient(#fff,#fff) 0 50px/100% 5px no-repeat;opacity:.16}
+.fence::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 92px,#fff 92px 100px)}
+.grass{height:10px;background:var(--cream);margin-top:-1px}
+
+/* office finder */
+.finder{background:var(--paper);border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow);padding:26px 20px;margin-top:-34px;position:relative;z-index:2}
+.finder h2{font-size:clamp(1.7rem,5.6vw,2.3rem)}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:20px 0 18px}
+.days button{font:800 .82rem/1 var(--body);padding:12px 0;border-radius:12px;border:1.5px solid var(--line);background:#fff;color:var(--navy);cursor:pointer}
+.days button[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.days button.today{position:relative}
+.days button.today::after{content:"";position:absolute;left:50%;bottom:4px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--mint)}
+.offices{display:grid;gap:12px}
+.office{display:flex;justify-content:space-between;align-items:center;gap:12px;border-radius:16px;padding:16px;background:var(--cream);border:1px solid var(--line)}
+.office b{font:400 1.3rem/1.1 var(--head);color:var(--navy);display:block}
+.office small{color:var(--muted);font-weight:600;font-size:.84rem}
+.office .st{flex:none;text-align:right;font-weight:800;font-size:.95rem;color:var(--navy)}
+.office .st i{display:block;font-style:normal;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:4px}
+.office.open .st i{color:var(--mint-d)}
+.office.closed{opacity:.62}
+.office.closed .st i{color:#9a5c4a}
+.live{margin-top:14px;font-size:.88rem;color:var(--muted);font-weight:600;display:flex;gap:8px;align-items:center}
+.live .dot{width:9px;height:9px;border-radius:50%;background:#bbb;flex:none}
+.live .dot.on{background:var(--mint);box-shadow:0 0 0 4px rgba(76,201,176,.25)}
+
+/* doctors */
+.drs{display:grid;gap:22px;margin-top:36px}
+.dr{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);padding:20px 18px}
+.dr .hd{display:flex;gap:16px;align-items:center;padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:14px}
+.dr .pic{flex:none;width:112px;height:136px;border-radius:16px;overflow:hidden;background:var(--navy);box-shadow:0 0 0 3px var(--paper),0 0 0 5px var(--mint)}
+.dr .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.dr .hd h3{font-size:1.45rem}
+.dr .cred{font:700 .72rem/1.35 var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--mint-d);margin-top:8px}
+.dr .tx p{font-size:.95rem;color:var(--muted)}
+.dr ul{list-style:none;margin-top:12px;display:grid;gap:6px}
+.dr li{font-size:.88rem;font-weight:600;color:var(--ink);padding-left:22px;position:relative}
+.dr li::before{content:"";position:absolute;left:0;top:.5em;width:12px;height:2px;background:var(--mint)}
+.wildcat{margin-top:12px;font:italic 500 .98rem/1.4 var(--acc);color:var(--blue)}
+
+/* services */
+.svc{background:var(--paper);border-block:1px solid var(--line)}
+.grp{display:grid;gap:16px;margin-top:34px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px 20px;scroll-margin-top:90px;transition:box-shadow .25s,border-color .25s}
+.card.flash{border-color:var(--mint);box-shadow:0 0 0 4px rgba(76,201,176,.25)}
+.card .ic{width:46px;height:46px;border-radius:14px;background:var(--cream);display:grid;place-items:center;color:var(--navy);margin-bottom:14px}
+.card h3{font-size:1.35rem}
+.card ul{list-style:none;margin:12px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.card li{font-size:.86rem;font-weight:700;background:var(--cream);border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:var(--navy)}
+.card p{color:var(--muted);font-size:.93rem;margin-top:10px}
+.card.dark{background:var(--navy);color:#fff;border-color:var(--navy)}
+.card.dark h3{color:#fff}
+.card.dark p{color:#c9d2ec}
+.card.dark li{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);color:#fff}
+.card.dark .ic{background:rgba(76,201,176,.18);color:var(--mint)}
+.pill{display:inline-block;font:800 .66rem/1 var(--body);letter-spacing:.14em;text-transform:uppercase;padding:6px 9px;border-radius:999px;background:var(--mint);color:var(--navy-2);margin-left:6px;vertical-align:middle}
+.philo{margin-top:30px;display:grid;gap:14px}
+.philo div{border-left:3px solid var(--mint);padding:4px 0 4px 16px;color:var(--ink);font-weight:600}
+
+/* picker */
+.picker{margin-top:30px;background:var(--cream);border-radius:var(--r);padding:20px}
+.picker b{font:400 1.3rem/1.2 var(--head);color:var(--navy);display:block;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font:700 .9rem/1 var(--body);padding:12px 14px;border-radius:999px;border:1.5px solid var(--navy);background:#fff;color:var(--navy);cursor:pointer}
+.chips button:hover{background:var(--navy);color:#fff}
+
+/* results */
+.results .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:30px}
+.results figure{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.results figure img{width:100%;aspect-ratio:1;object-fit:cover}
+.results figcaption{font-size:.74rem;font-weight:700;color:var(--muted);padding:8px 10px;letter-spacing:.02em}
+.note{font-size:.82rem;color:var(--muted);margin-top:12px}
+
+/* team */
+.team{background:var(--navy);color:#fff;overflow:hidden;position:relative}
+.team h2{color:#fff}
+.team .lede{color:#c9d2ec}
+.polas{display:flex;gap:16px;margin-top:30px;justify-content:center;flex-wrap:wrap}
+.pola{background:#fff;padding:8px 8px 10px;border-radius:6px;box-shadow:0 22px 40px -20px rgba(0,0,0,.6);width:min(158px,44%)}
+.pola:nth-child(1){transform:rotate(-3deg)}
+.pola:nth-child(2){transform:rotate(2.5deg)}
+.pola img{width:100%;aspect-ratio:158/119;object-fit:cover;border-radius:2px}
+.pola span{display:block;text-align:center;font:italic 500 .86rem/1.2 var(--acc);color:var(--navy);margin-top:8px}
+blockquote{margin-top:44px;text-align:center;max-width:640px;margin-inline:auto}
+blockquote p{font:400 clamp(1.55rem,5.4vw,2.2rem)/1.2 var(--head);color:#fff;text-wrap:balance}
+blockquote p::before{content:"\201C";color:var(--mint)}
+blockquote p::after{content:"\201D";color:var(--mint)}
+blockquote cite{display:block;margin-top:12px;font:700 .78rem/1.3 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--mint);font-style:normal}
+
+/* new patients */
+.np{display:grid;gap:16px;margin-top:32px}
+.np .box{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:22px 20px}
+.np h3{font-size:1.3rem;margin-bottom:10px}
+.hrs{width:100%;border-collapse:collapse;font-size:.93rem}
+.hrs td{padding:7px 0;border-bottom:1px dashed var(--line)}
+.hrs td:last-child{text-align:right;font-weight:700;color:var(--navy)}
+.hrs tr.off td:last-child{color:#a2a6b8;font-weight:600}
+.hrs tr.now td{color:var(--mint-d);font-weight:800}
+.np p{color:var(--muted);font-size:.94rem}
+.np .em{background:#fff6ec;border-color:#f0d9bd}
+.np .em h3{color:#7a3e1c}
+
+/* contact */
+.contact{background:radial-gradient(100% 90% at 0% 0%,#24367f,var(--navy) 55%,var(--navy-2));color:#fff;border-radius:32px;padding:38px 22px;text-align:center;position:relative;overflow:hidden}
+.contact h2{color:#fff}
+.contact p{color:#c9d2ec;margin:12px auto 0;max-width:46ch}
+.contact .cta{max-width:420px;margin:26px auto 0}
+.contact .mail{display:inline-block;margin-top:18px;color:var(--mint);font-weight:700;text-decoration:none;border-bottom:1px solid rgba(76,201,176,.5)}
+.areas{margin-top:22px;font-size:.86rem;color:#aab5da}
+
+footer{padding:40px 0 120px;text-align:center;color:var(--muted);font-size:.86rem}
+footer img{width:52px;margin:0 auto 12px;filter:brightness(0) saturate(100%) invert(12%) sepia(40%) saturate(2800%) hue-rotate(218deg) brightness(.85)}
+footer a{color:var(--navy);font-weight:700}
+
+/* sticky call bar */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(12,22,64,.97);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 -10px 30px -10px rgba(0,0,0,.4)}
+.bar a,.bar button{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:14px;padding:14px 8px;font:800 .95rem/1 var(--body);text-decoration:none;border:0;cursor:pointer}
+.bar a{background:var(--mint);color:var(--navy-2)}
+.bar button{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.25)}
+
+/* dialog */
+dialog{border:0;border-radius:26px;padding:0;width:min(440px,calc(100% - 28px));box-shadow:0 40px 80px -30px rgba(0,0,0,.6);color:var(--ink)}
+dialog::backdrop{background:rgba(12,22,64,.6);backdrop-filter:blur(3px)}
+.dlg{padding:26px 22px}
+.dlg h3{font-size:1.6rem}
+.dlg label{display:block;font-weight:700;font-size:.84rem;margin:14px 0 6px;color:var(--navy)}
+.dlg input,.dlg select,.dlg textarea{width:100%;font:500 1rem var(--body);padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--cream);color:var(--ink)}
+.dlg textarea{min-height:80px;resize:vertical}
+.dlg .row{display:flex;gap:10px;margin-top:20px}
+.dlg .row .btn{flex:1;padding:14px}
+.dlg .done{display:none;text-align:center}
+.dlg .done p{color:var(--muted);margin:12px 0 18px}
+.x{position:absolute;top:12px;right:14px;background:none;border:0;font-size:1.6rem;color:var(--muted);cursor:pointer;line-height:1}
+
+@media (min-width:640px){
+  .cta{flex-direction:row}
+  .cta .btn{flex:1}
+  .drs{grid-template-columns:1fr}
+  
+  .grp{grid-template-columns:1fr 1fr}
+  .np{grid-template-columns:1fr 1fr}
+  .philo{grid-template-columns:repeat(3,1fr)}
+  .nav .call-sm span{display:inline}
+}
+@media (min-width:980px){
+  body{font-size:17px}
+  section{padding:104px 0}
+  .nav ul{display:flex}
+  .hero{padding-top:84px}
+  .hero .wrap{grid-template-columns:1.25fr 1fr;align-items:center;gap:56px}
+  .doc{padding:24px 18px}
+  .doc .ph{width:124px;height:124px}
+  .finder{padding:34px 36px;display:grid;grid-template-columns:1fr 1.25fr;gap:34px;align-items:center}
+  .finder .days{margin-top:0}
+  .drs{grid-template-columns:1fr 1fr}
+  
+  .grp{grid-template-columns:repeat(3,1fr)}
+  .grp .card.wide{grid-column:span 3;display:grid;grid-template-columns:1fr 1.2fr;gap:30px;align-items:center}
+  .results .grid{gap:18px}
+  .np{grid-template-columns:1.1fr 1.1fr 1fr}
+  .contact{padding:64px 40px}
+  .bar{display:none}
+  footer{padding-bottom:50px}
+  .pola{width:220px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<script src="/rf-track.js" defer></script>
+</head>
+<body>
+
+<div class="ribbon">Free preview built for Amanda McCauley Thornberry DMD by Revenue Fuel · Not live yet</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Home">
+      <img src="assets/logo-white.png" alt="Dr. Mandy Thornberry logo" width="38" height="38">
+      <span><b>Dr. Thornberry</b><small>Paris · Cynthiana</small></span>
+    </a>
+    <ul>
+      <li><a href="#offices">Offices &amp; hours</a></li>
+      <li><a href="#doctors">Our doctors</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#new-patients">New patients</a></li>
+    </ul>
+    <a class="call-sm" href="tel:+18599877474" aria-label="Call (859) 987-7474">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+      Call<span>&nbsp;(859) 987-7474</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding-bottom:0">
+  <div class="wrap">
+    <div>
+      <p class="tag">A smile is the prettiest thing you can wear!</p>
+      <h1>Dentistry for all ages, in <em>Paris</em> and <em>Cynthiana</em>.</h1>
+      <p class="sub">Amanda McCauley-Thornberry, D.M.D. and Dr. Cecil, now caring for Bourbon and Harrison County smiles from two offices.</p>
+      <div class="cta">
+        <a class="btn btn-call" href="tel:+18599877474"><small>Tap to call</small><strong>(859) 987-7474</strong></a>
+        <button class="btn btn-ghost" type="button" data-open>Request an appointment</button>
+      </div>
+    </div>
+    <div class="docs" aria-label="Our doctors">
+      <div class="doc">
+        <div class="ph"><img src="assets/dr-thornberry.jpg" alt="Dr. Amanda McCauley-Thornberry" width="127" height="154"></div>
+        <b>Dr. Thornberry</b><span>D.M.D., UK College of Dentistry</span><span class="city">Paris</span>
+      </div>
+      <div class="doc">
+        <div class="ph"><img src="assets/dr-cecil.jpg" alt="Dr. Cecil" width="686" height="960"></div>
+        <b>Dr. Cecil</b><span>UofL College of Dentistry</span><span class="city">Cynthiana</span>
+      </div>
+    </div>
+  </div>
+  <div class="fence" aria-hidden="true"></div>
+</section>
+
+<div class="wrap" id="offices">
+  <div class="finder">
+    <div>
+      <p class="eyebrow">Two offices</p>
+      <h2>Which office is open?</h2>
+      <p class="lede" style="font-size:.96rem">Tap a day. Paris is Dr. Thornberry's office; Cynthiana is Dr. Cecil's.</p>
+    </div>
+    <div>
+      <div class="days" role="group" aria-label="Pick a day">
+        <button type="button" data-d="1">Mon</button><button type="button" data-d="2">Tue</button><button type="button" data-d="3">Wed</button><button type="button" data-d="4">Thu</button><button type="button" data-d="5">Fri</button><button type="button" data-d="6">Sat</button><button type="button" data-d="0">Sun</button>
+      </div>
+      <div class="offices">
+        <div class="office" id="o-paris"><div><b>Paris</b><small>Dr. Thornberry</small></div><div class="st"><i></i><span></span></div></div>
+        <div class="office" id="o-cyn"><div><b>Cynthiana</b><small>Dr. Cecil</small></div><div class="st"><i></i><span></span></div></div>
+      </div>
+      <p class="live"><span class="dot" id="livedot"></span><span id="livetxt">Hours as posted by the practice.</span></p>
+    </div>
+  </div>
+</div>
+
+<section id="doctors">
+  <div class="wrap">
+    <p class="eyebrow">Meet your doctors</p>
+    <h2>Two Kentucky natives, both trained in Kentucky.</h2>
+    <div class="drs">
+      <article class="dr">
+        <div class="hd"><div class="pic"><img src="assets/dr-thornberry.jpg" alt="Dr. Amanda McCauley-Thornberry" loading="lazy" width="127" height="154"></div><div><h3>Amanda McCauley-Thornberry, D.M.D.</h3>
+          <p class="cred">Dr. Thornberry · Paris office</p></div></div>
+        <div class="tx">
+          <p>A Cynthiana native, Dr. Thornberry has practiced dentistry in Paris since graduating in 2010.</p>
+          <ul>
+            <li>B.S. in biology, University of Kentucky</li>
+            <li>University of Kentucky College of Dentistry, 2010</li>
+            <li>Certified in Facial Esthetics, American Academy of Facial Esthetics (March 2021)</li>
+          </ul>
+          <p class="wildcat">Off the clock: family time with her husband and children, her son's games, and cheering on the Wildcats.</p>
+        </div>
+      </article>
+      <article class="dr">
+        <div class="hd"><div class="pic"><img src="assets/dr-cecil.jpg" alt="Dr. Cecil" loading="lazy" width="686" height="960"></div><div><h3>Dr. Cecil</h3>
+          <p class="cred">Cynthiana office · since October 2022</p></div></div>
+        <div class="tx">
+          <p>A Georgetown native, Dr. Cecil has practiced dentistry in Cynthiana since October 2022.</p>
+          <ul>
+            <li>B.S. in biology, Bellarmine University</li>
+            <li>University of Louisville College of Dentistry, 2022</li>
+          </ul>
+          <p class="wildcat">Off the clock: time with her husband and daughter.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="svc" id="services">
+  <div class="wrap">
+    <p class="eyebrow">Dental services</p>
+    <h2>From the basics to the state of the art.</h2>
+    <p class="lede">Our treatment philosophy is geared toward preventing future dental problems. We treat patients of all ages.</p>
+
+    <div class="picker">
+      <b>What brings you in?</b>
+      <div class="chips">
+        <button type="button" data-go="c-prevent" data-svc="Checkup and cleaning">Checkup and cleaning</button>
+        <button type="button" data-go="c-restore" data-svc="A tooth that needs fixing">A tooth that needs fixing</button>
+        <button type="button" data-go="c-cosmetic" data-svc="A brighter smile">A brighter smile</button>
+        <button type="button" data-go="c-face" data-svc="Botox or fillers (Paris)">Botox or fillers</button>
+      </div>
+    </div>
+
+    <div class="grp">
+      <article class="card" id="c-prevent">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3>Checkups &amp; prevention</h3>
+        <ul><li>Preventive dentistry</li><li>Dental cleaning</li><li>Sealants</li></ul>
+        <p>Prevention comes first here, for patients of all ages.</p>
+      </article>
+      <article class="card" id="c-restore">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div>
+        <h3>Restorative care</h3>
+        <ul><li>Basic restorative</li><li>Crowns and bridges</li><li>Root canal therapy</li><li>Extractions</li><li>Implants</li></ul>
+        <p>Nitrous oxide is available for patients who would like help relaxing.</p>
+      </article>
+      <article class="card" id="c-cosmetic">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg></div>
+        <h3>Cosmetic dentistry</h3>
+        <ul><li>Teeth whitening</li><li>Cosmetic bonding</li></ul>
+        <p>Because a smile is the prettiest thing you can wear.</p>
+      </article>
+      <article class="card dark wide" id="c-face">
+        <div>
+          <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M9.5 10.5s1 1.5 2.5 1.5 2.5-1.5 2.5-1.5M9.5 7.5h.01M14.5 7.5h.01M8 21c1-2.5 2.5-3.5 4-3.5s3 1 4 3.5"/></svg></div>
+          <h3>Facial esthetics <span class="pill">Paris office</span></h3>
+          <p>As of March 2021, Dr. Thornberry is certified in Facial Esthetics through the American Academy of Facial Esthetics.</p>
+        </div>
+        <ul><li>Botox</li><li>Dermal filler</li><li>Kybella</li><li>TMJ treatments</li><li>and other services</li></ul>
+      </article>
+    </div>
+
+    <div class="philo">
+      <div>Patients of all ages, from the most basic care to the state of the art.</div>
+      <div>A comfortable, stress-free visit is the goal.</div>
+      <div>Nitrous oxide for patients who request it.</div>
+    </div>
+  </div>
+</section>
+
+<section class="results">
+  <div class="wrap">
+    <p class="eyebrow">From our patient photos</p>
+    <h2>Real results, from our own chairs.</h2>
+    <div class="grid">
+      <figure><img src="assets/smile-before-after.jpg" alt="Smile, before and after" loading="lazy" width="968" height="968"><figcaption>Smile</figcaption></figure>
+      <figure><img src="assets/lips-before-after.jpg" alt="Lips, before and after" loading="lazy" width="1153" height="944"><figcaption>Lips</figcaption></figure>
+      <figure><img src="assets/forehead-before-after.jpg" alt="Forehead, before and after" loading="lazy" width="968" height="968"><figcaption>Forehead</figcaption></figure>
+    </div>
+    <p class="note">Before-and-after photos as shared by the practice. Every patient is different.</p>
+  </div>
+</section>
+
+<section class="team">
+  <div class="wrap">
+    <p class="eyebrow" style="color:var(--mint)">The people you'll meet</p>
+    <h2>Two offices. One hometown team.</h2>
+    <p class="lede">Our team in Paris and Cynthiana.</p>
+    <div class="polas">
+      <figure class="pola"><img src="assets/team-green.jpg" alt="The team in matching green shirts" loading="lazy" width="158" height="119"><span>Our team</span></figure>
+      <figure class="pola"><img src="assets/team-black.jpg" alt="The team in matching black shirts" loading="lazy" width="157" height="119"><span>Team spirit</span></figure>
+    </div>
+  </div>
+</section>
+
+<section id="new-patients">
+  <div class="wrap">
+    <p class="eyebrow">New patients</p>
+    <h2>Good to know before your first visit.</h2>
+    <div class="np">
+      <div class="box">
+        <h3>Paris hours</h3>
+        <table class="hrs" data-office="paris">
+          <tr data-d="1"><td>Monday</td><td>8:00am – 5:00pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>8:00am – 5:00pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>8:00am – 2:00pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>8:00am – 4:30pm</td></tr>
+          <tr data-d="5" class="off"><td>Friday</td><td>Closed</td></tr>
+          <tr data-d="6" class="off"><td>Sat – Sun</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="box">
+        <h3>Cynthiana hours</h3>
+        <table class="hrs" data-office="cyn">
+          <tr data-d="1" class="off"><td>Monday</td><td>Closed</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>8:00am – 5:00pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>8:00am – 5:00pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>8:00am – 5:00pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>8:00am – 5:00pm</td></tr>
+          <tr data-d="6" class="off"><td>Sat – Sun</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div style="display:grid;gap:16px">
+        <div class="box">
+          <h3>New-patient forms</h3>
+          <p>Each office has its own new-patient registration form. Print it, fill it in ahead of time and get a head start on your first visit.</p>
+        </div>
+        <div class="box em">
+          <h3>Dental emergency?</h3>
+          <p>Please call. Emergencies can't be handled by email or Facebook message. If we're closed, leave a message on our answering machine.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="contact">
+      <p class="eyebrow" style="color:var(--mint);justify-content:center">Get in touch</p>
+      <h2>Ready when you are.</h2>
+      <p>Call the Paris office, or send a request for either office.</p>
+      <div class="cta">
+        <a class="btn btn-call" href="tel:+18599877474"><small>Tap to call</small><strong>(859) 987-7474</strong></a>
+        <button class="btn btn-ghost" type="button" data-open>Request an appointment</button>
+      </div>
+      <a class="mail" href="mailto:info@drmccauleythornberry.com">info@drmccauleythornberry.com</a>
+      <p class="areas">Offices in Paris, KY and Cynthiana, KY</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/logo-white.png" alt="" width="52" height="52">
+    <p><strong style="color:var(--navy)">Amanda McCauley-Thornberry, D.M.D.</strong> · Paris, KY &amp; Cynthiana, KY</p>
+    <p style="margin-top:8px"><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></p>
+  </div>
+</footer>
+
+<div class="bar">
+  <a href="tel:+18599877474"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call now</a>
+  <button type="button" data-open>Request a visit</button>
+</div>
+
+<dialog id="dlg" aria-labelledby="dlg-h">
+  <form class="dlg" method="dialog" id="dform">
+    <button class="x" type="button" aria-label="Close" data-close>&times;</button>
+    <div class="ask">
+      <h3 id="dlg-h">Request an appointment</h3>
+      <label for="f-name">Your name</label><input id="f-name" autocomplete="name">
+      <label for="f-office">Office</label>
+      <select id="f-office"><option>Paris (Dr. Thornberry)</option><option>Cynthiana (Dr. Cecil)</option></select>
+      <label for="f-svc">What brings you in?</label>
+      <select id="f-svc"><option>Checkup and cleaning</option><option>A tooth that needs fixing</option><option>A brighter smile</option><option>Botox or fillers (Paris)</option><option>Something else</option></select>
+      <label for="f-note">Anything we should know?</label><textarea id="f-note"></textarea>
+      <div class="row"><button class="btn btn-navy" type="submit">Send request</button></div>
+    </div>
+    <div class="done">
+      <h3>This is a preview</h3>
+      <p>Nothing was sent. On the live site this request goes straight to the office. For now, please call.</p>
+      <a class="btn btn-call" href="tel:+18599877474"><small>Tap to call</small><strong>(859) 987-7474</strong></a>
+    </div>
+  </form>
+</dialog>
+
+<script>
+(function(){
+  var dlg=document.getElementById('dlg'), form=document.getElementById('dform');
+  function open(svc){form.querySelector('.ask').style.display='';form.querySelector('.done').style.display='none';
+    if(svc){var s=document.getElementById('f-svc');for(var i=0;i<s.options.length;i++){if(s.options[i].text===svc)s.selectedIndex=i;}
+      if(/Botox/.test(svc))document.getElementById('f-office').selectedIndex=0;}
+    if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','');}
+  document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',function(){open();});});
+  document.querySelectorAll('[data-close]').forEach(function(b){b.addEventListener('click',function(){dlg.close();});});
+  form.addEventListener('submit',function(e){e.preventDefault();form.querySelector('.ask').style.display='none';form.querySelector('.done').style.display='block';});
+  dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close();});
+
+  // "What brings you in?" picker: jump to the service, then offer the pre-filled request
+  document.querySelectorAll('[data-go]').forEach(function(b){b.addEventListener('click',function(){
+    var c=document.getElementById(b.dataset.go);c.scrollIntoView({behavior:'smooth',block:'center'});
+    document.querySelectorAll('.card.flash').forEach(function(x){x.classList.remove('flash');});c.classList.add('flash');
+    setTimeout(function(){open(b.dataset.svc);},900);
+  });});
+
+  // Office finder, built only from the hours the practice posts
+  var H={paris:{1:[8,17],2:[8,17],3:[8,14],4:[8,16.5]},cyn:{2:[8,17],3:[8,17],4:[8,17],5:[8,17]}};
+  function fmt(h){var hh=Math.floor(h),m=Math.round((h-hh)*60),ap=hh>=12?'pm':'am';hh=hh%12||12;return hh+':'+(m<10?'0':'')+m+ap;}
+  var now=new Date(), et;
+  try{et=new Date(now.toLocaleString('en-US',{timeZone:'America/New_York'}));}catch(e){et=now;}
+  var today=et.getDay(), hr=et.getHours()+et.getMinutes()/60;
+  function show(d){
+    document.querySelectorAll('.days button').forEach(function(b){b.setAttribute('aria-pressed',String(+b.dataset.d===d));b.classList.toggle('today',+b.dataset.d===today);});
+    [['paris','o-paris'],['cyn','o-cyn']].forEach(function(p){
+      var el=document.getElementById(p[1]),h=H[p[0]][d];
+      el.className='office '+(h?'open':'closed');
+      el.querySelector('.st i').textContent=h?'Open':'Closed';
+      el.querySelector('.st span').textContent=h?fmt(h[0])+' – '+fmt(h[1]):'';
+    });
+  }
+  document.querySelectorAll('.days button').forEach(function(b){b.addEventListener('click',function(){show(+b.dataset.d);});});
+  show(today);
+  var o=[];['paris','cyn'].forEach(function(k){var h=H[k][today];if(h&&hr>=h[0]&&hr<h[1])o.push(k==='paris'?'Paris':'Cynthiana');});
+  var dot=document.getElementById('livedot'),t=document.getElementById('livetxt');
+  if(o.length){dot.classList.add('on');t.textContent='Open right now: '+o.join(' and ')+'.';}
+  else{t.textContent='Both offices are closed right now. Dental emergency? Call and leave a message.';}
+  document.querySelectorAll('.hrs tr').forEach(function(r){var d=+r.dataset.d;if(d===today||(d===6&&today===0))r.classList.add('now');});
+})();
+</script>
+</body>
+</html>

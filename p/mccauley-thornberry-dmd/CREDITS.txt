@@ -1,0 +1,13 @@
+All photos are the practice's own, downloaded from their current website (http://www.drmccauleythornberry.com/). No stock images used.
+
+assets/dr-thornberry.jpg         - Dr. Amanda McCauley-Thornberry headshot, http://www.drmccauleythornberry.com/publishImages/about~~element37.jpg (127x154 original, shown small)
+assets/dr-cecil.jpg              - Dr. Cecil headshot, http://www.drmccauleythornberry.com/IMG_4197.JPG
+assets/team-green.jpg            - team photo (green shirts), http://www.drmccauleythornberry.com/publishImages/index~~element33.jpg (158x119, shown small)
+assets/team-black.jpg            - team photo (black shirts), http://www.drmccauleythornberry.com/publishImages/index~~element35.JPG (157x119, shown small)
+assets/smile-before-after.jpg    - patient before/after from their services page, http://www.drmccauleythornberry.com/IMG_2333.jpg
+assets/lips-before-after.jpg     - patient before/after from their services page, http://www.drmccauleythornberry.com/IMG_0570.jpg
+assets/forehead-before-after.jpg - patient before/after from their services page, http://www.drmccauleythornberry.com/IMG_9769.jpg
+assets/logo-white.png            - their "Dr. Mandy Thornberry" toothbrush logo, http://www.drmccauleythornberry.com/publishImages/index~~element36.png (gray background keyed out to white on transparent)
+assets/og.jpg                    - screenshot of this preview's hero, 1200x630
+
+Fonts: DM Serif Display, Manrope, Playfair Display (Google Fonts, SIL OFL).

@@ -1,0 +1,13 @@
+Wink Electric preview: image credits
+
+All photos and the logo below are Wink Electric's own, downloaded from their current website (http://www.winkelectric.net/, images hosted on nebula.wsimg.com). Resized only.
+
+assets/logo.png                 Wink Electric logo (home page header image 7afeeb14...), white background made transparent
+assets/meter-bank.jpg           Night photo of meter bank / electrical service on a commercial building (home page image 87ae68b5..., Samsung phone EXIF 2019)
+assets/storefront-lighting.jpg  Commercial building exterior lit at dusk (home page image 8163c894..., also cropped on projects.html)
+assets/lot-lighting.jpg         Commercial building and lot lighting before dawn, shot from a truck (home page image 6053ae5c...)
+assets/thermal-1.jpg            Thermal imaging camera screen (home page image 7c03981b..., LG phone EXIF 2015)
+assets/thermal-2.jpg            Thermal imaging camera screen (home page image c9114221..., LG phone EXIF 2015)
+assets/og.jpg                   Composite made for this preview from meter-bank.jpg + logo.png
+
+No stock photography is used. Fonts: Barlow Condensed and Figtree (Google Fonts, SIL Open Font License). Icons drawn inline as SVG.

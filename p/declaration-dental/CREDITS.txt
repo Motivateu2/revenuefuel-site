@@ -1,0 +1,14 @@
+All photos and the logo are Declaration Dental's own, from https://www.declarationdental.com/ (no stock images used).
+assets/logo.png            - site header logo (/uploads/1/3/3/7/13371013/1468601914.png)
+assets/dr-mark-riese.jpg   - team.html (img-7614-1.jpg), Dr. Mark Riese
+assets/sandy.jpg           - team.html (img-5930.jpg), Sandy Sayler
+assets/cady.jpg            - team.html (cady.jpg), Cady Moss
+assets/chelsey.jpg         - team.html (img-5937.jpg), Chelsey
+assets/tim.jpg             - team.html (tim.jpg), Tim
+assets/christy.jpg         - team.html (christy.jpeg), Christy
+assets/liz.jpg             - team.html (img-7604.jpg), Liz
+assets/office-exterior.jpg - about.html (declaration-dental-monticell-indiana_orig.jpg)
+assets/office-aerial.jpg   - home page video-tour poster frame (declaration_dental_monticello_indiana_office_tour_cut_947.jpg)
+assets/parchment.jpg       - site header background image (background-images/278859024.jpg), used as faint texture
+assets/og.jpg              - composed from logo.png + office-exterior.jpg
+Fonts: Libre Caslon Text, Public Sans (Google Fonts, OFL).

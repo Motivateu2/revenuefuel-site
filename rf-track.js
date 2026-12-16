@@ -55,7 +55,12 @@
     if (el) ev("tapped " + label(el));
   }, true);
 
-  document.addEventListener("submit", function () { ev("sent the form"); }, true);
+  // The "I'm interested" form (rf-interest.js) reports itself once it really sends.
+  window.rfTrack = ev;
+  document.addEventListener("submit", function (e) {
+    if (e.target && e.target.hasAttribute && e.target.hasAttribute("data-rf-interest")) return;
+    ev("sent the form");
+  }, true);
 
   function onScroll() {
     var h = document.documentElement.scrollHeight - window.innerHeight;

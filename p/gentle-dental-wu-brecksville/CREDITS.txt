@@ -1,0 +1,20 @@
+Gentle Dental (Brecksville, OH) preview: image credits
+All photos are the practice's own, taken from its current website. No stock images used.
+
+assets/logo.png             Gentle Dental logo. https://gentledentalwu.com/images/logo.png (referenced in css/style.css; not displayed on their live site)
+assets/logo-mark.png        Tooth mark cropped from the same logo file
+assets/dr-wu.jpg            Dr. K. Peter Wu portrait. https://gentledentalwu.com/images/page2-img7.jpg (Meet Dr. Wu page)
+assets/dr-wu-at-work-1.jpg  Dr. Wu at work. https://gentledentalwu.com/images/page2-img12.jpg (Meet Dr. Wu page)
+assets/dr-wu-at-work-2.jpg  Dr. Wu with a patient. https://gentledentalwu.com/images/page2-img13.jpg (Meet Dr. Wu page)
+assets/handpiece.jpg        https://gentledentalwu.com/images/page2-img14.jpg (Meet Dr. Wu page)
+assets/instruments.jpg      https://gentledentalwu.com/images/page2-img9.jpg (Meet Dr. Wu page)
+assets/hygiene-tools.jpg    https://gentledentalwu.com/images/page2-img10.jpg (Meet Dr. Wu page)
+assets/door-sign.jpg        Office door sign, cropped (suite number removed). https://gentledentalwu.com/images/page2-img8.jpg (Location page)
+assets/waiting-room.jpg     https://gentledentalwu.com/images/image11.jpg (home page slider)
+assets/operatory-tray.jpg   https://gentledentalwu.com/images/image9.jpg (home page slider)
+assets/operatory-unit.jpg   https://gentledentalwu.com/images/image10.jpg (home page slider)
+assets/og.jpg               Composite made for this preview from waiting-room.jpg and dr-wu.jpg
+
+Not used on purpose: stock models on their slider and footer (image5, image6, image8, footer-img1-3, page3-img1, page3-img2, page5-img1), cartoon tooth clip art (pic1-3), generic implant illustrations (page3-img3, page3-img4).
+Fonts: Newsreader and Manrope (Google Fonts, SIL Open Font License).
+Before/after photos removed in review (Dec 15): provenance unclear, may not be his own cases.

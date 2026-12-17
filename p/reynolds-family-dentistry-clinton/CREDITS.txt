@@ -1,0 +1,9 @@
+All photos and the logo are from the practice's current site, https://rfdentistry.com/ :
+team.jpg - wp-content/uploads/2023/01/DSC02055-scaled.jpg
+dr-seth.jpg - uploads/2020/10/Reynolds2020-8-scaled.jpg
+dr-dawn.jpg - uploads/2020/10/Reynolds2020-7-scaled.jpg
+casey.jpg - uploads/2023/01/DSC01980-scaled.jpg ; sherry.jpg - DSC02009-scaled.jpg ; alana.jpg - DSC01946-scaled.jpg
+building.jpg - uploads/ub_slider_2/banner01.jpg
+logo.png - uploads/ub_logo/logo.png
+og.jpg - composed from team.jpg
+Fonts: Lora, Nunito Sans (Google Fonts, OFL). No stock images used.

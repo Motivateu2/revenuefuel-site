@@ -1,0 +1,9 @@
+Troyer Insurance Agency preview: image credits
+
+assets/brian-troyer.jpg  Brian Troyer headshot, from the agency's own site: https://www.troyerinsurance.com/briantroyer.jpg (184x240, shown no more than ~1.6x)
+assets/logo.png          Troyer Insurance Agency, Inc. logo, from the agency's own site: https://www.troyerinsurance.com/troyer.gif (white made transparent, cropped)
+assets/og.jpg            Social share card composed by Revenue Fuel from the logo and headshot above
+
+No stock photography is used. Background sunburst, icons and textures are CSS/SVG drawn for this preview.
+The agency's banner/slider images (couple in convertible, house, motorcycle, RV, rental units, living room, mobile home) are stock and were deliberately NOT carried over.
+Fonts: Source Serif 4 and Figtree (Google Fonts, SIL Open Font License).

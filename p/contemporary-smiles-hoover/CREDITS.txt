@@ -1,0 +1,2 @@
+All photos and the logo are from the practice's current site (https://www.contemporarysmiles1.com/, reached via drhillsmiles.com), cropped from its header banners in wp-content/uploads/2012/09/: dr-monique-hill-920.png (drhill.jpg), contact-us4.png (reception.jpg), come-visit4.png (operatory.jpg); logo from themes/Contemporary-Smiles/images/logo.png.
+og.jpg composed from the above. No stock images (their site's stock smiling-man photo was NOT used). Fonts: Fraunces (upright) and Hanken Grotesk (Google Fonts, OFL).

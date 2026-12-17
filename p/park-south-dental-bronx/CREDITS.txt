@@ -1,0 +1,9 @@
+Park South Dental preview: image credits
+
+All photos are the practice's own, from http://www.parksouthdentalassociates.com/images/ (shown at or below native size):
+- assets/dr-sterling.jpg, dr-lam.jpg, dr-baran.jpg, dr-nathans.jpg, dr-gordon.jpg, dr-shapiro.jpg: doctor portraits (Meet the Doctors page, doctors.html)
+- assets/front-desk.jpg, assets/assistants.jpg: staff group photos (staff.html)
+- assets/waiting-room.jpg: waiting room (reception.jpg, site images folder)
+- assets/logo.jpg: practice logo (logo.jpg, header of every page)
+- assets/og.jpg: made for this preview from front-desk.jpg
+No stock images. Fonts: DM Serif Display and Figtree (Google Fonts, OFL).

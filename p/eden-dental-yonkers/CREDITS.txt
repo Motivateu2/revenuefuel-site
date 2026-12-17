@@ -1,0 +1,10 @@
+Eden Dental preview: image credits
+
+All images are the practice's own, from http://www.edendental.us/images/ (borders cropped, shown at or below ~1.5x native):
+- assets/dr-koshy.jpg: DrKoshy.jpg (Meet the Doctor page, 96x105 original, shown small)
+- assets/reception.jpg, hallway.jpg, treatment-room.jpg, radiology-room.jpg, sterilization.jpg: k2, k4, k7, k5, k8.jpg (Photo Gallery page, captions as printed there)
+- assets/implant.jpg: implantpic.jpg (Services page, implant diagram)
+- assets/logo.jpg: m9.jpg cropped (the Eden Dental logo block used on every page)
+- assets/og.jpg: made for this preview from reception.jpg
+Not used: the stock family photos in the banner, the Zoom promo graphic.
+No stock images. Fonts: Fraunces (upright) and Nunito Sans (Google Fonts, OFL).

@@ -1,0 +1,7 @@
+Mojdeh Vessali Family Dentistry preview: image credits
+
+All photos are the practice's own, from https://www.herndoncosmeticdentistry.com/ :
+- assets/dr-vessali.jpg: Dr. Vessali headshot (About Us page, images/dr_vessali.png), shown at roughly native size
+- assets/smile-1..7.jpg: patient portraits from the practice's own Smile Gallery page (gallery/gallery-890px-01..07.jpg), resized, shown small
+- assets/og.jpg: made for this preview from dr-vessali.jpg
+No stock images. Fonts: Cormorant Garamond and Jost (Google Fonts, OFL).

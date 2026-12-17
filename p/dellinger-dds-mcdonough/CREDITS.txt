@@ -1,0 +1,9 @@
+All images are from the practice's current site, https://drwilliamdellinger.com/ (wp-content/uploads/):
+dr-dellinger.jpg - 2013/10/Dellinger-24.jpg
+team.jpg - 2013/10/Slide-35.jpg (staff group photo, home page slider)
+waiting-room.jpg - 2013/10/401.jpg
+chairside.jpg - 2013/10/Slide-281.jpg (home page slider)
+ann.jpg - 2013/10/1.jpg ; stacy.jpg - 2013/10/17.jpg ; marie.jpg - 2013/10/Dellinger-9.jpg ; melissa.jpg - 2013/10/7.jpg (matched to names by page order on /about-us/meet-the-team)
+logo.png - 2013/08/logo-brown.png
+og.jpg - composed from team.jpg
+Fonts: Young Serif, Work Sans (Google Fonts, OFL). No stock images.

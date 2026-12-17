@@ -1,0 +1,6 @@
+From the practice's current site, http://www.williamwolfdds.com/ :
+dr-wolf.jpg - images/DrWolf2012.jpg (223x249, used small)
+office.jpg - images/22780707_131033937654111_4548658469972780957_n.jpg (office exterior, 400x192; same as Office02-style home page photo)
+carecredit.png - images/CareCredit2015LG.gif (CareCredit logo shown on their Insurance page)
+og.jpg - composed from office.jpg
+Fonts: Instrument Serif, Manrope (Google Fonts, OFL). No stock images. The stock family banners on their current site were NOT used.

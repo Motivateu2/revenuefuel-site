@@ -1,0 +1,13 @@
+Image credits - McElroy, Wharton & Boldrick preview (Springfield, KY)
+
+All images are the business's own, from http://www.ky-insurance.com. No stock photos used.
+
+assets/team-2025.jpg        - team group photo, http://www.ky-insurance.com/site_images/2025Group2.JPG (on /aboutus.php), resized to 1600px
+assets/logo-ink.png         - MWB logo, http://www.ky-insurance.com/site_images/MWBLogo.jpg, cropped, background made transparent
+assets/logo-cream.png       - same logo, recolored cream for dark backgrounds
+assets/og.jpg               - social card built from team-2025.jpg + logo-ink.png
+assets/carriers/*.jpg       - provider logos exactly as shown on http://www.ky-insurance.com/providers.php
+                              (GrangeLogo.jpg, GuideOneLogo.jpg, LibertyMutualLogo.jpg [Ohio Casualty], LibertyMutualLogo2.jpg,
+                               SafecoLogo.jpg, WestfieldLogo.jpg, KEMI.jpg, Countryway Logo.jpg, Progressive.jpg, AGC.jpg), trimmed of white space
+Icons: inline SVG line icons drawn for this page.
+Fonts: Libre Caslon Text, Instrument Sans (Google Fonts, OFL).

@@ -1,0 +1,18 @@
+Fleece Insurance preview: image credits
+All photos and logos below are Fleece Insurance's own, downloaded from their current website. No stock photography is used.
+
+assets/logo.png            Fleece Insurance logo          http://www.fleeceins.com/lib/images/fleece-insurance-logo.png
+assets/building.jpg        Office storefront, North Salem  http://www.fleeceins.com/lib/images/building.jpg
+assets/jeff.jpg            Jeff Fleece                     http://www.fleeceins.com/lib/images/jeff.jpg
+assets/brad.jpg            Brad Fleece                     http://www.fleeceins.com/lib/images/brad.jpg
+assets/diane.jpg           Dianne Speth                    http://www.fleeceins.com/lib/images/diane.jpg
+assets/erin.jpg            Erin Ferrand                    http://www.fleeceins.com/lib/images/erin.jpg
+assets/cheryl.jpg          Cheryl Clark                    http://www.fleeceins.com/lib/images/cheryl.jpg
+assets/ryan.jpg            Ryan Fleece                     http://www.fleeceins.com/lib/images/ryan.jpg
+assets/molly.jpg           Molly Adkins                    http://www.fleeceins.com/lib/images/molly.jpg
+assets/dustin.jpg          Dustin Fleece                   http://www.fleeceins.com/lib/images/dustin.jpg
+  (headshot file order matches the order of names on http://www.fleeceins.com/about/)
+assets/hastings-mutual.png Hastings Mutual carrier logo, as shown on their Farmowners page  http://www.fleeceins.com/products/farmowners/
+assets/og.jpg              Composite made for this preview from the images above
+Hero hills: drawn in SVG for this preview (echoes the rolling hills in their logo).
+Fonts: Zilla Slab, Public Sans (Google Fonts, OFL).

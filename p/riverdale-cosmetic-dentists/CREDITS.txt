@@ -1,0 +1,11 @@
+Riverdale Cosmetic Dentists preview: image credits
+
+All images are the practice's own, from https://www.riverdale-cosmetic-dentists.com/images/ (shown at or below native size):
+- assets/team.jpg: team photo, cropped from aboutus.gif (About Us page; the label bar was cropped off)
+- assets/dr-kahane.jpg: staff-kahane.jpg (Meet Dr. Kahane page)
+- assets/reception.jpg, assets/waiting-room.jpg: office2.jpg and office3.jpg (Gallery page "Our Office")
+- assets/case1..4-before.jpg / -after.jpg: gallery1..4-b4.jpg and -after.jpg (Gallery page "Case Study"), caption bars cropped, shown small in a slider
+- assets/logo.png: logo-lg.gif (header of every page)
+- assets/og.jpg: made for this preview from team.jpg
+Not used: the lobby/building photo (office1.jpg), the stock family photos in the home banner.
+No stock images. Fonts: Bricolage Grotesque and Hanken Grotesk (Google Fonts, OFL).

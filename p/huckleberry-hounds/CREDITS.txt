@@ -1,0 +1,18 @@
+Huckleberry Hounds Dog Grooming preview: image credits
+
+Business's own photos (from their Facebook Page, https://www.facebook.com/p/Huckleberry-Hounds-Dog-Grooming-61563195401488/ ,
+photo post of Dec 17 2026; captured to ~/revenue-fuel/website-ads/desk/photos/huckleberry-hounds/):
+- assets/groom-1.jpg  peppermint-swirl bandana (hero, bandana picker, gallery)
+- assets/groom-2.jpg  buffalo-check snowflake bandana
+- assets/groom-3.jpg  Santa & string-lights bandana
+- assets/groom-4.jpg  red-truck gingham bandana
+- assets/groom-5.jpg  plaid bandana with bow tie
+- assets/groom-6.jpg  gingerbread & reindeer bandana
+- assets/groom-7.jpg  ornament bandana
+- assets/groom-8.jpg  ugly-sweater bandana (also "Find us" photo)
+  Processing: black viewer bars cropped off; the screen-capture mouse cursor was patched out with neighbouring pixels. No other edits.
+- assets/og.jpg  1200x630 link card composed from groom-1 and groom-3 with the business name set in Fredoka.
+
+Stock photos: none.
+Logo mark: simple huckleberry-cluster SVG drawn for this preview (not the business's own logo; they have none published).
+Fonts: Fredoka, Figtree, Caveat (Google Fonts, OFL).

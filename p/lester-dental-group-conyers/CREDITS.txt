@@ -1,0 +1,4 @@
+assets/staff.jpg - Lester Dental Group's own site, about.html (ldg_staff.jpg), https://lesterdentalgroup.yourwebsitespace.com/about.html
+assets/sign.jpg  - Lester Dental Group's own site, home page (ldg_sign_346.png), https://lesterdentalgroup.yourwebsitespace.com/
+assets/og.jpg    - composite of sign.jpg on a cream background
+No stock images used. Fonts: Newsreader, Figtree (Google Fonts, OFL).

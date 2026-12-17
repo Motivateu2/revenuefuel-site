@@ -1,0 +1,6 @@
+All photos are from the practice's own website (https://www.jmccosmeticdentistry.com/):
+assets/dr-carroll.jpg  - myimages/new_dr_c_picture_2009.jpg (James M. Carroll, DMD)
+assets/tammy-cooprider.jpg - myimages/new_tammy_picture_2009.jpg (Tammy Cooprider)
+assets/office.jpg - myimages/carroll_office.jpg (office exterior)
+assets/og.jpg - composed from the above, Revenue Fuel
+Fonts: Newsreader and Figtree (Google Fonts, OFL). No stock photos used.

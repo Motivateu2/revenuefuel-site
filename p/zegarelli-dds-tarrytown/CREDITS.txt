@@ -1,0 +1,9 @@
+All photos are Dr. Zegarelli's own, downloaded from http://www.drzegarelli.com/images/ (office, equipment and headshot).
+assets/dr-zegarelli.jpg  <- images/zegarelli-medium.png (headshot, black border cropped)
+assets/waiting-room.jpg  <- images/office/office03.jpg
+assets/reception.jpg     <- office04.jpg
+assets/operatory-2.jpg   <- office05.jpg
+assets/laser.jpg         <- office02.jpg
+assets/xray-monitor-1.jpg, xray-monitor-2.jpg <- office13/14.jpg
+assets/og.jpg            <- composed from the above
+No stock photos. Fonts: Newsreader, Figtree (Google Fonts, OFL).

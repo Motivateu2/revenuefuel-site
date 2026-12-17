@@ -1,0 +1,6 @@
+All images are from the practice's current site, http://www.alluringcosmeticdentistry.com/ :
+dr-mastro.jpg - images/drmastro2.png (cropped to remove the baked-in caption bar)
+office.jpg - images/building08.gif (office exterior)
+smile-/face1-/face2-before|after.jpg - beforeandafter/new/ (BILIAL-PENNY smile pair, johntuggle pair, kristindooley pair): the site states all photos are of Dr. Mastro's own patients; shown small, with "Individual results may vary" as on their site
+og.jpg - composed from dr-mastro.jpg
+Fonts: Cormorant Garamond, Jost (Google Fonts, OFL). No stock images.

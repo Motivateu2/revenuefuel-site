@@ -1,0 +1,23 @@
+Images, McInturff, Milligan & Brooks Insurance preview (mmb-insurance-greeneville)
+
+THEIR OWN PHOTOS (team headshots, from http://mmbinsurance.com/about/):
+assets/john-mcinturff-iii.jpg  <- /wp-content/uploads/IMG_9264-e1465848364371.jpg (alt "John McInturff III")
+assets/john-mcinturff-jr.jpg   <- /wp-content/uploads/MrMcInturff.jpg (alt "John McInturff, Jr.")
+assets/chad-mitchel.jpg        <- /wp-content/uploads/IMG_9271.jpg (alt "Chad Mitchel")
+assets/greg-hauk.jpg           <- /wp-content/uploads/Greg.jpg (alt "Greg Hauk")
+assets/amanda-gibson.jpg       <- /wp-content/uploads/Amanda_Gibson.jpg (alt "Amanda Gibson")
+assets/kim-foshie.jpg          <- /wp-content/uploads/Kim.jpg (alt "Kim Foshie")
+assets/lisa-adams.jpg          <- /wp-content/uploads/Lisa-Adams-Headshot-for-Website-1-rotated-e1657630536456-640x640.jpg (alt "Lisa Adams")
+assets/jeff-moore.jpg          <- /wp-content/uploads/JeffMoore-web.jpg (alt "Jeff Moore", Tri-State Claims)
+assets/kim-peterson.jpg        <- /wp-content/uploads/KimPeterson-web.jpg (alt "Kim Peterson", Tri-State Claims)
+
+PARTNER LOGOS (shown in "Our Partners" on their home page, http://mmbinsurance.com/):
+assets/partners/*.jpg  <- /wp-content/uploads/ (Progressive, Auto-Owners, Berkley, Fortified, Travelers, AccidentFund, Cincinnati, Foremost, Hartford Steam Boiler, Kemper, Insurors of Tennessee, RLI, State Auto, Westfield, Zurich). Flattened onto white and shown in grayscale.
+
+MOOD / STOCK (used only as backgrounds and not presented as their office or clients; all three already appear on their own site):
+assets/mood-home.jpg   <- /wp-content/uploads/cottage.jpg (stock house photo from their Personal Insurance page)
+assets/mood-office.jpg <- /wp-content/uploads/modern-office.jpg (stock building photo from their Business Insurance page)
+assets/mood-family.jpg <- /wp-content/uploads/having-fun-with-daughter_4460x4460.jpg (stock, from their home-page slider)
+
+assets/og.jpg: crop of preview-desktop.png (this preview's own hero).
+Logo: redrawn as a typographic "MM&B" monogram in CSS. Their original glossy maroon orb image is not used.

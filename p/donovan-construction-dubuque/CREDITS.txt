@@ -1,0 +1,23 @@
+All photos are Donovan Construction & Remodeling's own project photos from their current site (http://donovandbq.com), resized only. No stock images are used.
+
+assets/living-room-fireplace.jpg  <- Daisy%20Trail%20Fireplace.JPG (REFERENCES.htm)
+assets/stair-railing.jpg          <- images/Daisy%20Trail%20Railing.JPG (OUR_SERVICES.htm)
+assets/kitchen.jpg                <- images/old%20dav%20kitchen.jpg (OUR_SERVICES.htm)
+assets/tile-floor.jpg             <- images/Flooring.jpg (OUR_SERVICES.htm)
+assets/basement-framing.jpg       <- Basement%20Wall%20Construction.JPG (OUR_SERVICES.htm)
+assets/drywall.jpg                <- images/Lebek%20Drywall.JPG (OUR_SERVICES.htm)
+assets/deck-gazebo-wide.jpg       <- images/Moran%20Deck%20Good%20Pic.JPG (OUR_SERVICES.htm, Decks.htm)
+assets/gazebo.jpg                 <- images/moran%20deck%20gazebo.JPG (Decks.htm)
+assets/deck-stairs.jpg            <- images/Joes%20Deck.JPG (Decks.htm)
+assets/porch.jpg                  <- images/rick%20and%20mary%20s%20porch.JPG (Decks.htm)
+assets/addition.jpg               <- images/hermann%20back%20view.jpg (OUR_SERVICES.htm)
+assets/new-home-brick.jpg         <- images/old%20dav%20front%202.jpg (Index.htm)
+assets/new-home-2.jpg             <- images/Joes%20house%20front.jpg (OUR_SERVICES.htm, New_Construction.htm)
+assets/framing.jpg                <- images/joe%20house%202.jpg (CONTACt_US.htm)
+assets/roof-ranch.jpg             <- images/Cedar%20Cross%20Roof.JPG (Roofing.htm)
+assets/roof-crew.jpg              <- images/Asbury%20Roof.JPG (Roofing.htm)
+assets/roof-bungalow.jpg          <- images/Chesterman%20Roof.JPG (Roofing.htm)
+assets/roof-victorian.jpg         <- images/Jacobsen%20Roof.JPG (Roofing.htm)
+assets/og.jpg                     <- made from living-room-fireplace.jpg with a text overlay
+
+Fonts: Archivo and Source Sans 3 (Google Fonts, OFL).

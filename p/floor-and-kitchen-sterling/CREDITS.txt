@@ -1,0 +1,13 @@
+Images (all from the business's own site, https://floornkitchen.com/images/..., shown at or near native size):
+assets/storefront.jpg        - no-granite-countertop-showroom-bathroom.jpg: their storefront at night (sign shows former name "Decor Floor & Kitchen"). THEIRS
+assets/showroom-floor.jpg    - design-center-discount-carpet-shop.jpg: showroom interior. THEIRS
+assets/sample-racks.jpg      - carpet-samples-flooring-ideas-loudoun.jpg: showroom sample racks. THEIRS
+assets/sample-racks-2.jpg    - custom-carpet-restretching-sterling.jpg: showroom sample racks. THEIRS
+assets/cabinet-showroom.jpg  - cabinet-remodeling-refinishing-refacing.jpg: showroom cabinet/countertop displays. THEIRS
+assets/idea-granite-kitchen.jpg - Granite-Kitchen-Northern-VA.jpg: on their site, likely a manufacturer/catalog photo. Labeled "Style idea", not claimed as their project.
+assets/idea-tile.jpg         - Tile_flooring_example.jpg: manufacturer-style example on their site. Labeled "Style idea".
+assets/idea-countertop.jpg   - silestone-finished-texture-sterling-va.jpg: manufacturer-style example on their site. Labeled "Style idea".
+assets/idea-hardwood.jpg     - Solid_Natural_hardwood_example.jpg: manufacturer-style example on their site. Labeled "Style idea".
+assets/og.jpg                - composed from assets/storefront.jpg plus text.
+Hero material swatches are CSS drawings, not photos. No stock people. No Unsplash images.
+Fonts: DM Serif Display, Manrope (Google Fonts).

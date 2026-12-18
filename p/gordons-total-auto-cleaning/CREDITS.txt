@@ -1,0 +1,9 @@
+All photos are Gordon's Total Auto Cleaning's own, saved from their Facebook Page (https://www.facebook.com/GordonsTotalAutoCleaning), Dec 2, 2026 post (black Jeep Wagoneer job):
+- assets/jeep-front.jpg   (hero, Inside & out card; also the base of assets/og.jpg)
+- assets/jeep-driveway.jpg (walkaround 01, contact background)
+- assets/front-cabin.jpg  (hero inset, walkaround 02, Standard card)
+- assets/second-row.jpg   (walkaround 03, Full Interior card)
+- assets/cargo.jpg        (walkaround 04)
+- assets/og.jpg: 1200x630 made from jeep-front.jpg with the business name set in Archivo (Google Fonts, OFL).
+No stock images used.
+Fonts: Archivo, Inter, Playfair Display (Google Fonts).

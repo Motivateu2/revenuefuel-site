@@ -1,0 +1,14 @@
+All photos are the business's own, saved from the Express Mobile Car Detailing Facebook Page
+(https://www.facebook.com/mobile.detailing.onesandright/), collected 2026-12-18 into
+~/revenue-fuel/website-ads/desk/photos/express-mobile-car-detailing-cc/ and resized here.
+
+assets/truck-coating-1.jpg  ceramic coating bottle + applicator, white Ford Super Duty (Oct 30 post)
+assets/truck-coating-2.jpg  ceramic coating, side of the same truck (Oct 30 post)
+assets/front-cabin.jpg      Volvo XC90 front cabin after interior detail (Oct 22 post)
+assets/rear-seats.jpg       Volvo XC90 rear seats (Oct 22 post)
+assets/rear-door.jpg        Volvo XC90 rear door panel (Oct 22 post)
+assets/xc90-side.jpg        Volvo XC90 exterior after detail (Oct 22 post)
+assets/xc90-rear.jpg        Volvo XC90 exterior, rear three-quarter (Oct 22 post)
+assets/og.jpg               made from xc90-side.jpg with the business name set on it
+
+No stock photos used. Icons and logo mark are drawn inline (SVG). Fonts: Archivo + Inter (Google Fonts, OFL).

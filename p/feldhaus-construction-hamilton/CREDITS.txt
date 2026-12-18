@@ -1,0 +1,14 @@
+All images are from Feldhaus Construction's own website (http://feldhausconstruction.com/uploads/3/4/7/4/34746376/), enlarged 2x:
+assets/hero-kitchen-white.jpg  header_images/1394807431.jpg
+assets/kitchen-warm.jpg        2507414.png
+assets/kitchen-cherry.jpg      3087061.png
+assets/kitchen-white-island.jpg 7276907.png
+assets/bath-tub-glass.jpg      38687.png
+assets/bath-dark-vanity.jpg    4309743.jpg
+assets/bath-travertine.jpg     7453313.jpg
+assets/kitchen-island-wide.jpg header_images/1394908391.jpg
+assets/tile-backsplash.jpg     header_images/1394909304.jpg
+assets/basement-living.jpg     header_images/1394909937.jpg
+assets/og.jpg                  crop of hero-kitchen-white.jpg
+No stock photos. Left out on purpose: the site's template leftovers (Dutch bar and "Brand Bier" building photos, another business's signage).
+Fonts: DM Serif Display, Figtree (Google Fonts, OFL).

@@ -1,0 +1,22 @@
+All photos are Moose Head Pottery's own, downloaded from https://www.mooseheadpottery.com/uploads/3/2/2/0/32206389/ (their current site). No stock images.
+
+assets/mugwall.jpg      dscn0373_orig.jpg (mugs in the shop)
+assets/monty-pair.jpg   dscn0670_orig.jpg (Monty and Monica)
+assets/shots.jpg        dscn0653_orig.jpg (shot glasses)
+assets/shelves.jpg      published/gallery.jpg (shop shelves)
+assets/vases.jpg        bud-vase.jpg
+assets/tiki.jpg         tiki-tumble.jpg
+assets/tankard.jpg      tankard.jpg
+assets/america250.jpg   store product p241
+assets/zombie.jpg       store product p175
+assets/skull-chrome.jpg store product p177
+assets/skull-white.jpg  store product p180
+assets/skull-black.jpg  store product p182
+assets/monty-light.jpg  store product p226
+assets/monty-dark.jpg   store product p227
+assets/bride-groom.jpg  store product p254
+assets/shotset.jpg      store product p255
+assets/coffee.jpg       store product p256
+assets/logo.png         published/1413571903.png (their logo, footer only)
+assets/og.jpg           composite of mugwall.jpg + monty-pair.jpg
+Fonts: DM Serif Display and Work Sans (Google Fonts, OFL).

@@ -1,0 +1,12 @@
+Image credits - Goulish-Kosco Insurance Agency preview
+
+assets/logo.png - Goulish-Kosco Insurance Agency logo, cropped from their own site header image
+  https://www.goulish-kosco.com/img/~www.goulish-kosco.com/preheader.jpg
+assets/carrier-*.jpg - the 13 carrier logos exactly as shown on their own home page (https://www.goulish-kosco.com/):
+  aaa, allstate, grange, hartford, liberty_mutual, merchants, progressive  -> /img/~www.goulish-kosco.com/carriers/<name>.jpg
+  acuity, berkshire_hathaway, chubb, cna, nationwide, travelers            -> /img/Library/Carriers/200x78/<name>.jpg
+assets/og.jpg - screenshot of this preview (desktop hero)
+
+No stock photography is used. The staff "photos" are initials monograms because the employee photos on
+their directory (https://www.goulish-kosco.com/contact/) return 404 and could not be downloaded.
+Icons and the baseball-seam artwork are drawn inline in SVG/CSS for this preview.

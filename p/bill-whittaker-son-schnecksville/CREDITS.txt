@@ -1,0 +1,37 @@
+Bill Whittaker & Son Construction - free rebuild preview - image credits
+
+All project photos are the company's own, downloaded from the project galleries on https://www.bwsremodel.com/
+(Weebly uploads folder /uploads/4/8/0/9/48091459/, "_orig" full-size versions where available). Resized only, never upscaled.
+No stock images are used anywhere on the page.
+
+hero-basement-bar.jpg       nrnd7821_orig.jpg         home page slideshow
+kitchen-white-shaker.jpg    uacz1170_orig.jpg         home page slideshow
+kitchen-island.jpg          4872588_orig.jpg          home page slideshow
+kitchen-dark.jpg            4784315_orig.jpg          /kitchens.html gallery
+kitchen-cream.jpg           9181725_orig.jpg          /kitchens.html gallery
+kitchen-glass-cabinets.jpg  6397372_orig.jpg          /kitchens.html gallery
+bath-double-vanity.jpg      20181130-113043_orig.jpg  /bathrooms.html gallery
+bath-pebble-shower.jpg      20181130-113106_orig.jpg  /bathrooms.html gallery
+bath-walk-in-glass.jpg      bxze9771-1_orig.jpg       home page slideshow
+bath-wood-tile.jpg          segw7739_orig.jpg         home page slideshow
+bath-glass-corner.jpg       20171208-080609_orig.jpg  /bathrooms.html + home slideshow
+bath-copper-sinks.jpg       1587640_orig.png          /services.html
+basement-built-ins.jpg      jtxb5907_orig.jpg         home page slideshow
+basement-stone-bar.jpg      7839304_orig.jpg          /basements.html gallery
+basement-lounge.jpg         9042081_orig.jpg          /basements.html gallery
+basement-wet-bar.jpg        2835098_orig.jpg          /basements.html gallery
+basement-bar-stone.jpg      20170127-114351_1_orig.jpg /basements.html gallery
+patio-covered.jpg           ouom7097_orig.jpg         home page slideshow (also contact-section background at 12% opacity)
+deck-screen-porch.jpg       nqow7285_orig.jpg         home page slideshow
+deck-white-rail.jpg         3256543_orig.jpg          /patio--decks.html gallery
+deck-two-level.jpg          724622_orig.png           /services.html
+patio-stone.jpg             9412988_orig.jpg          /patio--decks.html gallery
+deck-pergola.jpg            22313_orig.jpeg           /patio--decks.html gallery
+other-portico.jpg           1469087_orig.jpg          /other-home-remodeling-projects.html gallery
+other-stone-wall.jpg        6341492_orig.jpg          /other-home-remodeling-projects.html gallery
+other-entry-door.jpg        6652502_orig.jpg          /other-home-remodeling-projects.html gallery
+trucks.jpg                  header_images/1477426626.jpg  home page header (their branded trucks)
+logo.jpg                    8575857.jpg               site header logo (kept for reference; page uses an SVG redraw of the BW&S house mark)
+og.jpg                      built from hero-basement-bar.jpg + text
+
+Fonts: Zilla Slab, Public Sans (Google Fonts, SIL OFL).

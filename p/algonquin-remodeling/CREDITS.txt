@@ -1,0 +1,34 @@
+Image credits: Algonquin Remodeling preview
+
+All project photos are Basements Etc., Inc.'s own gallery photos, downloaded from their current site (https://www.algonquinremodeling.com). No stock photos used.
+
+assets/bath-black-tub.jpg  <- https://www.algonquinremodeling.com/bathrooms-1
+assets/bath-green-vanity.jpg  <- https://www.algonquinremodeling.com/bathrooms-1
+assets/bath-led-vanity.jpg  <- https://www.algonquinremodeling.com/bathrooms-1
+assets/bath-subway.jpg  <- https://www.algonquinremodeling.com/bathrooms-1
+assets/bath-tub-tile.jpg  <- https://www.algonquinremodeling.com/bathrooms-1
+assets/bath-walkin.jpg  <- https://www.algonquinremodeling.com/bathrooms-1
+assets/bsmt-bar-hero.jpg  <- https://www.algonquinremodeling.com/basements
+assets/bsmt-fireplace.jpg  <- https://www.algonquinremodeling.com/basements
+assets/bsmt-kitchenette.jpg  <- https://www.algonquinremodeling.com/basements
+assets/bsmt-led-bar.jpg  <- https://www.algonquinremodeling.com/basements
+assets/bsmt-lounge.jpg  <- https://www.algonquinremodeling.com/basements
+assets/bsmt-pool.jpg  <- https://www.algonquinremodeling.com/basements
+assets/bsmt-theater.jpg  <- https://www.algonquinremodeling.com/basements
+assets/deck-cedar.jpg  <- https://www.algonquinremodeling.com/decks
+assets/deck-gray.jpg  <- https://www.algonquinremodeling.com/decks
+assets/deck-rail.jpg  <- https://www.algonquinremodeling.com/decks
+assets/deck-steps.jpg  <- https://www.algonquinremodeling.com/decks
+assets/ext-pergola-fireplace.jpg  <- https://www.algonquinremodeling.com/exterior-projects
+assets/ext-pergola-night.jpg  <- https://www.algonquinremodeling.com/exterior-projects
+assets/ext-pergola.jpg  <- https://www.algonquinremodeling.com/exterior-projects
+assets/ext-porch-yard.jpg  <- https://www.algonquinremodeling.com/exterior-projects
+assets/ext-screened-porch.jpg  <- https://www.algonquinremodeling.com/exterior-projects
+assets/ext-sunroom.jpg  <- https://www.algonquinremodeling.com/exterior-projects
+assets/kit-black-counter.jpg  <- https://www.algonquinremodeling.com/kitchens
+assets/kit-gray.jpg  <- https://www.algonquinremodeling.com/kitchens
+assets/kit-waterfall.jpg  <- https://www.algonquinremodeling.com/kitchens
+assets/kit-white-island.jpg  <- https://www.algonquinremodeling.com/kitchens
+assets/kit-wood.jpg  <- https://www.algonquinremodeling.com/kitchens
+assets/og.jpg  <- screenshot of this preview's hero (their photo bsmt-bar-hero)
+Icons: hand-drawn inline SVG. Fonts: Google Fonts (Archivo, Figtree, Playfair Display).

@@ -1,0 +1,10 @@
+All photos and the logo are Tobacco Lane's own, downloaded from http://www.tobaccolanecape.com/ (home page gallery and /s/misc/logo.png):
+- assets/storefront.jpg  (gallery "Store front", cache_958961982)
+- assets/humidor-1.jpg, humidor-2.jpg, humidor-3.jpg  (gallery "Humidor", cache_958961983-985)
+- assets/sales-counter.jpg  (gallery "Sale counter", cache_958961986)
+- assets/lockers.jpg  (gallery "Lockers", cache_958961987)
+- assets/lobby.jpg  (gallery "Lobby", cache_958961988)
+- assets/lounge-1.jpg, lounge-2.jpg  (gallery "Lounge", cache_958961989-990)
+- assets/logo.png  (their logo); assets/logo-cream.png  (same logo, text recolored cream for dark backgrounds)
+- assets/og.jpg  (composite of lounge-1.jpg + logo-cream.png)
+No stock images used. Fonts: Google Fonts (Cinzel, Cormorant Garamond, Manrope), OFL.

@@ -1,0 +1,10 @@
+All images are the business's own, from http://www.palmettobreezecigarplace.com:
+assets/logo.jpg            <- resources/IMG_2251.jpg (their logo)
+assets/humidor-door.jpg    <- files/stacks_image_60.png (shop floor, humidor door)
+assets/humidor-shop.jpg    <- files/stacks_image_63.png (humidor windows, accessories)
+assets/humidor-shelves.jpg <- files/stacks_image_66.png (inside the humidor)
+assets/lounge-tv.jpg       <- files/stacks_image_69.png (lounge seating and TV)
+assets/lounge-sofas.jpg    <- files/stacks_image_72.png (leather sofas)
+assets/front-window.jpg    <- files/stacks_image_75.png (front window seating)
+assets/og.jpg              <- composite of logo.jpg + lounge-sofas.jpg
+No stock images used. Fonts: Google Fonts (Josefin Sans, Cormorant Garamond, Inter).

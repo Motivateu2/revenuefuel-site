@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tobacco Lane · Premium Cigars &amp; Pipe Tobacco · Cape Girardeau, MO</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Premium cigars, pipes and pipe tobacco in Cape Girardeau, MO since 1982, with a walk-in humidor and a smoking lounge.">
+<meta property="og:title" content="Tobacco Lane · Cigar Shop &amp; Lounge · Cape Girardeau, MO">
+<meta property="og:description" content="Premium cigars, pipes and pipe tobacco in Cape Girardeau since 1982, with a walk-in humidor and a smoking lounge.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/tobacco-lane-cape-girardeau/">
+<meta property="og:image" content="https://revenuefuel.ai/p/tobacco-lane-cape-girardeau/assets/og.jpg">
+<meta name="theme-color" content="#161c23">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#12171d; --navy:#161c23; --slate:#2b3744; --slate2:#3a4858; --wall:#4d5d70;
+  --wood:#7a4e2b; --leather:#4a2c1b; --brass:#c9a45c; --brass2:#e2c88f;
+  --cream:#f3e8d4; --paper:#f7f1e6; --muted:#a9b3bf; --text:#e9e2d4;
+  --head:"Cormorant Garamond",Georgia,serif; --cap:"Cinzel",Georgia,serif; --body:"Manrope",system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:400 16px/1.6 var(--body);color:var(--text);background:var(--navy);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:600;line-height:1.05;text-wrap:balance;color:var(--cream)}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.cap{font:600 12px/1.3 var(--cap);letter-spacing:.22em;text-transform:uppercase;color:var(--brass)}
+
+/* ribbon */
+.ribbon{background:#0b0e12;color:#cfd6de;font:500 12.5px/1.35 var(--body);text-align:center;padding:8px 14px;border-bottom:1px solid rgba(201,164,92,.25)}
+.ribbon b{color:var(--brass2);font-weight:600}
+
+/* header */
+header.top{position:sticky;top:0;z-index:40;background:rgba(18,23,29,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(201,164,92,.18)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:64px}
+.top .logo img{height:44px;width:auto}
+.top nav{display:none;gap:28px;font:600 13px var(--body);letter-spacing:.04em}
+.top nav a{text-decoration:none;color:#cdd4dc}
+.top nav a:hover{color:var(--brass2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;font:700 15px/1 var(--body);text-decoration:none;padding:16px 24px;border:0;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-brass{background:linear-gradient(180deg,#d9b76f,#b88f45);color:#1a130b;box-shadow:0 10px 30px -10px rgba(201,164,92,.7),inset 0 1px 0 rgba(255,255,255,.35)}
+.btn-brass:hover{transform:translateY(-1px)}
+.btn-ghost{background:rgba(255,255,255,.06);color:var(--cream);box-shadow:inset 0 0 0 1.5px rgba(243,232,212,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.top .btn{padding:11px 16px;font-size:14px}
+
+/* hero */
+.hero{position:relative;min-height:min(calc(100svh - 100px),720px);display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:45% 50%;z-index:-2;transform:scale(1.04)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(18,23,29,.45) 0%,rgba(18,23,29,.55) 28%,rgba(18,23,29,.9) 58%,#161c23 100%)}
+.hero .wrap{padding:120px 0 44px}
+.hero .cap{display:flex;align-items:center;gap:12px;margin-bottom:16px;text-shadow:0 1px 10px rgba(0,0,0,.9)}
+.hero h1,.hero p.lede{text-shadow:0 2px 18px rgba(0,0,0,.55)}
+.hero .cap::before{content:"";width:28px;height:1px;background:var(--brass)}
+.hero h1{font-size:clamp(44px,11vw,88px);max-width:12ch;letter-spacing:-.01em}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--brass2)}
+.hero p.lede{margin-top:18px;font-size:18px;line-height:1.55;color:#dcd5c8;max-width:34ch}
+.status{display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:9px 15px 9px 12px;border-radius:999px;background:rgba(10,13,17,.6);box-shadow:inset 0 0 0 1px rgba(243,232,212,.18);font:600 14px var(--body);color:var(--cream)}
+.dot{width:10px;height:10px;border-radius:50%;background:#8b96a3;box-shadow:0 0 0 4px rgba(139,150,163,.18)}
+.status.open .dot{background:#6fcf8b;box-shadow:0 0 0 4px rgba(111,207,139,.2);animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 7px rgba(111,207,139,.06)}}
+.status small{font-weight:500;color:var(--muted);font-size:13px}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.hero .actions .btn{flex:1 1 220px}
+
+/* facts */
+.facts{border-block:1px solid rgba(201,164,92,.2);background:#12171d}
+.facts .wrap{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.fact{padding:22px 6px;text-align:center}
+.fact:nth-child(odd){border-right:1px solid rgba(201,164,92,.15)}
+.fact:nth-child(-n+2){border-bottom:1px solid rgba(201,164,92,.15)}
+.fact b{display:block;font:600 30px/1 var(--head);color:var(--cream)}
+.fact span{display:block;margin-top:6px;font:600 11px/1.3 var(--cap);letter-spacing:.16em;text-transform:uppercase;color:var(--brass)}
+
+section{padding:76px 0}
+.sec-head{max-width:640px;margin-bottom:30px}
+.sec-head h2{font-size:clamp(36px,8.5vw,58px);margin-top:12px}
+.sec-head p{margin-top:14px;color:#c4ccd5;font-size:17px}
+
+/* humidor */
+.humidor{background:radial-gradient(120% 70% at 0% 0%,#22303d 0%,#161c23 60%)}
+.hum-grid{display:grid;gap:14px}
+.ph{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.8);background:#0e1216}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph figcaption{position:absolute;left:12px;bottom:12px;padding:6px 11px;border-radius:999px;background:rgba(10,13,17,.72);font:600 11px/1 var(--cap);letter-spacing:.14em;text-transform:uppercase;color:var(--brass2)}
+.hum-grid .ph{aspect-ratio:4/3}
+
+/* brand browser */
+.browser{margin-top:44px;padding:24px 18px;border-radius:24px;background:linear-gradient(180deg,#1d2630,#151b22);box-shadow:inset 0 0 0 1px rgba(201,164,92,.22),0 40px 80px -40px rgba(0,0,0,.9)}
+.browser h3{font-size:34px}
+.browser .sub{color:var(--muted);font-size:14.5px;margin-top:6px}
+.tabs{display:flex;gap:8px;overflow-x:auto;margin:20px -18px 0;padding:2px 18px 6px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;border:0;cursor:pointer;border-radius:999px;padding:10px 15px;font:600 14px var(--body);color:#cdd4dc;background:rgba(255,255,255,.05);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)}
+.tab span{opacity:.6;font-weight:500;margin-left:4px}
+.tab[aria-selected="true"]{background:var(--brass);color:#1a130b;box-shadow:none}
+.tab[aria-selected="true"] span{opacity:.75}
+.search{position:relative;margin-top:14px}
+.search input{width:100%;font:500 16px var(--body);color:var(--cream);background:#0f1418;border:1px solid rgba(243,232,212,.16);border-radius:14px;padding:14px 16px 14px 44px;outline:none}
+.search input:focus{border-color:var(--brass)}
+.search svg{position:absolute;left:15px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;min-height:46px}
+.chip{padding:9px 14px;border-radius:10px;background:rgba(243,232,212,.06);box-shadow:inset 0 0 0 1px rgba(243,232,212,.12);font:500 15px var(--body);color:var(--text);animation:fade .25s ease both}
+.chip mark{background:none;color:var(--brass2);font-weight:700}
+@keyframes fade{from{opacity:0;transform:translateY(4px)}}
+.empty{color:var(--muted);font-size:15px;padding:10px 2px}
+.browser .note{margin-top:18px;font-size:14px;color:var(--muted)}
+.browser .note a{color:var(--brass2);font-weight:600}
+
+/* lounge */
+.lounge{background:#1b2129;position:relative;overflow:hidden}
+.lounge::before{content:"";position:absolute;inset:0;background:radial-gradient(80% 50% at 100% 0%,rgba(122,78,43,.35),transparent 70%);pointer-events:none}
+.lounge .wrap{position:relative}
+.l-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.l-grid .ph{aspect-ratio:1/1}
+.l-grid .big{grid-column:1/-1;aspect-ratio:4/3}
+.l-grid .wide{grid-column:1/-1;aspect-ratio:16/9}
+.lounge-copy{margin-top:30px;display:grid;gap:16px}
+.feat{display:flex;gap:14px;align-items:flex-start;padding:18px;border-radius:16px;background:rgba(255,255,255,.035);box-shadow:inset 0 0 0 1px rgba(255,255,255,.07)}
+.feat i{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(201,164,92,.14);color:var(--brass2)}
+.feat i svg{width:20px;height:20px}
+.feat b{display:block;font:600 22px/1.15 var(--head);color:var(--cream)}
+.feat p{font-size:15px;color:#bfc7d0;margin-top:3px}
+
+/* story */
+.story{background:var(--paper);color:#2a2420}
+.story h2{color:#1c1712}
+.story .cap{color:#8a6328}
+.story-grid{display:grid;gap:30px;align-items:center}
+.story blockquote{font:500 clamp(28px,6.5vw,44px)/1.15 var(--head);color:#1c1712;text-wrap:balance}
+.story blockquote em{font-style:italic;color:var(--wood)}
+.story p{margin-top:16px;font-size:17px;color:#4a413a;max-width:56ch}
+.story .front{border-radius:20px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 30px 60px -30px rgba(40,25,10,.55)}
+.story .front img{width:100%;height:100%;object-fit:cover}
+.story .sig{margin-top:22px;display:flex;align-items:center;gap:14px}
+.story .sig img{height:54px;width:auto}
+.story .sig span{font:600 11px/1.4 var(--cap);letter-spacing:.16em;text-transform:uppercase;color:#8a6328}
+
+/* visit */
+.visit{background:radial-gradient(100% 60% at 50% 0%,#243140,#161c23 70%)}
+.v-grid{display:grid;gap:18px}
+.card{border-radius:22px;padding:26px 22px;background:rgba(255,255,255,.04);box-shadow:inset 0 0 0 1px rgba(201,164,92,.2)}
+.card h3{font-size:30px;margin-bottom:14px}
+.hours{list-style:none}
+.hours li{display:flex;justify-content:space-between;padding:11px 12px;border-radius:10px;font-size:15.5px;color:#cdd4dc}
+.hours li+li{margin-top:2px}
+.hours li.today{background:rgba(201,164,92,.14);color:var(--cream);font-weight:700}
+.hours li.closed span:last-child{color:#8f99a5}
+.card .status{margin:4px 0 14px}
+.where{font-size:16px;color:#cdd4dc}
+.where strong{color:var(--cream);display:block;font:600 26px/1.15 var(--head);margin-bottom:6px}
+.contact-list{list-style:none;margin-top:18px;display:grid;gap:10px}
+.contact-list a{display:flex;align-items:center;gap:12px;text-decoration:none;padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.04);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);font-weight:600;color:var(--cream);overflow-wrap:anywhere}
+.contact-list a:hover{box-shadow:inset 0 0 0 1px var(--brass)}
+.contact-list svg{width:20px;height:20px;color:var(--brass2);flex:none}
+form.msg{display:grid;gap:10px}
+form.msg label{font:600 12px var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+form.msg input,form.msg textarea{width:100%;font:500 16px var(--body);color:var(--cream);background:#0f1418;border:1px solid rgba(243,232,212,.16);border-radius:12px;padding:13px 14px;outline:none}
+form.msg input:focus,form.msg textarea:focus{border-color:var(--brass)}
+form.msg textarea{min-height:96px;resize:vertical}
+form.msg .btn{margin-top:6px}
+
+.age{margin-top:26px;text-align:center;font-size:13.5px;color:var(--muted)}
+.age b{display:inline-block;margin-right:8px;padding:3px 8px;border-radius:6px;border:1px solid rgba(201,164,92,.5);color:var(--brass2);font:700 12px var(--body)}
+
+footer{background:#0b0e12;padding:40px 0 120px;text-align:center;font-size:14px;color:#8f99a5}
+footer img{height:56px;width:auto;margin:0 auto 14px}
+footer .fl{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin:10px 0 16px}
+footer a{color:#cdd4dc;text-decoration:none}
+footer a:hover{color:var(--brass2)}
+footer .rf{margin-top:14px}
+footer .rf a{color:var(--brass2);font-weight:600}
+
+/* sticky call bar */
+.callbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;display:flex;gap:10px;padding:8px;border-radius:20px;background:rgba(12,15,19,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 20px 40px -10px rgba(0,0,0,.7),inset 0 0 0 1px rgba(201,164,92,.25)}
+.callbar .btn{flex:1;padding:14px 10px;font-size:15px}
+
+/* dialog */
+dialog{border:0;border-radius:22px;padding:28px 24px;max-width:380px;width:calc(100% - 40px);background:#1b232c;color:var(--text);box-shadow:0 40px 80px rgba(0,0,0,.6),inset 0 0 0 1px rgba(201,164,92,.3);margin:auto}
+dialog::backdrop{background:rgba(5,7,10,.7);backdrop-filter:blur(3px)}
+dialog h3{font-size:30px;margin-bottom:10px}
+dialog p{color:#c4ccd5;font-size:15.5px}
+dialog .btn{width:100%;margin-top:18px}
+
+@media (min-width:760px){
+  .top nav{display:flex}
+  .facts .wrap{grid-template-columns:repeat(4,1fr)}
+  .fact{border-bottom:0!important;border-right:1px solid rgba(201,164,92,.15)}
+  .fact:last-child{border-right:0}
+  .hero .actions .btn{flex:0 0 auto}
+  .hum-grid{grid-template-columns:1.4fr 1fr;grid-template-rows:1fr 1fr}
+  .hum-grid .ph:first-child{grid-row:1/3;aspect-ratio:auto}
+  .browser{padding:34px 34px}
+  .tabs{margin-inline:0;padding-inline:0}
+  .l-grid{grid-template-columns:2fr 1fr 1fr;grid-template-rows:280px 300px}
+  .l-grid .ph{aspect-ratio:auto}
+  .hero h1{max-width:15ch}
+  .l-grid .big{grid-column:1;grid-row:1/3;aspect-ratio:auto}
+  .l-grid .wide{grid-column:2/4;aspect-ratio:auto}
+  .lounge-copy{grid-template-columns:repeat(3,1fr)}
+  .story-grid{grid-template-columns:1.05fr 1fr;gap:56px}
+  .v-grid{grid-template-columns:1fr 1fr 1.1fr}
+  .callbar{display:none}
+  footer{padding-bottom:48px}
+  section{padding:110px 0}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<script src="/rf-track.js" defer></script>
+<script src="/rf-interest.js" defer></script>
+</head>
+<body>
+
+<div class="ribbon">Free preview built for Tobacco Lane by Revenue Fuel · Not live yet</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Tobacco Lane home"><img src="assets/logo-cream.png" alt="Tobacco Lane, Premium Cigars &amp; Pipe Tobacco, Est. 1982" width="637" height="288"></a>
+    <nav aria-label="Main">
+      <a href="#humidor">The humidor</a>
+      <a href="#brands">Brands</a>
+      <a href="#lounge">The lounge</a>
+      <a href="#visit">Hours &amp; visit</a>
+    </nav>
+    <a class="btn btn-brass" href="tel:5736513414"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <img src="assets/humidor-1.jpg" alt="Shelves of premium cigar boxes in the Tobacco Lane walk-in humidor" fetchpriority="high">
+  <div class="wrap">
+    <div class="cap">Premium cigars &amp; pipe tobacco · Est. 1982</div>
+    <h1>Great cigars, tobacco &amp; pipes. <em>Amazing people.</em></h1>
+    <p class="lede">A walk-in humidor and a smoking lounge in Cape Girardeau, with quick access to I-55 and Highway&nbsp;74.</p>
+    <div class="status" id="heroStatus" aria-live="polite"><span class="dot"></span><span class="st-text">Open Mon–Sat, 10 AM–6 PM</span></div>
+    <div class="actions">
+      <a class="btn btn-brass" href="tel:5736513414"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call (573) 651-3414</a>
+      <a class="btn btn-ghost" href="#brands">What's in the humidor</a>
+    </div>
+  </div>
+</section>
+
+<div class="facts">
+  <div class="wrap">
+    <div class="fact"><b>1982</b><span>Doors opened</span></div>
+    <div class="fact"><b>Walk-in</b><span>Humidor</span></div>
+    <div class="fact"><b>Lounge</b><span>Smoking lounge</span></div>
+    <div class="fact"><b>10–6</b><span>Monday–Saturday</span></div>
+  </div>
+</div>
+
+<section class="humidor" id="humidor">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="cap">The walk-in humidor</div>
+      <h2>Box after box of hand-rolled cigars</h2>
+      <p>We select and stock only the highest quality tobacco products, pipes and accessories. Step into the walk-in humidor and take your time.</p>
+    </div>
+    <div class="hum-grid">
+      <figure class="ph"><img src="assets/humidor-2.jpg" alt="Walk-in humidor shelves lined with cigar boxes" loading="lazy"><figcaption>Humidor</figcaption></figure>
+      <figure class="ph"><img src="assets/humidor-3.jpg" alt="Another wall of the walk-in humidor" loading="lazy"><figcaption>Humidor</figcaption></figure>
+      <figure class="ph"><img src="assets/sales-counter.jpg" alt="The Tobacco Lane sales counter with pipes and accessories" loading="lazy"><figcaption>Sales counter</figcaption></figure>
+    </div>
+
+    <div class="browser" id="brands">
+      <div class="cap">Brands we carry</div>
+      <h3>What's in the humidor</h3>
+      <p class="sub">Tap a shelf or search for a name.</p>
+      <div class="tabs" role="tablist" aria-label="Product type"></div>
+      <div class="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="Search brands, e.g. Padron" aria-label="Search brands" autocomplete="off">
+      </div>
+      <div class="chips" id="chips" aria-live="polite"></div>
+      <p class="note">Looking for something specific? <a href="tel:5736513414">Call the shop</a> and ask.</p>
+    </div>
+  </div>
+</section>
+
+<section class="lounge" id="lounge">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="cap">The lounge</div>
+      <h2>Pull up a chair and stay a while</h2>
+      <p>Our shop has a smoking lounge, a lobby with room to sit, and lockers.</p>
+    </div>
+    <div class="l-grid">
+      <figure class="ph big"><img src="assets/lounge-1.jpg" alt="Leather chairs and a fireplace in the Tobacco Lane smoking lounge" loading="lazy"><figcaption>Lounge</figcaption></figure>
+      <figure class="ph"><img src="assets/lounge-2.jpg" alt="Seating along the wall of the smoking lounge" loading="lazy"><figcaption>Lounge</figcaption></figure>
+      <figure class="ph"><img src="assets/lockers.jpg" alt="Cabinet of cigar lockers" loading="lazy"><figcaption>Lockers</figcaption></figure>
+      <figure class="ph wide"><img src="assets/lobby.jpg" alt="The lobby with leather seating" loading="lazy"><figcaption>Lobby</figcaption></figure>
+    </div>
+    <div class="lounge-copy">
+      <div class="feat"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18v-6a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v6"/><path d="M2 13h3v5h14v-5h3"/><path d="M6 18v2M18 18v2"/></svg></i><div><b>Smoking lounge</b><p>Opened with the move to our current shop in July 2020.</p></div></div>
+      <div class="feat"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 9h16M4 15h16M12 3v18"/></svg></i><div><b>Expanded walk-in humidor</b><p>Premium hand-rolled cigars, pipes and pipe tobacco under one roof.</p></div></div>
+      <div class="feat"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></i><div><b>Easy to reach</b><p>Quick access to Interstate 55 and Highway 74.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="story" id="story">
+  <div class="wrap story-grid">
+    <div>
+      <div class="cap">Our story</div>
+      <blockquote style="margin-top:14px">Since opening our doors in 1982, we have provided the <em>finest pipes, tobaccos and premium hand-rolled cigars.</em></blockquote>
+      <p>We select and stock only the highest quality tobacco products, pipes and accessories, striving to provide exceptional customer service. We look forward to serving you!</p>
+      <div class="sig"><img src="assets/logo.png" alt="Tobacco Lane logo" loading="lazy"><span>Cape Girardeau, MO</span></div>
+    </div>
+    <div class="front"><img src="assets/storefront.jpg" alt="The Tobacco Lane storefront in Cape Girardeau" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="cap">Come see us</div>
+      <h2>Hours &amp; visit</h2>
+    </div>
+    <div class="v-grid">
+      <div class="card">
+        <h3>Business hours</h3>
+        <div class="status" id="cardStatus"><span class="dot"></span><span class="st-text">Mon–Sat, 10 AM–6 PM</span></div>
+        <ul class="hours" id="hours"></ul>
+      </div>
+      <div class="card">
+        <div class="where"><strong>Cape Girardeau, Missouri</strong>Quick access to Interstate 55 and Highway 74.</div>
+        <ul class="contact-list">
+          <li><a href="tel:5736513414"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>(573) 651-3414</a></li>
+          <li><a href="mailto:info@tobaccolanecape.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>info@tobaccolanecape.com</a></li>
+          <li><a href="https://www.facebook.com/TobaccoLaneCape" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8V6.5c0-.7.5-1 1-1h2V2h-3c-3 0-4 2-4 4.2V8H8v3.5h2V22h4V11.5h2.7L17 8z"/></svg>Follow us on Facebook</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Send us a message</h3>
+        <form class="msg" id="msgForm">
+          <label for="n">Name</label><input id="n" name="name" autocomplete="name" required>
+          <label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email" required>
+          <label for="m">Message</label><textarea id="m" name="message" required></textarea>
+          <button class="btn btn-brass" type="submit">Send message</button>
+        </form>
+      </div>
+    </div>
+    <p class="age"><b>21+</b>Tobacco products are sold only to adults 21 and over.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <img src="assets/logo-cream.png" alt="Tobacco Lane" loading="lazy">
+  <div>Premium cigars &amp; pipe tobacco · Cape Girardeau, MO</div>
+  <div class="fl"><a href="tel:5736513414">(573) 651-3414</a><a href="mailto:info@tobaccolanecape.com">Email</a><a href="https://www.facebook.com/TobaccoLaneCape" target="_blank" rel="noopener">Facebook</a></div>
+  <div>© Tobacco Lane</div>
+  <div class="rf"><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-brass" href="tel:5736513414"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call the shop</a>
+  <a class="btn btn-ghost" href="#visit">Hours</a>
+</div>
+
+<dialog id="dlg">
+  <h3>Thanks for trying it</h3>
+  <p>This is a preview of a new website for Tobacco Lane, so this form doesn't send anything yet. Once the site is live, messages will go straight to the shop.</p>
+  <button class="btn btn-brass" type="button" onclick="this.closest('dialog').close()">Got it</button>
+</dialog>
+
+<script>
+(function(){
+  /* Brands exactly as listed on tobaccolanecape.com/products/ */
+  var B={
+    "Cigars":["Padron","Arturo Fuente","Ashton","Aganorsa Leaf","AJ Fernandez","Alec Bradley","Asylum","Baccarat","Bolivar","Brickhouse","Caldwell","Crowned Heads","Diamond Crown","Drew Estate","El Artista","EP Carillo","Espinosa","Foundation Cigar Company","Juan Lopez","Kristoff","La Aroma de Cuba","La Flor Dominicana","La Gloria Cubana","Leaf by Oscar","Macanudo","Micallef","Montecristo","My Father","Oliva","Partagas","Perdomo","Punch","Quorum","Rocky Patel","RoMa Craft","Room 101","San Cristobal","Southern Draw","South Beach"],
+    "Pipes":["Missouri Meerschaum","Nording","Peterson","Rossi","Savinelli"],
+    "Pipe tobacco":["Ashton","Cornell & Diehl","G.L. Pease","Lane","Mac Baren","Peterson","Peter Stokkebye","Seattle Pipe Club","Sutliff"],
+    "Accessories":["Boveda","Colibri","Craftsman's Bench","Diamond Crown","Lotus","Palio","Vertigo","Zippo"]
+  };
+  var tabs=document.querySelector('.tabs'),chips=document.getElementById('chips'),q=document.getElementById('q'),cur="Cigars";
+  function esc(s){return s.replace(/[&<>]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+  Object.keys(B).forEach(function(k){
+    var b=document.createElement('button');b.className='tab';b.type='button';b.setAttribute('role','tab');
+    b.innerHTML=esc(k)+'<span>'+B[k].length+'</span>';
+    b.onclick=function(){cur=k;render()};b.dataset.k=k;tabs.appendChild(b);
+  });
+  function render(){
+    var term=q.value.trim().toLowerCase();
+    [].forEach.call(tabs.children,function(t){t.setAttribute('aria-selected',t.dataset.k===cur&&!term?'true':'false')});
+    var list=[];
+    if(term){Object.keys(B).forEach(function(k){B[k].forEach(function(n){if(n.toLowerCase().indexOf(term)>-1)list.push([n,k])})})}
+    else list=B[cur].map(function(n){return[n,null]});
+    chips.innerHTML=list.length?list.map(function(x){
+      var n=esc(x[0]);
+      if(term){var i=x[0].toLowerCase().indexOf(term);n=esc(x[0].slice(0,i))+'<mark>'+esc(x[0].slice(i,i+term.length))+'</mark>'+esc(x[0].slice(i+term.length))}
+      return '<span class="chip">'+n+(x[1]?' <small style="opacity:.55">· '+esc(x[1])+'</small>':'')+'</span>';
+    }).join(''):'<p class="empty">Not on our list. Give us a call and ask.</p>';
+  }
+  q.addEventListener('input',render);render();
+
+  /* Hours: Monday-Saturday 10:00 AM - 6:00 PM (tobaccolanecape.com/business-hours/) */
+  var days=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+  var now;try{now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'}))}catch(e){now=new Date()}
+  var d=now.getDay(),m=now.getHours()*60+now.getMinutes();
+  var ul=document.getElementById('hours');
+  [1,2,3,4,5,6,0].forEach(function(i){
+    var li=document.createElement('li');if(i===d)li.className='today';if(i===0)li.className+=' closed';
+    li.innerHTML='<span>'+days[i]+(i===d?' · today':'')+'</span><span>'+(i===0?'Closed':'10 AM – 6 PM')+'</span>';ul.appendChild(li);
+  });
+  var open=d>=1&&d<=6&&m>=600&&m<1080,txt;
+  if(open){txt='Open now <small>until 6 PM</small>'}
+  else{var nd=d,n=0;do{nd=(nd+1)%7;n++}while(nd===0);
+    if(d>=1&&d<=6&&m<600){txt='Closed now <small>opens today at 10 AM</small>'}
+    else txt='Closed now <small>opens '+(n===1?'tomorrow':days[nd])+' at 10 AM</small>'}
+  ['heroStatus','cardStatus'].forEach(function(id){var el=document.getElementById(id);el.classList.toggle('open',open);el.querySelector('.st-text').innerHTML=txt});
+
+  document.getElementById('msgForm').addEventListener('submit',function(e){e.preventDefault();var dl=document.getElementById('dlg');dl.showModal?dl.showModal():alert('This is a preview; nothing was sent.')});
+})();
+</script>
+</body>
+</html>

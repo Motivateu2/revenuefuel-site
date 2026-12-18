@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Woodlands Fine Cigars · Cigar Shop &amp; Lounge · The Woodlands, TX</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Woodlands Fine Cigars: a father-and-son cigar shop and lounge serving The Woodlands, Texas since 1996.">
+<meta property="og:title" content="Woodlands Fine Cigars · Cigar Lounge · The Woodlands, TX">
+<meta property="og:description" content="A father-and-son cigar shop and lounge serving The Woodlands, Texas since 1996.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/woodlands-fine-cigars/">
+<meta property="og:image" content="https://revenuefuel.ai/p/woodlands-fine-cigars/assets/og.jpg">
+<meta name="theme-color" content="#170f0b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#170f0b; --ink2:#22160f; --cedar:#9a5430; --cedar2:#6e3a20; --brass:#d2ab63; --brass2:#b88d42;
+  --cream:#f4ebdc; --paper:#faf5ec; --muted:#b9a690; --text:#2a1d15; --line:rgba(210,171,99,.28);
+  --serif:'Young Serif', Georgia, serif; --sans:'Figtree', system-ui, sans-serif; --mono:'Space Mono', ui-monospace, monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--paper);color:var(--text);line-height:1.6;font-size:17px;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.12;text-wrap:balance;letter-spacing:-.01em}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--brass2)}
+
+/* ribbon */
+.ribbon{background:#0d0806;color:#e9dcc6;font-size:12.5px;text-align:center;padding:8px 14px;letter-spacing:.02em;border-bottom:1px solid var(--line)}
+.ribbon b{color:var(--brass);font-weight:600}
+
+/* header */
+header.top{position:sticky;top:0;z-index:40;background:rgba(23,15,11,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:14px}
+.mark{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--cream)}
+.mark .seal{width:38px;height:38px;border-radius:50%;border:1.5px solid var(--brass);display:grid;place-items:center;font-family:var(--serif);color:var(--brass);font-size:11.5px;letter-spacing:.02em;flex:none}
+.mark .nm{font-family:var(--serif);font-size:17px;line-height:1.05}
+.mark .nm small{display:block;white-space:nowrap;font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;color:var(--muted);text-transform:uppercase;margin-top:3px}
+.top nav{display:none;gap:26px;font-size:14.5px;color:#d9c9b0}
+.top nav a{text-decoration:none}
+.top nav a:hover{color:var(--brass)}
+.callmini{display:inline-flex;align-items:center;gap:8px;background:var(--brass);color:var(--ink);text-decoration:none;font-weight:700;font-size:14px;padding:10px 15px;border-radius:999px;white-space:nowrap}
+.callmini svg{width:16px;height:16px}
+
+/* hero */
+.hero{position:relative;background:var(--ink);color:var(--cream);overflow:hidden;isolation:isolate}
+.hero:before{content:"";position:absolute;inset:0;background:url(assets/cedar-blur.jpg) center/cover;opacity:.55;z-index:-2}
+.hero:after{content:"";position:absolute;inset:0;background:radial-gradient(120% 80% at 80% 0%,rgba(154,84,48,.35),transparent 60%),linear-gradient(180deg,rgba(23,15,11,.55),rgba(23,15,11,.92) 70%,var(--ink));z-index:-1}
+.smoke{position:absolute;inset:-20% -10% auto auto;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(244,235,220,.10),transparent 65%);filter:blur(20px);z-index:-1;animation:drift 14s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(-60px,40px) scale(1.15)}}
+.hero .wrap{padding-top:46px;padding-bottom:54px;display:grid;gap:34px}
+.status{display:inline-flex;align-items:center;gap:9px;font-size:13.5px;padding:7px 13px 7px 11px;border-radius:999px;background:rgba(244,235,220,.08);border:1px solid var(--line);color:#eadcc4}
+.status i{width:9px;height:9px;border-radius:50%;background:#8a7a68;box-shadow:0 0 0 4px rgba(138,122,104,.2)}
+.status.open i{background:#6fcf7f;box-shadow:0 0 0 4px rgba(111,207,127,.18)}
+.hero h1{font-size:clamp(38px,9.6vw,68px);margin:18px 0 16px}
+.hero h1 em{font-style:normal;color:var(--brass)}
+.hero .lede{font-size:18px;color:#e3d5bf;max-width:560px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:700;font-size:16.5px;padding:16px 22px;border-radius:14px;text-decoration:none;border:0;cursor:pointer;font-family:var(--sans)}
+.btn svg{width:19px;height:19px}
+.btn.gold{background:linear-gradient(180deg,#e0bc74,#c79a4c);color:#1a0f08;box-shadow:0 10px 30px rgba(210,171,99,.25)}
+.btn.ghost{background:transparent;color:var(--cream);border:1.5px solid rgba(244,235,220,.35)}
+.btn.full{width:100%}
+.since{display:flex;gap:0;margin-top:30px;border-top:1px solid var(--line);padding-top:20px}
+.since div{flex:1;padding-right:14px}
+.since div+div{border-left:1px solid var(--line);padding-left:14px}
+.since b{display:block;font-family:var(--serif);font-weight:400;font-size:30px;color:var(--brass);line-height:1}
+.since span{font-size:12.5px;color:var(--muted);display:block;margin-top:6px;line-height:1.35}
+.hero-card{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 60px rgba(0,0,0,.45);max-width:520px}
+.hero-card img{width:100%;height:auto;aspect-ratio:16/11;object-fit:cover}
+.hero-card figcaption{position:absolute;left:12px;bottom:12px;right:12px;font-size:13px;background:rgba(23,15,11,.78);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:9px 12px;border-radius:10px;color:#eadcc4}
+.hero-card figcaption b{color:var(--brass);font-weight:600}
+
+/* nameplate band */
+.plate{background:var(--ink2);color:var(--cream);padding:34px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.plate .wrap{display:grid;gap:22px;align-items:center}
+.brassplate{background:linear-gradient(135deg,#e6c47f,#b98c40 55%,#d9b46b);color:#2a1a0c;border-radius:10px;padding:16px 20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.5),inset 0 -2px 0 rgba(0,0,0,.18),0 10px 24px rgba(0,0,0,.35);position:relative;max-width:420px}
+.brassplate:before,.brassplate:after{content:"";position:absolute;top:50%;width:8px;height:8px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#f4dfae,#7a5a24);transform:translateY(-50%)}
+.brassplate:before{left:9px}.brassplate:after{right:9px}
+.brassplate .who{font-family:var(--serif);font-size:26px;text-align:center;letter-spacing:.02em}
+.brassplate .role{font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;text-align:center;margin-top:2px}
+.plate p{color:#dccdb5;font-size:16.5px;max-width:560px}
+.plate p strong{color:var(--cream);font-weight:600}
+
+/* sections */
+section{padding:72px 0}
+.head{margin-bottom:30px;max-width:640px}
+.head h2{font-size:clamp(30px,7vw,46px);margin-top:10px}
+.head p{margin-top:12px;color:#5b4a3c}
+
+/* three counters */
+.cases{display:grid;gap:16px}
+.case{background:#fff;border:1px solid #eadfcd;border-radius:18px;padding:24px 22px;box-shadow:0 12px 30px rgba(60,35,15,.06);position:relative;overflow:hidden}
+.case:before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:linear-gradient(var(--cedar),var(--brass))}
+.case .k{font-family:var(--mono);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--cedar)}
+.case h3{font-size:25px;margin:8px 0 10px}
+.case p{color:#4c3d31;font-size:16px}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.tags span{font-size:13px;background:#f6eee1;border:1px solid #eadcc6;color:#5a3f2b;padding:5px 10px;border-radius:999px}
+.case a.more{display:inline-block;margin-top:16px;font-weight:700;color:var(--cedar2);font-size:15px}
+
+/* humidor finder */
+.humidor{background:var(--ink);color:var(--cream);position:relative;overflow:hidden}
+.humidor:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(154,84,48,.10) 0 2px,transparent 2px 9px),linear-gradient(180deg,#1d130d,#140c08);z-index:0}
+.humidor .wrap{position:relative;z-index:1}
+.humidor .head p{color:#cdbca4}
+.search{display:flex;align-items:center;gap:10px;background:#f4ebdc;border-radius:14px;padding:4px 6px 4px 16px;max-width:560px}
+.search svg{width:19px;height:19px;color:#7b5a3e;flex:none}
+.search input{flex:1;min-width:0;border:0;background:transparent;font:500 17px var(--sans);color:var(--ink);padding:13px 0;outline:none}
+.search button{border:0;background:var(--ink);color:var(--cream);font:600 13px var(--sans);padding:9px 12px;border-radius:10px;cursor:pointer}
+.quick{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 6px}
+.quick button{background:transparent;border:1px solid var(--line);color:#e7d8bf;font:500 14px var(--sans);padding:7px 13px;border-radius:999px;cursor:pointer}
+.quick button.on,.quick button:hover{background:var(--brass);color:var(--ink);border-color:var(--brass)}
+.count{font-family:var(--mono);font-size:12.5px;color:var(--muted);margin:14px 0 12px;letter-spacing:.04em}
+.shelf{display:grid;grid-template-columns:1fr;gap:0;max-height:430px;overflow:auto;border:1px solid var(--line);border-radius:16px;background:rgba(0,0,0,.25);-webkit-overflow-scrolling:touch}
+.shelf li{list-style:none;padding:11px 16px;border-bottom:1px solid rgba(210,171,99,.12);font-size:15.5px;display:flex;justify-content:space-between;gap:10px}
+.shelf li:last-child{border-bottom:0}
+.shelf li mark{background:rgba(210,171,99,.3);color:var(--cream);border-radius:3px;padding:0 1px}
+.shelf .none{color:#cdbca4;justify-content:flex-start}
+.note{font-size:13.5px;color:var(--muted);margin-top:14px}
+
+/* lockers & lounge */
+.lockers .grid{display:grid;gap:28px;align-items:center}
+.photo{border-radius:20px;overflow:hidden;box-shadow:0 24px 50px rgba(60,35,15,.18);border:6px solid #fff;outline:1px solid #eadfcd;max-width:560px}
+.photo img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.lease{margin-top:22px;border:1px dashed #d6c3a5;border-radius:16px;padding:20px;background:#fffaf2}
+.lease .row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:8px 0;border-bottom:1px solid #f0e5d3;font-size:15.5px}
+.lease .row:last-child{border-bottom:0}
+.lease .row b{font-family:var(--serif);font-weight:400;font-size:20px;color:var(--cedar2);white-space:nowrap}
+.checks{margin-top:18px;display:grid;gap:10px}
+.checks div{display:flex;gap:11px;font-size:16px;color:#3d2e23}
+.checks svg{flex:none;width:20px;height:20px;color:var(--cedar);margin-top:3px}
+.lounge-strip{display:grid;gap:14px;margin-top:40px}
+.pill{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid #eadfcd;border-radius:16px;padding:18px}
+.pill .ic{width:42px;height:42px;border-radius:12px;background:#f4e8d6;display:grid;place-items:center;color:var(--cedar2);flex:none}
+.pill .ic svg{width:22px;height:22px}
+.pill h3{font-size:19px;margin-bottom:3px}
+.pill p{font-size:15px;color:#5b4a3c}
+
+/* hours */
+.visit{background:#efe4d2}
+.visit .grid{display:grid;gap:22px}
+.hours{background:#fff;border-radius:18px;padding:8px 20px;box-shadow:0 12px 30px rgba(60,35,15,.07)}
+.hours .d{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid #f1e6d5;font-size:16px}
+.hours .d:last-child{border-bottom:0}
+.hours .d.today{font-weight:700;color:var(--cedar2)}
+.hours .d.today span:first-child:after{content:" · today";font-weight:500;font-size:13px;color:var(--brass2)}
+.where{background:var(--ink);color:var(--cream);border-radius:18px;padding:26px 22px;position:relative;overflow:hidden}
+.where h3{font-size:26px;margin:8px 0 10px}
+.where p{color:#d8c8af;font-size:16px}
+.where .dir{margin-top:16px;padding-top:16px;border-top:1px solid var(--line);font-size:15px;color:#cdbca4}
+.age{display:flex;gap:12px;align-items:center;margin-top:18px;font-size:14.5px;color:#3d2e23}
+.age b{flex:none;width:44px;height:44px;border-radius:50%;border:2px solid var(--cedar2);display:grid;place-items:center;font-family:var(--serif);font-weight:400;color:var(--cedar2);font-size:16px}
+
+/* contact */
+.contact{background:var(--ink);color:var(--cream)}
+.contact .grid{display:grid;gap:26px}
+.contact .head p{color:#cdbca4}
+.bigphone{font-family:var(--serif);font-size:clamp(34px,9vw,54px);color:var(--brass);text-decoration:none;display:inline-block;margin:6px 0 4px}
+.contact .mail{color:#e3d5bf;font-size:16px}
+form.ask{background:#f4ebdc;color:var(--ink);border-radius:18px;padding:22px}
+form.ask h3{font-size:22px;margin-bottom:12px}
+form.ask label{display:block;font-size:13.5px;font-weight:600;margin:12px 0 6px;color:#4c3d31}
+form.ask input,form.ask select,form.ask textarea{width:100%;font:16px var(--sans);padding:13px 14px;border:1px solid #d9c8ad;border-radius:11px;background:#fff;color:var(--ink)}
+form.ask textarea{min-height:90px;resize:vertical}
+form.ask .btn{margin-top:16px}
+
+footer{background:#0d0806;color:#a8977f;font-size:14px;padding:34px 0 110px;border-top:1px solid var(--line)}
+footer .wrap{display:grid;gap:12px}
+footer a{color:var(--brass)}
+footer .fine{font-size:12.5px;color:#7e6e59}
+
+/* sticky call bar (phones) */
+.bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;display:flex;gap:10px;padding:8px;border-radius:18px;background:rgba(23,15,11,.95);border:1px solid var(--line);box-shadow:0 14px 40px rgba(0,0,0,.4);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.bar a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:700;font-size:15px;padding:13px 8px;border-radius:12px}
+.bar a.c{background:var(--brass);color:var(--ink)}
+.bar a.h{color:var(--cream);border:1px solid rgba(244,235,220,.22)}
+.bar svg{width:17px;height:17px}
+
+/* dialog */
+dialog{border:0;border-radius:18px;padding:26px 24px;max-width:360px;width:calc(100% - 40px);background:var(--paper);color:var(--text);box-shadow:0 30px 80px rgba(0,0,0,.5)}
+dialog::backdrop{background:rgba(10,6,4,.7)}
+dialog h3{font-size:24px;margin-bottom:8px}
+dialog p{font-size:15.5px;color:#4c3d31}
+dialog .btn{margin-top:18px}
+
+@media (min-width:760px){
+  .top nav{display:flex}
+  .hero .wrap{grid-template-columns:1.15fr .85fr;align-items:center;padding-top:80px;padding-bottom:90px}
+  .plate .wrap{grid-template-columns:auto 1fr;gap:40px}
+  .cases{grid-template-columns:repeat(3,1fr)}
+  .shelf{grid-template-columns:1fr 1fr;max-height:520px}
+  .shelf li:nth-last-child(2):nth-child(odd){border-bottom:0}
+  .lockers .grid{grid-template-columns:1fr;max-width:760px}
+  .lounge-strip{grid-template-columns:repeat(3,1fr)}
+  .visit .grid,.contact .grid{grid-template-columns:1fr 1fr;align-items:start;gap:40px}
+  .bar{display:none}
+  footer{padding-bottom:40px}
+  section{padding:96px 0}
+}
+@media (prefers-reduced-motion:reduce){.smoke{animation:none}html{scroll-behavior:auto}}
+</style>
+<script src="/rf-track.js" defer></script>
+<script src="/rf-interest.js" defer></script>
+</head>
+<body>
+
+<div class="ribbon">Free preview built for Woodlands Fine Cigars by Revenue Fuel · Not live yet</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="Woodlands Fine Cigars home">
+      <span class="seal">WFC</span>
+      <span class="nm">Woodlands Fine Cigars<small>Est. 1996 · The Woodlands</small></span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#counters">Shop</a>
+      <a href="#humidor">Humidor</a>
+      <a href="#lockers">Lockers &amp; lounge</a>
+      <a href="#visit">Hours</a>
+    </nav>
+    <a class="callmini" href="tel:2812960202"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="smoke" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <span class="status" id="status"><i></i><span id="statusText">Mon–Fri 10–7 · Sat 10–6</span></span>
+      <h1>The Woodlands’ <em>original</em> one-stop shop for premium tobacco.</h1>
+      <p class="lede">Over 1,200 unique cigar facings, dozens of pipe tobaccos, and a relaxing lounge where you’ll always find an interesting conversation.</p>
+      <div class="cta">
+        <a class="btn gold" href="tel:2812960202"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call 281-296-0202</a>
+        <a class="btn ghost" href="#humidor">What’s in the humidor?</a>
+      </div>
+      <div class="since">
+        <div><b>1996</b><span>Father &amp; son since</span></div>
+        <div><b>1,200+</b><span>Unique cigar facings</span></div>
+        <div><b>21+</b><span>To purchase tobacco</span></div>
+      </div>
+    </div>
+    <figure class="hero-card">
+      <img src="assets/lockers.jpg" alt="Spanish cedar humidor lockers with brass nameplates at Woodlands Fine Cigars" width="800" height="600">
+      <figcaption><b>Humidor lockers</b> · Spanish cedar, climate controlled, your name on the door</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="plate">
+  <div class="wrap">
+    <div class="brassplate"><div class="who">Mike &amp; Phil</div><div class="role">Father &amp; son · Est. 1996</div></div>
+    <p>Established in 1996, <strong>father and son team Mike and Phil</strong> have been serving The Woodlands area ever since. Come on by, pull up a chair in the lounge and enjoy a fine smoke.</p>
+  </div>
+</div>
+
+<section id="counters">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Three counters, one shop</span>
+      <h2>Cigars, pipes and everything that goes with them.</h2>
+      <p>From everyday favorites to hard-to-find releases, all under one roof.</p>
+    </div>
+    <div class="cases">
+      <article class="case">
+        <span class="k">Cigars</span>
+        <h3>A walk-through humidor</h3>
+        <p>More than 1,200 unique front-mark facings, from Arturo Fuente and Padron to Ashton, AVO, Camacho, My Father and Tatuaje.</p>
+        <div class="tags"><span>Arturo Fuente</span><span>Padron</span><span>Ashton</span><span>AVO</span><span>Oliva</span><span>Liga Privada</span></div>
+        <a class="more" href="#humidor">Search the brand list →</a>
+      </article>
+      <article class="case">
+        <span class="k">Pipes &amp; tobacco</span>
+        <h3>Briars, meerschaums &amp; bulk blends</h3>
+        <p>Pipes from Peterson, Savinelli, Nording and Dunhill, tins from Mac Baren, Peterson and Erinmore, and bulk tobacco by the ounce, including the house blends.</p>
+        <div class="tags"><span>Mr. Henry (house blend)</span><span>Special #1</span><span>Special #2</span><span>Corn cobs</span><span>Churchwardens</span></div>
+      </article>
+      <article class="case">
+        <span class="k">Accessories</span>
+        <h3>Light it, cut it, keep it</h3>
+        <p>Lighters, cutters and humidors from the names you know.</p>
+        <div class="tags"><span>Xikar</span><span>Colibri</span><span>Zippo</span><span>Lotus</span><span>Savoy</span><span>Diamond Crown</span><span>Nat Sherman</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="humidor" id="humidor">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow" style="color:var(--brass)">What’s in the humidor</span>
+      <h2>Looking for a certain cigar? Check the list.</h2>
+      <p>Type a brand or a line. This is the cigar list from our shop. Stock moves, so call ahead if you’re after something specific.</p>
+    </div>
+    <div class="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Try “Padron” or “maduro”" autocomplete="off" aria-label="Search cigar brands">
+      <button type="button" id="clear">Clear</button>
+    </div>
+    <div class="quick" id="quick">
+      <button type="button" data-q="Fuente">Arturo Fuente</button>
+      <button type="button" data-q="Padron">Padron</button>
+      <button type="button" data-q="Ashton">Ashton</button>
+      <button type="button" data-q="Camacho">Camacho</button>
+      <button type="button" data-q="Oliva">Oliva</button>
+      <button type="button" data-q="maduro">Maduro</button>
+    </div>
+    <div class="count" id="count"></div>
+    <ul class="shelf" id="shelf"></ul>
+    <p class="note">Must be at least 21 years old to purchase any tobacco products.</p>
+  </div>
+</section>
+
+<section class="lockers" id="lockers">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <span class="eyebrow">Humidor lockers</span>
+        <h2 style="font-size:clamp(30px,7vw,44px);margin-top:10px">Your own cedar locker, with your name on the door.</h2>
+        <p style="margin-top:12px;color:#5b4a3c">A complete, climate-controlled, spacious Spanish cedar key-lock humidor for your cigars, tobacco, spirits and accessories.</p>
+        <div class="lease">
+          <div class="row"><span>One-year lease</span><b>$120</b></div>
+          <div class="row"><span>Tax</span><span>Included</span></div>
+          <div class="row"><span>Comes with</span><span>Locker key + nameplate</span></div>
+          <div class="row"><span>Access</span><span>During business hours</span></div>
+        </div>
+        <div class="cta"><a class="btn gold" href="tel:2812960202">Call about a locker</a></div>
+      </div>
+    </div>
+    <div class="lounge-strip">
+      <div class="pill"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11V8a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3"/><path d="M3 13a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M6 19v2M18 19v2"/></svg></span><div><h3>A relaxing lounge</h3><p>Sit down and enjoy a fine smoke. There’s always an interesting conversation.</p></div></div>
+      <div class="pill"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5a10 10 0 0 1 14 0"/><path d="M8.5 16a5 5 0 0 1 7 0"/><path d="M2 9a15 15 0 0 1 20 0"/><circle cx="12" cy="19.5" r="1"/></svg></span><div><h3>Free Wi-Fi</h3><p>Free Wi-Fi available at the shop.</p></div></div>
+      <div class="pill"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.9 6.2 6.6.6-5 4.5 1.5 6.6L12 16.6 6 19.9l1.5-6.6-5-4.5 6.6-.6z"/></svg></span><div><h3>Voted Best Cigar Shop</h3><p>The Woodlands, 2014 · LIVING Magazine</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Visit</span>
+      <h2>Stop by the shop.</h2>
+    </div>
+    <div class="grid">
+      <div>
+        <div class="hours" id="hours">
+          <div class="d" data-d="1"><span>Monday</span><span>10:00 AM – 7:00 PM</span></div>
+          <div class="d" data-d="2"><span>Tuesday</span><span>10:00 AM – 7:00 PM</span></div>
+          <div class="d" data-d="3"><span>Wednesday</span><span>10:00 AM – 7:00 PM</span></div>
+          <div class="d" data-d="4"><span>Thursday</span><span>10:00 AM – 7:00 PM</span></div>
+          <div class="d" data-d="5"><span>Friday</span><span>10:00 AM – 7:00 PM</span></div>
+          <div class="d" data-d="6"><span>Saturday</span><span>10:00 AM – 6:00 PM</span></div>
+          <div class="d" data-d="0"><span>Sunday</span><span>Closed</span></div>
+        </div>
+        <div class="age"><b>21+</b><span>Must be at least 21 years old to purchase any tobacco products. All tobacco products are non-refundable.</span></div>
+      </div>
+      <div class="where">
+        <span class="eyebrow" style="color:var(--brass)">Where</span>
+        <h3>The Woodlands, Texas</h3>
+        <p>Serving The Woodlands area since 1996.</p>
+        <p class="dir">From I-45 North, take Exit 73. Call us and we’ll get you here.</p>
+        <div class="cta"><a class="btn gold full" href="tel:2812960202">Call 281-296-0202</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="grid">
+      <div class="head" style="margin-bottom:0">
+        <span class="eyebrow" style="color:var(--brass)">Questions?</span>
+        <h2>Ask us about a cigar, a pipe or a locker.</h2>
+        <p>The quickest way is a phone call.</p>
+        <a class="bigphone" href="tel:2812960202">281-296-0202</a>
+        <p class="mail">or email <a href="mailto:cigarshopinfo@yahoo.com">cigarshopinfo@yahoo.com</a></p>
+      </div>
+      <form class="ask" id="ask">
+        <h3>Send a question</h3>
+        <label for="f-name">Your name</label>
+        <input id="f-name" name="name" autocomplete="name">
+        <label for="f-topic">About</label>
+        <select id="f-topic" name="topic">
+          <option>A cigar I’m looking for</option>
+          <option>Pipes or pipe tobacco</option>
+          <option>Humidor locker lease</option>
+          <option>Accessories</option>
+          <option>Something else</option>
+        </select>
+        <label for="f-msg">Message</label>
+        <textarea id="f-msg" name="message"></textarea>
+        <button class="btn gold full" type="submit">Send</button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div style="font-family:var(--serif);color:var(--cream);font-size:19px">Woodlands Fine Cigars</div>
+    <div>The Woodlands, TX · <a href="tel:2812960202">281-296-0202</a> · Mon–Fri 10–7 · Sat 10–6 · Sun closed</div>
+    <div class="fine">Must be at least 21 years old to purchase any tobacco products.</div>
+    <div class="fine"><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></div>
+  </div>
+</footer>
+
+<nav class="bar" aria-label="Quick actions">
+  <a class="c" href="tel:2812960202"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call the shop</a>
+  <a class="h" href="#humidor">Humidor list</a>
+</nav>
+
+<dialog id="dlg">
+  <h3>This is a preview</h3>
+  <p>On the live site, your question goes straight to Woodlands Fine Cigars. For now, nothing was sent. Call <a href="tel:2812960202">281-296-0202</a>.</p>
+  <button class="btn gold full" type="button" id="dlgClose">Got it</button>
+</dialog>
+
+<script>
+(function(){
+  var BRANDS = ["601 Box Press Maduro", "ACID", "AF Fuente Fuente Opus X", "AF Reserva Anejo XtraViejo", "AKA Hybrid", "AKA Nth Degree", "AKA Solace", "Al Capone Jamaican Blaze", "Al Capone Sweets Cognac", "Alec Bradley American Classic", "Alec Bradley Family Blend", "Alec Bradley MAXX", "Alec Bradley MUNDIAL", "Alec Bradley Nica Puro", "Alec Bradley Prensado", "Alec Bradley Tempus", "Arturo Fuente Chateau Series", "Arturo Fuente Chateau Sun Grown", "Arturo Fuente Don Carlos", "Arturo Fuente Gran Reserva (natural, maduro, claro)", "Arturo Fuente Hemingway", "Arturo Fuente Rosado Sun Grown", "Ashton Aged Maduro", "Ashton Cabinet", "Ashton Classic", "Ashton ESG", "Ashton Heritage Puro Sol", "Ashton Small Cigars", "Ashton Symmetry", "Ashton VSG", "Asylum13", "Asylum13 Connecticut", "Asylum13 Medulla", "Asylum13 Oblongata", "Asylum13 OGRE", "AVO Classic Series", "AVO Domian Series", "AVO Fogata", "AVO Heritage", "AVO Maduro Series", "AVO Puritos", "AVO XO Series", "Baccarat \"The Game\"", "Back2Back by Davidoff", "Backwoods", "Black Label by Alec Bradley", "Bolivar", "Brickhouse", "Brioso", "Butera Royal Vintage", "Cain Daytona", "Cain F Habano", "Cain Habano", "Cain Maduro", "Camacho Barrel Aged", "Camacho Connecticut", "Camacho Corojo", "Camacho Coyolar", "Camacho Ecuador", "Camacho Hard Charger", "Camacho Liberty/Throwback", "Camacho Triple Maduro", "CAO (L' Anniversarie) Cameroon", "CAO (L' Anniversarie) Maduro", "CAO Amazon Basin", "CAO Americas", "CAO Brazilia", "CAO Columbia", "CAO Consigliere", "CAO Flavours", "CAO Gold (natural, maduro)", "CAO La Traviata", "CAO Mx2", "CAO Nicaragua", "CAO OSO", "CAO Pilot", "Casa Fernandez", "Casa Fernandez Arsenio", "Casa Fernandez Miami", "Casa Magna Colorado", "Casa Magna Oscuro", "CLE Chile", "CLE Connecticut", "CLE Corojo 2012", "CLE Habano", "CLE Prieto", "CLE Signature Series", "CLE The First 20 Years", "Cohiba Black", "Cohiba Blue", "Cohiba Nicaragua", "Cohiba Red Dot", "Cuba Aliados Miami", "Cuesta-Rey (natural, maduro)", "Cuesta-Rey Centro Fino", "Davidoff (mini/club cigarillos only)", "Davidoff Primeros", "De Nobili", "Diamond Crown", "Diamond Crown Julius Caeser", "Diamond Crown Maximus", "Djarum (clove cigars)", "Don Diego", "Don Pepin", "Don Pepin Garcia Black Edition", "Don Pepin Garcia Blue", "Don Pepin Series JJ (white label) Natural and Maduro", "Don Tomas Sun Grown", "Dreams cigars (vanilla, chocolate, cherry)", "Dunhill Small Cigars", "Eiroa Prensado", "El Centurion by My Father", "El Rico Habano (natural, maduro)", "EP Carrillo Cardinal", "EP Carrillo Dusk", "EP Carrillo Encore", "EP Carrillo INCHES", "EP Carrillo La Historia", "EP Carrillo New Wave Connecticut", "Excalibur (EMS, maduro)", "Excalibur Dark Knight", "Factory 49 Throwouts Natural/Sweet", "Factory 59 Throwouts Natural/Sweet", "Factory 99 Throwouts Natural/Sweet", "Factory Direct Corojo 99", "Factory Direct Maduro", "Flor de las Antillas by My Father", "Fonseca", "Forty Creek Whiskey", "Foundry", "Gispert", "Gran Marnier", "H. Upmann 1844 Reserve", "H. UpMann by AJ Fernandez", "H. Upmann Connecticut", "H. Upmann Legacy Vintage 2008", "H. Upmann Vintage Cameroon", "Henry Clay", "HOYO", "Hoyo de Monterrey", "Hoyo de Tradicion", "Illusione", "JAVA by Drew Estate", "Jesus Fuego Originals", "JFR Connecticut", "JFR Corojo", "JFR Maduro", "Joya de Nicaragua Antano", "Joya de Nicaragua Antano Dark Corojo", "Joya de Nicaragua Cabinetta Serie", "Kristoff Corojo Limitada", "Kristoff GC Signature Series", "Kristoff Kristania", "Kristoff Ligero", "Kristoff Original Criollo", "Kristoff Original Criollo Maduro", "Kristoff Sumatra", "La Aroma de Cuba", "La Aroma de Cuba Edicion Especial", "La Aroma de Cuba Mi Amor", "La Aroma de Cuba Mi Amor Reserva", "La Duena By My Father", "La Escepcion", "La Flor Dominicana", "La Flor Dominicana Air Bender", "La Flor Dominicana Cameroon Cabinet", "La Flor Dominicana Chapter 1", "La Flor Dominicana Colorado Oscuro", "La Flor Dominicana Double Ligero", "La Flor Dominicana Ligero", "La Flor Dominicana Ligero Cabinet (Oscuro Natural)", "La Flor Dominicana Limitado IV", "La Flor Dominicana Lite", "La Flor Dominicana Little Cigars", "La Flor Dominicana Mysterio", "La Flor Dominicana Oro", "La Flor Dominicana Reserva Especial", "La Gloria Cubana (natural, maduro)", "La Gloria Cubana Artesanos de Miami", "La Gloria Cubana Artesanos de Tabaqueros", "La Gloria Cubana Retro Especiale", "La Gloria Cubana Series N", "La Gloria Cubana Series R (natural and maduro)", "La Gloria Cubana Series R Nicaragua", "La Palina Classic", "La Palina El Diario KB", "La Palina Maduro", "La Unica (natual, maduro)", "Las Cabrillas (natural)", "Liga Privada by Drew Estate", "Macanudo 1968", "Macanudo Cafe", "Macanudo Cru Royale", "Macanudo Gold", "Macanudo Maduro", "Macanudo Robust", "Macanudo Vintage 1997 Maduro", "Macanudo Vintage 2000", "Macanudo Vintage 2006", "Maker's Mark", "Martin Family Corojo", "Martin Family Gold", "Martin Family Ruby", "Maxx by Alec Bradley", "Mehari's", "MONTE by Montecristo", "Montecristo Classic", "Montecristo EPIC", "Montecristo Texas", "Montecristo White", "My Father by Don Pepin Garcia", "My Father Le Bijou 1922", "National Brand (natural, maduro)", "New Cuba", "New Cuba Maduro", "NUB Cameroon", "NUB Connecticut", "NUB Habano", "NUB Maduro", "Oliva", "Oliva Bundles - Original, Gold, Maduro, and Corojo", "Oliva Connecticut", "Oliva Master Blends 3", "Oliva Series G (natural, maduro)", "Oliva Series O (natural, maduro)", "Oliva Series V", "Onyx Reserve", "Padron (natural, maduro)", "Padron Anniversary 1926", "Padron Anniversary 1964", "Padron Anniversary 44, 45, 46th", "Padron Anniversary 80th, 85th", "Padron Anniversary Family Reserve", "Panter Mignon", "Parodi", "Partagas", "Partagas 160 Signature Series", "Partagas 1845", "Partagas 1845 Extra Fuerte", "Partagas Black Label", "Partagas Limited Reserve Decadas 1999", "Perdomo", "Perdomo 2 (squared)", "Perdomo 20th Anniversary", "Perdomo Champagne", "Perdomo Exhibicion", "Perdomo Gran Cru 2006", "Perdomo Habano Connecticut", "Perdomo Habano Maduro", "Perdomo Lot 23 Natural", "Playboy", "Premium House Selection by Ashton", "Private Stock by Davidoff", "Punch (EMS, maduro, double maduro)", "Punch Deluxe (EMS, maduro, double maduro)", "Punch Gran Cru", "Punch Gran Puro", "Punch Rare Corojo", "Puros Indios (natural, maduro)", "Quorum", "Quorum Shade", "Ramrod", "Rocky Patel", "Rocky Patel - The Edge", "Rocky Patel - The Edge Lite", "Rocky Patel 15 Year", "Rocky Patel Decades", "Rocky Patel Olde World Reserve", "Rocky Patel Royale", "Rocky Patel Sun Grown", "Rocky Patel Vintage 10 Year", "Rocky Patel Vintage 12 Year", "Rocky Patel Vintage 7 Year", "Romeo & Juliet 1875", "Romeo & Juliet Maduro", "Romeo & Juliet Reserva Real", "Romeo & Juliet Reserve", "Romeo & Juliet Vintage", "RoMEo by Romeo & Juliet", "Room 101 Ecuador", "Room 101 Namakubi", "Room 101 San Andres", "Saint Luis Rey Gen2", "Saint Luis Rey Series G (natural, maduro)", "San Cristobal", "San Cristobal Seleccion del Sol", "San Lotano Habano", "San Lotano Oval", "San Lotano Oval Maduro", "Sancho Panza", "Sancho Panza Double Maduro", "Sancho Panza Extra Fuerte", "Savinelli Special Selection 2005", "SB (Special Blends) by Alec Bradley", "Scimmelpennick", "Siglo Limited Reserve", "SWAG", "Tabak Especial by Drew Estate", "Tabak Especial Maduro by Drew Estate", "Tampa Trolleys", "Tatiana", "Tatuaje", "Tatuaje Cojonu 2012 Sumatra", "Te-Amo (natural, maduro)", "Te-Amo Revolution", "Te-Amo World Selection Series", "The Griffins", "The Griffins Fuerte", "The Griffins Maduro", "Trader Jacks", "Trinidad (natural, maduro)", "Trinidad Paradox", "Undercrown by Drew Estate", "Uppercut by Punch", "Vega Fina", "Vega Fina Fortaleza 2", "Warlock", "Winston Churchill", "Zino Classic Embassy Selection 2012", "Zino Platinum Scepter Series"];
+  var shelf=document.getElementById('shelf'), q=document.getElementById('q'), count=document.getElementById('count');
+  function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+  function norm(s){return s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase()}
+  function render(){
+    var term=norm(q.value.trim()), out=[], n=0;
+    BRANDS.forEach(function(b){
+      var nb=norm(b), i=term?nb.indexOf(term):0;
+      if(term && i<0) return;
+      n++;
+      var h=term? esc(b.slice(0,i))+'<mark>'+esc(b.slice(i,i+term.length))+'</mark>'+esc(b.slice(i+term.length)) : esc(b);
+      out.push('<li><span>'+h+'</span></li>');
+    });
+    shelf.innerHTML = n? out.join('') : '<li class="none">Not on the list. Give us a call, we may still be able to help.</li>';
+    count.textContent = term? n+' of '+BRANDS.length+' lines match' : BRANDS.length+' cigar lines on the list';
+    document.querySelectorAll('#quick button').forEach(function(b){b.classList.toggle('on', norm(b.dataset.q)===term)});
+  }
+  q.addEventListener('input',render);
+  document.getElementById('clear').onclick=function(){q.value='';render()};
+  document.querySelectorAll('#quick button').forEach(function(b){b.onclick=function(){q.value=b.dataset.q;render()}});
+  render();
+
+  // Open now? (shop time = America/Chicago)
+  var hrs={0:null,1:[10,19],2:[10,19],3:[10,19],4:[10,19],5:[10,19],6:[10,18]};
+  try{
+    var parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+    var get=function(t){return (parts.find(function(p){return p.type===t})||{}).value};
+    var day=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(get('weekday'));
+    var h=parseInt(get('hour'),10)%24 + parseInt(get('minute'),10)/60;
+    var row=document.querySelector('#hours .d[data-d="'+day+'"]'); if(row) row.classList.add('today');
+    var st=document.getElementById('status'), tx=document.getElementById('statusText'), t=hrs[day];
+    function fmt(x){return (x>12?x-12:x)+(x>=12?' PM':' AM')}
+    if(t && h>=t[0] && h<t[1]){ st.classList.add('open'); tx.textContent='Open now · until '+fmt(t[1]); }
+    else{
+      var nd=day, label='';
+      if(t && h<t[0]){ label='today at '+fmt(t[0]); }
+      else { for(var k=1;k<8;k++){ nd=(day+k)%7; if(hrs[nd]) break; } label=(k===1?'tomorrow':['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][nd])+' at '+fmt(hrs[nd][0]); }
+      tx.textContent='Closed now · opens '+label;
+    }
+  }catch(e){}
+
+  var dlg=document.getElementById('dlg');
+  document.getElementById('ask').addEventListener('submit',function(e){e.preventDefault(); if(dlg.showModal) dlg.showModal(); else alert('This is a preview. Nothing was sent.');});
+  document.getElementById('dlgClose').onclick=function(){dlg.close()};
+})();
+</script>
+</body>
+</html>

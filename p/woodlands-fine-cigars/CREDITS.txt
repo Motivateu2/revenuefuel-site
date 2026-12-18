@@ -1,0 +1,7 @@
+Images
+- assets/lockers.jpg     Their own photo of the shop's humidor lockers, from https://woodlandsfinecigars.com/Info.html (img1.wsimg.com/isteam/ip/58aee3b4-c834-464e-9826-f4b0532a758d/legacy/wfclockers_0nbk.jpg, 800x600, not upscaled). Used in the hero card and og.jpg.
+- assets/cedar-blur.jpg  The same locker photo, blurred and darkened, used as the hero background texture.
+- assets/og.jpg          Built from the two files above (1200x630).
+No stock photos used. An Unsplash cigar shot was tried and dropped because it showed a Cohiba band.
+Fonts: Young Serif, Figtree, Space Mono (Google Fonts, OFL).
+Icons: hand-drawn inline SVG.

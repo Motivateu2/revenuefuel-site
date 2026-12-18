@@ -1,0 +1,4 @@
+All images are H&C Hauling & Junk Removal's own photos, saved from their Facebook Page (https://www.facebook.com/JunkHaul01/), posts Oct 27-29. Cropped to remove Facebook viewer controls and a mouse cursor was retouched out; no other edits.
+assets/garage-before.jpg, garage-after.jpg, livingroom-before.jpg, livingroom-after.jpg, driveway-before.jpg, driveway-after.jpg, driveway.jpg
+assets/og.jpg: built from garage-before.jpg with the business name and phone set on it.
+No stock images used.

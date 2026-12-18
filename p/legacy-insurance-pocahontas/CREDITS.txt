@@ -1,0 +1,10 @@
+All images are from the business's own website, http://legacyinsurance.solutions (fetched Dec 18 2026):
+- assets/logo.png — /images/TopLogo.png (their logo)
+- assets/brian-johnson.jpg — files.stablerack.com/WebFiles/80570/BJAlone.jpg (About page headshot)
+- assets/sherre-johnson.jpg — files.stablerack.com/WebFiles/80570/Sherre_Alone(facingleft).jpg (About page headshot)
+- assets/bean-field.jpg — files.stablerack.com/WebFiles/80570/Elbertbeanfield.jpg (Crop page)
+- assets/corn-lane.jpg — files.stablerack.com/WebFiles/80570/Lanewithcornliningit.jpg (Crop page)
+- assets/great-american.jpg — files.stablerack.com/WebFiles/80570/2014_07_10_18_04_123.jpg (carrier logo shown on their Crop page)
+- assets/trusted-choice.png — /images/SocIcon-TrustedChoice.png (badge shown on their site)
+- assets/og.jpg — composed from bean-field.jpg + logo.png
+No stock photos used. Fonts: Bitter, Libre Franklin (Google Fonts, OFL).

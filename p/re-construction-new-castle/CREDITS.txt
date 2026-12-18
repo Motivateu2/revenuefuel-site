@@ -1,0 +1,8 @@
+All photos and the logo belong to R.E. Construction & Maintenance Services, Inc., downloaded from their own website:
+- assets/logo.png <- https://www.reconst.com/images/relog2.gif
+- assets/re-construction-kitchen-05.jpg (hero) <- https://www.reconst.com/images/re-construction-kitchen-05.jpg
+- All other assets/*.jpg project photos <- https://www.reconst.com/images/<same name> (underscores changed to hyphens), from https://www.reconst.com/galleries.html and https://www.reconst.com/index.html:
+  after-01, after-02, after-03, after-04, before-01, dust-suppression-01, epluma16, expluma10, garages-outbuildings-04, garages-outbuildings-06, img-20160912-115325-544, kimg0155, kimg0158, porch-after-01, porch-after-02, porch-before-02, re-const-room-addition01, re-construction-basement-01, re-construction-basement-02, re-construction-basement-03, re-construction-bath-02, re-construction-exterior-01, re-construction-exterior-02, re-construction-kitchen-022, re-construction-kitchen-04, re-construction-storage-01, room-addition-02, room-addition-03, understructure-01
+- assets/og.jpg: composed from their hero kitchen photo with text, rendered for this preview.
+No stock images used.
+Fonts: Archivo, Instrument Serif, Public Sans (Google Fonts, OFL).

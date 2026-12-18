@@ -1,0 +1,21 @@
+All photos below are Blue Smoke of Dallas's own, from their Flickr account "Blue Smoke of Dallas" (https://www.flickr.com/photos/57005348@N02/), the account their own site's Photos page linked to (verified in archived copies of http://www.bluesmokeofdallas.com/photos.php, e.g. http://web.archive.org/web/20120913233831/http://www.bluesmokeofdallas.com/photos.php; today the link on the live site is a dead "#"). Ownership of each photo was confirmed through Flickr oEmbed (author_name "Blue Smoke of Dallas"). Light auto-contrast only; nothing composited except og.jpg.
+
+assets/logo.png            - their logo, http://www.bluesmokeofdallas.com/images/logo.png
+assets/humidor.jpg         - "the humidor"  https://www.flickr.com/photos/57005348@N02/5412960561/  (https://live.staticflickr.com/4081/5412960561_99a0804d5e_b.jpg)
+assets/humidor-shelves.jpg - https://www.flickr.com/photos/57005348@N02/5408407239/
+assets/humidor-window.jpg  - https://www.flickr.com/photos/57005348@N02/5412946135/
+assets/humidor-pano-2.jpg  - humidor panorama  https://www.flickr.com/photos/57005348@N02/6313465405/
+assets/lounge-pano.jpg     - Back Room panorama  https://www.flickr.com/photos/57005348@N02/6313986264/
+assets/lounge-pano-2.jpg   - lounge panorama  https://www.flickr.com/photos/57005348@N02/6313986662/
+assets/counter-pano.jpg    - front lounge / counter panorama  https://www.flickr.com/photos/57005348@N02/6313978428/
+assets/lockers.jpg         - cigar lockers  https://www.flickr.com/photos/57005348@N02/6313457647/
+assets/counter.jpg         - counter and lounge  https://www.flickr.com/photos/57005348@N02/6313458357/
+assets/poker.jpg           - card game in Back Room  https://www.flickr.com/photos/57005348@N02/5646577121/
+assets/lounge-night.jpg    - lounge at night  https://www.flickr.com/photos/57005348@N02/5361754354/
+assets/back-room-crew.jpg  - group in Back Room  https://www.flickr.com/photos/57005348@N02/5741257441/
+assets/lounge-evening.jpg  - front lounge evening  https://www.flickr.com/photos/57005348@N02/6313461029/
+assets/storefront.jpg      - guests outside the front door  https://www.flickr.com/photos/57005348@N02/5448133822/
+(caption source) "You want choices? We got choices." https://www.flickr.com/photos/57005348@N02/24432851212/ - quoted on page, image not used
+assets/og.jpg              - built from assets/humidor.jpg + their logo
+
+Stock images: none.

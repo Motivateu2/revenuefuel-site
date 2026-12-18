@@ -1,0 +1,46 @@
+All photos below are Gauley River Pottery's own, downloaded from their site wvpottery.com (resized only). No stock images are used.
+
+assets/logo.jpg                 https://wvpottery.com/_borders/grp1.jpg
+assets/hero-throwing.jpg        https://wvpottery.com/topleft.jpg (home page, alt "throwing hands")
+assets/studio-building.jpg      https://wvpottery.com/handmadepottery/Building-web-.jpg (Studio page)
+assets/general-store-historic.jpg https://wvpottery.com/handmadepottery/Mount-Lookout-General-Store.jpg (Studio page)
+assets/mary-wheel.jpg           https://wvpottery.com/handmadepottery/mary-grp-pics-021a.gif (Potters page, directly under Mary's bio)
+assets/mary-family-river.jpg    https://wvpottery.com/handmadepottery/upper-meadow-003.jpg (Potters page, under Mary's bio)
+assets/john-fishing.jpg         https://wvpottery.com/handmadepottery/Cranberry-fishing-008.jpg (Potters page, under John's bio)
+assets/john-river.jpg           https://wvpottery.com/handmadepottery/cotton-hill-024.jpg (Potters page, under John's bio)
+assets/fatbelly-colors.jpg      https://wvpottery.com/handmadepottery/fatbellycolors.jpg
+assets/travel-mug-gg.jpg        https://wvpottery.com/handmadepottery/gauleygreentravel.jpg
+assets/travel-mug-home-cobalt.jpg https://wvpottery.com/handmadepottery/cobaltbluehometravel.jpg (Cobalt Blue on Glazes page)
+assets/ripple-mug-gg.jpg        https://wvpottery.com/handmadepottery/handmaderipple-mug-GG.jpg
+assets/ripple-mug-nrn.jpg       https://wvpottery.com/handmadepottery/ripple-mug-NRN.jpg (New River Nights on Glazes page)
+assets/class6-wave-bowl.jpg     https://wvpottery.com/handmadepottery/class6webpage.jpg
+assets/class3-wave-bowl.jpg     https://wvpottery.com/handmadepottery/class3wavegg.jpg
+assets/chip-n-dip.jpg           https://wvpottery.com/handmadepottery/chip-n-dip-platter-gg.jpg
+assets/nesting-bowls.jpg        https://wvpottery.com/handmadepottery/nesting-bowls.jpg
+assets/mixing-bowls-cms.jpg     https://wvpottery.com/handmadepottery/stacking%20bowls%20cms.jpg
+assets/pie-plate-gg.jpg         https://wvpottery.com/handmadepottery/pieplategg2.jpg
+assets/dining-set.jpg           https://wvpottery.com/handmadepottery/diningset.jpg
+assets/plate-gg.jpg             https://wvpottery.com/handmadepottery/plate-GG.jpg
+assets/garlic-roaster.jpg       https://wvpottery.com/handmadepottery/garlic-roaster-GG.jpg
+assets/garlic-holder.jpg        https://wvpottery.com/handmadepottery/garlicholdercranberry.jpg
+assets/honey-pot.jpg            https://wvpottery.com/handmadepottery/honeypotstick.jpg
+assets/piggy-bank.jpg           https://wvpottery.com/handmadepottery/piggy.jpg
+assets/soap-pumps.jpg           https://wvpottery.com/handmadepottery/soap-pumps-all.jpg
+assets/berry-bowls.jpg          https://wvpottery.com/handmadepottery/berrybowlcolors.jpg
+assets/name-mugs.jpg            https://wvpottery.com/handmadepottery/name-mugs.jpg
+assets/wv-mug.jpg               https://wvpottery.com/handmadepottery/mugwvfatbellynewgg.jpg
+assets/wv-mug-bridge.jpg        https://wvpottery.com/handmadepottery/wvmug.jpg
+assets/beer-stein.jpg           https://wvpottery.com/handmadepottery/beermugnrn.jpg
+assets/serving-bowl.jpg         https://wvpottery.com/handmadepottery/serving-dish-gg.jpg
+assets/cereal-bowl.jpg          https://wvpottery.com/handmadepottery/bowl-cereal-GG.jpg
+assets/traditional-mugs.jpg     https://wvpottery.com/handmadepottery/largensmallmug.jpg
+assets/glaze-gauley-green.jpg   https://wvpottery.com/handmadepottery/fat-belly-GG.jpg (Gauley Green on Glazes page)
+assets/glaze-cranberry-mountain-sunset.jpg https://wvpottery.com/handmadepottery/csbake.jpg (Cranberry Mountain Sunset on Glazes page)
+assets/glaze-cranberry.jpg      https://wvpottery.com/handmadepottery/honeypotcranberry.jpg (Cranberry on Glazes page)
+assets/glaze-purple.jpg         https://wvpottery.com/handmadepottery/Honeypotpurple.jpg (Purple on Glazes page)
+assets/area-long-point.jpg      https://wvpottery.com/handmadepottery/sunrise-overlook.jpg (Mountain Lakes page)
+assets/area-sugar-creek.jpg     https://wvpottery.com/handmadepottery/creek-shot.jpg (Mountain Lakes page)
+assets/area-glade-creek-mill.jpg https://wvpottery.com/handmadepottery/babcock.jpg (Mountain Lakes page)
+assets/og.jpg                   composed from fatbelly-colors.jpg + logo
+Not used on purpose: forestacelogo.jpg and cobaltblueacelogo.jpg (carry another company's logo, "ACE Adventure"); mugwvtravelgg.jpg (beer-brand crate lettering in background).
+Fonts: Young Serif, Figtree, Playfair Display (Google Fonts, OFL).

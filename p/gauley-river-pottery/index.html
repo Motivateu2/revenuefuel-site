@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Gauley River Pottery · Handmade stoneware in Mount Lookout, WV</title>
+<meta name="description" content="Wheel-thrown stoneware made by potters Mary Bethune and John Ackison in the 1901 Mount Lookout General Store, West Virginia.">
+<meta property="og:title" content="Gauley River Pottery · Pottery Boutique · Mount Lookout, WV">
+<meta property="og:description" content="Wheel-thrown stoneware made by potters Mary Bethune and John Ackison in the old Mount Lookout General Store, open Wednesday to Sunday.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/gauley-river-pottery/">
+<meta property="og:image" content="https://revenuefuel.ai/p/gauley-river-pottery/assets/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --river:#0f3a3b; --river-2:#174b4b; --glaze:#3f8a7e; --glaze-soft:#cfe3dc;
+  --cream:#f6f0e4; --paper:#fbf8f1; --clay:#b27447; --clay-dark:#8a5430;
+  --cran:#8e2c40; --ink:#1d2423; --muted:#5b6662; --line:#e4dccb;
+  --shadow:0 18px 40px -18px rgba(15,58,59,.35);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Figtree,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.12;text-wrap:balance;letter-spacing:-.01em}
+em.acc{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:500;color:var(--glaze)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+.ribbon{background:var(--river);color:#e8f1ee;font-size:13px;text-align:center;padding:8px 14px;letter-spacing:.01em}
+.ribbon b{font-weight:600}
+
+/* header */
+header.top{position:sticky;top:0;z-index:40;background:rgba(251,248,241,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:44px;height:44px;border-radius:50%;mix-blend-mode:multiply}
+.brand span{font-family:"Young Serif",serif;font-size:19px;color:var(--river);line-height:1.1}
+nav.links{display:none;gap:26px;font-weight:500;font-size:15px}
+nav.links a{text-decoration:none;color:var(--muted)}
+nav.links a:hover{color:var(--river)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 22px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:transform .15s,box-shadow .15s}
+.btn:active{transform:scale(.98)}
+.btn-primary{background:var(--clay);color:#fff;box-shadow:0 10px 24px -10px rgba(138,84,48,.8)}
+.btn-primary:hover{background:var(--clay-dark)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1.5px solid rgba(255,255,255,.55)}
+.btn-dark{background:var(--river);color:#fff}
+.btn-sm{padding:9px 16px;font-size:14px}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* hero */
+.hero{position:relative;min-height:640px;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 55%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,40,41,.15) 0%,rgba(10,40,41,.35) 40%,rgba(10,40,41,.92) 100%)}
+.hero .wrap{position:relative;z-index:2;padding-top:120px;padding-bottom:40px;width:100%}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;opacity:.92}
+.hero h1{font-size:clamp(36px,8.6vw,68px);margin:12px 0 14px;max-width:820px}
+.hero h1 em.acc{color:#bfe3d8}
+.hero p.lead{font-size:18px;max-width:620px;opacity:.95}
+.status{display:inline-flex;align-items:center;gap:9px;margin-top:20px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);padding:8px 14px;border-radius:999px;font-size:15px;font-weight:600;backdrop-filter:blur(6px)}
+.dot{width:10px;height:10px;border-radius:50%;background:#9aa;box-shadow:0 0 0 4px rgba(255,255,255,.12)}
+.dot.open{background:#5fd39b;box-shadow:0 0 0 4px rgba(95,211,155,.25)}
+.dot.closed{background:#e6a15c}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.social{display:flex;gap:10px;margin-top:22px}
+.social a{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3)}
+.social svg{width:18px;height:18px;fill:#fff}
+
+/* visit band */
+.visit{background:var(--river);color:#eef5f2}
+.visit .wrap{display:grid;gap:0;padding-top:6px;padding-bottom:6px}
+.visit .cell{padding:20px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.visit .cell:last-child{border:0}
+.visit small{display:block;text-transform:uppercase;letter-spacing:.14em;font-size:12px;opacity:.7;font-weight:600;margin-bottom:4px}
+.visit strong{font-family:"Young Serif",serif;font-weight:400;font-size:21px}
+.visit p{font-size:15px;opacity:.85}
+
+section{padding:76px 0}
+.kicker{color:var(--clay);text-transform:uppercase;letter-spacing:.16em;font-size:13px;font-weight:700;margin-bottom:10px}
+.sec-head h2{font-size:clamp(30px,6vw,46px);color:var(--river)}
+.sec-head p{color:var(--muted);max-width:640px;margin-top:12px}
+
+/* shop */
+.filters{display:flex;gap:8px;overflow-x:auto;padding:4px 0 6px;margin:26px 0 22px;scrollbar-width:none}
+.filters::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1.5px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:9px 16px;font:600 15px Figtree,sans-serif;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--river);border-color:var(--river);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #efe8da;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:1/1;object-fit:cover;background:#eee}
+.card .body{padding:12px 14px 15px}
+.card h3{font-size:17px;color:var(--river);margin-bottom:4px}
+.card p{font-size:14px;color:var(--muted);line-height:1.45}
+.card.hide{display:none}
+.shop-note{margin-top:26px;background:var(--cream);border-radius:18px;padding:20px 22px;display:grid;gap:12px;font-size:16px}
+.shop-note b{color:var(--river)}
+
+/* glazes */
+.glazes{background:linear-gradient(180deg,var(--cream),var(--paper))}
+.glaze-wrap{display:grid;gap:22px;margin-top:28px}
+.swatches{display:flex;flex-wrap:wrap;gap:8px}
+.sw{display:flex;align-items:center;gap:9px;border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px 7px 7px;font:600 14px Figtree,sans-serif;cursor:pointer;color:var(--ink)}
+.sw i{width:24px;height:24px;border-radius:50%;flex:none;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12)}
+.sw[aria-pressed="true"]{border-color:var(--river);box-shadow:0 0 0 3px var(--glaze-soft)}
+.glaze-show{background:#fff;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);display:grid}
+.glaze-show .ph{aspect-ratio:4/3;background:#e9e3d6;position:relative}
+.glaze-show .ph img{width:100%;height:100%;object-fit:cover}
+.glaze-show .ph .noimg{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:30px;color:#fff;font-family:"Young Serif",serif;font-size:22px}
+.glaze-show .txt{padding:22px 22px 26px}
+.glaze-show h3{font-size:28px;color:var(--river)}
+.glaze-show .tag{display:inline-block;font-size:12px;text-transform:uppercase;letter-spacing:.12em;font-weight:700;color:var(--clay);margin-bottom:6px}
+.glaze-show p{color:var(--muted);margin-top:8px}
+
+/* potters */
+.potters .people{display:grid;gap:22px;margin-top:30px}
+.person{background:#fff;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #efe8da}
+.person .pics{display:grid;grid-template-columns:3fr 2fr;gap:4px;background:#fff}
+.person .pics img{width:100%;height:220px;object-fit:cover}
+.person .body{padding:22px}
+.person h3{font-size:28px;color:var(--river)}
+.person .role{color:var(--clay);font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase;margin:2px 0 10px}
+.person p{color:var(--muted);font-size:16px}
+.person p+p{margin-top:10px}
+.quote-band{margin-top:30px;background:var(--river);color:#eaf3f0;border-radius:22px;padding:26px 24px}
+.quote-band p{font-family:"Playfair Display",serif;font-style:italic;font-size:22px;line-height:1.4}
+.quote-band span{display:block;margin-top:10px;font-size:14px;opacity:.75;font-style:normal;font-family:Figtree,sans-serif}
+
+/* store story */
+.store{background:var(--river);color:#eaf3f0}
+.store .sec-head h2{color:#fff}
+.store .sec-head p{color:#cfe0db}
+.store .kicker{color:#e0b48f}
+.then-now{display:grid;gap:14px;margin-top:28px}
+.then-now figure{position:relative;border-radius:18px;overflow:hidden}
+.then-now img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.then-now figcaption{position:absolute;left:12px;bottom:12px;background:rgba(15,58,59,.85);color:#fff;font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px}
+.store-text{display:grid;gap:14px;margin-top:22px;color:#d6e6e1}
+
+/* made */
+.made-grid{display:grid;gap:14px;margin-top:28px}
+.made{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 20px 22px}
+.made .ico{width:42px;height:42px;border-radius:12px;background:var(--glaze-soft);display:grid;place-items:center;margin-bottom:12px}
+.made .ico svg{width:22px;height:22px;stroke:var(--river);fill:none;stroke-width:1.8}
+.made h3{font-size:20px;color:var(--river);margin-bottom:4px}
+.made p{color:var(--muted);font-size:15.5px}
+
+/* custom */
+.custom{background:var(--cream)}
+.custom-grid{display:grid;gap:16px;margin-top:28px}
+.ctile{background:#fff;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.ctile img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.ctile .body{padding:18px 20px 22px}
+.ctile h3{font-size:22px;color:var(--river)}
+.ctile p{color:var(--muted);font-size:15.5px;margin-top:6px}
+
+/* area */
+.area-row{display:flex;gap:14px;overflow-x:auto;margin-top:26px;padding-bottom:8px;scroll-snap-type:x mandatory;scrollbar-width:none}
+.area-row::-webkit-scrollbar{display:none}
+.area{flex:0 0 78%;max-width:340px;scroll-snap-align:start;background:#fff;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.area img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.area .body{padding:14px 16px 18px}
+.area h3{font-size:18px;color:var(--river)}
+.area p{font-size:14.5px;color:var(--muted);margin-top:4px}
+
+/* contact */
+.contact{background:var(--river);color:#eaf3f0}
+.contact .sec-head h2{color:#fff}
+.contact .kicker{color:#e0b48f}
+.contact-grid{display:grid;gap:18px;margin-top:28px}
+.hours{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:20px 22px}
+.hours h3{font-size:22px;margin-bottom:10px;color:#fff}
+.hours table{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:8px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.hours td:last-child{text-align:right}
+.hours tr.today td{color:#fff;font-weight:700}
+.hours tr.today td:first-child:after{content:" · today";font-weight:500;color:#9fd8c4;font-size:14px}
+.hours .note{font-size:14px;opacity:.8;margin-top:10px}
+.reach{display:grid;gap:12px}
+.reach a.row{display:flex;align-items:center;gap:14px;text-decoration:none;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:16px 18px}
+.reach .row svg{width:22px;height:22px;flex:none;stroke:#e0b48f;fill:none;stroke-width:1.8}
+.reach .row small{display:block;font-size:12px;opacity:.7;text-transform:uppercase;letter-spacing:.12em}
+.reach .row b{font-size:17px;word-break:break-word}
+form.ask{background:#fff;color:var(--ink);border-radius:20px;padding:22px;display:grid;gap:12px}
+form.ask h3{color:var(--river);font-size:22px}
+form.ask label{font-size:14px;font-weight:600;color:var(--muted);display:grid;gap:5px}
+form.ask input,form.ask select,form.ask textarea{font:16px Figtree,sans-serif;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--paper);width:100%}
+form.ask textarea{min-height:90px;resize:vertical}
+
+footer{background:#0a2a2b;color:#b9cdc7;padding:36px 0 110px;font-size:14px;text-align:center}
+footer .brandf{font-family:"Young Serif",serif;color:#fff;font-size:20px}
+footer a{color:#e0b48f}
+footer p{margin-top:8px}
+
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(251,248,241,.96);backdrop-filter:blur(8px);border-top:1px solid var(--line)}
+.callbar .btn{flex:1;padding:13px 10px;font-size:15px}
+
+dialog{border:0;border-radius:22px;padding:26px;max-width:380px;width:calc(100% - 40px);box-shadow:0 30px 70px -20px rgba(0,0,0,.5);color:var(--ink)}
+dialog::backdrop{background:rgba(10,40,41,.55)}
+dialog h3{color:var(--river);font-size:24px;margin-bottom:8px}
+dialog p{color:var(--muted);margin-bottom:16px}
+
+@media (min-width:760px){
+  .grid{grid-template-columns:repeat(3,1fr);gap:18px}
+  .visit .wrap{grid-template-columns:repeat(3,1fr);gap:28px}
+  .visit .cell{border:0;border-right:1px solid rgba(255,255,255,.12);padding:26px 0}
+  .visit .cell:last-child{border:0}
+  .glaze-wrap{grid-template-columns:1fr 1.3fr;align-items:start}
+  .glaze-show{grid-template-columns:1.1fr 1fr}
+  .glaze-show .ph{aspect-ratio:auto;min-height:360px}
+  .potters .people{grid-template-columns:1fr 1fr}
+  .then-now{grid-template-columns:1fr 1fr}
+  .store-text{grid-template-columns:1fr 1fr;gap:28px}
+  .made-grid{grid-template-columns:repeat(4,1fr)}
+  .custom-grid{grid-template-columns:repeat(3,1fr)}
+  .area{flex-basis:300px}
+  .contact-grid{grid-template-columns:1fr 1fr 1.1fr}
+  .shop-note{grid-template-columns:1fr 1fr 1fr}
+}
+@media (min-width:1000px){
+  nav.links{display:flex}
+  .grid{grid-template-columns:repeat(4,1fr)}
+  .hero{min-height:720px}
+  .callbar{display:none}
+  footer{padding-bottom:40px}
+}
+</style>
+<script src="/rf-track.js" defer></script>
+<script src="/rf-interest.js" defer></script>
+</head>
+<body>
+
+<div class="ribbon">Free preview built for Gauley River Pottery by Revenue Fuel · Not live yet</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="assets/logo.jpg" alt="Gauley River Pottery logo"><span>Gauley River<br>Pottery</span></a>
+    <nav class="links">
+      <a href="#shop">Shop</a><a href="#glazes">Glazes</a><a href="#potters">Potters</a><a href="#store">The old store</a><a href="#visit">Visit</a>
+    </nav>
+    <a class="btn btn-dark btn-sm" href="tel:3048722841">Call</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <img src="assets/hero-throwing.jpg" alt="Hands throwing a pot on the wheel at Gauley River Pottery">
+  <div class="wrap">
+    <div class="eyebrow">Studio &amp; gallery · Mount Lookout, West Virginia</div>
+    <h1>Handmade pottery from the <em class="acc">mountains</em> of West Virginia</h1>
+    <p class="lead">Wheel-thrown stoneware by potters Mary Bethune and John Ackison, finished in glazes we mix ourselves and inspired by the Gauley River.</p>
+    <div class="status" id="status"><span class="dot" id="dot"></span><span id="statusText">Open Wednesday to Sunday, 10 to 4</span></div>
+    <div class="actions">
+      <a class="btn btn-primary" href="tel:3048722841"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>(304) 872-2841</a>
+      <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Gauley+River+Pottery+Mount+Lookout+WV" target="_blank" rel="noopener">Directions</a>
+    </div>
+    <div class="social">
+      <a href="https://www.instagram.com/wvpottery/" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2.2c2.7 0 3 0 4 .1 2.7.1 4 1.4 4.1 4.1.1 1 .1 1.3.1 4s0 3-.1 4c-.1 2.7-1.4 4-4.1 4.1-1 .1-1.3.1-4 .1s-3 0-4-.1C5.3 18.4 4 17.1 3.9 14.4c-.1-1-.1-1.3-.1-4s0-3 .1-4C4 3.7 5.3 2.4 8 2.3c1-.1 1.3-.1 4-.1z"/></svg></a>
+      <a href="https://www.facebook.com/pages/Gauley-River-Pottery/115965301759368" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M14 8V6.3c0-.8.2-1.3 1.4-1.3H17V2h-2.6C11.3 2 10 3.6 10 6.3V8H8v3h2v11h4V11h2.7l.3-3h-3z"/></svg></a>
+      <a href="https://www.youtube.com/channel/UCW5AEuY8BAB22arKwcp216w" aria-label="YouTube" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15V9l5.8 3-5.8 3z"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<div class="visit">
+  <div class="wrap">
+    <div class="cell"><small>Hours</small><strong>Wed – Sun · 10 to 4</strong><p>Eastern time, and by appointment.</p></div>
+    <div class="cell"><small>Where</small><strong>Mount Lookout, WV</strong><p>Half a mile off US Route 19, halfway between Fayetteville and Summersville.</p></div>
+    <div class="cell"><small>Inside</small><strong>A working studio</strong><p>Watch us throw, trim, handle and glaze, then shop the gallery.</p></div>
+  </div>
+</div>
+
+<section id="shop">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">The gallery</div>
+      <h2>Made for everyday use, <em class="acc">striking</em> enough to display</h2>
+      <p>High-fired stoneware, every piece thrown on the wheel and finished with a trimmed foot. No two are exactly the same.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Shop by">
+      <button class="chip" aria-pressed="true" data-f="all">Everything</button>
+      <button class="chip" aria-pressed="false" data-f="mugs">Mugs</button>
+      <button class="chip" aria-pressed="false" data-f="bowls">Bowls</button>
+      <button class="chip" aria-pressed="false" data-f="kitchen">Kitchen &amp; table</button>
+      <button class="chip" aria-pressed="false" data-f="gifts">Gifts &amp; home</button>
+    </div>
+    <div class="grid" id="grid">
+      <article class="card" data-c="bowls"><img src="assets/class6-wave-bowl.jpg" alt="Class VI Wave Bowl" loading="lazy"><div class="body"><h3>Class VI Wave Bowl</h3><p>A signature piece: six waves spiral around the rim.</p></div></article>
+      <article class="card" data-c="mugs"><img src="assets/fatbelly-colors.jpg" alt="Fat belly mugs in several glazes" loading="lazy"><div class="body"><h3>Fat Belly Mug</h3><p>Round, roomy, with a thumb-hold handle.</p></div></article>
+      <article class="card" data-c="bowls"><img src="assets/class3-wave-bowl.jpg" alt="Class III Wave Bowl in Gauley Green" loading="lazy"><div class="body"><h3>Class III Wave Bowl</h3><p>Three waves cut into the rim, inspired by Gauley rapids.</p></div></article>
+      <article class="card" data-c="mugs"><img src="assets/travel-mug-gg.jpg" alt="Travel mug in Gauley Green" loading="lazy"><div class="body"><h3>Travel Mug</h3><p>Tall, with a narrow base that fits a car cup holder.</p></div></article>
+      <article class="card" data-c="mugs gifts"><img src="assets/wv-mug.jpg" alt="West Virginia mug" loading="lazy"><div class="body"><h3>West Virginia Mug</h3><p>The state, carved right into the side.</p></div></article>
+      <article class="card" data-c="mugs"><img src="assets/ripple-mug-gg.jpg" alt="Ripple mug in Gauley Green" loading="lazy"><div class="body"><h3>Ripple Mug</h3><p>Rippling sides like the rivers, with a big handle.</p></div></article>
+      <article class="card" data-c="mugs"><img src="assets/beer-stein.jpg" alt="Beer stein in New River Nights" loading="lazy"><div class="body"><h3>Beer Stein</h3><p>Holds around 20 to 24 oz, thumb-hold handle.</p></div></article>
+      <article class="card" data-c="mugs"><img src="assets/traditional-mugs.jpg" alt="Traditional mugs, large and small" loading="lazy"><div class="body"><h3>Traditional Mug</h3><p>Small and large sizes for a quick cup or a big pot of tea.</p></div></article>
+      <article class="card" data-c="bowls kitchen"><img src="assets/mixing-bowls-cms.jpg" alt="Stacking mixing bowls" loading="lazy"><div class="body"><h3>Mixing Bowls</h3><p>Three sizes that stack, deep enough for rising bread.</p></div></article>
+      <article class="card" data-c="bowls"><img src="assets/serving-bowl.jpg" alt="Serving bowl in Gauley Green" loading="lazy"><div class="body"><h3>Serving Bowl</h3><p>Large and shallow, for the whole pot roast.</p></div></article>
+      <article class="card" data-c="bowls"><img src="assets/cereal-bowl.jpg" alt="Cereal bowl in Gauley Green" loading="lazy"><div class="body"><h3>Cereal Bowl</h3><p>Our traditional round bowl, in two sizes.</p></div></article>
+      <article class="card" data-c="bowls kitchen"><img src="assets/berry-bowls.jpg" alt="Berry colander bowls" loading="lazy"><div class="body"><h3>Berry Bowl</h3><p>A colander for rinsing grapes, berries and olives.</p></div></article>
+      <article class="card" data-c="kitchen"><img src="assets/pie-plate-gg.jpg" alt="Pie plate with rippled rim" loading="lazy"><div class="body"><h3>Pie Plate</h3><p>Even heat for great crusts, with a rippled rim.</p></div></article>
+      <article class="card" data-c="kitchen"><img src="assets/dining-set.jpg" alt="Dining set with plates, bowl and mug" loading="lazy"><div class="body"><h3>Plates &amp; dining sets</h3><p>Dinner, sandwich and pasta plates to build a whole set.</p></div></article>
+      <article class="card" data-c="kitchen"><img src="assets/chip-n-dip.jpg" alt="Chip and dip platter" loading="lazy"><div class="body"><h3>Chip'n'Dip Platter</h3><p>The bowl is attached, so it never goes missing.</p></div></article>
+      <article class="card" data-c="kitchen"><img src="assets/garlic-roaster.jpg" alt="Garlic roaster" loading="lazy"><div class="body"><h3>Garlic Roaster</h3><p>Roast a whole bulb; doubles as a butter dish.</p></div></article>
+      <article class="card" data-c="kitchen"><img src="assets/garlic-holder.jpg" alt="Garlic holder in Cranberry Mountain Sunset" loading="lazy"><div class="body"><h3>Garlic Holder</h3><p>Dark, dry and airy, right for 5 or 6 cloves.</p></div></article>
+      <article class="card" data-c="kitchen gifts"><img src="assets/honey-pot.jpg" alt="Honey pot with dipper" loading="lazy"><div class="body"><h3>Honey Pot</h3><p>With a dipper, for honey or syrup.</p></div></article>
+      <article class="card" data-c="gifts"><img src="assets/piggy-bank.jpg" alt="Handmade clay piggy bank" loading="lazy"><div class="body"><h3>Piggy Bank</h3><p>Cork nose, so nobody has to break the bank.</p></div></article>
+      <article class="card" data-c="gifts"><img src="assets/soap-pumps.jpg" alt="Soap pumps in four glazes" loading="lazy"><div class="body"><h3>Soap Pump</h3><p>Soap or lotion, in colors to match any decor.</p></div></article>
+    </div>
+    <div class="shop-note">
+      <div><b>Ask about pricing.</b> Call the studio and talk to one of the potters, or stop in Wednesday to Sunday.</div>
+      <div><b>Phone orders.</b> Visa, MasterCard and Discover by phone. Gift cards too.</div>
+      <div><b>Shipping.</b> We ship by USPS within the continental US.</div>
+    </div>
+  </div>
+</section>
+
+<section class="glazes" id="glazes">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Glazes we mix ourselves</div>
+      <h2>You will not find <em class="acc">Gauley Green</em> anywhere else</h2>
+      <p>Pick a glaze to see it. Every piece in the gallery comes in these colors.</p>
+    </div>
+    <div class="glaze-wrap">
+      <div class="swatches" id="swatches"></div>
+      <div class="glaze-show">
+        <div class="ph" id="gph"><img id="gimg" src="assets/glaze-gauley-green.jpg" alt=""></div>
+        <div class="txt"><span class="tag" id="gtag">Signature combination</span><h3 id="gname">Gauley Green</h3><p id="gdesc"></p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="potters" id="potters">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">The potters</div>
+      <h2>From whitewater to the <em class="acc">wheel</em></h2>
+      <p>John and Mary found the beauty of West Virginia on the banks of the New and Gauley Rivers. Years in the whitewater industry led them, naturally, to pottery.</p>
+    </div>
+    <div class="people">
+      <article class="person">
+        <div class="pics"><img src="assets/mary-wheel.jpg" alt="Throwing on the wheel in the Gauley River Pottery studio"><img src="assets/mary-family-river.jpg" alt="Family time by the river"></div>
+        <div class="body">
+          <h3>Mary Bethune</h3>
+          <div class="role">Potter</div>
+          <p>Mary found pottery at Marshall University and fell for a craft that blends art and science. She went on to apprentice with two master potters.</p>
+          <p>Before that she was on the river: a rafting guide, video kayaker and kayak instructor on the New and Gauley. In 1997 she turned to pottery full time, and now works in the studio with her husband John.</p>
+        </div>
+      </article>
+      <article class="person">
+        <div class="pics"><img src="assets/john-fishing.jpg" alt="Fishing on a West Virginia river"><img src="assets/john-river.jpg" alt="A West Virginia river"></div>
+        <div class="body">
+          <h3>John Ackison</h3>
+          <div class="role">Potter</div>
+          <p>Born in Fayetteville in the heart of whitewater country, John became a trip leader, fishing guide and guide trainer, with well over 1,000 commercial trips before he retired from the river.</p>
+          <p>He apprenticed with a master potter for two years, studied small business planning, and built the studio with his own hands: carpenter, electrician, photographer and artist.</p>
+        </div>
+      </article>
+    </div>
+    <div class="quote-band">
+      <p>“A visit to our studio will let you learn, first hand, how and why we make pieces a certain way.”</p>
+      <span>Gauley River Pottery</span>
+    </div>
+  </div>
+</section>
+
+<section class="store" id="store">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Built 1901</div>
+      <h2>The old Mount Lookout General Store, <em class="acc" style="color:#bfe3d8">brought back</em></h2>
+    </div>
+    <div class="then-now">
+      <figure><img src="assets/general-store-historic.jpg" alt="The Mount Lookout General Store in its early years"><figcaption>Then: General Store &amp; Post Office</figcaption></figure>
+      <figure><img src="assets/studio-building.jpg" alt="Gauley River Pottery studio and gallery today"><figcaption>Now: Gauley River Pottery</figcaption></figure>
+    </div>
+    <div class="store-text">
+      <p>Our building served as the General Store and Post Office for Mount Lookout. When we moved in, it had sat abandoned for years, with a leaky roof and no windows or doors.</p>
+      <p>After a lot of tender loving care, it is our studio and gallery, and a piece of history back to life. Look for our highway signs on Route 19 and stop in.</p>
+    </div>
+  </div>
+</section>
+
+<section id="made">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">The finished piece</div>
+      <h2>Thrown, trimmed and <em class="acc">guaranteed</em></h2>
+    </div>
+    <div class="made-grid">
+      <div class="made"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg></div><h3>Hand thrown</h3><p>Each piece starts as a ball of clay on the wheel. Look closely for throw lines, or even a fingerprint.</p></div>
+      <div class="made"><div class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="M4 9h16"/></svg></div><h3>Kitchen ready</h3><p>Oven proof, microwave and dishwasher safe.</p></div>
+      <div class="made"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 8-7 9-4-1-7-4.5-7-9V6z"/></svg></div><h3>One-year warranty</h3><p>Against defects in craftsmanship. We do not sell seconds, dents or dings.</p></div>
+      <div class="made"><div class="ico"><svg viewBox="0 0 24 24"><path d="M5 20c2-6 5-9 14-15-3 8-6 12-14 15z"/></svg></div><h3>Glazes of our own</h3><p>Four combination glazes developed over a decade and a half, plus solid shades.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="custom" id="custom">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Made for someone</div>
+      <h2>Name mugs, custom orders and a <em class="acc">registry</em></h2>
+    </div>
+    <div class="custom-grid">
+      <div class="ctile"><img src="assets/name-mugs.jpg" alt="Hand-carved name mugs" loading="lazy"><div class="body"><h3>Name mugs</h3><p>Our fat belly mug, hand carved with the name you choose, in any color.</p></div></div>
+      <div class="ctile"><img src="assets/nesting-bowls.jpg" alt="Nesting bowls" loading="lazy"><div class="body"><h3>Custom orders</h3><p>Call or email to order. Custom pieces are thrown within three days and can take up to six weeks to finish.</p></div></div>
+      <div class="ctile"><img src="assets/plate-gg.jpg" alt="Plate in Gauley Green" loading="lazy"><div class="body"><h3>Registry</h3><p>Wedding, birthday, anniversary, baby shower or any event. Contact us to get your registry listed.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="area">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Make a day of it</div>
+      <h2>Right in the <em class="acc">outdoor</em> hot zone</h2>
+      <p>We both worked in tourism and rafting for years. Ask us about the best spots.</p>
+    </div>
+    <div class="area-row">
+      <div class="area"><img src="assets/area-long-point.jpg" alt="Sunrise at Long Point, Summersville Lake" loading="lazy"><div class="body"><h3>Summersville Lake</h3><p>The largest lake in WV. Long Point Overlook gives a 360° view from a 100-foot rock face.</p></div></div>
+      <div class="area"><img src="assets/area-sugar-creek.jpg" alt="Sugar Creek" loading="lazy"><div class="body"><h3>Gauley River</h3><p>The Upper Gauley below Summersville Dam, and Carnifex Ferry Battlefield across the river.</p></div></div>
+      <div class="area"><img src="assets/area-glade-creek-mill.jpg" alt="Glade Creek Grist Mill in snow" loading="lazy"><div class="body"><h3>Babcock State Park</h3><p>Scenery, trout fishing and the famous Glade Creek Grist Mill.</p></div></div>
+      <div class="area"><img src="assets/wv-mug-bridge.jpg" alt="West Virginia mug with the New River Gorge Bridge behind" loading="lazy"><div class="body"><h3>New River Gorge Bridge</h3><p>Down the road in Fayetteville. Stop at the visitor center for the grand view.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="visit">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Come visit</div>
+      <h2>Stop in at the <em class="acc" style="color:#bfe3d8">studio</em></h2>
+    </div>
+    <div class="contact-grid">
+      <div class="hours">
+        <h3>Gallery hours</h3>
+        <table id="hoursTable">
+          <tr data-d="3"><td>Wednesday</td><td>10 am – 4 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>10 am – 4 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>10 am – 4 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>10 am – 4 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>10 am – 4 pm</td></tr>
+          <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>Closed</td></tr>
+        </table>
+        <p class="note">Eastern time. Also open by appointment: just call or email.</p>
+      </div>
+      <div class="reach">
+        <a class="row" href="tel:3048722841"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Studio</small><b>(304) 872-2841</b></span></a>
+        <a class="row" href="mailto:mary@wvpottery.com"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span><small>Email</small><b>mary@wvpottery.com</b></span></a>
+        <a class="row" href="https://www.google.com/maps/search/?api=1&query=Gauley+River+Pottery+Mount+Lookout+WV" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span><small>Directions</small><b>Mount Lookout, WV · off US Route 19</b></span></a>
+      </div>
+      <form class="ask" id="askForm">
+        <h3>Ask about a piece</h3>
+        <label>Your name<input name="n" autocomplete="name"></label>
+        <label>I'm asking about
+          <select name="t"><option>A piece in the gallery</option><option>A name mug</option><option>A custom order</option><option>A registry</option><option>A gift card</option><option>Visiting the studio</option></select>
+        </label>
+        <label>Message<textarea name="m" placeholder="Which piece, which glaze?"></textarea></label>
+        <button class="btn btn-primary" type="submit">Send</button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="brandf">Gauley River Pottery</div>
+    <p>Handmade stoneware · Mount Lookout, West Virginia · <a href="tel:3048722841">(304) 872-2841</a></p>
+    <p><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></p>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-primary" href="tel:3048722841">Call the studio</a>
+  <a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&query=Gauley+River+Pottery+Mount+Lookout+WV" target="_blank" rel="noopener">Directions</a>
+</div>
+
+<dialog id="dlg">
+  <h3>This is a preview</h3>
+  <p>On the live site, this message would go straight to the studio. For now, call <a href="tel:3048722841">(304) 872-2841</a>.</p>
+  <button class="btn btn-dark" onclick="this.closest('dialog').close()">Close</button>
+</dialog>
+
+<script>
+// Glaze explorer (names and descriptions from wvpottery.com Glazes page)
+const G=[
+ {n:"Gauley Green",t:"Signature combination",c:"linear-gradient(135deg,#2f6e8f,#5f9a72 55%,#efe6cf)",img:"assets/glaze-gauley-green.jpg",d:"Rivers of blue and streams of green flow into pools of cream. Inspired by the pristine rapids of the roaring Gauley River, and found only here."},
+ {n:"Cranberry Mountain Sunset",t:"Combination",c:"linear-gradient(135deg,#3d5a3a,#6d9cc0 50%,#93304a)",img:"assets/glaze-cranberry-mountain-sunset.jpg",d:"Forest, sky blue and cranberry, from high in the mountains where crisp air produces fresh colors."},
+ {n:"New River Nights",t:"Combination",c:"linear-gradient(135deg,#2b3d33,#4b2f62)",img:"assets/ripple-mug-nrn.jpg",d:"A high gloss purple. The dark transition of forest to purple, for relaxing under the stars on a warm summer night."},
+ {n:"Forest Green",t:"Solid shade",c:"linear-gradient(135deg,#223a26,#6b8a55)",img:"",d:"A mottled glaze of greens from the woods of West Virginia, dark as night and light as grass."},
+ {n:"Cobalt Blue",t:"Solid shade",c:"linear-gradient(135deg,#1c3a8a,#3f63b8)",img:"assets/travel-mug-home-cobalt.jpg",d:"A beautiful traditional cobalt blue. Great for logo and name mugs: the names really pop."},
+ {n:"Cranberry",t:"Solid shade",c:"linear-gradient(135deg,#6e1e33,#a13a52)",img:"assets/glaze-cranberry.jpg",d:"A rich cranberry. The patterns in our textured pottery really pop under this glaze."},
+ {n:"Purple",t:"Solid shade",c:"linear-gradient(135deg,#3b2a6e,#8fa9d6)",img:"assets/glaze-purple.jpg",d:"We like to call this one blueberries and cream: dark purple floats over a bed of light blue."}
+];
+const sw=document.getElementById('swatches');
+function showGlaze(i){
+  const g=G[i];
+  document.getElementById('gname').textContent=g.n;
+  document.getElementById('gtag').textContent=g.t;
+  document.getElementById('gdesc').textContent=g.d;
+  const ph=document.getElementById('gph');
+  ph.innerHTML=g.img?'<img src="'+g.img+'" alt="Pottery in '+g.n+'">':'<div class="noimg" style="background:'+g.c+'">See '+g.n+' in the gallery</div>';
+  sw.querySelectorAll('.sw').forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
+}
+G.forEach((g,i)=>{const b=document.createElement('button');b.className='sw';b.innerHTML='<i style="background:'+g.c+'"></i>'+g.n;b.onclick=()=>showGlaze(i);sw.appendChild(b)});
+showGlaze(0);
+
+// Shop-by filter
+document.querySelectorAll('.chip').forEach(ch=>ch.addEventListener('click',()=>{
+  document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===ch));
+  const f=ch.dataset.f;
+  document.querySelectorAll('#grid .card').forEach(cd=>cd.classList.toggle('hide',f!=='all'&&!cd.dataset.c.split(' ').includes(f)));
+}));
+
+// Open-now badge from published hours: Wed-Sun 10-4 Eastern
+(function(){
+  try{
+    const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+    const wd=p.find(x=>x.type==='weekday').value, h=+p.find(x=>x.type==='hour').value%24, m=+p.find(x=>x.type==='minute').value;
+    const map={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}, d=map[wd], open=[0,3,4,5,6].includes(d), t=h+m/60;
+    const dot=document.getElementById('dot'), tx=document.getElementById('statusText');
+    const row=document.querySelector('#hoursTable tr[data-d="'+d+'"]'); if(row) row.classList.add('today');
+    if(open&&t>=10&&t<16){dot.classList.add('open');tx.textContent='Open now · until 4 pm';}
+    else{
+      dot.classList.add('closed');
+      let msg='Closed now';
+      if(open&&t<10) msg+=' · opens today at 10 am';
+      else{const nd=[3,3,3,4,5,6,0][d]; const names=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday']; msg+=' · opens '+(nd===(d+1)%7?'tomorrow':names[nd])+' at 10 am';}
+      tx.textContent=msg;
+    }
+  }catch(e){}
+})();
+
+document.getElementById('askForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('dlg').showModal();});
+</script>
+</body>
+</html>

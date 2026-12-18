@@ -1,0 +1,17 @@
+Image credits: Ed's Lawn Care preview (eds-lawn-care)
+
+All photos are Ed's Lawn Care's own, saved from their Facebook Page
+(https://www.facebook.com/lubbocklawnservice/), gathered into
+~/revenue-fuel/website-ads/desk/photos/eds-lawn-care/ on 2026-12-17.
+
+assets/lights-stone-1.jpg   hero + gallery: stone house, roofline/tree/walkway lights at night (their photo)
+assets/lights-stone-2.jpg   gallery + og.jpg base: same stone house, front view at night (their photo)
+assets/lights-walkway.jpg   services panel + gallery: lit walkway borders (their photo)
+assets/lights-gable.jpg     services panel + gallery: brick house, roofline + window-frame lights (their photo)
+assets/wreath.jpg           services panel + gallery: lit wreath, icicle lights, hedge net lights (their photo)
+assets/lawn-front.jpg       Lawn & beds panel + gallery: front lawn and curved flowerbed (their photo)
+assets/lawn-backyard.jpg    Lawn & beds panel + gallery: striped backyard lawn (their photo)
+assets/og.jpg               1200x630 share image made from lights-stone-2.jpg with their name set on it
+
+No stock images used. The two stock grass-on-soil images on their Page were deliberately not used.
+Fonts: Archivo, DM Sans, Playfair Display (Google Fonts, OFL).

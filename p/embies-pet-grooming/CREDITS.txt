@@ -1,0 +1,16 @@
+Image credits: Embie's Pet Grooming LLC preview
+
+All images are the business's own, saved from their Facebook Page
+(https://www.facebook.com/emberconroy/) and resized/cropped for the web:
+
+assets/logo.jpg            Their logo (Page image / trailer decal), cropped to the circle. Unaltered artwork.
+assets/doodle-1.jpg        Doodle after a groom, Facebook post Dec 14, 2026 (hero, gallery, og.jpg)
+assets/doodle-2.jpg        Doodle standing on the grooming table in the trailer, Dec 14, 2026
+assets/shihtzu-bowtie.jpg  Shih Tzu in a holiday bow tie, Dec 17, 2026
+assets/pomeranian.jpg      Pomeranian in a snowflake tie, Dec 7, 2026
+assets/poodlemix-red.jpg   Poodle mix with a red floral collar, Dec 14, 2026
+assets/cat-orange.jpg      Orange cat on the grooming table, Sep 28, 2026
+assets/trailer.jpg         Their grooming trailer with logo, Oct 20, 2026
+assets/og.jpg              Built for link previews from doodle-1.jpg + logo.jpg (1200x630)
+
+No stock photography used.

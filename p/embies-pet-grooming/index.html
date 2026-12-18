@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Embie's Pet Grooming LLC · Mobile cat &amp; dog grooming · Tucson, AZ</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Embie's Pet Grooming LLC is a mobile groomer for cats and dogs in Tucson, Arizona, led by a Certified Feline Master Groomer (CFMG).">
+<meta property="og:title" content="Embie's Pet Grooming LLC · Mobile cat &amp; dog grooming · Tucson, AZ">
+<meta property="og:description" content="A mobile groomer for cats and dogs in Tucson, Arizona, led by a Certified Feline Master Groomer (CFMG).">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/embies-pet-grooming/">
+<meta property="og:image" content="https://revenuefuel.ai/p/embies-pet-grooming/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#4a2a7a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Courgette&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1f1a26;--ink2:#4a4352;--paper:#fbf5ec;--paper2:#f4eadb;--white:#fff;
+  --plum:#4a2a7a;--violet:#7a4bb3;--pink:#e2508c;--orange:#f2862e;--gold:#f7b844;
+  --cactus:#3e8a4f;--cactus-d:#2b6638;--sky:#6a8fd0;
+  --sunset:linear-gradient(120deg,#4a2a7a 0%,#8a3f9e 28%,#e2508c 58%,#f2862e 82%,#f7b844 100%);
+  --head:"Bricolage Grotesque",system-ui,sans-serif;--body:"Plus Jakarta Sans",system-ui,sans-serif;--script:"Courgette",cursive;
+  --r:22px;--shadow:0 24px 60px -28px rgba(46,22,70,.45);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--body);color:var(--ink);background:var(--paper);line-height:1.6;font-size:16.5px;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);line-height:1.04;letter-spacing:-.02em;text-wrap:balance}
+p{text-wrap:pretty}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.script{font-family:var(--script);font-weight:400;letter-spacing:0}
+
+/* ribbon */
+.ribbon{background:var(--ink);color:#f3e9ff;font-size:12.5px;text-align:center;padding:8px 14px;letter-spacing:.01em;line-height:1.4}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:40;background:rgba(251,245,236,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(74,42,122,.1)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:66px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.brand img{width:46px;height:46px;border-radius:50%;box-shadow:0 0 0 2px #fff,0 4px 14px -4px rgba(0,0,0,.35);flex:none}
+.brand b{font-family:var(--head);font-weight:800;font-size:18px;line-height:1.05;letter-spacing:-.02em;white-space:nowrap}
+.brand small{display:block;font-size:11.5px;font-weight:600;color:var(--cactus-d);letter-spacing:.02em}
+.navlinks{display:none;gap:26px;font-weight:600;font-size:15px}
+.navlinks a{text-decoration:none;color:var(--ink2)}
+.navlinks a:hover{color:var(--plum)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-family:var(--body);font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer;border-radius:999px;padding:15px 24px;transition:transform .15s ease,box-shadow .2s ease;line-height:1.1}
+.btn:active{transform:scale(.97)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-call{background:var(--sunset);color:#fff;box-shadow:0 14px 30px -12px rgba(226,80,140,.7)}
+.btn-call:hover{box-shadow:0 18px 36px -12px rgba(226,80,140,.85)}
+.btn-ghost{background:rgba(255,255,255,.16);color:#fff;border:1.5px solid rgba(255,255,255,.55);backdrop-filter:blur(6px)}
+.btn-sm{padding:10px 16px;font-size:14.5px}
+.btn-dark{background:var(--ink);color:#fff}
+
+/* hero */
+.hero{position:relative;min-height:min(calc(100svh - 100px),720px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#2b1a3e}
+.hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(31,18,48,0) 22%,rgba(52,24,82,.55) 52%,rgba(36,16,58,.94) 100%)}
+.hero-in{position:relative;z-index:2;padding:0 0 38px;width:100%}
+.hero .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);padding:7px 13px;border-radius:999px;backdrop-filter:blur(6px)}
+.hero .eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 3px rgba(247,184,68,.3)}
+.hero h1{font-size:clamp(46px,13vw,104px);font-weight:800;margin:16px 0 6px;letter-spacing:-.035em}
+.hero h1 .script{display:block;font-size:.42em;color:#ffd9a0;margin-bottom:4px;letter-spacing:0}
+.hero .promise{font-size:clamp(19px,4.8vw,24px);font-weight:500;max-width:30ch;opacity:.96;line-height:1.4}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .cta .btn{flex:1 1 auto}
+.cfmg{display:flex;align-items:center;gap:12px;margin-top:22px;font-size:14px;line-height:1.35;max-width:380px}
+.cfmg .badge{flex:none;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--plum);font-family:var(--head);font-weight:800;font-size:12px;letter-spacing:.02em;box-shadow:0 0 0 3px rgba(247,184,68,.65)}
+
+/* sunset strip */
+.strip{background:var(--sunset);color:#fff}
+.strip .wrap{display:grid;grid-template-columns:1fr;gap:0}
+.pill{display:flex;gap:14px;align-items:center;padding:20px 0;border-bottom:1px solid rgba(255,255,255,.22)}
+.pill:last-child{border-bottom:0}
+.pill .ic{width:46px;height:46px;flex:none;border-radius:14px;background:rgba(255,255,255,.18);display:grid;place-items:center}
+.pill .ic svg{width:24px;height:24px}
+.pill b{font-family:var(--head);font-size:20px;font-weight:700;display:block;line-height:1.15}
+.pill span{font-size:14.5px;opacity:.92}
+
+section{position:relative}
+.sec{padding:84px 0}
+.kicker{display:inline-block;font-family:var(--script);font-size:22px;color:var(--pink);margin-bottom:8px}
+.sec h2{font-size:clamp(34px,8.6vw,60px);font-weight:800}
+.lead{font-size:18px;color:var(--ink2);margin-top:16px;max-width:54ch}
+
+/* cats */
+.cats{background:var(--white);overflow:hidden}
+.cats .grid{display:grid;gap:36px;align-items:center}
+.cat-photo{position:relative;border-radius:30px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/3.4}
+.cat-photo img{width:100%;height:100%;object-fit:cover;object-position:42% 60%}
+.cat-photo .tag{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.94);color:var(--plum);font-weight:700;font-size:13.5px;padding:8px 13px;border-radius:999px}
+.cert{margin-top:26px;display:flex;gap:16px;align-items:center;padding:18px 20px;border-radius:20px;background:linear-gradient(135deg,#f6effd,#fdeef4);border:1px solid rgba(122,75,179,.18)}
+.cert .seal{flex:none;width:64px;height:64px;border-radius:50%;background:var(--sunset);display:grid;place-items:center;color:#fff;font-family:var(--head);font-weight:800;font-size:15px;box-shadow:0 0 0 4px #fff,0 0 0 5px rgba(122,75,179,.3)}
+.cert b{font-family:var(--head);font-size:19px;display:block;line-height:1.2}
+.cert span{font-size:14.5px;color:var(--ink2)}
+.cats ul{list-style:none;margin-top:24px;display:grid;gap:12px}
+.cats li{display:flex;gap:12px;align-items:flex-start;font-size:16.5px}
+.cats li::before{content:"";flex:none;width:22px;height:22px;margin-top:2px;border-radius:50%;background:var(--cactus) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/13px no-repeat}
+
+/* trailer */
+.trailer{background:var(--paper2);overflow:hidden}
+.trailer .grid{display:grid;gap:34px;align-items:center}
+.stack{position:relative;padding-bottom:22%}
+.stack .a{border-radius:28px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:1094/765}
+.stack .a img,.stack .b img{width:100%;height:100%;object-fit:cover}
+.stack .b{position:absolute;right:-4px;bottom:0;width:52%;aspect-ratio:1/1;border-radius:24px;overflow:hidden;border:6px solid var(--paper2);box-shadow:var(--shadow)}
+.stack .b img{object-position:62% 40%}
+.steps{margin-top:26px;display:grid;gap:14px;counter-reset:s}
+.step{display:flex;gap:16px;align-items:flex-start;background:#fff;border-radius:18px;padding:16px 18px;box-shadow:0 10px 30px -22px rgba(46,22,70,.5)}
+.step::before{counter-increment:s;content:counter(s);flex:none;width:36px;height:36px;border-radius:12px;background:var(--ink);color:#ffd9a0;display:grid;place-items:center;font-family:var(--head);font-weight:800;font-size:17px}
+.step b{display:block;font-family:var(--head);font-size:18px;line-height:1.25}
+.step span{font-size:15px;color:var(--ink2)}
+
+/* gallery */
+.gallery{background:var(--ink);color:#fff;overflow:hidden}
+.gallery .kicker{color:#ffb86b}
+.gallery .lead{color:#d8cfe3}
+.holly{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-size:14px;font-weight:600;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);padding:8px 14px;border-radius:999px}
+.holly i{display:inline-block;width:10px;height:10px;border-radius:50%;background:#d94040;box-shadow:12px 0 0 #3e8a4f}
+.holly span{margin-left:14px}
+.tiles{margin-top:34px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tile{position:relative;border-radius:20px;overflow:hidden;cursor:zoom-in;background:#2a2333;aspect-ratio:3/4;border:0;padding:0;color:#fff;text-align:left;font:inherit}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.tile:hover img{transform:scale(1.04)}
+.tile figcaption,.tile .cap{position:absolute;left:0;right:0;bottom:0;padding:34px 12px 11px;font-size:13px;font-weight:600;line-height:1.3;background:linear-gradient(180deg,transparent,rgba(20,10,30,.85))}
+.tile .cap small{display:block;font-weight:500;opacity:.75;font-size:11.5px}
+.tile.wide{grid-column:span 2;aspect-ratio:16/10}
+.tile.big{grid-column:span 2;aspect-ratio:1/1.05}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:90;background:rgba(14,8,22,.92);display:none;align-items:center;justify-content:center;padding:24px;flex-direction:column;gap:14px}
+.lb.on{display:flex}
+.lb img{max-width:min(900px,100%);max-height:78vh;border-radius:18px;object-fit:contain}
+.lb p{color:#fff;font-weight:600;text-align:center}
+.lb button{position:absolute;top:16px;right:16px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--ink);font-size:24px;cursor:pointer;line-height:1}
+
+/* reviews */
+.reviews{background:var(--paper)}
+.qgrid{margin-top:34px;display:grid;gap:18px}
+.q{position:relative;background:#fff;border-radius:26px;padding:30px 26px 26px;box-shadow:var(--shadow);overflow:hidden}
+.q::before{content:"";position:absolute;inset:0 0 auto 0;height:6px;background:var(--sunset)}
+.q .mark{font-family:var(--head);font-size:70px;line-height:.6;color:var(--pink);opacity:.9;display:block;height:30px}
+.q blockquote{font-family:var(--head);font-weight:600;font-size:clamp(22px,5.6vw,27px);line-height:1.25;letter-spacing:-.015em;margin-top:6px}
+.q cite{display:flex;align-items:center;gap:10px;margin-top:18px;font-style:normal;font-weight:700;font-size:15px}
+.q cite i{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--paper2);color:var(--plum);font-style:normal;font-family:var(--head);font-weight:800}
+.q cite small{display:block;font-weight:500;color:var(--ink2);font-size:13px}
+
+/* builder */
+.book{background:linear-gradient(180deg,#2a1840 0%,#3b1f5c 100%);color:#fff;overflow:hidden}
+.book::before{content:"";position:absolute;inset:auto -10% -40% -10%;height:70%;background:radial-gradient(60% 60% at 50% 100%,rgba(242,134,46,.55),rgba(226,80,140,.25) 50%,transparent 75%);pointer-events:none}
+.book .wrap{position:relative}
+.book .kicker{color:#ffb86b}
+.book .lead{color:#e3d8ee}
+.bgrid{margin-top:34px;display:grid;gap:22px;align-items:start}
+.bgrid>*{min-width:0}
+.panel{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:26px;padding:22px}
+.lbl{display:block;font-weight:700;font-size:14px;letter-spacing:.04em;text-transform:uppercase;color:#ffd9a0;margin:0 0 10px}
+.pets{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:22px}
+.pet{background:#fff;color:var(--ink);border-radius:20px;padding:16px 8px;text-align:center;min-width:0}
+.pet .em{font-size:30px;line-height:1}
+.pet b{display:block;font-family:var(--head);font-size:18px;margin:6px 0 10px}
+.ctr{display:flex;align-items:center;justify-content:center;gap:8px}
+.ctr button{width:38px;height:38px;border-radius:50%;border:0;background:var(--paper2);color:var(--plum);font-size:22px;font-weight:700;cursor:pointer;line-height:1}
+.ctr button:hover{background:#ead9f7}
+.ctr output{font-family:var(--head);font-weight:800;font-size:24px;min-width:22px}
+.field{margin-bottom:16px}
+.field input,.field textarea{width:100%;border-radius:14px;border:1.5px solid rgba(255,255,255,.22);background:rgba(255,255,255,.95);color:var(--ink);font:500 16px var(--body);padding:13px 14px;outline:none}
+.field input:focus,.field textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(247,184,68,.35)}
+.field textarea{min-height:84px;resize:vertical}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid rgba(255,255,255,.3);background:transparent;color:#fff;border-radius:999px;padding:9px 14px;font:600 14.5px var(--body);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.ticket{background:var(--paper);color:var(--ink);border-radius:26px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
+.ticket .top{background:var(--sunset);padding:18px 20px;display:flex;align-items:center;gap:12px;color:#fff}
+.ticket .top img{width:52px;height:52px;border-radius:50%;box-shadow:0 0 0 3px #fff}
+.ticket .top b{font-family:var(--head);font-size:19px;display:block;line-height:1.15}
+.ticket .top small{font-size:13px;opacity:.92}
+.ticket .body{padding:20px;display:grid;gap:12px}
+.row{display:flex;justify-content:space-between;gap:16px;border-bottom:1px dashed rgba(74,42,122,.2);padding-bottom:12px;font-size:15px}
+.row:last-of-type{border-bottom:0}
+.row span{color:var(--ink2)}
+.row b{text-align:right;font-weight:700;max-width:62%;overflow-wrap:anywhere}
+.ticket .actions{padding:0 20px 20px;display:grid;gap:10px}
+.ticket .actions .btn{width:100%}
+.ticket .fine{font-size:13px;color:var(--ink2);text-align:center;padding:0 20px 20px}
+
+/* contact / footer */
+.contact{background:var(--white);text-align:center}
+.contact img.logo{width:150px;height:150px;border-radius:50%;margin:0 auto 20px;box-shadow:0 18px 40px -20px rgba(46,22,70,.5)}
+.contact .phone{display:block;font-family:var(--head);font-weight:800;font-size:clamp(36px,10vw,64px);letter-spacing:-.03em;text-decoration:none;margin:14px 0 6px;background:var(--sunset);-webkit-background-clip:text;background-clip:text;color:transparent}
+.contact p{color:var(--ink2)}
+.contact .cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:26px}
+.fb{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:var(--plum);margin-top:20px;font-size:15px}
+footer{background:var(--ink);color:#cfc5db;padding:34px 0 40px;font-size:14px}
+footer .wrap{display:flex;flex-direction:column;gap:10px;align-items:center;text-align:center}
+footer b{color:#fff;font-family:var(--head);font-size:17px}
+footer a{color:#ffd9a0}
+
+/* dialog */
+dialog{border:0;border-radius:24px;padding:0;max-width:min(420px,calc(100% - 32px));width:100%;box-shadow:0 40px 90px -30px rgba(0,0,0,.6)}
+dialog::backdrop{background:rgba(20,10,30,.6)}
+.dlg{padding:28px 24px 24px;text-align:center}
+.dlg .em{font-size:38px}
+.dlg h3{font-size:24px;margin:8px 0 8px}
+.dlg p{color:var(--ink2);font-size:15.5px}
+.dlg .btn{margin-top:18px;width:100%}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+@media (min-width:700px){
+  .strip .wrap{grid-template-columns:repeat(3,1fr);gap:28px}
+  .pill{border-bottom:0;padding:26px 0}
+  .tiles{grid-template-columns:repeat(4,1fr);grid-auto-rows:clamp(220px,24vw,280px)}
+  .tile,.tile.wide{grid-column:span 1;aspect-ratio:auto}
+  .tile.big{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+  .tile.wide{grid-column:span 2}
+  .qgrid{grid-template-columns:1fr 1fr}
+}
+@media (min-width:960px){
+  .navlinks{display:flex}
+  .sec{padding:120px 0}
+  .hero{min-height:760px;align-items:center;background:var(--sunset)}
+  .hero-photo{left:auto;width:54%;object-position:50% 30%}
+  .hero::after{background:linear-gradient(90deg,rgba(40,18,66,.0) 0%,rgba(40,18,66,0) 46%,rgba(40,18,66,.0) 100%)}
+  .hero-in{padding:80px 0}
+  .hero-in .wrap>div{max-width:500px}
+  .hero h1{font-size:80px}
+  .hero .cta .btn{flex:0 0 auto}
+  .hero-glow{position:absolute;inset:0;width:46%;background:radial-gradient(80% 60% at 20% 90%,rgba(247,184,68,.45),transparent 70%);z-index:1}
+  .cats .grid{grid-template-columns:1.05fr 1fr;gap:72px}
+  .trailer .grid{grid-template-columns:1fr 1.05fr;gap:72px}
+  .trailer .copy{order:-1}
+  .bgrid{grid-template-columns:1.1fr .9fr;gap:34px}
+  .ticket{position:sticky;top:96px}
+}
+</style>
+<script src="/rf-track.js" defer></script>
+<script src="/rf-interest.js" defer></script>
+</head>
+<body>
+
+<div class="ribbon">Free preview built for Embie's Pet Grooming LLC by Revenue Fuel · Not live yet</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Embie's Pet Grooming home">
+      <img src="assets/logo.jpg" alt="Embie's Pet Grooming logo">
+      <span><b>Embie's Pet Grooming</b><small>Mobile · Tucson, AZ</small></span>
+    </a>
+    <nav class="navlinks" aria-label="Sections">
+      <a href="#cats">Cats</a><a href="#trailer">The trailer</a><a href="#grooms">Recent grooms</a><a href="#request">Request a groom</a>
+    </nav>
+    <a class="btn btn-call btn-sm" href="tel:5205481666" aria-label="Call Embie's Pet Grooming">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Call
+    </a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <img class="hero-photo" src="assets/doodle-1.jpg" alt="A freshly groomed doodle sitting and smiling inside the Embie's Pet Grooming trailer" fetchpriority="high">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="hero-in">
+    <div class="wrap"><div>
+      <span class="eyebrow"><i></i>Mobile cat &amp; dog grooming · Tucson</span>
+      <h1><span class="script">Embie's</span>Pet Grooming</h1>
+      <p class="promise">The grooming salon pulls up at your home, for cats and dogs alike.</p>
+      <div class="cta">
+        <a class="btn btn-call" href="tel:5205481666"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Call (520) 548-1666</a>
+        <a class="btn btn-ghost" href="#request">Request a groom</a>
+      </div>
+      <div class="cfmg"><span class="badge">CFMG</span><span>Cat grooming by a Certified Feline Master Groomer</span></div>
+    </div></div>
+  </div>
+</section>
+
+<section class="strip" aria-label="At a glance">
+  <div class="wrap">
+    <div class="pill"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h11v8H3zM14 11h4l3 3v2h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg></span><div><b>We come to you</b><span>A mobile grooming trailer, right at your home</span></div></div>
+    <div class="pill"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4l3 4h8l3-4v9a7 7 0 0 1-14 0z"/><path d="M9.5 13h.01M14.5 13h.01M11 16h2"/></svg></span><div><b>Cats, done right</b><span>Certified Feline Master Groomer (CFMG)</span></div></div>
+    <div class="pill"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="9" r="2"/><circle cx="10" cy="5" r="2"/><circle cx="14" cy="5" r="2"/><circle cx="18" cy="9" r="2"/><path d="M12 11c-3 0-5.5 4-5.5 6.2 0 1.6 1.4 2.3 2.9 2.3 1.2 0 1.7-.5 2.6-.5s1.4.5 2.6.5c1.5 0 2.9-.7 2.9-2.3C17.5 15 15 11 12 11z"/></svg></span><div><b>Dogs, too</b><span>From doodles to Pomeranians</span></div></div>
+  </div>
+</section>
+
+<section class="sec cats" id="cats">
+  <div class="wrap grid">
+    <div class="cat-photo reveal">
+      <img src="assets/cat-orange.jpg" alt="An orange long-haired cat relaxing on the grooming table" loading="lazy">
+      <span class="tag">Fresh from the table</span>
+    </div>
+    <div class="reveal">
+      <span class="kicker">Cats welcome here</span>
+      <h2>Cats aren't an afterthought. They're the specialty.</h2>
+      <p class="lead">Plenty of groomers will take a cat. Embie's is run by a Certified Feline Master Groomer, and the grooming happens right outside your door.</p>
+      <div class="cert">
+        <span class="seal">CFMG</span>
+        <div><b>Certified Feline Master Groomer</b><span>Cat grooming in Tucson, Arizona</span></div>
+      </div>
+      <ul>
+        <li>No carrier-to-car-to-salon trip across town</li>
+        <li>Your cat stays close to home the whole time</li>
+        <li>Cats and dogs both welcome, from one Tucson groomer</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec trailer" id="trailer">
+  <div class="wrap grid">
+    <div class="stack reveal">
+      <div class="a"><img src="assets/trailer.jpg" alt="The white Embie's Pet Grooming trailer with its desert-sunset paw logo" loading="lazy" style="object-position:30% 50%"></div>
+      <div class="b"><img src="assets/doodle-2.jpg" alt="A doodle standing on the grooming table inside the trailer" loading="lazy"></div>
+    </div>
+    <div class="copy reveal">
+      <span class="kicker">Your driveway, our grooming room</span>
+      <h2>The whole salon rolls up to your home.</h2>
+      <p class="lead">Look for the white trailer with the desert-sunset paw. Inside: a grooming table, a dryer and a tether to keep wigglers safe.</p>
+      <div class="steps">
+        <div class="step"><div><b>Call or send a request</b><span>Tell us who's coming: cat, dog, or the whole crew.</span></div></div>
+        <div class="step"><div><b>The trailer pulls up</b><span>Your pet is groomed right outside, no drive across Tucson.</span></div></div>
+        <div class="step"><div><b>Back through the front door</b><span>Clean, fluffy and ready for the couch.</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec gallery" id="grooms">
+  <div class="wrap">
+    <span class="kicker">Fresh off the table</span>
+    <h2>Holiday grooms, bow ties included.</h2>
+    <p class="lead">Recent clients from the trailer: snowflake ties, holiday bow ties and one very good wiggle worm.</p>
+    <span class="holly"><i></i><span>Holiday bow-tie season</span></span>
+    <div class="tiles">
+      <button class="tile big" data-full="assets/shihtzu-bowtie.jpg" data-cap="Holiday bow tie on a happy wiggle worm"><img src="assets/shihtzu-bowtie.jpg" alt="Shih Tzu in a holiday bow tie on the grooming table" loading="lazy" style="object-position:50% 40%"><span class="cap">Holiday bow tie<small>Shih Tzu</small></span></button>
+      <button class="tile" data-full="assets/pomeranian.jpg" data-cap="Snowflake tie season"><img src="assets/pomeranian.jpg" alt="White Pomeranian wearing a green snowflake tie" loading="lazy" style="object-position:50% 30%"><span class="cap">Snowflake tie<small>Pomeranian</small></span></button>
+      <button class="tile" data-full="assets/poodlemix-red.jpg" data-cap="Teddy-bear face, red floral collar"><img src="assets/poodlemix-red.jpg" alt="Poodle mix with a red floral collar on the grooming table" loading="lazy" style="object-position:50% 35%"><span class="cap">Red floral collar<small>Poodle mix</small></span></button>
+      <button class="tile wide cat" data-full="assets/cat-orange.jpg" data-cap="Feline grooming, completely relaxed"><img src="assets/cat-orange.jpg" alt="Orange cat relaxing on the grooming table" loading="lazy" style="object-position:45% 55%"><span class="cap">Totally relaxed<small>Cat groom</small></span></button>
+      <button class="tile" data-full="assets/doodle-1.jpg" data-cap="All smiles after a doodle groom"><img src="assets/doodle-1.jpg" alt="Smiling doodle after a groom" loading="lazy" style="object-position:50% 30%"><span class="cap">All smiles<small>Doodle</small></span></button>
+      <button class="tile" data-full="assets/doodle-2.jpg" data-cap="Standing tall in the trailer"><img src="assets/doodle-2.jpg" alt="Doodle standing on the grooming table in the trailer" loading="lazy" style="object-position:62% 45%"><span class="cap">Standing tall<small>Doodle</small></span></button>
+      <button class="tile wide" data-full="assets/trailer.jpg" data-cap="The Embie's trailer, ready to roll"><img src="assets/trailer.jpg" alt="The Embie's Pet Grooming trailer, parked and ready" loading="lazy" style="object-position:35% 55%"><span class="cap">The grooming trailer<small>Mobile salon</small></span></button>
+    </div>
+  </div>
+</section>
+
+<section class="sec reviews" id="reviews">
+  <div class="wrap">
+    <span class="kicker">From Tucson pet parents</span>
+    <h2>"So convenient." Their words, not ours.</h2>
+    <div class="qgrid">
+      <figure class="q reveal">
+        <span class="mark" aria-hidden="true">&ldquo;</span>
+        <blockquote>Ember did an amazing job on my hyper duo. They smell and look fantastic!</blockquote>
+        <cite><i>C</i><span>Candica O.<small>Review on Facebook</small></span></cite>
+      </figure>
+      <figure class="q reveal">
+        <span class="mark" aria-hidden="true">&ldquo;</span>
+        <blockquote>Thank you ember!! Someday he will enjoy getting pampered. The side eye is real with him!</blockquote>
+        <cite><i>M</i><span>Megan A.<small>Review on Facebook</small></span></cite>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec book" id="request">
+  <div class="wrap">
+    <span class="kicker">Plan the visit</span>
+    <h2>Who's getting groomed?</h2>
+    <p class="lead">Build your request in a few taps. It's ready to send, or just call.</p>
+    <div class="bgrid">
+      <form class="panel" id="builder" novalidate>
+        <span class="lbl">Who's coming to the trailer?</span>
+        <div class="pets">
+          <div class="pet"><div class="em" aria-hidden="true">🐈</div><b>Cats</b><div class="ctr"><button type="button" data-k="cats" data-d="-1" aria-label="One fewer cat">−</button><output id="n-cats">0</output><button type="button" data-k="cats" data-d="1" aria-label="One more cat">+</button></div></div>
+          <div class="pet"><div class="em" aria-hidden="true">🐕</div><b>Dogs</b><div class="ctr"><button type="button" data-k="dogs" data-d="-1" aria-label="One fewer dog">−</button><output id="n-dogs">1</output><button type="button" data-k="dogs" data-d="1" aria-label="One more dog">+</button></div></div>
+        </div>
+        <div class="field"><label class="lbl" for="names">Their names</label><input id="names" placeholder="e.g. Biscuit and Pepper" autocomplete="off"></div>
+        <div class="field">
+          <span class="lbl">Temperament</span>
+          <div class="chips" id="moods">
+            <button type="button" class="chip" aria-pressed="false">Easygoing</button>
+            <button type="button" class="chip" aria-pressed="false">Wiggle worm</button>
+            <button type="button" class="chip" aria-pressed="false">Gives side eye</button>
+            <button type="button" class="chip" aria-pressed="false">Nervous</button>
+          </div>
+        </div>
+        <div class="field"><label class="lbl" for="where">Where in Tucson?</label><input id="where" placeholder="Neighborhood or cross streets" autocomplete="off"></div>
+        <div class="field"><label class="lbl" for="you">Your name &amp; phone</label><input id="you" placeholder="So Ember can call you back" autocomplete="off"></div>
+        <div class="field" style="margin-bottom:0"><label class="lbl" for="notes">Anything else?</label><textarea id="notes" placeholder="Mats, nails, the look you'd like..."></textarea></div>
+      </form>
+
+      <div class="ticket" aria-live="polite">
+        <div class="top"><img src="assets/logo.jpg" alt=""><div><b>Grooming request</b><small>Embie's Pet Grooming · Tucson</small></div></div>
+        <div class="body">
+          <div class="row"><span>Pets</span><b id="t-pets">1 dog</b></div>
+          <div class="row"><span>Names</span><b id="t-names">Not added yet</b></div>
+          <div class="row"><span>Temperament</span><b id="t-mood">Not picked yet</b></div>
+          <div class="row"><span>Where</span><b id="t-where">Tucson, AZ</b></div>
+          <div class="row"><span>Groomer</span><b id="t-groomer">Mobile, at your home</b></div>
+        </div>
+        <div class="actions">
+          <button class="btn btn-call" id="send" type="button">Send my request</button>
+          <a class="btn btn-dark" href="tel:5205481666">Or call (520) 548-1666</a>
+        </div>
+        <p class="fine">Ask about pricing when you call.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec contact" id="contact">
+  <div class="wrap">
+    <img class="logo" src="assets/logo.jpg" alt="Embie's Pet Grooming logo with a desert-sunset paw print" loading="lazy">
+    <span class="kicker">Mobile cat &amp; dog grooming</span>
+    <h2>Ready for a fresh groom?</h2>
+    <a class="phone" href="tel:5205481666">(520) 548-1666</a>
+    <p>Embie's Pet Grooming LLC · Tucson, AZ</p>
+    <div class="cta">
+      <a class="btn btn-call" href="tel:5205481666">Call now</a>
+      <a class="btn btn-dark" href="#request">Request a groom</a>
+    </div>
+    <a class="fb" href="https://www.facebook.com/emberconroy/" target="_blank" rel="noopener">See more grooms on Facebook →</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>Embie's Pet Grooming LLC</b>
+    <span>Mobile grooming for cats and dogs · Tucson, AZ · <a href="tel:5205481666">(520) 548-1666</a></span>
+    <span>© 2026 Embie's Pet Grooming LLC</span>
+    <a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a>
+  </div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo"><button type="button" aria-label="Close">×</button><img alt=""><p></p></div>
+
+<dialog id="dlg">
+  <div class="dlg">
+    <div class="em" aria-hidden="true">🐾</div>
+    <h3>This is a preview</h3>
+    <p>Once the site is live, this request goes straight to Embie's Pet Grooming. For now, nothing was sent. Call <a href="tel:5205481666">(520) 548-1666</a> to book.</p>
+    <button class="btn btn-call" type="button" id="dlg-close">Got it</button>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  var n={cats:0,dogs:1};
+  var $=function(id){return document.getElementById(id)};
+  function plural(c,w){return c+' '+w+(c===1?'':'s')}
+  function render(){
+    $('n-cats').textContent=n.cats;$('n-dogs').textContent=n.dogs;
+    var parts=[];if(n.cats)parts.push(plural(n.cats,'cat'));if(n.dogs)parts.push(plural(n.dogs,'dog'));
+    $('t-pets').textContent=parts.length?parts.join(' + '):'Pick at least one';
+    $('t-groomer').textContent=n.cats?'CFMG cat groomer, at your home':'Mobile, at your home';
+    var nm=$('names').value.trim();$('t-names').textContent=nm||'Not added yet';
+    var w=$('where').value.trim();$('t-where').textContent=w?w+', Tucson':'Tucson, AZ';
+    var m=[].slice.call(document.querySelectorAll('#moods .chip[aria-pressed="true"]')).map(function(b){return b.textContent});
+    $('t-mood').textContent=m.length?m.join(', '):'Not picked yet';
+  }
+  document.querySelectorAll('.ctr button').forEach(function(b){b.addEventListener('click',function(){var k=b.dataset.k;n[k]=Math.max(0,Math.min(6,n[k]+(+b.dataset.d)));render()})});
+  document.querySelectorAll('#moods .chip').forEach(function(b){b.addEventListener('click',function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');render()})});
+  ['names','where'].forEach(function(id){$(id).addEventListener('input',render)});
+  var dlg=$('dlg');
+  $('send').addEventListener('click',function(){if(dlg.showModal)dlg.showModal();else alert('This is a preview. Nothing was sent.')});
+  $('dlg-close').addEventListener('click',function(){dlg.close()});
+  $('builder').addEventListener('submit',function(e){e.preventDefault()});
+  render();
+  // lightbox
+  var lb=$('lb'),li=lb.querySelector('img'),lp=lb.querySelector('p');
+  document.querySelectorAll('.tile').forEach(function(t){t.addEventListener('click',function(){li.src=t.dataset.full;li.alt=t.querySelector('img').alt;lp.textContent=t.dataset.cap;lb.classList.add('on')})});
+  lb.addEventListener('click',function(e){if(e.target!==li)lb.classList.remove('on')});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('on')});
+  // reveal
+  var els=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+    els.forEach(function(e){io.observe(e)});
+  } else els.forEach(function(e){e.classList.add('in')});
+})();
+</script>
+</body>
+</html>

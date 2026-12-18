@@ -1,0 +1,19 @@
+Firedup Detailing preview — image credits
+
+REAL (Firedup Detailing's own Facebook Page, facebook.com/profile.php?id=61555833126315, Nov 1 2026 post; saved 2026-12-18) — owner's photos; confirm use with the owner before launch:
+  assets/mazda-before.jpg    Grey Mazda CX-30 front end before the detail (777x586). Process stage 1.
+  assets/mazda-foam.jpg      Same car covered in wash foam, red fall trees (582x781). Mobile hero, desktop hero card, process stage 2, og.jpg.
+  assets/wheel-foam.jpg      Foamed wheel and tire with a fallen leaf (582x781). Process stage 3.
+  assets/mazda-finished.jpg  Rear three-quarter after the detail (626x744; top trimmed earlier to remove a house number). Process stage 4 + About photo.
+  Logo: not reproduced. Flame badge + "FIREDUP / Detailing" wordmark drawn in HTML/SVG in their black/red/white.
+
+STOCK (Unsplash License, https://unsplash.com/license) — mood only, NOT Firedup's work, no other company names/logos visible:
+  assets/fire.jpg    Close-up of flames and sparks on black — Nadiia Ploshchenko
+                     https://unsplash.com/photos/a-close-up-of-a-fire-on-a-black-background-9f-mhJLIljA  (images.unsplash.com/photo-1682784106024-abd726acba13)
+                     Desktop hero background (darkened) and og.jpg left side.
+  assets/drops.jpg   Rain drops on a dark car roof, traffic bokeh — Edi Libedinsky
+                     https://unsplash.com/photos/close-up-photography-of-black-cars-roof--_4kUtIWlGA  (images.unsplash.com/photo-1529411844088-dea48a01eaed)
+                     "Salt season is here" band background (darkened).
+
+GENERATED
+  assets/og.jpg      1200x630 share image: fire.jpg + mazda-foam.jpg with "FIREDUP Detailing / Auto detailing · Erie, PA / (814) 566-1657" (Arial Black), built with Pillow.

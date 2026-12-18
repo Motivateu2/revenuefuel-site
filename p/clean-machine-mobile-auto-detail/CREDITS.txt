@@ -1,0 +1,7 @@
+All photos are the business's own, saved from the Clean Machine Mobile Auto Detail Facebook Page (https://www.facebook.com/cleanmachineshine/), Dec 2026:
+- assets/tundra.jpg - silver Toyota Tundra after detail (Dec 15 post); Clean Machine truck in background
+- assets/jeep-exterior.jpg, assets/jeep-interior.jpg, assets/front-interior.jpg - black Jeep Grand Cherokee full detail (Dec 8 post)
+- assets/mat-1.jpg, assets/mat-2.jpg - Nissan Armada carpet mats, "Refresh in progress!" (Dec 17 post)
+- assets/owner.jpg - owner profile photo in front of the lettered truck (cropped from the Page's 320px avatar)
+- assets/og.jpg - made from tundra.jpg with the business name set on it
+No stock photos used. Fonts: Archivo, Inter, Yellowtail (Google Fonts, OFL).

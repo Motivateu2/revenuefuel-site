@@ -1,0 +1,14 @@
+Optimum Detailing preview: image credits
+
+Their own photos (from the Optimum Detailing Facebook Page, post of Dec 17 2026: https://www.facebook.com/OptimumDetailingServices/), saved by Revenue Fuel to desk/photos/optimum-detailing/:
+- assets/ferrari-front.jpg: matte red sports car, front three-quarter
+- assets/ferrari-rear.jpg: matte red sports car, rear (licence plate blurred)
+- assets/bmw-x3.jpg: black SUV in driveway (licence plate blurred)
+- assets/mazda-exterior.jpg: green SUV, exterior
+- assets/mazda-dash.jpg: front cabin, two-tone leather
+- assets/mazda-rear-seats.jpg: rear bench and mats
+- assets/og.jpg: 1200x630 share image composed from ferrari-front.jpg and mazda-rear-seats.jpg with the business name set in type
+
+No stock photography used.
+Wordmark: "Optimum detailing" set in Yellowtail (Google Fonts) with a hand-drawn red swoosh SVG inspired by their logo; the original logo file was not used (160px, too small).
+Fonts: Archivo, Inter, Yellowtail (Google Fonts, OFL).

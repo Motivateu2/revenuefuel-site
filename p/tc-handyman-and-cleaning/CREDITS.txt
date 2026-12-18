@@ -1,0 +1,13 @@
+All photos are the business's own, saved from the T & C Handyman and Cleaning service Facebook Page
+(https://www.facebook.com/tchandyclean/, post of Nov 3 2026), via ~/revenue-fuel/website-ads/desk/photos/tc-handyman-and-cleaning/.
+No stock images are used.
+
+assets/island.jpg    - butcher-block-island.jpg, bottom crop (removes a chair edge)
+assets/kitchen.jpg   - kitchen-island-wide.jpg, cropped (left side with a team-logo fridge magnet and most of the ceiling removed)
+assets/tub.jpg       - tub-surround.jpg, uncropped
+assets/vanity.jpg    - vanity.jpg, cropped (plunger and toilet edge removed)
+assets/shelves.jpg   - linen-shelves.jpg, uncropped
+assets/og.jpg        - 1200x630 share image composed from island.jpg + tub.jpg with the business name set in Arial Black
+
+Monogram "TC" badge on the page is drawn in CSS text, not their logo file.
+Fonts: Archivo, Inter, JetBrains Mono (Google Fonts, OFL).

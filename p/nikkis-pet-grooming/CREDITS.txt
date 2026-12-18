@@ -1,0 +1,15 @@
+Nikki's Pet Grooming preview: image credits
+
+All photos are the business's own, saved from Nikki's Pet Grooming's Facebook Page
+(https://www.facebook.com/p/Nikkis-Pet-Grooming-61574453344644/), gathered 2026-12-17:
+
+assets/cupcake-before.jpg  "Before and after of sweet Cupcake!!" post, Dec 7 (before; trimmed 3px each side to match the after frame)
+assets/cupcake-after.jpg   same post, Dec 7 (after)
+assets/shihtzu.jpg         "Sweet babies got all freshened up!" post, Nov 3
+assets/doodle.jpg          same post, Nov 3
+assets/aussie.jpg          same post, Nov 3 (cropped to remove Facebook UI icons)
+assets/cocker.jpg          Aug 13 post
+assets/og.jpg              1200x630 share image made from shihtzu.jpg + business name/phone (Avenir Next)
+
+No stock photography is used. The Page's profile picture (stock-looking) was deliberately not used.
+Map in the "area" section is a hand-drawn SVG illustration, not a real map.

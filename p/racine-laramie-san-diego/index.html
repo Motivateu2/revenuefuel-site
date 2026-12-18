@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Racine &amp; Laramie Tobacconist · San Diego's First Cigar Store · Old Town San Diego</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Family-owned tobacconist in Old Town San Diego State Historic Park: cigars, pipes, pipe tobacco and house blends.">
+<meta property="og:title" content="Racine &amp; Laramie Tobacconist · Cigar Shop · San Diego, CA">
+<meta property="og:description" content="San Diego's first cigar store, family owned and operated in Old Town San Diego State Historic Park.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/racine-laramie-san-diego/">
+<meta property="og:image" content="https://revenuefuel.ai/p/racine-laramie-san-diego/assets/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rye&family=Zilla+Slab:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --adobe:#F4ECDD; --adobe2:#EADDC6; --paper:#FBF7EF;
+  --ink:#2B1A12; --tobacco:#3B2418; --tobacco2:#4E3122;
+  --red:#A63A2B; --red2:#C24A37; --brass:#B98A3E; --muted:#6C5646;
+  --line:rgba(59,36,24,.16);
+  --shadow:0 14px 36px -18px rgba(43,26,18,.45);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--adobe);color:var(--ink);font:400 16px/1.6 "Work Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;padding-bottom:76px}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Zilla Slab",Georgia,serif;line-height:1.08;margin:0;text-wrap:balance;color:var(--tobacco)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.eyebrow{font:600 12px/1 "Work Sans",sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 22px;border-radius:999px;font:600 16px/1 "Work Sans",sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 10px 24px -12px rgba(166,58,43,.9)}
+.btn-red:hover{background:var(--red2)}
+.btn-line{background:transparent;color:var(--tobacco);border:1.5px solid var(--tobacco)}
+.btn svg{width:19px;height:19px;flex:none}
+
+/* ribbon */
+.ribbon{background:var(--tobacco);color:#F4ECDD;font-size:12.5px;text-align:center;padding:8px 14px;letter-spacing:.02em}
+
+/* header */
+header.top{background:var(--paper);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:12px}
+.mark{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+.mark b{font:400 21px/1 "Rye",Georgia,serif;color:var(--red);letter-spacing:.01em}
+.mark span{font:600 10.5px/1 "Work Sans",sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--tobacco);margin-top:6px}
+nav.links{display:none;gap:26px;font-weight:500;font-size:15px}
+nav.links a{text-decoration:none;color:var(--tobacco)}
+nav.links a:hover{color:var(--red)}
+.top-call{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;color:var(--red);font-size:15px;white-space:nowrap}
+.top-call svg{width:18px;height:18px}
+
+/* hero */
+.hero{padding:26px 0 36px;position:relative;overflow:hidden}
+.hero .grid{display:grid;gap:26px}
+.poster{position:relative;border-radius:6px;background:var(--tobacco);padding:10px;box-shadow:var(--shadow)}
+.poster img{width:100%;height:auto;aspect-ratio:700/445;object-fit:cover;border-radius:3px;filter:saturate(1.04) contrast(1.03)}
+.poster .tag{position:absolute;left:22px;bottom:-14px;background:var(--brass);color:#2B1A12;font:600 12px/1 "Work Sans",sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:9px 13px;border-radius:3px}
+.hero h1{font-size:clamp(38px,9.6vw,66px);font-weight:700;letter-spacing:-.01em;margin:12px 0 14px}
+.hero h1 em{font-style:italic;font-weight:600;color:var(--red)}
+.hero p.lead{font-size:17.5px;color:var(--tobacco2);margin:0 0 20px;max-width:34ch}
+.status{display:inline-flex;align-items:center;gap:9px;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:500;margin-bottom:20px}
+.dot{width:9px;height:9px;border-radius:50%;background:#8a8a8a;flex:none}
+.dot.open{background:#2E8B57;box-shadow:0 0 0 4px rgba(46,139,87,.18)}
+.dot.closed{background:var(--red)}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.cta .btn{flex:1 1 220px}
+.perks{display:flex;flex-wrap:wrap;gap:8px 18px;margin:24px 0 0;padding:0;list-style:none;font-size:14px;color:var(--muted)}
+.perks li{display:flex;align-items:center;gap:7px}
+.perks li:before{content:"";width:6px;height:6px;background:var(--brass);transform:rotate(45deg)}
+
+/* section shell */
+section{padding:60px 0}
+.head{margin-bottom:28px}
+.head h2{font-size:clamp(30px,6.6vw,46px);font-weight:700;margin-top:10px}
+.head p{color:var(--muted);margin:12px 0 0;max-width:56ch}
+
+/* inside */
+.inside{background:var(--tobacco);color:#EFE3D0}
+.inside h2{color:#F7EEDF}
+.inside .eyebrow{color:#D9A85C}
+.inside .head p{color:#CDBBA4}
+.shots{display:grid;gap:14px;grid-template-columns:1fr 1fr}
+.shots figure{margin:0;border-radius:5px;overflow:hidden;background:#2a180f;position:relative}
+.shots figure:first-child{grid-column:1/-1}
+.shots img{width:100%;height:100%;aspect-ratio:61/40;object-fit:cover}
+.shots figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;font-size:13px;font-weight:500;color:#fff;background:linear-gradient(transparent,rgba(20,10,5,.78))}
+
+/* humidor */
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;margin-bottom:18px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;border:1.5px solid var(--tobacco);background:transparent;color:var(--tobacco);border-radius:999px;padding:10px 16px;font:600 14px/1 "Work Sans",sans-serif;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--tobacco);color:var(--adobe)}
+.finder{display:flex;align-items:center;gap:10px;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:0 14px;margin-bottom:16px}
+.finder input{flex:1;min-width:0;border:0;background:transparent;font:500 16px "Work Sans",sans-serif;padding:14px 0;color:var(--ink);outline:none}
+.finder svg{width:18px;height:18px;color:var(--muted);flex:none}
+.brands{display:flex;flex-wrap:wrap;gap:8px}
+.brands span{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:8px 12px;font-size:14.5px;font-weight:500}
+.brands .none{border:0;background:none;color:var(--muted);padding:6px 0}
+.cards{display:grid;gap:14px;grid-template-columns:1fr}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:grid;grid-template-columns:118px 1fr}
+.card img{width:118px;height:100%;min-height:118px;object-fit:cover;background:#fff}
+.card .b{padding:14px 14px 14px 16px}
+.card h3{font-size:20px;font-weight:700}
+.card .spec{font-size:12.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--red);margin:5px 0 6px}
+.card p{margin:0;font-size:14.5px;color:var(--tobacco2);line-height:1.5}
+.card.noimg{grid-template-columns:1fr}
+.pane[hidden]{display:none}
+.note{font-size:14px;color:var(--muted);margin-top:16px}
+.note a{color:var(--red);font-weight:600}
+
+/* people */
+.people{background:var(--paper)}
+.crew{display:grid;gap:14px;grid-template-columns:1fr}
+.person{display:grid;grid-template-columns:96px 1fr;gap:16px;align-items:start;padding:16px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.person img{width:96px;height:96px!important;border-radius:50%;object-fit:cover;border:3px solid var(--adobe2)}
+.person h3{font-size:22px;font-weight:700}
+.person .role{font:600 11.5px/1 "Work Sans",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin:6px 0 8px}
+.person p{margin:0;font-size:14.5px;color:var(--tobacco2);line-height:1.5}
+
+/* story */
+.story .grid{display:grid;gap:28px}
+.story figure{margin:0;border-radius:6px;overflow:hidden;box-shadow:var(--shadow);background:var(--tobacco);padding:8px}
+.story figure img{border-radius:3px;width:100%;aspect-ratio:700/445;object-fit:cover}
+.story figcaption{color:#E7D7BF;font-size:13px;padding:8px 4px 2px}
+.story p{color:var(--tobacco2);margin:0 0 14px}
+.creds{display:grid;gap:10px;margin-top:20px}
+.cred{display:flex;gap:12px;align-items:flex-start;background:var(--paper);border-left:3px solid var(--brass);padding:12px 14px;border-radius:4px;font-size:14.5px}
+.cred b{font-family:"Zilla Slab",serif;font-size:17px;color:var(--tobacco);display:block}
+
+/* ship */
+.ship{background:var(--red);color:#fff}
+.ship .eyebrow{color:#F5D7A8}
+.ship h2{color:#fff}
+.ship .head p{color:#F7E3DA}
+.ship .row{display:grid;gap:12px}
+.ship a.tile{display:block;text-decoration:none;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:10px;padding:16px 18px}
+.ship a.tile:hover{background:rgba(255,255,255,.16)}
+.ship .tile b{font-family:"Zilla Slab",serif;font-size:20px;display:block}
+.ship .tile span{font-size:14.5px;color:#F7E3DA}
+
+/* visit */
+.visit .grid{display:grid;gap:24px}
+.hours{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:8px 18px}
+.hours div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px dashed var(--line);font-size:15.5px}
+.hours div:last-child{border-bottom:0}
+.hours div.today{font-weight:600;color:var(--red)}
+.visit .place img{border-radius:10px;width:100%;aspect-ratio:741/495;object-fit:cover}
+.visit .place p{color:var(--tobacco2)}
+.ask{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px}
+.ask label{display:block;font-size:13px;font-weight:600;margin:12px 0 6px;color:var(--tobacco)}
+.ask input,.ask textarea{width:100%;border:1px solid var(--line);border-radius:8px;padding:12px;font:400 16px "Work Sans",sans-serif;background:#fff;color:var(--ink)}
+.ask textarea{min-height:90px;resize:vertical}
+.ask .btn{width:100%;margin-top:14px}
+
+footer{background:var(--tobacco);color:#D8C7AF;padding:40px 0 30px;font-size:14px}
+footer .mark b{color:#E9B36A}
+footer .mark span{color:#D8C7AF}
+footer .row{display:grid;gap:18px}
+footer a{color:#F4ECDD}
+footer .soc{display:flex;gap:16px;flex-wrap:wrap}
+footer .fine{border-top:1px solid rgba(255,255,255,.14);margin-top:24px;padding-top:16px;font-size:12.5px;color:#BCA88E;display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between}
+
+/* sticky bar */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:40;background:rgba(251,247,239,.97);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;gap:10px;backdrop-filter:blur(8px)}
+.bar .btn{flex:1;min-height:48px;font-size:15px;padding:0 12px}
+
+/* dialog */
+dialog{border:0;border-radius:14px;padding:24px;max-width:360px;width:calc(100% - 40px);background:var(--paper);color:var(--ink);box-shadow:0 30px 60px -20px rgba(0,0,0,.5)}
+dialog::backdrop{background:rgba(30,18,12,.55)}
+dialog h3{font-size:24px;margin-bottom:8px}
+dialog p{margin:0 0 16px;color:var(--tobacco2)}
+
+@media (min-width:720px){
+  .cards{grid-template-columns:1fr 1fr}
+  .crew{grid-template-columns:1fr 1fr}
+  .shots{grid-template-columns:2fr 1fr 1fr}
+  .shots figure:first-child{grid-column:auto;grid-row:span 1}
+  .ship .row{grid-template-columns:repeat(3,1fr)}
+}
+@media (min-width:960px){
+  body{padding-bottom:0}
+  .bar{display:none}
+  nav.links{display:flex}
+  .hero{padding:56px 0 70px}
+  .hero .grid{grid-template-columns:1.02fr 1fr;align-items:center;gap:56px}
+  .hero .copy{order:-1}
+  section{padding:84px 0}
+  .crew{grid-template-columns:repeat(3,1fr)}
+  .story .grid{max-width:820px}
+  .visit .grid{grid-template-columns:1fr 1fr 1fr;align-items:start}
+  footer .row{grid-template-columns:2fr 1fr 1fr}
+}
+@media (prefers-reduced-motion:no-preference){
+  .poster{animation:rise .8s ease both}
+  @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+}
+</style>
+<script src="/rf-track.js" defer></script>
+<script src="/rf-interest.js" defer></script>
+</head>
+<body>
+
+<div class="ribbon">Free preview built for Racine &amp; Laramie Tobacconist by Revenue Fuel · Not live yet</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="Racine and Laramie Tobacconist home"><b>Racine &amp; Laramie</b><span>Tobacconist</span></a>
+    <nav class="links" aria-label="Main">
+      <a href="#inside">The shop</a>
+      <a href="#humidor">Humidor</a>
+      <a href="#people">Our people</a>
+      <a href="#story">Our story</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="top-call" href="tel:+16192917833"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>619-291-7833</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap grid">
+    <div class="poster">
+      <img src="assets/adobe-storefront.jpg" alt="The Racine &amp; Laramie adobe storefront under the trees in Old Town San Diego State Historic Park" width="700" height="445">
+      <span class="tag">Old Town San Diego</span>
+    </div>
+    <div class="copy">
+      <div class="eyebrow">Family owned · Old Town San Diego State Historic Park</div>
+      <h1>San Diego's <em>first</em> cigar store.</h1>
+      <p class="lead">Cigars, pipes, pipe tobacco and our own house blends, with knowledgeable service, free parking and a beautiful park to smoke in.</p>
+      <div class="status" id="status"><span class="dot" id="statusDot"></span><span id="statusText">Open daily · see hours below</span></div>
+      <div class="cta">
+        <a class="btn btn-red" href="tel:+16192917833"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call 619-291-7833</a>
+        <a class="btn btn-line" href="https://www.google.com/maps/place/Racine+%26+Laramie+Tobacconist/@32.7539339,-117.1980983,18z/data=!4m5!3m4!1s0x80deaae7592de4d1:0x22763897f8547a7f!8m2!3d32.7542407!4d-117.1974707" target="_blank" rel="noopener">Get directions</a>
+      </div>
+      <ul class="perks">
+        <li>Free parking</li><li>WiFi</li><li>Indoor seating</li><li>We ship</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="inside" id="inside">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">Step inside</div>
+      <h2>An 1860s adobe, stocked like a frontier tobacconist.</h2>
+      <p>The building was reconstructed from archaeology, historic research and photographs, with the interior furnished and stocked as it may have been in that remote frontier Pacific port.</p>
+    </div>
+    <div class="shots">
+      <figure><img src="assets/cigar-room.jpg" alt="Cigar room shelves and counter" loading="lazy"><figcaption>The cigar room</figcaption></figure>
+      <figure><img src="assets/lounge.jpg" alt="Two men in period vests smoking cigars in red leather chairs" loading="lazy"><figcaption>The lounge</figcaption></figure>
+      <figure><img src="assets/porch-pipe.jpg" alt="A man in a western hat smoking a pipe" loading="lazy"><figcaption>Pipe smoke in Old Town</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="humidor">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">What's in the humidor</div>
+      <h2>Brands on the shelf, and blends you won't find anywhere else.</h2>
+      <p>We have a large selection of cigars, pipes, tobacco, humidors and related goods, plus exclusive products of our own. Call to place an order, or come in and see what is new.</p>
+    </div>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" aria-selected="true" data-pane="p-brands">Cigar brands</button>
+      <button class="tab" role="tab" aria-selected="false" data-pane="p-house">R&amp;L house cigars</button>
+      <button class="tab" role="tab" aria-selected="false" data-pane="p-pipe">House pipe blends</button>
+    </div>
+
+    <div class="pane" id="p-brands">
+      <label class="finder"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="brandSearch" type="search" placeholder="Is my brand here? Try Padron, Oliva, Tatuaje" aria-label="Search cigar brands"></label>
+      <div class="brands" id="brandList"></div>
+    </div>
+
+    <div class="pane" id="p-house" hidden>
+      <div class="cards">
+        <article class="card"><img src="assets/alcalde.jpg" alt="Open box of Racine &amp; Laramie Alcalde cigars" loading="lazy"><div class="b"><h3>Alcalde</h3><div class="spec">54 x 6 5/8" · Honduran puro</div><p>The Racine &amp; Laramie Alcalde, a Honduran puro.</p></div></article>
+        <article class="card"><img src="assets/gift-pack.jpg" alt="R&amp;L gift pack wood box with five cigars" loading="lazy"><div class="b"><h3>R&amp;L Gift Pack</h3><div class="spec">50 x 6 · Five toros</div><p>Five hand-rolled toros in your choice of maduro, habano or Ecuadorian Connecticut wrapper, in a presentation wood box.</p></div></article>
+        <article class="card"><img src="assets/premium-bundle.jpg" alt="R&amp;L premium cigar bundle" loading="lazy"><div class="b"><h3>R&amp;L Premium Bundles</h3><div class="spec">Bundles of 20</div><p>Custom-blended bundles: Dominican Connecticut or Dominican Maduro, in 6 x 54, 6.5 x 52 or 7 x 50.</p></div></article>
+        <article class="card"><img src="assets/barber-pole.jpg" alt="Barber Pole cigar with alternating wrappers" loading="lazy"><div class="b"><h3>Barber Pole</h3><div class="spec">Two wrappers</div><p>An alternating wrap of grade A Ecuadorian Connecticut and San Andrés maduro.</p></div></article>
+        <article class="card noimg"><div class="b"><h3>Golden Bull</h3><div class="spec">Dominican · Belicoso, Chupa, Corona, Double Robusto, Toro Gordo</div><p>Most sizes made with tobacco aged at least 6 years.</p></div></article>
+        <article class="card noimg"><div class="b"><h3>Black Bart · Ben Hayes · Emperor</h3><div class="spec">Honduran puros</div><p>Black Bart 50 x 4 3/4" maduro, Ben Hayes 44 x 6 1/2" colorado, and the 52 x 8" Emperor.</p></div></article>
+      </div>
+    </div>
+
+    <div class="pane" id="p-pipe" hidden>
+      <div class="cards">
+        <article class="card"><img src="assets/dr-charley.jpg" alt="Dr. Charley pipe tobacco" loading="lazy"><div class="b"><h3>Dr. Charley</h3><div class="spec">Our best seller</div><p>A plug cut burley blend, lightly flavored, that burns slowly and evenly to a white ash.</p></div></article>
+        <article class="card"><img src="assets/gramps-blend.jpg" alt="Gramp's Blend pipe tobacco" loading="lazy"><div class="b"><h3>Gramp's Blend</h3><div class="spec">A house favorite</div><p>Golden flue-cured and black Danish aromatic cavendish, with notes of pistachio and vanilla.</p></div></article>
+        <article class="card"><img src="assets/silver-dollar-flake.jpg" alt="Silver Dollar Flake pipe tobacco medallions" loading="lazy"><div class="b"><h3>Silver Dollar Flake</h3><div class="spec">Virginia · Perique</div><p>Flue-cured Virginias spiced with Louisiana Perique, rolled around black cavendish and sliced into medallions.</p></div></article>
+        <article class="card noimg"><div class="b"><h3>My Coffee</h3><div class="spec">A house favorite</div><p>A cavendish mixture with the aroma of dark chocolate and fresh coffee.</p></div></article>
+        <article class="card noimg"><div class="b"><h3>Bob's Blend</h3><div class="spec">Traditional cavendish</div><p>A newly reformulated version of our all-time best seller.</p></div></article>
+        <article class="card noimg"><div class="b"><h3>Burley English · Golden Bull · Admiralty Flake</h3><div class="spec">And more</div><p>Plus Altair, Cherry Mistique, Mild Cavendish, Senator, Sweet John, Virginia Best, Wine Cavendish, D. Boone and Tasty Flake.</p></div></article>
+      </div>
+      <p class="note">Come in with your pipe and try one of our custom blends. Available in 2 oz., 6 oz. and 16 oz.</p>
+    </div>
+    <p class="note">Looking for something special? We also carry limited-time items. <a href="tel:+16192917833">Call 619-291-7833</a></p>
+  </div>
+</section>
+
+<section class="people" id="people">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">Behind the counter</div>
+      <h2>The people you'll meet.</h2>
+      <p>A family owned and operated shop, staffed by people who are active in San Diego, from community planning boards to historical reenactment.</p>
+    </div>
+    <div class="crew">
+      <article class="person"><img src="assets/geoffrey.jpg" alt="Geoffrey" loading="lazy" width="96" height="96"><div><h3>Geoffrey</h3><div class="role">El Jefe</div><p>Rebuilt Racine and Laramie in the late 1960s. Active in community planning, can fix just about anything, and works as an actor of stage and screen. Likes Peterson pipes.</p></div></article>
+      <article class="person"><img src="assets/jeffrey.jpg" alt="Jeffrey" loading="lazy" width="96" height="96"><div><h3>Jeffrey</h3><div class="role">The sheriff</div><p>The sheriff is in town when retired Master Sergeant Lawing USMC is on the job.</p></div></article>
+      <article class="person"><img src="assets/joseph.jpg" alt="Joseph" loading="lazy" width="96" height="96"><div><h3>Joseph</h3><div class="role">Certified tobacconist</div><p>A steam-powered anachronist and graduate of Tobacconist University. Joe can play a mean game of laser tag.</p></div></article>
+      <article class="person"><img src="assets/josh.jpg" alt="Josh" loading="lazy" width="96" height="96"><div><h3>Josh</h3><div class="role">With the store since 2011</div><p>Likes traveling the world to learn about tobacco and new cigars.</p></div></article>
+      <article class="person"><img src="assets/michael.jpg" alt="Michael" loading="lazy" width="96" height="96"><div><h3>Michael</h3><div class="role">Stock Manager</div><p>A blues guitarist and Latin, Lindy Hop and swing dancer who likes Nicaraguan cigars and Kool Kustom hot rods.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="story" id="story">
+  <div class="wrap grid">
+    <div>
+      <div class="eyebrow">Our story</div>
+      <h2 style="font-size:clamp(30px,6.6vw,46px);margin:10px 0 18px">A tradition of service since frontier San Diego.</h2>
+      <p>In 1868 Racine &amp; Laramie became San Diego's first cigar store. Messrs. Racine and Laramée sold cigars, tobacco, stationery, pipes, cutlery and gentlemen's furnishings from an adobe built in the 1820s, one of the first six buildings in the small pueblo. All was lost in the fire of 1872.</p>
+      <p>Geoffrey rebuilt Racine and Laramie in the late 1960s, and we have been operating in California's Old Town State Historic Park for half a century, continuing that knowledgeable service.</p>
+      <div class="creds">
+        <div class="cred"><div><b>Tobacconist University</b>The only store in the center city area of San Diego with full certification from Tobacconist University.</div></div>
+        <div class="cred"><div><b>TAA member</b>One of only 80 TAA stores worldwide.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ship" id="ship">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">Can't make it to Old Town?</div>
+      <h2>We ship. No minimums, no brand limits.</h2>
+      <p>We are happy to replenish your favorites. Email us to place an order, or browse the online shop.</p>
+    </div>
+    <div class="row">
+      <a class="tile" href="mailto:contact@racineandlaramie.com"><b>Email an order</b><span>contact@racineandlaramie.com</span></a>
+      <a class="tile" href="https://store.racineandlaramie.com" target="_blank" rel="noopener"><b>Shop online</b><span>The R &amp; L Tobacco online shop</span></a>
+      <a class="tile" href="https://store.racineandlaramie.com/musee-de-racine/" target="_blank" rel="noopener"><b>Musée de Racine</b><span>Browse our pipe museum online</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">Visit us</div>
+      <h2>Open seven days in Old Town.</h2>
+    </div>
+    <div class="grid">
+      <div>
+        <div class="hours" id="hours">
+          <div data-d="1"><span>Monday</span><span>10 AM – 6 PM</span></div>
+          <div data-d="2"><span>Tuesday</span><span>10 AM – 6 PM</span></div>
+          <div data-d="3"><span>Wednesday</span><span>10 AM – 6 PM</span></div>
+          <div data-d="4"><span>Thursday</span><span>10 AM – 6 PM</span></div>
+          <div data-d="5"><span>Friday</span><span>10 AM – 7 PM</span></div>
+          <div data-d="6"><span>Saturday</span><span>10 AM – 7 PM</span></div>
+          <div data-d="0"><span>Sunday</span><span>10:30 AM – 6 PM</span></div>
+        </div>
+      </div>
+      <div class="place">
+        <img src="assets/free-parking.jpg" alt="Free parking lot beside the park in Old Town San Diego" loading="lazy">
+        <p><b>Old Town San Diego State Historic Park, San Diego, CA.</b> Free parking, WiFi, indoor seating, and a beautiful park to smoke in and enjoy. Bring a friend and make new ones.</p>
+        <a class="btn btn-line" style="width:100%" href="https://www.google.com/maps/place/Racine+%26+Laramie+Tobacconist/@32.7539339,-117.1980983,18z/data=!4m5!3m4!1s0x80deaae7592de4d1:0x22763897f8547a7f!8m2!3d32.7542407!4d-117.1974707" target="_blank" rel="noopener">Get directions</a>
+      </div>
+      <form class="ask" id="askForm">
+        <h3 style="font-size:24px">Ask the tobacconist</h3>
+        <p style="margin:6px 0 0;color:var(--muted);font-size:14.5px">Looking for a brand, a blend or a first pipe? Send a question.</p>
+        <label for="n">Your name</label><input id="n" autocomplete="name">
+        <label for="c">Phone or email</label><input id="c">
+        <label for="q">Your question</label><textarea id="q"></textarea>
+        <button class="btn btn-red" type="submit">Send question</button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <div>
+        <a class="mark" href="#top"><b>Racine &amp; Laramie</b><span>Tobacconist</span></a>
+        <p style="margin:14px 0 0">San Diego's first cigar store. Family owned and operated in Old Town San Diego State Historic Park.</p>
+      </div>
+      <div>
+        <p style="margin:0 0 6px"><a href="tel:+16192917833">619-291-7833</a></p>
+        <p style="margin:0"><a href="mailto:contact@racineandlaramie.com">contact@racineandlaramie.com</a></p>
+      </div>
+      <div class="soc">
+        <a href="https://www.facebook.com/racineandlaramie/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/racineandlaramie/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <div class="fine">
+      <span>Tobacco products are sold only to adults 21 and over.</span>
+      <a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a>
+    </div>
+  </div>
+</footer>
+
+<div class="bar">
+  <a class="btn btn-red" href="tel:+16192917833">Call 619-291-7833</a>
+  <a class="btn btn-line" href="#visit">Hours</a>
+</div>
+
+<dialog id="dlg">
+  <h3>This is a preview</h3>
+  <p>On the live site, your question would go straight to the shop. For now, nothing was sent. Call us at 619-291-7833.</p>
+  <button class="btn btn-red" style="width:100%" onclick="this.closest('dialog').close()">Got it</button>
+</dialog>
+
+<script>
+(function(){
+  var brands=["Acid","AJ Fernandez","Alec Bradley","AVO","Arturo Fuente","Ashton","Caldwell","Casa Magna","Cohiba","Drew Estate","Esteban Carreras","Espinosa","Fonseca","Fuente Opus X","God of Fire","Gurkha","Illusione","La Aurora","Hoyo de Monterrey","La Flor Dominicana","Matilde","Montecristo","My Father Cigars","Nat Sherman","Oliva","Padron","Partagas","Quesada","Regius","RoMa Craft","Rocky Patel","San Cristobal","Senorial by Jose Blanco","Tatuaje","Torcido","Ventura"].sort(function(a,b){return a.localeCompare(b)});
+  var list=document.getElementById('brandList'),s=document.getElementById('brandSearch');
+  function draw(){var q=(s.value||'').trim().toLowerCase();var hit=brands.filter(function(b){return b.toLowerCase().indexOf(q)>-1});
+    list.innerHTML=hit.length?hit.map(function(b){return '<span>'+b+'</span>'}).join(''):'<span class="none">Not on our list. Call 619-291-7833 and ask, we carry limited-time items too.</span>';}
+  s.addEventListener('input',draw);draw();
+  document.querySelectorAll('.tab').forEach(function(t){t.addEventListener('click',function(){
+    document.querySelectorAll('.tab').forEach(function(x){x.setAttribute('aria-selected',x===t?'true':'false')});
+    document.querySelectorAll('.pane').forEach(function(p){p.hidden=p.id!==t.dataset.pane});});});
+  // Open-now from published hours (San Diego time)
+  var H={0:[630,1080],1:[600,1080],2:[600,1080],3:[600,1080],4:[600,1080],5:[600,1140],6:[600,1140]};
+  var label={0:'10:30 AM',1:'10 AM',2:'10 AM',3:'10 AM',4:'10 AM',5:'10 AM',6:'10 AM'};
+  var close={0:'6 PM',1:'6 PM',2:'6 PM',3:'6 PM',4:'6 PM',5:'7 PM',6:'7 PM'};
+  try{
+    var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+    var o={};p.forEach(function(x){o[x.type]=x.value});
+    var d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(o.weekday),m=(parseInt(o.hour,10)%24)*60+parseInt(o.minute,10);
+    var dot=document.getElementById('statusDot'),txt=document.getElementById('statusText');
+    if(m>=H[d][0]&&m<H[d][1]){dot.className='dot open';txt.textContent='Open now · until '+close[d]+' today';}
+    else if(m<H[d][0]){dot.className='dot closed';txt.textContent='Closed now · opens at '+label[d]+' today';}
+    else{var n=(d+1)%7;dot.className='dot closed';txt.textContent='Closed now · opens '+(n===0?'Sunday':'tomorrow')+' at '+label[n];}
+    var row=document.querySelector('#hours [data-d="'+d+'"]');if(row)row.className='today';
+  }catch(e){}
+  document.getElementById('askForm').addEventListener('submit',function(e){e.preventDefault();document.getElementById('dlg').showModal();});
+})();
+</script>
+</body>
+</html>

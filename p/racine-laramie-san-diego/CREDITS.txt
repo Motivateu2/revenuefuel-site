@@ -1,0 +1,23 @@
+Racine & Laramie Tobacconist preview: image credits
+All photos below are the business's own, downloaded from their current website (racineandlaramie.com). No stock images used.
+
+assets/adobe-storefront.jpg    https://racineandlaramie.com/images/storepark.jpg (hero, og)
+assets/cigar-room.jpg          https://racineandlaramie.com/carousel/cigarroom.jpg
+assets/lounge.jpg              https://racineandlaramie.com/carousel/cigarlounge.jpg
+assets/porch-pipe.jpg          https://racineandlaramie.com/carousel/pipesmoke.jpg
+assets/free-parking.jpg        https://racineandlaramie.com/images/free-parking.jpg
+assets/geoffrey.jpg            https://racineandlaramie.com/images/geoff.jpg
+assets/jeffrey.jpg             https://racineandlaramie.com/images/jeff.jpg
+assets/joseph.jpg              https://racineandlaramie.com/images/joe.jpg
+assets/josh.jpg                https://racineandlaramie.com/images/josh.jpg
+assets/michael.jpg             https://racineandlaramie.com/images/michael.jpg
+assets/alcalde.jpg             https://racineandlaramie.com/images/alcaldeboxopen.jpg
+assets/gift-pack.jpg           https://racineandlaramie.com/images/Gift-Pack-copy-scaled.jpg
+assets/premium-bundle.jpg      https://racineandlaramie.com/images/RLpremiumBundle.jpg
+assets/barber-pole.jpg         https://racineandlaramie.com/images/Barber-Pole.jpg
+assets/dr-charley.jpg          https://racineandlaramie.com/images/Dr.Charley.jpg
+assets/gramps-blend.jpg        https://racineandlaramie.com/images/Gramps-Blend.jpg
+assets/silver-dollar-flake.jpg https://racineandlaramie.com/images/silverd.jpg
+assets/og.jpg                  composed from storepark.jpg + text (Georgia)
+
+Fonts: Rye, Zilla Slab, Work Sans (Google Fonts, SIL OFL).

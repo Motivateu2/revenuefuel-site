@@ -1,0 +1,14 @@
+Wasserman Agency preview - image credits
+
+THEIRS (from https://www.wassermanagency.com/):
+- assets/logo.jpg   their logo, images/graphics/wasslogo-blugold.jpg (180x153, used small in header/footer and og.jpg)
+
+STOCK (Unsplash License, https://unsplash.com/license). Background mood imagery only, NOT Wasserman Agency's office, staff or clients:
+- assets/flaghouse.jpg  White clapboard house with US flag in autumn. https://unsplash.com/photos/white-and-gray-wooden-house-with-us-flag-li04pzk21LI (images.unsplash.com/photo-1517087799209-ffb8d2962f40). Hero background (darkened navy overlay) + og.jpg background.
+- assets/dusk.jpg       House lit up at night, Marco Bianchetti. https://unsplash.com/photos/a-house-lit-up-at-night-with-lights-on-28RpzhHlLQ0 (images.unsplash.com/photo-1642447260162-8d52ac4348ad). Contact section background at 30% opacity.
+
+GENERATED:
+- assets/og.jpg  1200x630, built from flaghouse.jpg + their logo + their tagline.
+- compare.jpg, before-*.png, preview-*.png: headless Chrome screenshots.
+
+No people appear in any image.

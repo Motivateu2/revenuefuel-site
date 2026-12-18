@@ -1,0 +1,14 @@
+Buffed Up Auto Detailing preview · image credits
+
+THEIR OWN PHOTOS, saved from the business's Facebook Page
+(https://www.facebook.com/p/Buffed-Up-Auto-Detailing-100091581387016/, Oct 23 2026 post,
+Ford Explorer ST interior detail) to desk/photos/buffed-up-auto-detailing/ on 2026-12-18:
+- assets/driver-seat.jpg       driver side, clean (hero, gallery, og.jpg)
+- assets/passenger-before.jpg  passenger side before (before/after pair)
+- assets/passenger-after.jpg   passenger side after (before/after pair, gallery, booking section)
+- assets/rear-seat.jpg         second row, clean (gallery, winter band)
+- assets/og.jpg                1200x630 share card made from driver-seat.jpg + rear-seat.jpg with the name set in Archivo
+
+STOCK: none. (Unsplash was behind a bot check; no stock used.)
+DRAWN FOR THIS PAGE: wash-bucket-and-suds mark (inspired by their mascot logo, not a copy), bubbles, snowfall, shoreline map, icons (inline SVG/CSS).
+Fonts: Archivo, Manrope (Google Fonts, OFL).

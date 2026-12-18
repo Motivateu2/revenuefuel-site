@@ -1,0 +1,19 @@
+Springer Insurance & Financial Services · free rebuild preview · image credits
+
+All photos and logos below are the agency's own, downloaded from https://www.springerinsurance.com (no stock images used).
+
+assets/logo.png                      Agency logo: /wp-content/uploads/2016/03/new-logo.jpg
+assets/team-all.jpg                  Full staff in front of office: /wp-content/uploads/2016/01/Springer-8-M-Edited.jpg (home/about/claims pages)
+assets/office.jpg                    Office building: /wp-content/uploads/2016/01/Springer-products.jpg
+assets/team-1.jpg                    Staff group: /wp-content/uploads/2016/02/Updated-Commercial-Dept.-Photo-1-e1461963350110.jpg (About us page)
+assets/team-3.jpg                    Staff group: /wp-content/uploads/2016/01/Springer-25-M.jpg (About us page)
+assets/team-4.jpg                    Staff group: /wp-content/uploads/2016/01/Springer-34-M.jpg (About us page)
+assets/team-5.jpg                    Staff group: /wp-content/uploads/2016/01/LH-Close-up-1080x720.jpg (About us page)
+assets/team-6.jpg                    Staff group: /wp-content/uploads/2016/01/PL-Close-UP-1080x720.jpg (About us page)
+assets/client-meng.jpg               Testimonial photo: /wp-content/uploads/2016/01/t-meng2.jpg (home page)
+assets/client-peterson.jpg           Testimonial photo: /wp-content/uploads/2016/01/t-farm2.jpg (home page)
+assets/client-garrett.jpg            Testimonial photo: /wp-content/uploads/2016/01/t-jay2.jpg (home page)
+assets/carrier-*.png (20 files)      Carrier logos from the "Our Insurance Partners" carousel on https://www.springerinsurance.com/products/ (embedded images, alt text = carrier name)
+assets/og.jpg                        Composed by Revenue Fuel from team-all.jpg + text
+
+Icons: hand-drawn inline SVG. Fonts: Source Serif 4 and Public Sans (Google Fonts, OFL).

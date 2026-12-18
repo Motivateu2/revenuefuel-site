@@ -1,0 +1,7 @@
+Images (all from the agency's own website, http://stein-haf.com):
+- assets/logo.png — Steinemann Hafner logo, http://stein-haf.com/wp-content/uploads/2019/10/Stein-Haf_logo.png (resized)
+- assets/building-east.jpg — their office building photo, http://stein-haf.com/wp-content/uploads/2019/10/bldg1SteinHaf-25.jpg (cropped to their side of the storefront, resized)
+- assets/c-*.png — carrier logos as shown on http://stein-haf.com/policy-services (Auto-Owners, Chubb, Progressive, Westfield, West Bend, Travelers)
+- assets/og.jpg — built from the logo and building photo above
+No stock images used. No people photos exist on their site; team shown by name with initials.
+Fonts: Newsreader, Manrope (Google Fonts, OFL).

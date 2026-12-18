@@ -1,0 +1,11 @@
+All images are from the practice's current website http://www.bergfamilydentistry.com/ (their own photos; no stock images used):
+assets/dr-berg.jpg        http://www.bergfamilydentistry.com/home/MyImages/Dr.Berg2025.JPG  (Tamara Berg, D.D.S.)
+assets/jeannette.jpg      .../home/MyImages/Jeannette.JPG
+assets/keely.jpg          .../home/MyImages/Keely.jpg
+assets/kellie.jpg         .../home/MyImages/Kellie.jpg
+assets/sheri.jpg          .../home/MyImages/Sheri400.jpg
+assets/jolene.jpg         .../home/MyImages/Jolene.JPG
+assets/airflow.png        .../home/MyImages/AIRFLOW Max with hand_0.png (Guided Biofilm Therapy handpiece, on their Services page)
+assets/magnolia-sm.png    .../home/MyImages/misc/magnolia-sm.png (their header magnolia)
+assets/og.jpg             generated from dr-berg.jpg
+Fonts: Newsreader and Figtree (Google Fonts, OFL).

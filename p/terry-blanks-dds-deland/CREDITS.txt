@@ -1,0 +1,2 @@
+assets/office.jpg, assets/Staff01.jpg, assets/receptionist.jpg: from http://www.terryblanksjrdds.com/images/ (the practice's own site).
+assets/og.jpg: composed from office.jpg. Fonts: Figtree, Source Serif 4 (Google Fonts, OFL). No stock images.

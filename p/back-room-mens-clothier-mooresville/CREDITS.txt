@@ -1,0 +1,8 @@
+All photos are The Back Room's own, downloaded from thebackroommensclothier.com (GoDaddy-hosted nebula.wsimg.com) and resized only:
+lounge.jpg (home slideshow, 8cfd18a8), fitting-rooms.jpg (home, 33071c2c), shoe-wall.jpg (home/products, 998a903b),
+consult-room.jpg (home/products, bf1a50ac), storefront.jpg (home, bcb5e469), shirt-tie-display.jpg (products, 3213dd00),
+hat-box.jpg (products, 789e153e), sport-coat.jpg (products, dd4ecf15), dress-shirts.jpg (products, 8956a169),
+shirt-shelf.jpg (products, 502b571b), hat-shelf.jpg (products, 48b1d5ad), wingtip.jpg (products, 82438525),
+monk-strap.jpg (products, b0948b60), eddie-wheeler.jpg (about-us page, 4dc3fea6).
+og.jpg is built from lounge.jpg. No stock images are used.
+Fonts: Cormorant Garamond and Manrope (Google Fonts, OFL).

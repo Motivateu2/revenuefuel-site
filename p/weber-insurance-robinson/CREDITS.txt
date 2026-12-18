@@ -1,0 +1,7 @@
+All people photos and logos are Weber Insurance & Realty Brokers, Inc.'s own, downloaded from weberir.com:
+- assets/tyler-devonshire.jpg, sherri-murray-thomas.jpg, rick-hamilton.jpg, kevin-morrison.jpg, brandon-hoalt.jpg, james-gibson.jpg: agent avatars, https://www.weberir.com/company/weber-insurance/agents/ (wp-content/uploads/2024/04/*_avatar-600x600.jpg)
+- assets/jessica-bonesteel.jpg, andrea-zehner.jpg, melinda-lewis.jpg, lori-sandiford.jpg, kerry-lathrop.jpg, taylor-skidmore.jpg: https://www.weberir.com/our-staff/ (wp-content/uploads/2024/04/*.jpg), resized
+- assets/weber-logo.png: https://www.weberir.com/wp-content/uploads/2025/06/weberir_logo_100banner_updated.png
+- assets/independent-agency.png: https://www.weberir.com/wp-content/uploads/images/logos/independent.png
+- assets/og.jpg: composed from the agent photos and logo above.
+No stock photography used. Fonts: Zilla Slab and Inter Tight (Google Fonts, OFL).

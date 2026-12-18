@@ -1,0 +1,20 @@
+Historic Midway Gift Store preview: image credits
+All photos are the store's own, downloaded from https://www.historicmidwaygiftstore.com/ (Wix media, resized to max 1600px). No stock images used.
+
+storefront.jpg ............ home page ("Store photo")
+leslie-bill-cottage.jpg ... home page ("Bill & Leslie cottage 2013") [downloaded, not shown]
+leslie-bill-owners.jpg .... contact page ("Bill & Leslie owners")
+shop-interior.jpg ......... home page [downloaded, not shown]
+midway-main-street.jpg .... site header image (all pages), faded background in the Visit section
+central-saloon-1900.jpg ... /about ("Central Saloon ca 1900")
+gift-*.jpg ................ /gifts
+estelle-galleria.jpg ...... /estelle-jewelry-galleria
+silver-seasons-*.jpg ...... /silver-seasons
+firefly-*.jpg ............. /firefly
+clothing-*.jpg ............ /clothing-accessories
+kids-*.jpg ................ /childrens-gifts
+books-*.jpg ............... /bookstore
+bill-signing.jpg, kentucky-rebel-town.jpg ... /wm-a-penn-books
+musicians-*.jpg ........... /leslie-bill-penn-musicians
+og.jpg .................... composed from storefront.jpg + text
+Fonts: Literata, Work Sans (Google Fonts, OFL).

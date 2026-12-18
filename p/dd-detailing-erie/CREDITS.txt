@@ -1,0 +1,13 @@
+D&D Detailing preview · image credits
+
+All photos are D&D Detailing's own, saved from the business's Facebook Page
+(https://www.facebook.com/detailingbymatt/) on 2026-12-18:
+- assets/colorado-shop.jpg       red Chevy Colorado Z71 in the D&D shop (hero, card, gallery, og)
+- assets/colorado-rear-seat.jpg  Colorado rear-seat interior (card, gallery)
+- assets/camaro-white.jpg        white Camaro SS convertible (card, gallery)
+- assets/camaro-blue.jpg         navy Camaro convertible (owner section, gallery)
+- assets/classic-gmc.jpg         blue/white classic GMC 4x4 (card, gallery)
+- assets/og.jpg                  made from colorado-shop.jpg with the business name set on it
+
+No stock photos used. Shield icon, checkered patterns and snowflakes are drawn in CSS/SVG,
+echoing the checkered-flag D&D banners in the shop photos.

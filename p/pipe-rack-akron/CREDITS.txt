@@ -1,0 +1,14 @@
+All photos are The Pipe Rack's own, taken from their current website. No stock images used.
+
+assets/humidor-wall.jpg     still frame from their humidor video https://www.thepiperackohio.com/wp-content/uploads/2017/02/Humidor_1_11.mp4 (linked on https://www.thepiperackohio.com/products/cigars/)
+assets/humidor-room.jpg     still frame from the same humidor video
+assets/humidor-shelves.jpg  still frame from the same humidor video
+assets/cigar-cabinet.jpg    https://www.thepiperackohio.com/wp-content/uploads/2024/06/JCNewman-Display-scaled.jpg (on https://www.thepiperackohio.com/2024/06/02/current-specials/)
+assets/shop-floor.jpg       https://www.thepiperackohio.com/wp-content/uploads/2024/06/AVO-Display.jpg (on https://www.thepiperackohio.com/2024/06/02/current-specials/)
+assets/courtyard.jpg        https://www.thepiperackohio.com/wp-content/uploads/2017/03/20170810_134110.jpg (on https://www.thepiperackohio.com/smoking-room/)
+assets/pipes-row.jpg        https://www.thepiperackohio.com/wp-content/uploads/2025/03/20250226_160245-scaled.jpg (on https://www.thepiperackohio.com/specials/)
+assets/pipes-table.jpg      https://www.thepiperackohio.com/wp-content/uploads/2025/03/20250226_153855-scaled.jpg (on https://www.thepiperackohio.com/specials/; downloaded, not used on page)
+assets/storefront.jpg       https://www.thepiperackohio.com/wp-content/uploads/2017/01/cropped-aIMG_1523.jpg (their header image)
+assets/logo-cream.png       https://www.thepiperackohio.com/wp-content/uploads/2023/11/Pipe-Rack-Logo.jpg, recolored to cream on transparent
+assets/og.jpg               crop of the new preview's own desktop screenshot
+Fonts: Zilla Slab + Karla (Google Fonts, OFL). Icons: inline SVG.

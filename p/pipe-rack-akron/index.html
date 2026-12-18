@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Pipe Rack · Cigars, Pipes, Tobacco &amp; Tackle · Akron, OH</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Akron's tobacconist since 1968: over 700 hand-rolled cigars, one of the largest pipe collections in Northeast Ohio, house pipe blends, and tackle and live bait.">
+<meta property="og:title" content="The Pipe Rack · Cigar Shop · Akron, OH">
+<meta property="og:description" content="Akron's tobacconist since 1968, with over 700 hand-rolled cigars, one of the largest pipe collections in Northeast Ohio, and tackle and live bait.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/pipe-rack-akron/">
+<meta property="og:image" content="https://revenuefuel.ai/p/pipe-rack-akron/assets/og.jpg">
+<meta name="theme-color" content="#1a120c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1a120c;--ink2:#2a1d14;--cedar:#b8662c;--cedar2:#d98a45;--brass:#c9a24a;
+  --cream:#f5ead6;--paper:#fbf5ea;--lake:#2c4a40;--lake2:#3d6356;--muted:#7a6656;
+  --head:"Zilla Slab",Georgia,serif;--body:"Karla",system-ui,-apple-system,sans-serif;
+  --r:18px;--shadow:0 18px 40px -22px rgba(26,18,12,.55);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--body);color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);line-height:1.08;text-wrap:balance;letter-spacing:-.01em}
+h2{font-size:clamp(2rem,6.4vw,3.1rem);font-weight:700}
+h3{font-size:1.35rem;font-weight:700}
+em.acc{font-style:italic;font-weight:600;color:var(--cedar)}
+.wrap{width:min(1140px,100% - 40px);margin-inline:auto}
+.eyebrow{font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--cedar)}
+section{padding:78px 0}
+
+/* ribbon + header */
+.ribbon{background:#0f0a06;color:#e9d9bd;font-size:.8rem;text-align:center;padding:8px 14px;letter-spacing:.02em}
+header.top{position:sticky;top:0;z-index:40;background:rgba(26,18,12,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(201,162,74,.25)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:66px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--cream)}
+.brand img{width:52px;height:auto}
+.brand b{font-family:var(--head);font-size:1.25rem;font-weight:700;letter-spacing:.01em;display:block;line-height:1}
+.brand small{display:block;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--brass);margin-top:4px}
+nav.links{display:none;gap:26px}
+nav.links a{color:#e6d6bb;text-decoration:none;font-weight:600;font-size:.95rem}
+nav.links a:hover{color:var(--cedar2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:700;text-decoration:none;border-radius:999px;padding:15px 24px;font-size:1rem;border:0;cursor:pointer;font-family:var(--body);transition:transform .15s,background .15s}
+.btn:active{transform:scale(.98)}
+.btn-cedar{background:var(--cedar);color:#fff;box-shadow:0 10px 24px -10px rgba(184,102,44,.9)}
+.btn-cedar:hover{background:#a5571f}
+.btn-ghost{background:rgba(255,255,255,.08);color:var(--cream);border:1.5px solid rgba(245,234,214,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+.btn-sm{padding:10px 16px;font-size:.9rem}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* hero */
+.hero{position:relative;color:var(--cream);background:var(--ink);overflow:hidden;padding:0}
+.hero .bg{position:absolute;inset:0;background:url(assets/humidor-wall.jpg) center/cover no-repeat;transform:scale(1.05)}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(18,12,8,.35) 0%,rgba(18,12,8,.72) 42%,rgba(18,12,8,.95) 100%)}
+.hero .wrap{position:relative;z-index:2;padding:64px 0 56px}
+.open{display:inline-flex;align-items:center;gap:9px;background:rgba(15,10,6,.7);border:1px solid rgba(201,162,74,.45);color:#f2e4c8;padding:8px 14px;border-radius:999px;font-size:.88rem;font-weight:600}
+.open i{width:9px;height:9px;border-radius:50%;background:#8a7a6a;box-shadow:0 0 0 4px rgba(138,122,106,.25)}
+.open.is-open i{background:#5fd08a;box-shadow:0 0 0 4px rgba(95,208,138,.25)}
+.hero .since{margin-top:26px;font-family:var(--head);font-style:italic;font-weight:500;color:var(--brass);font-size:1.15rem}
+.hero h1{font-size:clamp(3.1rem,13vw,6.4rem);font-weight:700;line-height:.95;margin-top:6px;color:#fff}
+.hero p.lede{margin-top:18px;font-size:1.13rem;max-width:34ch;color:#eadcc3}
+.hero .ctas{display:flex;flex-direction:column;gap:12px;margin-top:28px;max-width:360px}
+.hero .ctas .btn{width:100%;padding:17px 24px;font-size:1.06rem}
+.stats{position:relative;z-index:2;display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(201,162,74,.28);border-top:1px solid rgba(201,162,74,.28)}
+.stats div{background:#140e09;padding:18px 16px;text-align:center}
+.stats b{display:block;font-family:var(--head);font-size:1.9rem;color:var(--cream);line-height:1}
+.stats span{display:block;margin-top:6px;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:#bfa98a}
+
+/* humidor */
+.humidor{background:var(--paper)}
+.split{display:grid;gap:34px}
+.photo{border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);background:#2a1d14}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo.tall{aspect-ratio:4/3}
+.cap{font-size:.82rem;color:var(--muted);margin-top:9px}
+.intro p{margin-top:14px;color:#3d2e23;max-width:56ch}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.duo .photo{aspect-ratio:1/1}
+
+.finder{margin-top:44px;background:var(--ink);color:var(--cream);border-radius:24px;padding:26px 20px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.finder::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(184,102,44,.35),transparent 70%);pointer-events:none}
+.finder h3{color:#fff;font-size:1.6rem}
+.finder p.sub{color:#cdb99a;margin-top:6px;font-size:.98rem}
+.tabs{display:flex;gap:8px;overflow-x:auto;margin-top:18px;padding-bottom:4px;scrollbar-width:none;position:relative;z-index:1}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;border:1.5px solid rgba(201,162,74,.45);background:transparent;color:#e7d6b8;font:600 .9rem var(--body);padding:9px 14px;border-radius:999px;cursor:pointer}
+.tab[aria-selected=true]{background:var(--brass);border-color:var(--brass);color:var(--ink)}
+.search{margin-top:14px;position:relative;z-index:1}
+.search input{width:100%;font:500 1rem var(--body);padding:13px 16px;border-radius:12px;border:1.5px solid rgba(201,162,74,.35);background:#24190f;color:#fff}
+.search input::placeholder{color:#a58f72}
+.list{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;min-height:60px;position:relative;z-index:1}
+.list li{background:#2a1d13;border:1px solid #3d2b1c;color:#f1e3c9;padding:7px 12px;border-radius:9px;font-size:.92rem}
+.list li.none{background:none;border:0;color:#cdb99a;padding:4px 0}
+.more{position:relative;z-index:1;margin-top:12px;background:none;border:0;color:var(--cedar2);font:700 .95rem var(--body);cursor:pointer;text-decoration:underline;padding:4px 0}
+.finder .note{margin-top:16px;font-size:.9rem;color:#cdb99a;position:relative;z-index:1}
+.finder .note a{color:var(--cedar2);font-weight:700}
+
+/* pipes */
+.pipes{background:var(--cream);position:relative}
+.makers{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.makers span{border:1.5px solid #d9c39f;padding:6px 12px;border-radius:999px;font-weight:600;font-size:.9rem;background:#fff8ec}
+.event{margin-top:26px;background:#fff;border-radius:var(--r);padding:22px;border-left:5px solid var(--cedar);box-shadow:0 10px 30px -20px rgba(26,18,12,.5)}
+.event .eyebrow{color:var(--lake2)}
+.event h3{margin-top:6px}
+.event p{margin-top:8px;color:#4a3a2c;font-size:.98rem}
+.phone-order{margin-top:16px;display:flex;gap:14px;align-items:flex-start;background:var(--ink);color:var(--cream);border-radius:var(--r);padding:20px}
+.phone-order svg{flex:none;width:30px;height:30px;color:var(--brass);margin-top:2px}
+.phone-order p{font-size:.97rem;color:#e3d2b4}
+.phone-order a{color:#fff;font-weight:700}
+
+/* lounge */
+.lounge{background:var(--ink);color:var(--cream);position:relative;overflow:hidden}
+.lounge .eyebrow{color:var(--brass)}
+.lounge h2{color:#fff}
+.lounge p.body{color:#dccaa9;margin-top:14px;max-width:56ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chips span{background:rgba(201,162,74,.12);border:1px solid rgba(201,162,74,.4);color:#f0dfbf;border-radius:999px;padding:7px 13px;font-size:.9rem;font-weight:600}
+.rules{margin-top:30px;background:var(--paper);color:var(--ink);border-radius:20px;padding:26px 22px;position:relative;box-shadow:0 0 0 6px rgba(201,162,74,.22)}
+.rules h3{font-size:1.5rem;text-align:center}
+.rules .eyebrow{text-align:center;display:block;margin-bottom:4px}
+.rules ol{list-style:none;counter-reset:r;margin-top:14px;display:grid;gap:10px}
+.rules li{counter-increment:r;display:flex;gap:12px;font-size:.98rem;border-top:1px dashed #d6c3a2;padding-top:10px}
+.rules li::before{content:counter(r);font-family:var(--head);font-weight:700;color:var(--cedar);font-size:1.25rem;line-height:1.2;min-width:16px}
+.lounge .photo.wide{aspect-ratio:4/3}
+
+/* tackle */
+.tackle{background:linear-gradient(180deg,#e9efe9 0%,#f6f3ea 100%)}
+.tackle .eyebrow{color:var(--lake2)}
+.bait{margin-top:22px;display:grid;grid-template-columns:1fr;gap:0;background:#fff;border-radius:var(--r);box-shadow:0 10px 30px -22px rgba(26,40,30,.6);overflow:hidden}
+.bait div{display:flex;justify-content:space-between;gap:12px;padding:13px 18px;border-bottom:1px solid #e6ece6;font-size:.97rem}
+.bait div:last-child{border-bottom:0}
+.bait b{font-weight:700;color:var(--lake)}
+.bait span{color:#5c6b62;text-align:right}
+.lakes{margin-top:20px;background:var(--lake);color:#e8f0ea;border-radius:var(--r);padding:20px}
+.lakes b{color:#fff}
+.tackle .makers span{border-color:#b9cbbf;background:#fff}
+
+/* story */
+.story .photo{aspect-ratio:5/3}
+.timeline{margin-top:24px;display:grid;gap:14px}
+.timeline div{display:grid;grid-template-columns:78px 1fr;gap:14px;align-items:start}
+.timeline b{font-family:var(--head);font-size:1.6rem;color:var(--cedar);line-height:1}
+.timeline p{font-size:.98rem;color:#3d2e23}
+blockquote{margin-top:26px;font-family:var(--head);font-style:italic;font-size:1.4rem;line-height:1.3;color:var(--ink2);border-left:4px solid var(--brass);padding-left:16px}
+blockquote small{display:block;font-family:var(--body);font-style:normal;font-size:.8rem;color:var(--muted);margin-top:8px;letter-spacing:.06em;text-transform:uppercase}
+
+/* gift */
+.gift{padding:0 0 78px}
+.giftcard{background:linear-gradient(135deg,#2a1d13,#1a120c);color:var(--cream);border-radius:24px;padding:30px 24px;display:grid;gap:18px;align-items:center;box-shadow:var(--shadow);border:1px solid rgba(201,162,74,.35)}
+.giftcard h3{font-size:1.7rem;color:#fff}
+.giftcard p{color:#d9c6a5}
+.giftcard .never{font-family:var(--head);font-style:italic;color:var(--brass);font-size:1.25rem}
+
+/* visit */
+.visit{background:var(--cream)}
+.hours{margin-top:20px;background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:0 10px 30px -22px rgba(26,18,12,.6)}
+.hours div{display:flex;justify-content:space-between;padding:14px 18px;border-bottom:1px solid #efe3cf}
+.hours div:last-child{border-bottom:0}
+.hours .today{background:#fff3e2;font-weight:700}
+.hours .today span:first-child::after{content:"Today";margin-left:8px;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;background:var(--cedar);color:#fff;padding:3px 7px;border-radius:6px;vertical-align:2px}
+.contact-list{margin-top:20px;display:grid;gap:12px}
+.contact-list a{display:flex;align-items:center;gap:14px;background:#fff;border-radius:14px;padding:15px 16px;text-decoration:none;font-weight:600;box-shadow:0 8px 24px -20px rgba(26,18,12,.7)}
+.contact-list svg{width:22px;height:22px;color:var(--cedar);flex:none}
+.contact-list small{display:block;font-weight:500;color:var(--muted);font-size:.85rem}
+
+footer{background:#0f0a06;color:#bba68a;padding:40px 0 110px;font-size:.92rem}
+footer .wrap{display:grid;gap:14px}
+footer img{width:70px;opacity:.9}
+footer a{color:#e9d9bd}
+footer .age{color:#e9d9bd;font-weight:600}
+
+.callbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;display:flex;gap:10px}
+.callbar a{flex:1;padding:15px 12px;border-radius:999px;text-align:center;font-weight:700;text-decoration:none;display:flex;align-items:center;justify-content:center;gap:8px;box-shadow:0 14px 30px -10px rgba(0,0,0,.6)}
+.callbar .c{background:var(--cedar);color:#fff;flex:1.6}
+.callbar .d{background:#1a120c;color:var(--cream);border:1px solid rgba(201,162,74,.5)}
+.callbar svg{width:18px;height:18px}
+
+@media (min-width:860px){
+  section{padding:110px 0}
+  nav.links{display:flex}
+  .hero .wrap{padding:120px 0 96px}
+  .hero::before{background:linear-gradient(90deg,rgba(18,12,8,.94) 0%,rgba(18,12,8,.78) 45%,rgba(18,12,8,.35) 100%)}
+  .hero .ctas{flex-direction:row;max-width:none}
+  .hero .ctas .btn{width:auto}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .split{grid-template-columns:1.05fr 1fr;gap:64px;align-items:center}
+  .split.rev > :first-child{order:2}
+  .finder{padding:38px 40px}
+  .bait{grid-template-columns:1fr 1fr}
+  .bait div:nth-last-child(2){border-bottom:0}
+  .giftcard{grid-template-columns:1.4fr 1fr;padding:44px 48px}
+  .callbar{display:none}
+  footer{padding-bottom:44px}
+  footer .wrap{grid-template-columns:auto 1fr auto;align-items:center;gap:28px}
+}
+@media (prefers-reduced-motion:no-preference){
+  .hero .bg{animation:drift 22s ease-in-out infinite alternate}
+  @keyframes drift{from{transform:scale(1.05) translateX(0)}to{transform:scale(1.12) translateX(-2%)}}
+}
+</style>
+<script src="/rf-track.js" defer></script>
+<script src="/rf-interest.js" defer></script>
+</head>
+<body>
+
+<div class="ribbon">Free preview built for The Pipe Rack by Revenue Fuel · Not live yet</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="The Pipe Rack home">
+      <img src="assets/logo-cream.png" alt="The Pipe Rack Tobacco &amp; Tackle logo">
+      <span><b>The Pipe Rack</b><small>Tobacco &amp; Tackle</small></span>
+    </a>
+    <nav class="links" aria-label="Sections">
+      <a href="#humidor">Humidor</a><a href="#pipes">Pipes</a><a href="#lounge">Smoking area</a><a href="#tackle">Tackle &amp; bait</a><a href="#visit">Hours</a>
+    </nav>
+    <a class="btn btn-cedar btn-sm" href="tel:3307459022" aria-label="Call The Pipe Rack">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" aria-label="Welcome">
+  <div class="bg" role="img" aria-label="Cigar boxes on the cedar shelves inside The Pipe Rack's humidor"></div>
+  <div class="wrap">
+    <span class="open" id="openBadge"><i></i><span id="openText">Open 9 to 7 Mon–Sat, 9 to 5 Sun</span></span>
+    <p class="since">Akron's tobacconist since 1968</p>
+    <h1>The Pipe Rack</h1>
+    <p class="lede">Over 700 hand-rolled cigars, one of the largest pipe collections in Northeast Ohio, our own house pipe blends, and tackle and live bait. No high pressure, just answers.</p>
+    <div class="ctas">
+      <a class="btn btn-cedar" href="tel:3307459022"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call (330) 745-9022</a>
+      <a class="btn btn-ghost" href="#humidor">See what's in the humidor</a>
+    </div>
+  </div>
+  <div class="stats">
+    <div><b>1968</b><span>Open since Sept. 28</span></div>
+    <div><b>700+</b><span>Hand-rolled cigars</span></div>
+    <div><b>4</b><span>Humidors to browse</span></div>
+    <div><b>30</b><span>House pipe blends</span></div>
+  </div>
+</section>
+
+<section class="humidor" id="humidor">
+  <div class="wrap">
+    <div class="split">
+      <div class="intro">
+        <p class="eyebrow">The humidors</p>
+        <h2>A cigar for every taste <em class="acc">and every budget</em></h2>
+        <p>From super-premium hand-rolled cigars to simple short-fill smokes, it's all on the shelves: Arturo Fuente Opus X, Liga Privada, Padrón, Oliva, Ashton, Camacho, Joya de Nicaragua and many more.</p>
+        <p>Browse our four humidors and experiment on your own, or ask our staff and we'll help you find what you're after.</p>
+      </div>
+      <div>
+        <div class="photo tall"><img src="assets/humidor-room.jpg" alt="Inside The Pipe Rack's walk-in humidor, cedar shelves lined with cigar boxes" loading="lazy"></div>
+        <div class="duo">
+          <div class="photo"><img src="assets/humidor-shelves.jpg" alt="Cigar boxes stacked on The Pipe Rack's humidor shelves" loading="lazy"></div>
+          <div class="photo"><img src="assets/cigar-cabinet.jpg" alt="The Pipe Rack's glass-front cigar cabinet with cigar-store figures" loading="lazy"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="finder" id="finder">
+      <h3>What's in the humidor?</h3>
+      <p class="sub">Tap a shelf, or type a name. The list comes straight from what we carry.</p>
+      <div class="tabs" role="tablist" aria-label="Product lists">
+        <button class="tab" role="tab" aria-selected="true" data-k="cigars">Premium cigars</button>
+        <button class="tab" role="tab" aria-selected="false" data-k="bundles">Bundle cigars</button>
+        <button class="tab" role="tab" aria-selected="false" data-k="house">House pipe blends</button>
+        <button class="tab" role="tab" aria-selected="false" data-k="tins">Tin tobacco</button>
+        <button class="tab" role="tab" aria-selected="false" data-k="pipes">Pipe makers</button>
+      </div>
+      <div class="search"><input id="q" type="search" placeholder="Search, e.g. Padron or Cherry" aria-label="Search the list"></div>
+      <ul class="list" id="list" aria-live="polite"></ul>
+      <button class="more" id="more" type="button" hidden></button>
+      <p class="note">Don't see it? Stock changes, so <a href="tel:3307459022">call (330) 745-9022</a> and ask our staff.</p>
+    </div>
+  </div>
+</section>
+
+<section class="pipes" id="pipes">
+  <div class="wrap split rev">
+    <div>
+      <div class="photo tall"><img src="assets/pipes-row.jpg" alt="Comoy's pipes displayed on wooden stands at The Pipe Rack" loading="lazy"></div>
+      <p class="cap">A 23-year run of Comoy's Christmas pipes, at The Pipe Rack.</p>
+    </div>
+    <div>
+      <p class="eyebrow">Pipes &amp; pipe tobacco</p>
+      <h2>One of the largest pipe collections <em class="acc">in Northeast Ohio</em></h2>
+      <p style="margin-top:14px;color:#3d2e23">Fine pipes, plus a fine collection of pouches, stands and accessories, and one of the largest selections of tin tobaccos around, alongside our own house blends in 2, 8 and 16 oz bags.</p>
+      <div class="makers">
+        <span>Peterson</span><span>Savinelli</span><span>Karl Erik</span><span>Ferndown</span><span>Stefano Santambrogio</span><span>La Rocca</span><span>Design Berlin</span>
+      </div>
+      <div class="event" id="pipeEvent">
+        <p class="eyebrow">From our annual Pipe Night &amp; Show</p>
+        <h3>Featured pipes and tobaccos, here through December 24</h3>
+        <p>Peterson and Savinelli pipes, plus Cornell &amp; Diehl and G.L. Pease tobaccos, featured at this year's Pipe Night &amp; Show, are in the shop through Christmas Eve.</p>
+      </div>
+      <div class="phone-order">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+        <p><b style="color:#fff">Order pipe tobacco by phone.</b> We don't sell online. Call <a href="tel:3307459022">(330) 745-9022</a> and one of our staff will take your order.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="lounge" id="lounge">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">Smoking area &amp; courtyard</p>
+      <h2>Made for <em class="acc" style="color:var(--cedar2)">slowing down</em></h2>
+      <p class="body">A spacious smoking area and an outdoor courtyard, well lit and suited to any group size, from an intimate conversation to a big group catching up on old times. Our ventilation system keeps the air clear and circulating.</p>
+      <div class="chips"><span>WiFi</span><span>Norka craft sodas</span><span>Coffee</span><span>Water</span><span>Snacks</span><span>Outdoor courtyard</span></div>
+      <div class="rules">
+        <span class="eyebrow">Posted in the room</span>
+        <h3>Rules of the Room</h3>
+        <ol>
+          <li>Only cigars and pipe tobacco purchased at The Pipe Rack may be smoked here.</li>
+          <li>No cigarettes.</li>
+          <li>No outside food or drinks.</li>
+          <li>Be respectful of others. Smoking a pipe or cigar is supposed to be relaxing.</li>
+        </ol>
+      </div>
+    </div>
+    <div>
+      <div class="photo wide"><img src="assets/courtyard.jpg" alt="The Pipe Rack's paver courtyard with a fountain and patio chairs" loading="lazy"></div>
+      <p class="cap" style="color:#a8916f">The outdoor courtyard.</p>
+      <div class="photo" style="aspect-ratio:1000/317;margin-top:14px"><img src="assets/shop-floor.jpg" alt="Leather chairs around a table inside The Pipe Rack" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="tackle" id="tackle">
+  <div class="wrap split rev">
+    <div>
+      <p class="eyebrow">Tobacco &amp; Tackle</p>
+      <h2>And the best tackle and live bait <em class="acc" style="color:var(--lake2)">in Akron</em></h2>
+      <p style="margin-top:14px;color:#33443b">Rods, reels, terminal tackle, plastic and hard baits, from a basic rod and reel to a top-end Pflueger. Live bait, open year round.</p>
+      <div class="makers"><span>Pflueger</span><span>Daiwa</span><span>Abu Garcia</span><span>Mitchell</span><span>Zebco</span><span>Okuma</span><span>Berkley</span><span>Ugly Stik</span><span>Shakespeare</span><span>Lunkerhunt</span></div>
+      <div class="lakes"><b>Where are they biting?</b> Best asked in person at the counter. Wingfoot Lake is always a good all-around try, Nimisila Reservoir is great for crappie and catfish, and Portage Lakes is worth a cast.</div>
+    </div>
+    <div>
+      <div class="bait" aria-label="Live bait">
+        <div><b>Nightcrawlers</b><span>By the dozen or 100 count</span></div>
+        <div><b>Nitro worms</b><span>By the dozen</span></div>
+        <div><b>Dug worms</b><span>By the dozen</span></div>
+        <div><b>Wax worms</b><span>Cups of 25 to 250</span></div>
+        <div><b>Maggots</b><span>Cups of 40 to 50</span></div>
+        <div><b>Red worms</b><span>Cups of 30</span></div>
+        <div><b>Crappie minnows</b><span>By the dozen</span></div>
+        <div><b>Bass shiners</b><span>Dozen or half dozen</span></div>
+        <div><b>Leeches</b><span>By the dozen, when available</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="story" id="story">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">Our story</p>
+      <h2>Fifty-eight years <em class="acc">of pipes and cigars</em></h2>
+      <div class="timeline">
+        <div><b>1968</b><p>Opened September 28 in Highland Square, exclusively as a tobacconist.</p></div>
+        <div><b>1989</b><p>Moved to our current home over Memorial Day weekend.</p></div>
+        <div><b>Today</b><p>Akron's spot for pipes, cigars, fishing tackle and live bait.</p></div>
+      </div>
+      <blockquote>"Our staff is friendly and knowledgeable. No high pressure, just answers and assistance."<small>The Pipe Rack</small></blockquote>
+    </div>
+    <div>
+      <div class="photo"><img src="assets/storefront.jpg" alt="The Pipe Rack storefront with Fine Cigars, Tobaccos and Tackle signs" loading="lazy"></div>
+      <p class="cap">Fine Cigars · Tobaccos · Tackle · Live Bait</p>
+    </div>
+  </div>
+</section>
+
+<section class="gift" aria-label="Gift certificates">
+  <div class="wrap">
+    <div class="giftcard">
+      <div>
+        <p class="eyebrow" style="color:var(--brass)">Gift certificates</p>
+        <h3 style="margin-top:6px">For the pipe smoker, the cigar fan, or the angler in your life</h3>
+        <p style="margin-top:10px">Choose any dollar amount, good on pipes, cigars, tobacco, tackle and live bait.</p>
+      </div>
+      <div>
+        <p class="never">And they never expire.</p>
+        <a class="btn btn-cedar" style="margin-top:14px" href="tel:3307459022">Call to get one</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">Visit</p>
+      <h2>Come see why people <em class="acc">keep coming back</em></h2>
+      <div class="hours" id="hours">
+        <div data-d="1"><span>Monday</span><span>9 am – 7 pm</span></div>
+        <div data-d="2"><span>Tuesday</span><span>9 am – 7 pm</span></div>
+        <div data-d="3"><span>Wednesday</span><span>9 am – 7 pm</span></div>
+        <div data-d="4"><span>Thursday</span><span>9 am – 7 pm</span></div>
+        <div data-d="5"><span>Friday</span><span>9 am – 7 pm</span></div>
+        <div data-d="6"><span>Saturday</span><span>9 am – 7 pm</span></div>
+        <div data-d="0"><span>Sunday</span><span>9 am – 5 pm</span></div>
+      </div>
+    </div>
+    <div>
+      <div class="contact-list">
+        <a href="tel:3307459022"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>(330) 745-9022<small>Questions, phone orders, gift certificates</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=The+Pipe+Rack+Akron+Ohio" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Get directions<small>Akron, Ohio</small></span></a>
+        <a href="mailto:info@thepiperackohio.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg><span>info@thepiperackohio.com<small>Send us a note</small></span></a>
+        <a href="https://www.facebook.com/thepiperackohio" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8V6.5c0-.8.2-1.5 1.5-1.5H17V2h-2.6C11.6 2 11 3.8 11 6v2H9v3h2v11h3V11h2.4l.6-3z"/></svg><span>Facebook<small>facebook.com/thepiperackohio</small></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/logo-cream.png" alt="The Pipe Rack logo">
+    <div>
+      <p><b style="color:#fff">The Pipe Rack</b> · Tobacco &amp; Tackle · Akron, Ohio · Since 1968</p>
+      <p class="age">Tobacco products are sold only to adults 21 and over.</p>
+    </div>
+    <p><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></p>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="c" href="tel:3307459022"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call the shop</a>
+  <a class="d" href="#visit">Hours</a>
+</div>
+
+<script>
+(function(){
+  var D={
+    cigars:["Acid","AJ Fernandez","Arturo Fuente","Ashton","AVO","Brickhouse","Camacho","CAO","Cohiba","Crowned Heads","Cuesta-Rey Centro Fino","Diamond Crown","Don Tomas","Drew Estate Naturals","El Baton","El Rey Del Mundo","Gurkha","H. Upmann","Helix","Hoyo de Monterrey","Isla del Sol","Joya de Nicaragua","Kentucky Fire Cured","La Aurora 107","La Gloria Cubana","La Unica","La Vieja Habana","Liga Privada","Macanudo","Montecristo","Nestor Miranda Collection","Oliva","Omar Ortez","Padrón","Partagas","Perla del Mar","Punch","Rocky Patel","Romeo y Julieta","Room 101","Saint Luis Rey","San Cristobal","Tabak"],
+    bundles:["Arango Sportsman","Casa de Garcia","Cusano","Don Jose","Don Manuel","El Taino","Factory Throwouts","Hamiltons","La Vieja Habano","Nino Vasquez","South Beach Flavors","Tampa Trolley"],
+    house:["790 Highland","Amaretto","Apple Cobbler","Aristocrat","Black Beauty","Blackberry","Black Burley","Black Cordial","Buckeye","Burley Brite","Capt Kidd","Cherry Rock","Coffee Royal","Countryside","Danish Rum","English Tudor","Hazelnut","Irish Mist","Jim's Blend","Krupp's Blend","Larry's Blend","Manor House","Old Portage","Peaches & Cream","Rum & Maple","Shamrock","Super Supreme","Vanilla Velvet","Whiskey Cav","Whitehouse"],
+    tins:["4th Generation Stokebye","Balkan Sobranie","Balkan Sasieni","CAO","Carter Hall","Charatan","Cornell & Diehl","Crumble Kake","Davidoff","Erinmore","Escudo","Esoterica","Germain","G. L. Pease","Half and Half","Kopp","Mac Baren","Orlik","Peterson","Rattray","Samuel Gawith","Sir Walter Raleigh","Stanwell","Sutliff","W. O. Larsen","Three Nuns"],
+    pipes:["Peterson","Savinelli","Karl Erik","Ferndown","Stefano Santambrogio","La Rocca","Design Berlin","Comoy's"]
+  };
+  var k="cigars",all=false,list=document.getElementById("list"),q=document.getElementById("q"),more=document.getElementById("more");
+  function norm(s){return s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"")}
+  function draw(){
+    var t=norm(q.value.trim()),src=t?[].concat(D.cigars,D.bundles,D.house,D.tins,D.pipes):D[k];
+    var seen={},out=src.filter(function(x){var n=norm(x);if(seen[n])return false;seen[n]=1;return !t||n.indexOf(t)>-1});
+    var cut=(!all&&!t&&out.length>16)?16:out.length;more.hidden=cut===out.length;more.textContent="Show all "+out.length;out=out.slice(0,cut);
+    list.innerHTML=out.length?out.map(function(x){return "<li>"+x.replace(/&/g,"&amp;")+"</li>"}).join(""):'<li class="none">Not on our list. Call and ask, we may still have it.</li>';
+  }
+  document.querySelectorAll(".tab").forEach(function(b){b.addEventListener("click",function(){
+    document.querySelectorAll(".tab").forEach(function(x){x.setAttribute("aria-selected","false")});
+    b.setAttribute("aria-selected","true");k=b.dataset.k;q.value="";all=false;draw();
+  })});
+  q.addEventListener("input",draw);more.addEventListener("click",function(){all=true;draw()});draw();
+
+  // open now (Akron, Eastern time) and today's hours
+  try{
+    var p=new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",weekday:"short",hour:"numeric",minute:"numeric",hour12:false}).formatToParts(new Date());
+    var g=function(t){return (p.find(function(x){return x.type===t})||{}).value};
+    var day=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(g("weekday"));
+    var h=parseInt(g("hour"),10)%24+parseInt(g("minute"),10)/60;
+    var close=day===0?17:19,open=h>=9&&h<close;
+    var badge=document.getElementById("openBadge"),txt=document.getElementById("openText");
+    if(open){badge.classList.add("is-open");txt.textContent="Open now · until "+(close-12)+" pm today";}
+    else{txt.textContent=h<9?"Closed now · opens 9 am today":"Closed now · opens 9 am tomorrow";}
+    var row=document.querySelector('#hours [data-d="'+day+'"]');if(row)row.classList.add("today");
+    var now=new Date();if(now>new Date("2026-12-25T00:00:00-05:00")){var ev=document.getElementById("pipeEvent");if(ev)ev.style.display="none";}
+  }catch(e){}
+})();
+</script>
+</body>
+</html>

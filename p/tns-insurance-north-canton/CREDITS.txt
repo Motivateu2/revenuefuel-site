@@ -1,0 +1,11 @@
+All images are TNS Insurance Agency's own, downloaded from their current website (https://tnsins.com). No stock images used.
+- assets/logo.png: TNS logo, https://tnsins.com/img/_www.tnsins.com/footlogo.png
+- assets/office.jpg: their office and sign, https://tnsins.com/img/_www.tnsins.com/aboutus_banner.jpg (About page)
+- assets/david-sabino.jpg: https://tnsins.com/emp/daves.jpg (About page, David Sabino)
+- assets/robert-wiggins.jpg: https://tnsins.com/emp/robertw.jpg (About page, Robert Wiggins)
+- assets/adam-gnap.jpg: https://tnsins.com/emp/adamg.jpg (About page, Adam Gnap)
+- assets/jill-sabino.jpg: https://tnsins.com/emp/jills.jpg (About page, Jill Sabino)
+- assets/carrier-*.png/.jpg: carrier logos shown in the site-wide footer strip, https://tnsins.com/img/_www.tnsins.com/carriers/new/ (AllState.png, American.png, BristolW.png, Dairyland.png, Foremost.png, Grinnell.png, Trexis.png, progressive.jpg)
+- assets/og.jpg: composed for this preview from the four staff photos above.
+Nicole Reamer: the site shows only a blank silhouette for her, so the preview shows her initials, no photo.
+Fonts: Barlow Condensed, Source Sans 3 (Google Fonts, OFL).

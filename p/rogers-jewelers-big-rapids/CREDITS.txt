@@ -1,0 +1,18 @@
+All images are the business's own, downloaded from https://www.rogersjewelersmi.com/ (Dec 18 2026). No stock photos are used.
+
+assets/storefront.jpg         - Rogers Jewelers storefront (blue awning): /uploads/7/1/1/1/7111769/published/fullsizerender_1.jpg (rogers-jewelers.html)
+assets/ijo-master-jeweler.jpg - IJO Master Jeweler badge: /uploads/7/1/1/1/7111769/6263518_1.jpg (rogers-jewelers.html)
+assets/ring-halo.jpg          - product photo, over-2000.html (cropped from gray frame)
+assets/ring-solitaire.jpg     - product photo, under-2000.html (cropped)
+assets/semi-mount.jpg         - product photo, semi-mount-rings.html (cropped)
+assets/sapphire-studs.jpg     - product photo, september---sapphire.html (cropped)
+assets/ruby-pendant.jpg       - product photo, july---ruby.html (cropped)
+assets/amethyst-pendant.jpg   - product photo, silver-with-gem-stones.html (cropped)
+assets/honeycomb-bee.jpg      - product photo, honeycomb-collection.html (cropped)
+assets/michou-earrings.jpg    - product photo, michou.html (cropped)
+assets/inox-pendant.jpg       - product photo, inox-mens-line.html
+assets/watch.jpg              - product photo, watches.html (cropped)
+assets/knife.jpg              - product photo, knives.html (cropped)
+assets/og.jpg                 - composed from storefront.jpg + ring-halo.jpg with text, 1200x630
+
+Fonts: Cormorant Garamond, Figtree (Google Fonts, OFL). Gem swatches and diamond pattern are pure CSS.

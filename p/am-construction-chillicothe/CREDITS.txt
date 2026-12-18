@@ -1,0 +1,19 @@
+All photos are A.M. Construction's own, taken from their website or Webcard. No stock images are used.
+assets/logo.png - their logo (Logo_Black_1.png, with the phone pill cropped off): http://chillicotheremodel.com/
+assets/kitchen-cherry-island.jpg - WP_20150109_18_51_17_Pro.jpg, gallery: http://chillicotheremodel.com/gallery.html
+assets/kitchen-white.jpg - 20170916_123600.jpg, chillicotheremodel.com gallery
+assets/kitchen-cherry-pendants.jpg - Webcard photo https://dkthlrncwzdcx.cloudfront.net/W/48/980c51e0529185f00facede2d06994cd.jpg (m.chillicotheremodel.com)
+assets/kitchen-dark-island.jpg - 2013-08-23_13.36.19.jpg, gallery
+assets/bath-tub.jpg - WP_20150109_12_46_32_Pro.jpg, gallery/pricing
+assets/bath-shower.jpg - WP_20150109_12_43_49_Pro.jpg, gallery
+assets/bath-vanity.jpg - 2013-07-31_10.58.31.jpg, gallery
+assets/basement-1.jpg - MONEY-MAKING-PC_-_DSC58392.jpg, gallery
+assets/basement-2.jpg - MONEY-MAKING-PC_-_DSC_2243.jpg, gallery
+assets/basement-bar.jpg - WP_20141001_002.jpg, gallery
+assets/living-hardwood.jpg - WP_20150116_11_51_10_Pro.jpg, gallery
+assets/ceiling-beams.jpg - 20170513_142916.jpg, gallery
+assets/stair.jpg - 2013-07-29_17.32.42.jpg, gallery
+assets/room-hardwood.jpg - 2013-08-23_13.32.47.jpg, gallery
+assets/owner.jpg - Webcard photo https://dkthlrncwzdcx.cloudfront.net/W/48/e0aa9a474d3b5bd6f046b2dc1869645a.jpg (the same photo appears under the mission on the chillicotheremodel.com home page)
+assets/og.jpg - made from kitchen-cherry-island.jpg
+Fonts: Archivo, Source Sans 3, Source Serif 4 (Google Fonts, OFL).

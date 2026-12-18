@@ -1,0 +1,7 @@
+All project photos are The Virginia Bath Company's own. They were downloaded from https://www.virginiabathroomremodelingcontractors.com/ and resized, with the camera date stamps cropped off the bottom edge.
+hero.jpg, bath-white.jpg, master-gray.jpg, shower-marble.jpg, shower-pebble.jpg, vanity-double.jpg, shower-corner.jpg: bathroom-remodeling-gallery.html / shower-remodeling-gallery-1.html
+shower-arch.jpg, shower-tan.jpg, shower-bench.jpg, shower-pedestal.jpg: shower-remodeling-gallery-1.html
+tub-dropin.jpg, tub-oval.jpg, tub-beadboard.jpg, tub-surround.jpg, shower-access.jpg: bathtub-remodeling-gallery.html
+og.jpg: cropped from hero.jpg
+No stock images were used. No logo could be harvested (their header is script text), so the preview uses a simple tile mark drawn in CSS.
+Fonts: Instrument Serif and Manrope (Google Fonts, OFL).

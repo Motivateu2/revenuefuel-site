@@ -1,0 +1,19 @@
+Campbell Insurance Services (McNabb, IL) preview: image credits
+
+THEIR OWN (downloaded from http://www.campbellsinsurance.com):
+- assets/logo.png        images/campbell-logo.png (company logo)
+- assets/alexis.jpg      images/alexis-2025.jpg (Alexis Chambers, Owner; home page owner band). 178x190, shown small, not upscaled past 2x display.
+- assets/pekin.jpg       images/pekin.jpg (carrier logo shown on their home page)
+- assets/aoi.jpg         images/aoi.jpg (Auto-Owners Insurance logo, home page)
+- assets/frontier.jpg    images/frontier.jpg (Frontier Mutual logo, home page)
+- assets/progressive.jpg images/progressive.jpg (Progressive logo, home page)
+- assets/esip.jpg        images/esip.jpg (ESIP / McNeil & Company logo, home page)
+- assets/bcbs.png        images/bcbs.png (Blue Cross Blue Shield logo, Life & Health page "Visit our provider's sites")
+Their site's other photos (family, farmer, cashier, car-dealer, field banners) are stock people, so they were NOT used.
+
+STOCK (Unsplash License, https://unsplash.com/license). Mood backgrounds only, no people, NOT their office or clients:
+- assets/bg-field.jpg    Farm field at sunrise. images.unsplash.com/photo-1500382017468-9049fed747ef. Darkened hero background; base of og.jpg.
+- assets/bg-corn.jpg     Rows of young corn. images.unsplash.com/photo-1625246333195-78d9c38ad449. Darkened Farm & crop band background.
+
+GENERATED:
+- assets/og.jpg          1200x630, built from bg-field.jpg + their logo + Alexis photo.

@@ -1,0 +1,16 @@
+Every photo and the logo come from Premier Builders' own website (https://www.premierbuildersnh.com/). They were converted from GIF to PNG/JPG and not upscaled:
+- assets/logo.png <- /images/premier-builders_logo.gif (top 30px trimmed to remove a stray glyph)
+- assets/finial.png <- /images/premier_finial.gif
+- assets/nh-addition.png <- /images/nh-addition_large.gif (also Flash slideshow 4.jpg)
+- assets/construction-site.jpg <- /images/slideshow/2.jpg (Flash slideshow image)
+- assets/new-construction.png <- /images/new-construction_large.gif (also slideshow 1.jpg)
+- assets/mcClough-addition.png <- /images/mcClough-addition_large.gif
+- assets/intRight_greatroom.png <- /images/intRight_greatroom_large.gif (also slideshow 3.jpg)
+- assets/kitchen.png <- /images/kitchen_large.gif (also slideshow 6.jpg)
+- assets/bathroom.png <- /images/bathroom_large.gif (also slideshow 8.jpg)
+- assets/bathroom-renovation.png <- /images/bathroom-renovation_large.gif (also slideshow 7.jpg)
+- assets/deck.png <- /images/deck_large.gif (also slideshow 5.jpg)
+- assets/general-contractor-nh.png <- /images/general-contractor-nh_large.gif (also slideshow 9.jpg)
+- assets/tim-lawler.png <- /images/tim-lawler_large.gif (Timothy Lawler, About page)
+- assets/og.jpg: composed from the images above.
+No stock images are used. Fonts: Google Fonts (Marcellus, Playfair Display, Work Sans), OFL.

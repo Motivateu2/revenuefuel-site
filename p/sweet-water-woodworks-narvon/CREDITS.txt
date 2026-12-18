@@ -1,0 +1,39 @@
+Sweet Water Woodworks preview: image credits
+
+All project photos and the logo come from the business's own website, https://swwoodworksllc.com/
+(gallery pages CustomCabinetry.php?roomName=... / ?pieceName=...). No stock images used.
+Some photos on their site carry a photographer watermark (e.g. "Linda McManus Images"), left as published.
+
+assets/logo.png                    https://swwoodworksllc.com/images/logo.png
+assets/kitchen-walnut-island.jpg   images/51Pics/16872797380.jpg (Kitchen gallery) [hero + og.jpg]
+assets/kitchen-white-island.jpg    images/172Pics/16872717250.jpg (Kitchen)
+assets/kitchen-espresso-island.jpg images/108Pics/16872757672.jpg (Kitchen)
+assets/kitchen-range-hood.jpg      images/27Pics/16860737000.jpg (Kitchen)
+assets/kitchen-lantern.jpg         images/Sparlin.jpg (home page photo)
+assets/kitchen-cream-carved.jpg    images/48Pics/16873761290.jpg (Kitchen)
+assets/island-navy.jpg             images/51Pics/16872800090.jpg (Island)
+assets/island-blue.jpg             images/172Pics/16872755080.jpg (Island)
+assets/island-stained.jpg          images/27Pics/16860733220.jpg (Island)
+assets/rangehood-carved.jpg        images/48Pics/16873801940.jpg (Range Hood)
+assets/rangehood-copper.jpg        images/27Pics/16860731280.jpg (Range Hood)
+assets/bath-white.jpg              images/51Pics/16872899960.jpg (Bathroom)
+assets/bath-vanity-white.jpg       images/42Pics/16873605580.jpg (Bathroom)
+assets/bath-ivory.jpg              images/89Pics/16872909390.jpg (Bathroom)
+assets/vanity-pink.jpg             images/89Pics/16859932440.jpg (Vanity)
+assets/vanity-stained.jpg          images/48Pics/16873755330.jpg (Vanity)
+assets/basement-bar.jpg            images/261Pics/16855557040.jpg (Basement)
+assets/bookshelves-white.jpg       images/261Pics/16855712971.jpg (Book Shelves; same project folder as Basement)
+assets/entertainment-grey.jpg      images/64Pics/16860648470.jpg (Entertainment Center)
+assets/office-library.jpg          images/51Pics/16872894720.jpg (Library/Office)
+assets/office-builtin.jpg          images/172Pics/16871907730.jpg (Library/Office)
+assets/office-cherry.jpg           images/48Pics/16873673230.jpg (Library/Office)
+assets/bookshelves-arch.jpg        images/42Pics/16873616981.jpg (Book Shelves)
+assets/mudroom-white.jpg           images/89Pics/16859936581.jpg (Mudroom)
+assets/mudroom-cubbies.jpg         images/81Pics/16860744920.jpg (Mudroom)
+assets/laundry-dog.jpg             images/51Pics/16872904610.jpg (Laundry)
+assets/laundry-tall.jpg            images/89Pics/16860721441.jpg (Laundry)
+assets/bedroom-window-seat.jpg     images/48Pics/16873756430.jpg (Bedroom)
+assets/bedroom-dormer.jpg          images/48Pics/16873751680.jpg (Bedroom)
+assets/closet-white.jpg            images/89Pics/16859935510.jpg (Closet)
+assets/og.jpg                      1200x630 crop of kitchen-walnut-island.jpg
+Fonts: Newsreader + Manrope (Google Fonts, OFL).

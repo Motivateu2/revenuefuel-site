@@ -1,0 +1,21 @@
+Image credits: Chocolate Bliss & Kitchen Essentials preview
+All images are the business's own, from their current website https://www.chocolateblissandkitchenessentials.com/ (CDN base https://irp.cdn-website.com/6463e213/dms3rep/multi/opt/). No stock photos used.
+
+assets/logo-chocolate-bliss.png      Chocolate+Bliss+logo-1920w.png (their logo)
+assets/logo-kitchen-essentials.png   Kitchen-Essentials-logo-1920w.png (their logo)
+assets/dipped-strawberries.jpg       chocolatetreats-52134dd5-1920w.jpg (home page, Gourmet Chocolates card; their product photo)
+assets/sea-salt-caramels.jpg         202S+Sea+Salt+Caramels-1920w.jpg (gourmet-chocolate page; product photo they publish)
+assets/gift-basket.jpg               basket-1920w.png (home page, Corporate Gifts card)
+assets/towel-wall.jpg                towelskitchenessentials-1920w.jpg (kitchen-essentials page, "Towels"; in-shop photo)
+assets/swiss-diamond-pans.jpg        fry-pan-1920w.jpg (kitchen-essentials page, "Fry Pans"; in-shop photo)
+assets/nonstick-set.jpg              nonstick-cooking-1920w.jpg (kitchen-essentials page, "Nonstick Cookware Sets")
+assets/knives.jpg                    wusthof3-19f1e302-1920w.png (kitchen-essentials page, "Knife Sets"; product shot they publish)
+assets/produce-containers.jpg        PKS-100-600+Family+Ties_C-1920w.jpg (kitchen-essentials page, "Produce Containers"; product shot they publish)
+assets/baking-set.jpg                USA+Pan-1920w.jpg (kitchen-essentials page, "Baking Sets"; 200px, used small)
+assets/china-display.jpg             china-accessories-1920w.jpg (kitchen-essentials page, "China Accessories"; in-shop display photo)
+assets/silverware.jpg                silverware-1920w.jpg (kitchen-essentials page, "Stainless Steel Silverware"; in-shop photo)
+assets/wine-glasses.jpg              wine-glass-1920w.jpg (kitchen-essentials page, "Wine Glasses"; in-shop photo)
+assets/og.jpg                        composed from dipped-strawberries.jpg + their logo
+
+Not used on purpose: the Getty/Thinkstock/Adobe stock images on their current site (licensed to their Duda site; the phone hero there is a stock photo of a child, not their shop).
+Fonts: Young Serif, Manrope (Google Fonts, OFL).

@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>I.D.E.A. Boutique · Inspired Designs by Elizabeth Anne · Medina, OH</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="I.D.E.A. Boutique on the Medina square: ethically sourced jewelry, eco-conscious handbags and backpacks, and the shop's own IDEA Skincare line.">
+<meta property="og:title" content="I.D.E.A. Boutique · Boutique · Medina, OH">
+<meta property="og:description" content="A brick-and-mortar boutique in Medina, Ohio carrying responsibly created jewelry, handbags, backpacks and its own IDEA Skincare line.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/idea-boutique-medina/">
+<meta property="og:image" content="https://revenuefuel.ai/p/idea-boutique-medina/assets/og.jpg">
+<meta name="theme-color" content="#173f45">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --teal:#173f45; --teal-2:#0f2c31; --teal-soft:#2a5a60;
+  --orchid:#c2387f; --orchid-deep:#9c245f; --blush:#f7e4ec;
+  --cream:#fbf6ef; --paper:#f3ebe0; --brick:#8a4a36; --ink:#1d2224; --muted:#5d6466;
+  --gold:#b98a3e;
+  --r:18px; --shadow:0 18px 40px -22px rgba(15,44,49,.45);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"DM Sans",system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:16.5px;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:"Marcellus",Georgia,serif;font-weight:400;line-height:1.12;text-wrap:balance;letter-spacing:.005em}
+em.acc{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:600;letter-spacing:0}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+
+/* ribbon */
+.ribbon{background:var(--teal-2);color:#e9dfd2;font-size:12.5px;text-align:center;padding:7px 12px;letter-spacing:.02em}
+
+/* header */
+header.top{position:sticky;top:0;z-index:40;background:rgba(251,246,239,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(23,63,69,.1)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:44px;height:44px;object-fit:contain}
+.brand b{font-family:"Marcellus",serif;font-weight:400;font-size:19px;letter-spacing:.06em;display:block;line-height:1.05}
+.brand small{display:block;font-size:11px;color:var(--muted);letter-spacing:.04em}
+nav.links{display:none;gap:26px;font-size:14.5px;font-weight:500}
+nav.links a{text-decoration:none;color:var(--teal)}
+nav.links a:hover{color:var(--orchid)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;padding:14px 22px;font-weight:600;font-size:15.5px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:transform .15s,box-shadow .15s,background .15s}
+.btn:active{transform:scale(.98)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-pink{background:var(--orchid);color:#fff;box-shadow:0 12px 26px -12px rgba(194,56,127,.8)}
+.btn-pink:hover{background:var(--orchid-deep)}
+.btn-ghost{background:#fff;color:var(--teal);box-shadow:inset 0 0 0 1.5px rgba(23,63,69,.25)}
+.btn-ghost:hover{box-shadow:inset 0 0 0 1.5px var(--teal)}
+.btn-sm{padding:10px 16px;font-size:14px}
+.top .btn-sm span.num{display:none}
+
+/* hero */
+.hero{position:relative;background:var(--teal)}
+.hero-photo{position:relative;height:min(118vw,560px);overflow:hidden}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:62% 40%}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,44,49,0) 45%,rgba(23,63,69,.75) 78%,rgba(23,63,69,1) 100%)}
+.hero-card{position:relative;margin-top:-90px;padding:0 22px 40px;color:#fff;z-index:2}
+.eyebrow{font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:#f3c6db}
+.hero h1{font-size:clamp(34px,9vw,58px);margin:10px 0 14px}
+.hero h1 em.acc{color:#f6b9d4;font-size:1.08em}
+.hero p.lede{color:#dce8e6;font-size:17px;max-width:520px}
+.status{display:inline-flex;align-self:flex-start;align-items:center;gap:9px;margin:20px 0 22px;padding:9px 15px 9px 12px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);font-size:14.5px;font-weight:500}
+.status i{width:10px;height:10px;border-radius:50%;background:#e0a03a;box-shadow:0 0 0 4px rgba(224,160,58,.25)}
+.status.open i{background:#5fd39a;box-shadow:0 0 0 4px rgba(95,211,154,.25)}
+.status.closed i{background:#ef7b9b;box-shadow:0 0 0 4px rgba(239,123,155,.22)}
+.hero-ctas{display:flex;flex-direction:column;gap:11px;max-width:420px}
+.hero-ctas .btn{width:100%;padding:16px 22px;font-size:16.5px}
+.hero-ctas .btn-ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.45)}
+.socials{display:flex;gap:16px;margin-top:22px;font-size:14px;color:#cfe0dd}
+.socials a{display:inline-flex;align-items:center;gap:7px;text-decoration:none}
+.socials svg{width:18px;height:18px}
+
+/* sections */
+section{padding:72px 0}
+.kicker{font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--orchid)}
+.sec-h{font-size:clamp(30px,7.4vw,46px);color:var(--teal);margin:10px 0 14px}
+.sec-p{color:var(--muted);max-width:620px;font-size:17px}
+
+/* hours band */
+.hours-band{background:var(--paper);padding:34px 0;border-bottom:1px solid rgba(23,63,69,.08)}
+.hours-grid{display:grid;gap:18px}
+.hours-card{background:#fff;border-radius:var(--r);padding:22px 22px 18px;box-shadow:var(--shadow)}
+.hours-card h3{font-size:22px;color:var(--teal);margin-bottom:10px}
+.hrs{list-style:none}
+.hrs li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed rgba(23,63,69,.14);font-size:15.5px}
+.hrs li:last-child{border-bottom:0}
+.hrs li span:last-child{font-weight:600;color:var(--teal)}
+.hrs li.closed span:last-child{color:var(--muted);font-weight:500}
+.hrs li.today{background:var(--blush);margin:0 -10px;padding:9px 10px;border-radius:10px;border-bottom-color:transparent}
+.hrs li.today span:first-child::after{content:" · today";color:var(--orchid);font-weight:600}
+.note{font-size:13.5px;color:var(--muted);margin-top:10px}
+.visit-quick{display:flex;flex-direction:column;gap:12px;justify-content:center}
+.visit-quick p{color:var(--muted)}
+.visit-quick strong{color:var(--teal);font-family:"Marcellus",serif;font-weight:400;font-size:24px;display:block;line-height:1.2}
+
+/* shop by */
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 12px;margin:22px -22px 8px;padding-left:22px;padding-right:22px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1.5px solid rgba(23,63,69,.2);background:#fff;color:var(--teal);border-radius:999px;padding:9px 16px;font:600 14px "DM Sans",sans-serif;cursor:pointer;transition:all .15s}
+.chip[aria-pressed="true"]{background:var(--teal);color:#fff;border-color:var(--teal)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.item{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 10px 26px -20px rgba(15,44,49,.6);transition:opacity .25s,transform .25s}
+.item .ph{aspect-ratio:1/1;overflow:hidden;background:#eef0ef}
+.item .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.item:hover .ph img{transform:scale(1.04)}
+.item .cap{padding:10px 12px 13px}
+.item .cap b{display:block;font-size:14px;line-height:1.3;color:var(--ink);font-weight:600}
+.item .cap small{font-size:12px;color:var(--orchid);font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.item.hide{display:none}
+.shop-note{margin-top:18px;font-size:14.5px;color:var(--muted)}
+
+/* roman glass feature */
+.glass{background:radial-gradient(120% 90% at 0% 0%,#24555b 0%,var(--teal) 45%,var(--teal-2) 100%);color:#e6efed;overflow:hidden}
+.glass .sec-h{color:#fff}
+.glass .kicker{color:#f3a9cb}
+.glass .sec-p{color:#cfe0dd}
+.glass-media{display:grid;grid-template-columns:1.2fr 1fr;gap:10px;margin-top:28px}
+.glass-media img{width:100%;height:100%;object-fit:cover;border-radius:16px}
+.glass-media .tall{grid-row:span 2;aspect-ratio:3/4}
+.glass-media .sq{aspect-ratio:1/1}
+.facts{display:grid;gap:12px;margin-top:26px}
+.fact{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:15px 16px}
+.fact svg{width:26px;height:26px;flex:none;color:#f3a9cb;margin-top:2px}
+.fact b{color:#fff;display:block;font-weight:600}
+.fact span{font-size:15px;color:#cfe0dd}
+
+/* skincare */
+.skin-hero{border-radius:22px;overflow:hidden;position:relative;margin-top:26px;aspect-ratio:4/3;box-shadow:var(--shadow)}
+.skin-hero img{width:100%;height:100%;object-fit:cover}
+.skin-lines{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:16px}
+.skin-line{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 10px 26px -20px rgba(15,44,49,.6)}
+.skin-line img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.skin-line div{padding:11px 13px 14px}
+.skin-line b{font-size:14.5px;display:block;line-height:1.3;color:var(--teal)}
+.skin-line span{display:block;font-size:13px;line-height:1.45;margin-top:4px;color:var(--muted)}
+.wholesale{margin-top:18px;padding:16px 18px;border-radius:14px;background:var(--blush);font-size:15px;color:#5a2440}
+
+/* owner */
+.owner{background:var(--paper)}
+.owner-grid{display:grid;gap:28px;align-items:center}
+.owner-photo{position:relative;max-width:420px}
+.owner-photo img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:50% 50% 22px 22px;box-shadow:var(--shadow)}
+.owner-photo figcaption{position:absolute;left:16px;bottom:16px;background:#fff;border-radius:12px;padding:9px 14px;box-shadow:0 10px 24px -12px rgba(0,0,0,.35)}
+.owner-photo figcaption b{display:block;font-family:"Marcellus",serif;font-weight:400;font-size:18px;color:var(--teal);line-height:1.2}
+.owner-photo figcaption span{font-size:12.5px;color:var(--muted)}
+.story p{margin-top:14px;font-size:17px;color:#3c4446}
+.story .sig{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;font-size:26px;color:var(--orchid);margin-top:18px}
+.sign-strip{margin-top:26px;border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}
+.sign-strip img{width:100%;aspect-ratio:1120/451;object-fit:cover}
+
+/* visit */
+.visit-grid{display:grid;gap:18px;margin-top:26px}
+.vcard{background:#fff;border-radius:var(--r);padding:22px;box-shadow:var(--shadow)}
+.vcard h3{font-size:21px;color:var(--teal);margin-bottom:8px}
+.vcard p{color:var(--muted);font-size:15.5px}
+.vcard .btn{margin-top:14px;width:100%}
+.ask{background:var(--teal);color:#fff}
+.ask h3{color:#fff}
+.ask p{color:#cfe0dd}
+.ask label{display:block;font-size:13px;font-weight:600;margin:12px 0 5px;color:#e6efed}
+.ask input,.ask textarea,.ask select{width:100%;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;border-radius:11px;padding:12px 13px;font:15px "DM Sans",sans-serif}
+.ask select option{color:#111}
+.ask textarea{min-height:84px;resize:vertical}
+.ask input::placeholder,.ask textarea::placeholder{color:#a9c3c0}
+
+footer{background:var(--teal-2);color:#b9cdca;padding:40px 0 110px;font-size:14px}
+footer .wrap{display:grid;gap:14px}
+footer img{width:52px;filter:invert(1) brightness(1.6);opacity:.9}
+footer a{color:#fff}
+footer .fine{font-size:12.5px;color:#8fa9a5}
+
+/* sticky call bar */
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(15,44,49,.96);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.callbar .btn{flex:1;padding:13px 10px;font-size:15px}
+.callbar .btn-ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.35)}
+
+/* dialog */
+dialog{border:0;border-radius:20px;padding:26px 24px;max-width:360px;width:calc(100% - 40px);box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+dialog::backdrop{background:rgba(15,44,49,.55)}
+dialog h3{color:var(--teal);font-size:24px;margin-bottom:8px}
+dialog p{color:var(--muted);font-size:15.5px}
+dialog .btn{margin-top:16px;width:100%}
+
+@media (min-width:760px){
+  .grid{grid-template-columns:repeat(3,1fr);gap:16px}
+  .skin-lines{grid-template-columns:repeat(4,1fr)}
+  .hours-grid{grid-template-columns:1.1fr 1fr;align-items:center}
+  .facts{grid-template-columns:repeat(3,1fr)}
+  .visit-grid{grid-template-columns:repeat(3,1fr)}
+  .owner-grid{grid-template-columns:.9fr 1.1fr;gap:56px}
+}
+@media (min-width:980px){
+  nav.links{display:flex}
+  .top .btn-sm span.num{display:inline}
+  .hero{display:grid;grid-template-columns:1.05fr 1fr;min-height:640px}
+  .hero-photo{height:auto;order:2}
+  .hero-photo::after{background:linear-gradient(90deg,rgba(23,63,69,.6) 0%,rgba(23,63,69,0) 30%)}
+  .hero-card{margin:0;padding:84px 56px 70px max(22px,calc((100vw - 1160px)/2 + 22px));display:flex;flex-direction:column;justify-content:center}
+  .hero-ctas{flex-direction:row;max-width:none}
+  .hero-ctas .btn{width:auto}
+  .grid{grid-template-columns:repeat(4,1fr)}
+  .glass .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .glass-media{margin-top:0}
+  .callbar{display:none}
+  footer{padding-bottom:40px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script src="/rf-track.js" defer></script>
+<script src="/rf-interest.js" defer></script>
+</head>
+<body>
+
+<div class="ribbon">Free preview built for I.D.E.A. Boutique by Revenue Fuel · Not live yet</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="I.D.E.A. Boutique home">
+      <img src="assets/logo.png" alt="I.D.E.A. Boutique lotus logo">
+      <span><b>I.D.E.A.</b><small>Inspired Designs by Elizabeth Anne</small></span>
+    </a>
+    <nav class="links" aria-label="Sections">
+      <a href="#shop">Shop by</a><a href="#roman-glass">Roman glass</a><a href="#skincare">IDEA Skincare</a><a href="#elizabeth">Our story</a><a href="#visit">Visit</a>
+    </nav>
+    <a class="btn btn-pink btn-sm" href="tel:3305299988" aria-label="Call (330) 529-9988">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+      Call<span class="num">&nbsp;(330) 529-9988</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="hero-photo">
+    <img src="assets/storefront.jpg" alt="The I.D.E.A. storefront in Medina: pink door, flower garland and the Inspired Designs by Elizabeth Anne sign">
+  </div>
+  <div class="hero-card">
+    <div class="eyebrow">On the square · Medina, Ohio</div>
+    <h1>Jewelry, bags &amp; skincare, <em class="acc">responsibly created.</em></h1>
+    <p class="lede">Walk through the pink door for gemstone jewelry, Ancient Roman Glass, eco-conscious handbags and backpacks, and our own IDEA Skincare line.</p>
+    <div class="status" id="status" role="status"><i></i><span id="statusText">Checking today's hours…</span></div>
+    <div class="hero-ctas">
+      <a class="btn btn-pink" href="tel:3305299988">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+        Call (330) 529-9988
+      </a>
+      <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=I.D.E.A.+Boutique+Medina+OH" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+        Get directions
+      </a>
+    </div>
+    <div class="socials">
+      <a href="https://www.facebook.com/ideamedina" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v9h4v-9h3l.5-4h-3.5V8.8c0-.5.3-.8.5-.8z"/></svg>Facebook</a>
+      <a href="https://www.instagram.com/byelizabethanne" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@byelizabethanne</a>
+    </div>
+  </div>
+</section>
+
+<div class="hours-band">
+  <div class="wrap hours-grid">
+    <div class="hours-card">
+      <h3>Shop hours</h3>
+      <ul class="hrs" id="hrs">
+        <li data-d="4"><span>Thursday</span><span>10:00 am – 4:00 pm</span></li>
+        <li data-d="6"><span>Saturday</span><span>12:00 pm – 5:00 pm</span></li>
+        <li class="closed" data-d="0"><span>Sunday &amp; Monday</span><span>Closed</span></li>
+        <li class="closed" data-d="5"><span>Friday</span><span>Closed</span></li>
+        <li class="closed" data-d="2"><span>Tuesday &amp; Wednesday</span><span>Call ahead</span></li>
+      </ul>
+      <p class="note">Hours subject to change. A quick call before you drive over is always welcome.</p>
+    </div>
+    <div class="visit-quick">
+      <strong>A brick-and-mortar shop on Medina's historic square.</strong>
+      <p>Not every piece is online. The shop carries more than the catalog shows, so call if you're after something specific.</p>
+      <a class="btn btn-ghost" href="#shop" style="align-self:flex-start">See what we carry ↓</a>
+    </div>
+  </div>
+</div>
+
+<section id="shop">
+  <div class="wrap">
+    <div class="kicker">Shop by</div>
+    <h2 class="sec-h">Pieces you'll find <em class="acc">in the shop</em></h2>
+    <p class="sec-p">Elizabeth stocks brands that share her values: ethically sourced and sustainably made.</p>
+    <div class="chips" role="group" aria-label="Filter by category">
+      <button class="chip" aria-pressed="true" data-f="all">Everything</button>
+      <button class="chip" aria-pressed="false" data-f="jewelry">Jewelry</button>
+      <button class="chip" aria-pressed="false" data-f="handbags">Handbags &amp; Purses</button>
+      <button class="chip" aria-pressed="false" data-f="backpacks">Backpacks &amp; Travel</button>
+      <button class="chip" aria-pressed="false" data-f="skincare">IDEA Skincare</button>
+      <button class="chip" aria-pressed="false" data-f="bottles">Water Bottles</button>
+    </div>
+    <div class="grid" id="grid">
+      <figure class="item" data-c="jewelry"><div class="ph"><img loading="lazy" src="assets/roman-glass-necklace.jpg" alt="Ancient Roman Glass necklace"></div><figcaption class="cap"><small>Jewelry</small><b>Ancient Roman Glass Sterling Link Necklace</b></figcaption></figure>
+      <figure class="item" data-c="handbags"><div class="ph"><img loading="lazy" src="assets/cork-tote.jpg" alt="Cork tote handbag"></div><figcaption class="cap"><small>Handbags</small><b>Executive</b></figcaption></figure>
+      <figure class="item" data-c="backpacks"><div class="ph"><img loading="lazy" src="assets/lefrik-backpack.jpg" alt="Cream backpack"></div><figcaption class="cap"><small>Backpacks</small><b>Daily Smart Backpack</b></figcaption></figure>
+      <figure class="item" data-c="skincare"><div class="ph"><img loading="lazy" src="assets/hemp-oil-spa.jpg" alt="IDEA Skincare Hemp Seed Facial Oil"></div><figcaption class="cap"><small>IDEA Skincare</small><b>Hemp Seed Facial Oil</b></figcaption></figure>
+      <figure class="item" data-c="jewelry"><div class="ph"><img loading="lazy" src="assets/moss-agate-ring.jpg" alt="Pear moss agate ring in gold vermeil"></div><figcaption class="cap"><small>Jewelry</small><b>Pear Moss Agate Rings in Gold Vermeil</b></figcaption></figure>
+      <figure class="item" data-c="bottles"><div class="ph"><img loading="lazy" src="assets/fluorite-bottle.jpg" alt="Fluorite crystal bamboo water bottle"></div><figcaption class="cap"><small>Water Bottles</small><b>Fluorite Crystal Bamboo Water Bottle</b></figcaption></figure>
+      <figure class="item" data-c="handbags"><div class="ph"><img loading="lazy" src="assets/checker-crossbody.jpg" alt="Checked cork crossbody bag"></div><figcaption class="cap"><small>Handbags</small><b>Crossbody</b></figcaption></figure>
+      <figure class="item" data-c="jewelry"><div class="ph"><img loading="lazy" src="assets/roman-glass-heart-earrings.jpg" alt="Ancient Roman Glass earrings"></div><figcaption class="cap"><small>Jewelry</small><b>Artistic Ancient Roman Glass Earrings with Amethyst</b></figcaption></figure>
+      <figure class="item" data-c="backpacks"><div class="ph"><img loading="lazy" src="assets/cork-backpack.jpg" alt="Cork backpack"></div><figcaption class="cap"><small>Backpacks</small><b>Backpack</b></figcaption></figure>
+      <figure class="item" data-c="skincare"><div class="ph"><img loading="lazy" src="assets/calm-roller.jpg" alt="Amethyst CALM essential oil roller"></div><figcaption class="cap"><small>IDEA Skincare</small><b>Amethyst · CALM Essential Oil Roller</b></figcaption></figure>
+      <figure class="item" data-c="handbags"><div class="ph"><img loading="lazy" src="assets/green-handbag.jpg" alt="Green structured handbag"></div><figcaption class="cap"><small>Handbags</small><b>Vivacious Vicki</b></figcaption></figure>
+      <figure class="item" data-c="jewelry"><div class="ph"><img loading="lazy" src="assets/moonstone-ring.jpg" alt="Kite moonstone ring in rose gold vermeil"></div><figcaption class="cap"><small>Jewelry</small><b>Kite Moonstone Rings in Rose Gold Vermeil</b></figcaption></figure>
+      <figure class="item" data-c="backpacks"><div class="ph"><img loading="lazy" src="assets/lefrik-duffel.jpg" alt="Duffel bag"></div><figcaption class="cap"><small>Travel Bags</small><b>Wanderer Duffel</b></figcaption></figure>
+      <figure class="item" data-c="bottles"><div class="ph"><img loading="lazy" src="assets/obsidian-bottle.jpg" alt="Obsidian crystal bamboo water bottle"></div><figcaption class="cap"><small>Water Bottles</small><b>Obsidian Crystal Bamboo Water Bottle</b></figcaption></figure>
+      <figure class="item" data-c="skincare"><div class="ph"><img loading="lazy" src="assets/clay-mask.jpg" alt="Powdered face mask"></div><figcaption class="cap"><small>IDEA Skincare</small><b>Powdered Face Masks</b></figcaption></figure>
+      <figure class="item" data-c="bottles"><div class="ph"><img loading="lazy" src="assets/quartz-bottle.jpg" alt="Clear quartz crystal bamboo water bottle"></div><figcaption class="cap"><small>Water Bottles</small><b>Clear Quartz Crystal Bamboo Water Bottle</b></figcaption></figure>
+    </div>
+    <p class="shop-note" id="shopNote">We carry Lefrik, a Spanish brand that makes its fabric from discarded plastic bottles.</p>
+  </div>
+</section>
+
+<section class="glass" id="roman-glass">
+  <div class="wrap">
+    <div>
+      <div class="kicker">Featured collection</div>
+      <h2 class="sec-h">Ancient Roman Glass, <em class="acc">2,000 years in the making.</em></h2>
+      <p class="sec-p">Each piece contains glass that is 2,000 years old, from the Holy Land, set in sterling silver or gold.</p>
+      <div class="facts">
+        <div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 14l2.5 2.5L16 11"/></svg><div><b>Certificate of authenticity</b><span>Included with each piece.</span></div></div>
+        <div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4-3 8-7 8-12a8 8 0 0 0-16 0c0 5 4 9 8 12z"/><path d="M12 6v8M9 10l3 4 3-4"/></svg><div><b>Gives back</b><span>A portion of jewelry proceeds goes to charities that help our natural world.</span></div></div>
+        <div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l4 6-10 12L2 9z"/><path d="M2 9h20M12 21 8 9l4-6 4 6z"/></svg><div><b>Ethical gemstones</b><span>Elizabeth focuses on gemstones from ethical and sustainable sources.</span></div></div>
+      </div>
+    </div>
+    <div class="glass-media">
+      <img class="tall" loading="lazy" src="assets/roman-glass-9-slide.jpg" alt="Ancient Roman Glass 9 slide necklace">
+      <img class="sq" loading="lazy" src="assets/roman-glass-ring.jpg" alt="Ancient Roman Glass oval wrap ring">
+      <img class="sq" loading="lazy" src="assets/roman-glass-earrings.jpg" alt="14K gold Ancient Roman Glass earrings">
+    </div>
+  </div>
+</section>
+
+<section id="skincare">
+  <div class="wrap">
+    <div class="kicker">Our own line</div>
+    <h2 class="sec-h">IDEA Skincare, <em class="acc">sustainably &amp; ethically sourced.</em></h2>
+    <p class="sec-p">The shop's own line, on the shelf in Medina. Botanical facial oils, gemstone-infused rollers, serums, lotions and powdered masks.</p>
+    <div class="skin-hero"><img loading="lazy" src="assets/facial-oils-row.jpg" alt="A row of IDEA Skincare facial oils among flowers" style="object-position:50% 50%"></div>
+    <div class="skin-lines">
+      <div class="skin-line"><img loading="lazy" src="assets/hemp-oil-spa.jpg" alt="Hemp Seed Facial Oil"><div><b>Facial Oils &amp; Blends</b><span>Rosehip, prickly pear, sea buckthorn, hemp seed and more</span></div></div>
+      <div class="skin-line"><img loading="lazy" src="assets/calm-roller.jpg" alt="Gemstone essential oil roller"><div><b>Essential Oil Rollers</b><span>Gemstone-infused: moonstone, amethyst, labradorite</span></div></div>
+      <div class="skin-line"><img loading="lazy" src="assets/lotion-swatch.jpg" alt="Face lotion swatch"><div><b>Facial Serums &amp; Lotions</b><span>Rose + hyaluronic acid serum, rose and lavender lotions</span></div></div>
+      <div class="skin-line"><img loading="lazy" src="assets/clay-mask.jpg" alt="Powdered face mask"><div><b>Powdered Face Masks</b><span>Hibiscus rose, spirulina &amp; kale, charcoal matcha &amp; ginger</span></div></div>
+    </div>
+    <p class="wholesale"><b>Own a shop, boutique or salon?</b> IDEA Skincare is available wholesale through Faire. Ask us about carrying it.</p>
+  </div>
+</section>
+
+<section class="owner" id="elizabeth">
+  <div class="wrap owner-grid">
+    <figure class="owner-photo">
+      <img loading="lazy" src="assets/elizabeth.jpg" alt="Elizabeth Anne, owner of I.D.E.A. Boutique">
+      <figcaption><b>Elizabeth Anne</b><span>Owner &amp; designer</span></figcaption>
+    </figure>
+    <div class="story">
+      <div class="kicker">Our story</div>
+      <h2 class="sec-h">The shop got its name <em class="acc">from its maker.</em></h2>
+      <p>I.D.E.A. Boutique began in 2011 as a jewelry and gem store featuring designs by its creator, Elizabeth Anne. That's the name: <b>Inspired Designs by Elizabeth Anne</b>.</p>
+      <p>Elizabeth put her focus on gemstones from ethical and sustainable sources. As the shop grew, she brought in more brands that share those same values, and most recently launched her own IDEA Skincare line.</p>
+      <div class="sign-strip"><img loading="lazy" src="assets/storefront-sign.jpg" alt="The I.D.E.A. sign above the shop door"></div>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap">
+    <div class="kicker">Visit</div>
+    <h2 class="sec-h">Find the pink door <em class="acc">on Medina's square.</em></h2>
+    <div class="visit-grid">
+      <div class="vcard">
+        <h3>Call the shop</h3>
+        <p>Questions about a piece, or checking hours before you come in.</p>
+        <a class="btn btn-pink" href="tel:3305299988">Call (330) 529-9988</a>
+      </div>
+      <div class="vcard">
+        <h3>Medina, Ohio</h3>
+        <p>Downtown on the historic square. Thursday 10–4, Saturday 12–5.</p>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=I.D.E.A.+Boutique+Medina+OH" target="_blank" rel="noopener">Get directions</a>
+        <p style="margin-top:12px;font-size:14px">Or write: <a href="mailto:elizabeth@ideaonlinecatalog.com" style="color:var(--orchid);font-weight:600">elizabeth@ideaonlinecatalog.com</a></p>
+      </div>
+      <form class="vcard ask" id="askForm">
+        <h3>Ask about a piece</h3>
+        <p>Looking for something you saw online or in the window?</p>
+        <label for="aName">Your name</label>
+        <input id="aName" name="name" autocomplete="name">
+        <label for="aAbout">I'm asking about</label>
+        <select id="aAbout" name="about">
+          <option>Jewelry</option><option>Ancient Roman Glass</option><option>Handbags &amp; Purses</option><option>Backpacks &amp; Travel Bags</option><option>IDEA Skincare</option><option>Crystal Water Bottles</option>
+        </select>
+        <label for="aMsg">Message</label>
+        <textarea id="aMsg" name="msg"></textarea>
+        <button class="btn btn-pink" type="submit" style="margin-top:14px;width:100%">Send question</button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/logo.png" alt="">
+    <div><b style="color:#fff;font-family:Marcellus,serif;font-weight:400;font-size:18px">I.D.E.A. Boutique</b><br>Inspired Designs by Elizabeth Anne · Medina, Ohio · <a href="tel:3305299988">(330) 529-9988</a></div>
+    <div><a href="https://www.facebook.com/ideamedina" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.instagram.com/byelizabethanne" target="_blank" rel="noopener">Instagram</a></div>
+    <div class="fine"><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></div>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-pink" href="tel:3305299988">Call the shop</a>
+  <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=I.D.E.A.+Boutique+Medina+OH" target="_blank" rel="noopener">Directions</a>
+</div>
+
+<dialog id="dlg">
+  <h3>Thanks for asking!</h3>
+  <p>This is a preview of a new website, so nothing was sent. On the live site your question would go straight to Elizabeth.</p>
+  <button class="btn btn-pink" onclick="document.getElementById('dlg').close()">Got it</button>
+</dialog>
+
+<script>
+(function(){
+  // Published hours (ideaonlinecatalog.com/medina-shop). 0=Sun. null = not published.
+  var H={0:false,1:false,2:null,3:null,4:[10,16],5:false,6:[12,17]};
+  var names=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+  function fmt(h){var s=h>=12?"pm":"am",x=h%12||12;return x+":00 "+s}
+  var now;
+  try{now=new Date(new Date().toLocaleString("en-US",{timeZone:"America/New_York"}))}catch(e){now=new Date()}
+  var d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+  var el=document.getElementById("status"),t=document.getElementById("statusText");
+  var today=H[d];
+  if(today===null){t.textContent="Call to check today's hours"}
+  else if(today&&h>=today[0]&&h<today[1]){el.classList.add("open");t.textContent="Open now · until "+fmt(today[1])}
+  else{
+    el.classList.add("closed");
+    if(today&&h<today[0]){t.textContent="Opens today at "+fmt(today[0])}
+    else{
+      for(var i=1;i<=7;i++){var n=(d+i)%7;if(H[n]){t.textContent="Closed now · opens "+(i===1?"tomorrow":names[n])+" at "+fmt(H[n][0]);break}}
+    }
+  }
+  // highlight today in the hours list
+  var map={0:0,1:0,2:2,3:2,4:4,5:5,6:6};
+  var li=document.querySelector('#hrs li[data-d="'+map[d]+'"]');if(li)li.classList.add("today");
+
+  // Shop-by filter
+  var chips=document.querySelectorAll(".chip"),items=document.querySelectorAll(".item"),note=document.getElementById("shopNote");
+  var notes={all:"We carry Lefrik, a Spanish brand that makes its fabric from discarded plastic bottles.",
+    jewelry:"Online is only part of it: the shop carries jewelry that isn't listed in the catalog.",
+    handbags:"Handbags and purses made of sustainable materials from eco-conscious brands.",
+    backpacks:"We carry Lefrik, a Spanish brand that makes its fabric from discarded plastic bottles.",
+    skincare:"IDEA Skincare is the shop's own line, sustainably and ethically sourced.",
+    bottles:"Gemstones mounted on a bamboo base inside borosilicate glass. The bottles come apart for easy cleaning."};
+  chips.forEach(function(c){c.addEventListener("click",function(){
+    var f=c.dataset.f;chips.forEach(function(x){x.setAttribute("aria-pressed",x===c?"true":"false")});
+    items.forEach(function(it){it.classList.toggle("hide",f!=="all"&&it.dataset.c!==f)});
+    note.textContent=notes[f];
+    var sel=document.getElementById("aAbout");
+    var m={jewelry:"Jewelry",handbags:"Handbags & Purses",backpacks:"Backpacks & Travel Bags",skincare:"IDEA Skincare",bottles:"Crystal Water Bottles"};
+    if(m[f])sel.value=m[f];
+  })});
+
+  document.getElementById("askForm").addEventListener("submit",function(e){e.preventDefault();var d=document.getElementById("dlg");if(d.showModal)d.showModal();else alert("This is a preview, so nothing was sent.")});
+})();
+</script>
+</body>
+</html>

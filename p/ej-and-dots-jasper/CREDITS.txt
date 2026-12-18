@@ -1,0 +1,11 @@
+All photos are EJ and Dots' own, downloaded from their website (originally their Facebook posts):
+assets/logo.png               https://ejanddots.com/wp-content/uploads/2023/08/ej-logo.webp
+assets/butterfly-sleepers.jpg https://ejanddots.com/wp-content/uploads/2023/08/363382495_752727063529158_6703508067536606453_n.jpg
+assets/bows-flatlay.jpg       https://ejanddots.com/wp-content/uploads/2023/08/363951394_759025742899290_186168828611559109_n.jpg
+assets/sound-books.jpg        https://ejanddots.com/wp-content/uploads/2023/08/366369260_759966406138557_8097503798876094253_n.jpg
+assets/truck-romper.jpg       https://ejanddots.com/wp-content/uploads/2023/08/366830470_759032496231948_7540835943823664587_n.jpg
+assets/fall-outfits.jpg       https://ejanddots.com/wp-content/uploads/2023/08/366914801_759032962898568_3292215828898576725_n.jpg
+assets/bow-ansi-yellow.jpg    https://ejanddots.com/wp-content/uploads/2025/10/78-ansi-yellow.jpg
+assets/shaped-puzzles.jpg     https://ejanddots.com/wp-content/uploads/2023/09/shaped-puzzles.jpg
+assets/og.jpg                 composite of the above + logo
+No stock images used. Fonts: Google Fonts (Bricolage Grotesque, DM Sans), OFL.

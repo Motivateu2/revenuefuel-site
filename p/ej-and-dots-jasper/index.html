@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EJ and Dots · Children's Boutique · Jasper, IN</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="EJ and Dots is a children's boutique in downtown Jasper, Indiana with hand-tied hair bows, kids' clothing, books, toys and baby gifts.">
+<meta property="og:title" content="EJ and Dots · Boutique · Jasper, IN">
+<meta property="og:description" content="A fun and unique children's boutique in Jasper, Indiana: hand-tied hair bows, clothing from preemie up, books, toys and baby gifts.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/ej-and-dots-jasper/">
+<meta property="og:image" content="https://revenuefuel.ai/p/ej-and-dots-jasper/assets/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --violet:#4c1d95;--violet2:#6d28d9;--ink:#241238;--pink:#ec4899;--pinksoft:#fde7f3;
+  --lime:#a3e635;--limesoft:#ecfccb;--cream:#fffaf3;--sky:#22d3ee;--muted:#5f5370;
+  --r:22px;--shadow:0 18px 40px -18px rgba(60,20,110,.35);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{font-family:"DM Sans",system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+
+/* ribbon */
+.ribbon{background:var(--ink);color:#fff;font-size:12.5px;text-align:center;padding:7px 12px;letter-spacing:.01em}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:40;background:rgba(255,250,243,.92);backdrop-filter:blur(10px);border-bottom:1px solid #efe4f5}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:42px;height:42px;border-radius:11px}
+.brand b{font-family:"Bricolage Grotesque";font-size:20px;font-weight:800;color:var(--violet)}
+.nav-links{display:none;gap:26px;font-weight:500;font-size:15px}
+.nav-links a{text-decoration:none}
+.nav-links a:hover{color:var(--pink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;font-weight:700;text-decoration:none;padding:14px 22px;font-size:16px;border:0;cursor:pointer;font-family:inherit;transition:transform .15s}
+.btn:active{transform:scale(.97)}
+.btn-pink{background:var(--pink);color:#fff;box-shadow:0 10px 24px -10px rgba(236,72,153,.8)}
+.btn-violet{background:var(--violet);color:#fff}
+.btn-ghost{background:#fff;color:var(--violet);border:2px solid #e3d5f5}
+.nav .btn{padding:9px 16px;font-size:14px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:var(--violet);color:#fff;padding:34px 0 0}
+.dots{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.14) 2.2px,transparent 2.6px);background-size:22px 22px;pointer-events:none}
+.blob{position:absolute;border-radius:50%;filter:blur(2px);pointer-events:none}
+.b1{width:180px;height:180px;background:var(--pink);right:-60px;top:-50px;opacity:.55}
+.b2{width:120px;height:120px;background:var(--lime);left:-40px;bottom:120px;opacity:.35}
+.hero .wrap{position:relative}
+.open{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:7px 13px;border-radius:999px;font-size:13.5px;font-weight:500}
+.open i{width:9px;height:9px;border-radius:50%;background:#94a3b8;box-shadow:0 0 0 4px rgba(148,163,184,.25)}
+.open.is-open i{background:var(--lime);box-shadow:0 0 0 4px rgba(163,230,53,.3)}
+.hero h1{font-size:46px;font-weight:800;margin:18px 0 14px}
+.hero h1 .hl{color:var(--lime)}
+.hero h1 .pk{color:#ffb4dc}
+.hero p.lead{font-size:17.5px;max-width:520px;color:#efe7fb}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 10px}
+.cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}
+.social{display:flex;gap:16px;font-size:14px;margin-top:8px;color:#e4d8f7}
+.social a{text-decoration:underline;text-underline-offset:3px}
+.mosaic{display:grid;grid-template-columns:1.15fr 1fr;grid-template-rows:150px 150px;gap:10px;margin-top:28px}
+.mosaic img{width:100%;height:100%;object-fit:cover;border-radius:18px;border:4px solid #fff;box-shadow:var(--shadow)}
+.mosaic img:first-child{grid-row:span 2}
+.hero-pad{height:24px;background:var(--cream)}
+
+/* strip */
+.strip{background:var(--cream);padding:30px 0 0}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.fact{background:#fff;border-radius:18px;padding:16px;border:1px solid #f0e6f7}
+.fact b{display:block;font-family:"Bricolage Grotesque";font-size:20px;color:var(--violet);line-height:1.1;margin-bottom:4px}
+.fact span{font-size:13.5px;color:var(--muted)}
+
+section{padding:56px 0}
+.kicker{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--pink);margin-bottom:10px}
+h2{font-size:34px;font-weight:800;margin-bottom:12px;color:var(--ink)}
+.sub{color:var(--muted);max-width:560px}
+
+/* shop by */
+.chips{display:flex;gap:8px;overflow-x:auto;padding:18px 2px 6px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;border:2px solid #e6dbf3;background:#fff;border-radius:999px;padding:9px 15px;font:600 14.5px "DM Sans";color:var(--ink);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--violet);border-color:var(--violet);color:#fff}
+.shopcard{margin-top:14px;display:grid;gap:0;background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
+.shopcard .ph{aspect-ratio:4/3.3;overflow:hidden;background:#f3ecf9}
+.shopcard .ph img{width:100%;height:100%;object-fit:cover;transition:opacity .25s}
+.shopcard .tx{padding:22px}
+.shopcard h3{font-size:26px;margin-bottom:8px;color:var(--violet)}
+.shopcard p{color:var(--muted);margin-bottom:16px}
+.tag{display:inline-block;background:var(--limesoft);color:#3f6212;font-weight:700;font-size:12.5px;padding:5px 10px;border-radius:999px;margin-bottom:10px}
+
+/* bows */
+.bows{background:var(--pinksoft);position:relative;overflow:hidden}
+.bows .dots{background-image:radial-gradient(rgba(236,72,153,.15) 2.2px,transparent 2.6px)}
+.bows .wrap{position:relative;display:grid;gap:28px}
+.bowimgs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bowimgs img{border-radius:18px;aspect-ratio:1;object-fit:cover;width:100%;box-shadow:var(--shadow)}
+.big{font-family:"Bricolage Grotesque";font-weight:800;font-size:22px;color:var(--violet);margin:14px 0 6px}
+
+/* about */
+.about{display:grid;gap:26px}
+.about blockquote{font-family:"Bricolage Grotesque";font-size:24px;font-weight:700;line-height:1.2;color:var(--violet);border-left:6px solid var(--lime);padding-left:16px}
+.about p{color:#43385a}
+.occ{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.occ span{background:#fff;border:1px solid #eadff5;border-radius:999px;padding:7px 13px;font-size:14px;font-weight:500}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gal img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:16px}
+.gal img:first-child{grid-column:span 2;aspect-ratio:16/11}
+
+/* reviews */
+.reviews{background:var(--violet);color:#fff;position:relative;overflow:hidden}
+.reviews h2{color:#fff}
+.reviews .kicker{color:var(--lime)}
+.revs{display:grid;gap:14px;margin-top:22px;position:relative}
+.rev{background:#fff;color:var(--ink);border-radius:var(--r);padding:22px}
+.rev .st{color:#f59e0b;letter-spacing:2px;font-size:15px;margin-bottom:8px}
+.rev p{font-size:16px}
+.rev cite{display:block;margin-top:12px;font-style:normal;font-weight:700;color:var(--violet);font-size:14px}
+.rev cite small{font-weight:500;color:var(--muted)}
+
+/* visit */
+.visit{display:grid;gap:22px}
+.hours{background:#fff;border-radius:var(--r);padding:8px 20px;box-shadow:var(--shadow)}
+.hours div{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px dashed #eadff5;font-size:15.5px}
+.hours div:last-child{border:0}
+.hours div.today{color:var(--pink);font-weight:700}
+.visitcard{background:var(--lime);border-radius:var(--r);padding:26px;color:#1a2e05}
+.visitcard h3{font-size:28px;margin-bottom:8px}
+.visitcard .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.visitcard .btn-ghost{border-color:#1a2e05;color:#1a2e05;background:transparent}
+.phone-big{font-family:"Bricolage Grotesque";font-weight:800;font-size:30px;display:block;margin-top:6px;text-decoration:none}
+
+footer{background:var(--ink);color:#cbbfe0;padding:40px 0 110px;font-size:14px}
+footer .wrap{display:grid;gap:14px}
+footer b{color:#fff;font-family:"Bricolage Grotesque";font-size:20px}
+footer a{color:#fff}
+
+/* sticky bar */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,250,243,.96);backdrop-filter:blur(10px);border-top:1px solid #eadff5}
+.sticky .btn{flex:1;padding:13px 10px;font-size:15px}
+
+/* dialog */
+dialog{border:0;border-radius:24px;padding:26px;max-width:380px;width:calc(100% - 32px);box-shadow:0 30px 80px rgba(30,10,60,.4)}
+dialog::backdrop{background:rgba(36,18,56,.55)}
+dialog h3{font-size:24px;color:var(--violet);margin-bottom:8px}
+dialog p{color:var(--muted);margin-bottom:12px;font-size:15px}
+dialog label{display:block;font-size:13px;font-weight:700;margin:10px 0 4px}
+dialog input,dialog select,dialog textarea{width:100%;padding:11px 12px;border-radius:12px;border:1.5px solid #e3d5f5;font:inherit;font-size:15px}
+dialog .row{display:flex;gap:8px;margin-top:16px}
+dialog .row .btn{flex:1}
+.note{font-size:13px;background:var(--limesoft);padding:10px 12px;border-radius:12px;color:#3f6212;display:none;margin-top:12px}
+
+@media (min-width:860px){
+  .nav-links{display:flex}
+  .hero{padding:70px 0 0}
+  .hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:50px;align-items:center}
+  .hero h1{font-size:68px}
+  .mosaic{grid-template-rows:210px 210px;margin-top:0}
+  .hero-pad{height:40px}
+  .facts{grid-template-columns:repeat(4,1fr)}
+  h2{font-size:46px}
+  section{padding:84px 0}
+  .shopcard{grid-template-columns:1.1fr 1fr;align-items:center}
+  .shopcard .ph{aspect-ratio:auto;height:420px}
+  .shopcard .tx{padding:40px}
+  .bows .wrap{grid-template-columns:1fr 1fr;align-items:center}
+  .about{grid-template-columns:1fr 1fr;align-items:center;gap:50px}
+  .revs{grid-template-columns:repeat(3,1fr)}
+  .visit{grid-template-columns:1fr 1fr}
+  .sticky{display:none}
+  footer{padding-bottom:40px}
+  footer .wrap{grid-template-columns:2fr 1fr 1fr}
+}
+</style>
+<script src="/rf-track.js" defer></script>
+<script src="/rf-interest.js" defer></script>
+</head>
+<body>
+<div class="ribbon">Free preview built for EJ and Dots by Revenue Fuel · Not live yet</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="assets/logo.png" alt="EJ and Dots logo"><b>EJ and Dots</b></a>
+    <nav class="nav-links"><a href="#shop">Shop by</a><a href="#bows">Hair bows</a><a href="#about">About</a><a href="#visit">Hours</a></nav>
+    <a class="btn btn-pink" href="tel:8126347070">Call</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding-bottom:40px">
+  <div class="dots"></div><div class="blob b1"></div>
+  <div class="wrap">
+    <div>
+      <span class="open" id="openBadge"><i></i><span id="openText">Hours below</span></span>
+      <h1>A fun and unique <span class="hl">children's</span> <span class="pk">boutique</span> in Jasper.</h1>
+      <p class="lead">Hand-tied hair bows, clothing from preemie up, hundreds of books, toys and baby gifts. All in a fun and casual atmosphere in downtown Jasper, Indiana.</p>
+      <div class="cta">
+        <a class="btn btn-pink" href="tel:8126347070">Call 812-634-7070</a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=EJ+and+Dots+Jasper+IN" target="_blank" rel="noopener">Get directions</a>
+      </div>
+      <div class="social"><a href="https://www.facebook.com/ejanddots/" target="_blank" rel="noopener">Facebook</a><a href="#visit">Today's hours</a></div>
+    </div>
+    <div class="mosaic">
+      <img src="assets/bows-flatlay.jpg" alt="Hand-tied nylon headband bows in a rainbow of colors">
+      <img src="assets/butterfly-sleepers.jpg" alt="Butterfly sleepers, piggy banks and a board book">
+      <img src="assets/truck-romper.jpg" alt="Construction-truck romper with a truck-shaped plate set">
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap facts">
+    <div class="fact"><b>Hand-tied bows</b><span>Made in house</span></div>
+    <div class="fact"><b>Preemie to 14</b><span>Girls to 14, boys to 5</span></div>
+    <div class="fact"><b>Hundreds of books</b><span>Newborn to pre-teen</span></div>
+    <div class="fact"><b>Gifts for older kids</b><span>Jewelry, puzzles, plush</span></div>
+  </div>
+</div>
+
+<section id="shop">
+  <div class="wrap">
+    <span class="kicker">Shop by</span>
+    <h2>What are you shopping for?</h2>
+    <p class="sub">Tap a category to see what's on the shelves. Then call or stop in. The staff will help you find just the thing.</p>
+    <div class="chips" role="group" aria-label="Shop by category">
+      <button class="chip" data-k="bows" aria-pressed="true">Hair Accessories</button>
+      <button class="chip" data-k="clothes" aria-pressed="false">Children's Clothing</button>
+      <button class="chip" data-k="baby" aria-pressed="false">Baby Must-Haves</button>
+      <button class="chip" data-k="books" aria-pressed="false">Books</button>
+      <button class="chip" data-k="toys" aria-pressed="false">Toys</button>
+      <button class="chip" data-k="gifts" aria-pressed="false">Unique Children's Gifts</button>
+    </div>
+    <div class="shopcard">
+      <div class="ph"><img id="shopImg" src="assets/bows-flatlay.jpg" alt=""></div>
+      <div class="tx">
+        <span class="tag" id="shopTag">Made in house</span>
+        <h3 id="shopTitle">Hair Accessories</h3>
+        <p id="shopText">The area's largest supplier of in-house, hand-tied hair bows and hair accessories.</p>
+        <button class="btn btn-violet" id="askBtn" type="button">Ask about Hair Accessories</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bows" id="bows">
+  <div class="dots"></div>
+  <div class="wrap">
+    <div>
+      <span class="kicker">The bow wall</span>
+      <h2>Bows tied right here in the shop.</h2>
+      <p class="sub">EJ and Dots hand-ties its own hair bows in house. Big classic bows, soft nylon headbands and colors to match every outfit.</p>
+      <p class="big">Looking for one color?</p>
+      <p class="sub">Call or stop in and the staff will help you match it.</p>
+      <div class="cta"><a class="btn btn-pink" href="tel:8126347070">Call about bows</a></div>
+    </div>
+    <div class="bowimgs">
+      <img src="assets/bow-ansi-yellow.jpg" alt="Hand-tied bow in Ansi Yellow">
+      <img src="assets/fall-outfits.jpg" alt="Girls' dresses and a boy's sweater with matching bows">
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <span class="kicker">About EJ and Dots</span>
+      <blockquote>“We are not your ordinary ‘baby store’!”</blockquote>
+      <p style="margin-top:18px">While they carry gifts and apparel for newborns, EJ and Dots also has apparel from preemie to a size 5 in boys and to a size 14 for girls, hundreds of book titles for newborn to pre-teen, and jewelry, puzzles, plush and gifts for older children too.</p>
+      <p style="margin-top:12px">Their friendly staff is always willing to help and go the extra mile. Step inside and see why customers love it almost as much as they do.</p>
+      <div class="occ"><span>Birthdays</span><span>Baby showers</span><span>Gender reveals</span><span>Just because</span></div>
+    </div>
+    <div class="gal">
+      <img src="assets/sound-books.jpg" alt="Sound board books for little ones">
+      <img src="assets/shaped-puzzles.jpg" alt="Shaped jigsaw puzzles">
+      <img src="assets/butterfly-sleepers.jpg" alt="Butterfly sleepers and piggy banks">
+    </div>
+  </div>
+</section>
+
+<section class="reviews">
+  <div class="dots"></div>
+  <div class="wrap" style="position:relative">
+    <span class="kicker">From our customers</span>
+    <h2>“The ladies that run it” get a lot of love.</h2>
+    <div class="revs">
+      <div class="rev"><div class="st">★★★★★</div><p>“They have the cutest things and are always smiling and so helpful! I love supporting local businesses and this one is definitely one of my favorites!”</p><cite>Brandie K. <small>· From our customers</small></cite></div>
+      <div class="rev"><div class="st">★★★★★</div><p>“The staff is super friendly and very helpful. Would definitely recommend to grandparents who have little ones and are looking for that special gift!”</p><cite>Annette P. <small>· From our customers</small></cite></div>
+      <div class="rev"><div class="st">★★★★★</div><p>“love this store. they have such cute stuff for boys and girls.”</p><cite>Christen D. <small>· From our customers</small></cite></div>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap">
+    <span class="kicker">Visit the shop</span>
+    <h2>Stop in downtown Jasper.</h2>
+    <div class="visit" style="margin-top:20px">
+      <div class="hours" id="hours">
+        <div data-d="1"><span>Monday</span><span>9:30 am – 5:30 pm</span></div>
+        <div data-d="2"><span>Tuesday</span><span>9:30 am – 5:30 pm</span></div>
+        <div data-d="3"><span>Wednesday</span><span>9:30 am – 7:00 pm</span></div>
+        <div data-d="4"><span>Thursday</span><span>9:30 am – 5:30 pm</span></div>
+        <div data-d="5"><span>Friday</span><span>9:30 am – 5:30 pm</span></div>
+        <div data-d="6"><span>Saturday</span><span>10:00 am – 3:00 pm</span></div>
+        <div data-d="0"><span>Sunday</span><span>Closed</span></div>
+      </div>
+      <div class="visitcard">
+        <h3>Need a gift today?</h3>
+        <p>Call ahead and the staff can help you pick the perfect present for a birthday, a shower or just because.</p>
+        <a class="phone-big" href="tel:8126347070">812-634-7070</a>
+        <div class="btns">
+          <button class="btn btn-violet" type="button" data-open-dialog>Send a gift question</button>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=EJ+and+Dots+Jasper+IN" target="_blank" rel="noopener">Directions</a>
+        </div>
+        <p style="margin-top:14px;font-size:14px">Jasper, Indiana · <a href="mailto:abcdesigns@twc.com">abcdesigns@twc.com</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>EJ and Dots</b><p style="margin-top:6px">A fun and unique children's boutique in Jasper, Indiana.</p></div>
+    <div><a href="tel:8126347070">812-634-7070</a><br><a href="https://www.facebook.com/ejanddots/" target="_blank" rel="noopener">Facebook</a></div>
+    <div><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></div>
+  </div>
+</footer>
+
+<div class="sticky">
+  <a class="btn btn-pink" href="tel:8126347070">Call the shop</a>
+  <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=EJ+and+Dots+Jasper+IN" target="_blank" rel="noopener">Directions</a>
+</div>
+
+<dialog id="dlg">
+  <form method="dialog" id="dlgForm">
+    <h3>Ask the shop</h3>
+    <p>Looking for a gift or a certain size or color? Send a quick question.</p>
+    <label for="f1">Your name</label><input id="f1" autocomplete="off">
+    <label for="f2">Shopping for</label>
+    <select id="f2"><option>Hair Accessories</option><option>Children's Clothing</option><option>Baby Must-Haves</option><option>Books</option><option>Toys</option><option>Unique Children's Gifts</option></select>
+    <label for="f3">Question</label><textarea id="f3" rows="3"></textarea>
+    <div class="note" id="note">This is a preview, so nothing was sent. On the live site this would reach the shop.</div>
+    <div class="row"><button class="btn btn-ghost" value="cancel" type="submit">Close</button><button class="btn btn-pink" id="sendBtn" type="button">Send</button></div>
+  </form>
+</dialog>
+
+<script>
+(function(){
+  // Open-now badge from published hours (Jasper, IN is on Eastern time)
+  var H={0:null,1:[570,1050],2:[570,1050],3:[570,1140],4:[570,1050],5:[570,1050],6:[600,900]};
+  var now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Indiana/Indianapolis'}));
+  var d=now.getDay(),m=now.getHours()*60+now.getMinutes(),h=H[d];
+  var fmt=function(x){var hh=Math.floor(x/60),mm=x%60,ap=hh>=12?'pm':'am';hh=hh%12||12;return hh+(mm?':'+String(mm).padStart(2,'0'):'')+' '+ap};
+  var b=document.getElementById('openBadge'),t=document.getElementById('openText');
+  if(h&&m>=h[0]&&m<h[1]){b.classList.add('is-open');t.textContent='Open now · until '+fmt(h[1]);}
+  else if(h&&m<h[0]){t.textContent='Closed now · opens '+fmt(h[0])+' today';}
+  else{var n=(d+1)%7;while(!H[n])n=(n+1)%7;var names=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];t.textContent='Closed now · opens '+(n===(d+1)%7?'tomorrow':names[n])+' '+fmt(H[n][0]);}
+  var row=document.querySelector('#hours [data-d="'+d+'"]'); if(row) row.classList.add('today');
+
+  // Shop-by filter over their own categories
+  var C={
+    bows:['bows-flatlay.jpg','Made in house','Hair Accessories',"The area's largest supplier of in-house, hand-tied hair bows and hair accessories."],
+    clothes:['fall-outfits.jpg','Preemie to size 14',"Children's Clothing",'Apparel from preemie to a size 5 in boys and to a size 14 for girls.'],
+    baby:['butterfly-sleepers.jpg','For newborns','Baby Must-Haves','Gifts and apparel for newborns, perfect for a baby shower or a gender reveal party.'],
+    books:['sound-books.jpg','Newborn to pre-teen','Books','Hundreds of titles appropriate for newborn to pre-teen.'],
+    toys:['shaped-puzzles.jpg','Puzzles and plush','Toys','Puzzles, plush and more, including gifts for older children.'],
+    gifts:['truck-romper.jpg','Any occasion',"Unique Children's Gifts",'Jewelry, puzzles, plush and gifts for a birthday, a baby shower or just because.']
+  };
+  var img=document.getElementById('shopImg'),cur='bows';
+  document.querySelectorAll('.chip').forEach(function(c){c.addEventListener('click',function(){
+    document.querySelectorAll('.chip').forEach(function(x){x.setAttribute('aria-pressed','false')});
+    c.setAttribute('aria-pressed','true');cur=c.dataset.k;var v=C[cur];
+    img.style.opacity=0;setTimeout(function(){img.src='assets/'+v[0];img.style.opacity=1},150);
+    document.getElementById('shopTag').textContent=v[1];document.getElementById('shopTitle').textContent=v[2];
+    document.getElementById('shopText').textContent=v[3];document.getElementById('askBtn').textContent='Ask about '+v[2];
+  })});
+  img.alt='EJ and Dots products';
+
+  var dlg=document.getElementById('dlg');
+  function openDlg(cat){document.getElementById('note').style.display='none';if(cat)document.getElementById('f2').value=cat;dlg.showModal();}
+  document.getElementById('askBtn').addEventListener('click',function(){openDlg(C[cur][2])});
+  document.querySelectorAll('[data-open-dialog]').forEach(function(x){x.addEventListener('click',function(){openDlg()})});
+  document.getElementById('sendBtn').addEventListener('click',function(){document.getElementById('note').style.display='block'});
+})();
+</script>
+</body>
+</html>

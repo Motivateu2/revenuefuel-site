@@ -1,0 +1,12 @@
+All photos and the logo are The Humidor's own, downloaded from their current site http://www.thehumidortn.com (RapidWeaver theme folder rw_common/themes/hyperimage_humidor/backgrounds/ and rw_common/images/Hum_Logo_200.png). No stock images used.
+- assets/humout1.jpg   storefront with sign and awning (hero, og.jpg)
+- assets/cigars1.jpg, cigars2.jpg, cigars3.jpg   humidor shelves / cases
+- assets/diamond.jpg, lfd.jpg   open cigar boxes
+- assets/humin1.jpg   seating inside the shop
+- assets/locker.jpg   cedar locker
+- assets/humidortn.jpg   shop sign
+- assets/pipe1.jpg, pipe2.jpg, pipe3.jpg   house-blend pipe tobacco jars
+- assets/logo.png   their logo (200x56 original, shown at 150px)
+- assets/og.jpg   made from humout1.jpg
+Not used on purpose: humout2/3/4.jpg (they show a neighbouring business's sign).
+Fonts: Marcellus + Manrope (Google Fonts, OFL).

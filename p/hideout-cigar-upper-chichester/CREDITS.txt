@@ -1,0 +1,19 @@
+All photos below are The Hideout's own, downloaded from their current site (hideoutcigarshop.net/wp-content/uploads/...), resized only.
+assets/lounge-crowd.jpg      <- 2019/06/cigar-lounge-chichester.jpg (hero, og.jpg)
+assets/lounge-night.jpg      <- 2019/06/delco-cigar-lounge.jpg
+assets/lounge-tv.jpg         <- 2019/06/aston-cigar-lounge.jpg
+assets/lounge-circle.jpg     <- 2019/06/premium-cigar-shop.jpg
+assets/lounge-sofas.jpg      <- 2019/06/cigar-lounge.jpg
+assets/lounge-chairs.jpg     <- 2019/03/cigar-bar-lounge-delco.jpg
+assets/ashtray.jpg           <- 2019/03/cigar-bar-lounge.jpg
+assets/leather.jpg           <- 2019/03/leather-chairs-cigar-bar.jpg
+assets/byob-bar.jpg          <- 2019/03/byob-cigar-bar.jpg
+assets/bar-front.jpg         <- 2019/03/bar-top-cigar-bar.jpg
+assets/at-the-bar.jpg        <- 2019/03/cigar-bar-chichester-pa.jpg
+assets/two-men.jpg           <- 2019/03/the-hideout-cigar-bar-and-lounge.jpg (people unnamed on their site)
+assets/sign.jpg              <- 2019/06/the-hideout-cigar-lounge.jpg
+assets/logo.png              <- 2019/03/cropped-logo-500-1.jpg (cream background knocked out)
+assets/texture-leather.jpg   <- 2019/03/lounge-cigar-pa.jpg (from their site's slider; looks like stock tufted leather; used ONLY as an 8% background texture in the hero, never as their work)
+assets/og.jpg                <- composed from lounge-crowd.jpg + logo.png
+No Unsplash or other outside stock images used.
+Fonts: Young Serif, Josefin Sans, Figtree (Google Fonts, OFL).

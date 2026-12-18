@@ -1,0 +1,15 @@
+All photos and the logo are Doc James Cigar Lounge's own, downloaded from their current site (https://www.docjames2.com, GoDaddy nebula.wsimg.com image hosting). No stock images used.
+
+logo.png - site header logo (nebula 03420cee...)
+humidor.jpg - humidor photo, events page gallery (7321e8c8...) - hero and og.jpg
+humidor-panorama.jpg - home page banner panorama (c9b6281b...)
+humidor-room-sign.jpg - home page "Welcome Humidor Room" (eefffe17...)
+davidoff-corner.jpg - home page (b7ab08ad...)
+lounge.jpg - home page (1b593b9e...)
+loft-pool.jpg - membership page (b1050099...)
+patio.jpg - membership/events page (37b1cb58...)
+patio-party.jpg, event-dinner.jpg, event-table.jpg, lounge-crowd.jpg, guests-group.jpg, guests-lockers.jpg - events page gallery (641406bb, a284e947, c354ef35, cc2a5d04, 8e5990e0, a411a838)
+desiena-band.jpg - about page DeSiena band (a0a3ad21...)
+og.jpg - composed from humidor.jpg + logo.png
+
+Fonts: Google Fonts (Cormorant Garamond, Manrope, Playfair Display), SIL OFL.

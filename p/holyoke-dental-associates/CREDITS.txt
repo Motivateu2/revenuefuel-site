@@ -1,0 +1,11 @@
+Images (all from the practice's own site, http://www.holyokedentalassociates.com/)
+- assets/dr-debian.jpg      Dr. Badri Debian headshot: /images/DrDebian2014.jpg (Meet our Team)
+- assets/dr-griffin.jpg     Dr. John Griffin headshot: /images/DrGriffin2014.jpg (Meet our Team)
+- assets/dr-seidel.jpg      Dr. Cara Seidel headshot: /images/DrSeidel2015.jpg (Meet our Team)
+- assets/susan-martin.jpg   Susan Martin headshot: /images/Susan2014.jpg (Meet our Team)
+- assets/building.jpg       Office exterior: /images/BuildingExterior2025.jpg (home page)
+- assets/waterlase.jpg      Waterlase iPlus product photo: /images/YSGGWaterlaseiPlus.jpg (Latest Technology; likely a manufacturer image)
+- assets/diagnodent.jpg     DIAGNOdent product photo: /images/diagnodent.jpg (Latest Technology; likely a manufacturer image)
+- assets/og.jpg             Composed for this preview from the images above
+No stock photography used. Icons are inline SVG drawn for this page.
+Fonts: Newsreader and Public Sans, Google Fonts (SIL Open Font License).

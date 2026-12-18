@@ -1,0 +1,42 @@
+Image credits: Kemp Home Improvement & Construction preview
+
+All photos below are the business's own job photos, taken from their website https://www.kemphomeimprovement.com/
+No stock photos are used anywhere on this preview. The site's stock images (pink roses background, plaid-shirt woodworker hero
+credited to Flickr user shixart1985, pencil/tape-measure and clamp/ruler images credited to Flickr user wuestenigel, and a
+"For Rent" sign on the services page) were deliberately NOT used.
+
+assets/pavilion-blue-house.jpg   https://www.kemphomeimprovement.com/uploads/4/4/5/0/44505001/img-6182_orig.jpg (ourwork.html / job-photos.html)
+assets/pavilion-ceiling.jpg      https://www.kemphomeimprovement.com/uploads/4/4/5/0/44505001/img-6183_orig.jpg (ourwork.html)
+assets/a-frame-deck.jpg          https://www.kemphomeimprovement.com/uploads/4/4/5/0/44505001/420_orig.jpeg (ourwork.html)
+assets/kitchen-island-dark.jpg   https://www.kemphomeimprovement.com/uploads/4/4/5/0/44505001/34718387-1427724083996341-3675307161337987072-n_orig.jpg (ourwork.html)
+assets/attic-bunk-room.jpg       https://www.kemphomeimprovement.com/uploads/4/4/5/0/44505001/img-0117_orig.jpg (ourwork.html)
+assets/bedroom-wainscot.jpg      https://www.kemphomeimprovement.com/uploads/4/4/5/0/44505001/img-1037_orig.jpg (ourwork.html)
+assets/shed-build.jpg            https://www.kemphomeimprovement.com/uploads/4/4/5/0/44505001/img-1050_orig.jpg (ourwork.html)
+assets/kitchen-white.jpg         https://www.kemphomeimprovement.com/uploads/4/4/5/0/44505001/img-1058_orig.jpg (ourwork.html)
+assets/front-porch-siding.jpg    https://www.kemphomeimprovement.com/uploads/4/4/5/0/44505001/img-1376_orig.jpg (ourwork.html; also on services.html)
+assets/room-refresh.jpg          https://www.kemphomeimprovement.com/uploads/4/4/5/0/44505001/img-1440_orig.jpg (ourwork.html)
+assets/fireplace-room.jpg        https://www.kemphomeimprovement.com/uploads/4/4/5/0/44505001/img-1441_orig.jpg (ourwork.html; also on services.html)
+assets/kitchen-farmhouse.jpg     https://www.kemphomeimprovement.com/uploads/4/4/5/0/44505001/img-1537_orig.jpg (ourwork.html; also on services.html)
+assets/basement-family-room.jpg  https://www.kemphomeimprovement.com/uploads/4/4/5/0/44505001/img-2878_orig.jpg (ourwork.html)
+assets/fireplace-builtins.jpg    https://www.kemphomeimprovement.com/uploads/4/4/5/0/44505001/img-2886-orig_orig.jpg (ourwork.html)
+assets/pool-deck.jpg             https://www.kemphomeimprovement.com/uploads/4/4/5/0/44505001/img-5880_orig.png (ourwork.html)
+assets/tile-shower-vanity.jpg    https://www.kemphomeimprovement.com/uploads/4/4/5/0/44505001/img-6184_orig.jpg (ourwork.html)
+assets/kitchen-grey.jpg          https://www.kemphomeimprovement.com/uploads/4/4/5/0/44505001/img-6185_orig.jpg (ourwork.html)
+assets/bath-modern.jpg           https://www.kemphomeimprovement.com/uploads/4/4/5/0/44505001/img-6186_orig.jpg (ourwork.html)
+assets/glass-shower.jpg          https://www.kemphomeimprovement.com/uploads/4/4/5/0/44505001/img-6187_orig.jpg (ourwork.html)
+assets/bath-barn-door.jpg        https://www.kemphomeimprovement.com/uploads/4/4/5/0/44505001/img-8821_orig.jpg (ourwork.html; also on services.html)
+assets/floor-refinish.jpg        https://www.kemphomeimprovement.com/uploads/4/4/5/0/44505001/img-9110_orig.jpg (ourwork.html)
+assets/double-vanity.jpg         https://www.kemphomeimprovement.com/uploads/4/4/5/0/44505001/img-9551_orig.jpg (ourwork.html)
+assets/walk-in-shower.jpg        https://www.kemphomeimprovement.com/uploads/4/4/5/0/44505001/img-9554_orig.jpg (ourwork.html)
+assets/attic-room.jpg            https://www.kemphomeimprovement.com/uploads/4/4/5/0/44505001/img-9993_orig.jpg (ourwork.html)
+assets/stairway.jpg              https://www.kemphomeimprovement.com/uploads/4/4/5/0/44505001/img-9997_orig.jpg (ourwork.html)
+assets/bath-tile-shower.jpg      https://www.kemphomeimprovement.com/uploads/4/4/5/0/44505001/mor-bath_orig.jpeg (ourwork.html)
+assets/subway-shower.jpg         https://www.kemphomeimprovement.com/uploads/4/4/5/0/44505001/s429338033342919438_c4_i1_w3024.jpeg (services.html, Flooring & Tile Work)
+assets/barn-framing.jpg          https://www.kemphomeimprovement.com/uploads/4/4/5/0/44505001/s429338033342919438_c5_i1_w4032.jpeg (services.html, Garages & Barns)
+assets/sunroom.jpg               https://www.kemphomeimprovement.com/uploads/4/4/5/0/44505001/s429338033342919438_c7_i1_w4032.jpeg (services.html, Additions & Sunrooms)
+assets/deck-railing.jpg          https://www.kemphomeimprovement.com/uploads/4/4/5/0/44505001/s429338033342919438_c8_i1_w960.jpeg (services.html, Decks & Fencing)
+assets/owner-on-site.jpg         https://www.kemphomeimprovement.com/uploads/4/4/5/0/44505001/background-images/1495045982.jpg (home page "Meet the Owner / Kris Kemp" section background; not credited as stock there)
+assets/kemp-logo-light.png, assets/kemp-logo-dark.png   recolored from https://www.kemphomeimprovement.com/uploads/4/4/5/0/44505001/kemplogo_orig.png (their logo)
+assets/og.jpg                    built from pavilion-blue-house.jpg + their logo
+
+Fonts: Barlow Condensed and Figtree via Google Fonts (SIL Open Font License).

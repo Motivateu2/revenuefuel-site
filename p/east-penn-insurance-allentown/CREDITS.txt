@@ -1,0 +1,18 @@
+East Penn Insurance Group preview: image sources
+
+THEIR OWN (downloaded from https://www.eastpenninsurance.com, GoDaddy Website Builder image host nebula.wsimg.com)
+- assets/logo.png: their logo, from the home page header. The tagline strip under it ("Comprehensive coverage / Competitive pricing") was cropped off on purpose (pricing claim).
+- assets/logo-mark.png: the "e" mark cropped from the same logo (spare, not shown on the page).
+- assets/nick-kurtz.jpg: Nicholas Kurtz headshot, https://www.eastpenninsurance.com/company.html (212x264 original, shown small).
+- assets/carrier-*.png (18 files): carrier logos exactly as shown on https://www.eastpenninsurance.com/billing.html
+  (Allied, AmTrust, Chubb, CNA, Donegal, Foremost, Grange, Guard, Harleysville, The Hartford, Liberty Mutual,
+   The Main Street America Group, Merchants, Ohio Casualty, Philadelphia, Selective, Tower, Travelers).
+
+STOCK
+- assets/commercial-texture.jpg: glass office tower, a builder stock image already used on their own home page
+  (nebula.wsimg.com/db39483c...). Used only as a faint background texture behind the commercial section. No people.
+  No stock people are used anywhere (their site's stock family, bike and woman photos were deliberately left out).
+
+GENERATED
+- assets/og.jpg: 1200x630, built with Pillow from their logo and Nick's headshot.
+- compare.jpg, preview-*.png, before-*.png: headless Chrome screenshots.

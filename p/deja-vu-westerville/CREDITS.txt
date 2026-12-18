@@ -1,0 +1,18 @@
+All photos and the logo are Deja Vu's own, from https://www.dejavuwesterville.com/ (downloaded Dec 17 2026):
+- logo.png: dejavu_orig.png (home page)
+- storefront.jpg: img-6893_orig.jpg (consign-with-us.html)
+- side-door.jpg: img-3720_orig.jpg (consign-with-us.html)
+- owner-jaclyn.jpg: hs_orig.jpg (home page, "Meet the Owner")
+- tote.jpg: img-2765.jpeg (events.html)
+- sneakers-jewelry.jpg: img-2741_orig.jpeg (events.html)
+- silk-scarf, denim-rack, floral-dress, denim-blazer, beaded-necklaces, white-bag, black-bucket-bag, suede-clogs, leather-mules, striped-cardigan, fringe-cardigan, fur-coats: home-page slideshow (img-3982/3990/3991/4815/4820/4826/4838/4855/4856/5001/5002/5003)
+- window-outfit, woven-flats, horsebit-loafers: consign-with-us.html slideshow (img-4823/4842/4859)
+- og.jpg: composed from storefront.jpg + logo.png
+
+No stock images are used.
+Not used:
+- the winter-consignment banner (a rendered graphic showing a Chanel bag and logo)
+- the Loc8NearMe certificate
+- the banner photo img-4964 (it prints the street address)
+
+Fonts: Instrument Serif and Outfit (Google Fonts, OFL).

@@ -1,0 +1,26 @@
+Apple Tree Gallery preview: image credits
+
+All product photos are Apple Tree Gallery's own catalog photos, downloaded from their website (http://www.appletreegallery.com/prodimages/<maker>/images/<item>), re-saved as JPG only:
+- assets/radko-snow-snugglers.jpg      R-1011084 Snow Snuggler's (Christopher Radko)   /prodimages/radko/images/R-1011084.jpg
+- assets/radko-jolly-jellbelly.jpg     R-1011576 Jolly Jellbelly                       /prodimages/radko/images/R-1011576.jpg
+- assets/radko-red-n-ready.jpg         R-1012072 Red-N-Ready                           /prodimages/radko/images/R-1012072.jpg
+- assets/radko-heartland-holiday.jpg   R-1012213 Heartland Holiday                     /prodimages/radko/images/R-1012213.jpg
+- assets/owc-holy-family.jpg           OWC-10132 Holy Family (Old World Christmas)     /prodimages/owc/images/OWC-10132.jpg
+- assets/owc-bridal-couple.jpg         OWC-10163 Bridal Couple                         /prodimages/owc/images/OWC-10163.JPG
+- assets/owc-angel-cloak.jpg           OWC-10189 Angel with Cloak                      /prodimages/owc/images/OWC-10189.jpg.JPG
+- assets/ig-enchanted-tannenbaum.jpg   IG-1-005-17 Enchanted Tannenbaum (Inge-Glas)    /prodimages/ig/images/IG-1-005-17.JPG
+- assets/ig-sparklers-lime.jpg         IG-1-015-13A Christmas Sparklers (Lime)         /prodimages/ig/images/IG-1-015-13A.JPG
+- assets/ig-birds-of-paradise.jpg      IG-1-001-17 Birds of Paradise                   /prodimages/ig/images/IG-1-001-17.JPG
+- assets/bl-jumping-jack-santa.jpg     BL-AL2018 Jumping Jack Santa (Bethany Lowe)     /prodimages/bethany/images/BL-AL2018.JPG
+- assets/bl-pinecone-santa.jpg         BL-CC2489 Pinecone Santa with Staff             /prodimages/bethany/images/BL-CC2489.JPG
+- assets/mh-mrs-claus.jpg              MH-M133 Mrs. Clause/Candy Cane (Mattarusky)     /prodimages/mattarusky/images/MH-M133.jpg
+- assets/mh-stocking.jpg               MH-M121D Stocking                               /prodimages/mattarusky/images/MH-M121D.JPG
+- assets/rh-white-star-barn.jpg        RH-10172 White Star Barn (Ragon House)          /prodimages/ragon/images/RH-10172.JPG
+- assets/rh-domed-church.jpg           RH-11741 Domed Church                           /prodimages/ragon/images/RH-11741.JPG
+- assets/db-feather-trees.jpg          Dennis Bauer Feather Trees                      /prodimages/db/images/DSCF1649.jpg
+- assets/er-praying-for-peace.jpg      ER-2149 Praying for Peace (Elaine Roesle)       /prodimages/elaine/images/ER-2149.JPG
+- assets/sc-friends-forever.jpg        SC-0107 Friends Forever (Cherry Designs)        /prodimages/cherry/images/SC-0107.jpg
+- assets/og.jpg                        composed for the preview from radko-snow-snugglers.jpg + text
+
+No stock photos used. The tree mark in the header is a simple SVG drawn for the preview (echoing the tree in their banner); the wordmark is set in the Parisienne Google Font, not their logo file. Tin-ceiling pattern is CSS.
+Fonts: Young Serif, Figtree, Parisienne (Google Fonts, OFL).

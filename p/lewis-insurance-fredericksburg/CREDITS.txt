@@ -1,0 +1,9 @@
+Images
+- assets/john-atkins.jpg: Lewis Insurance Associates' own photo, https://lewisins.com/wp-content/uploads/2014/07/John-Atkins-2014.jpg (About page; alt "John Atkins 2014")
+- assets/office-sign.jpg: their own photo, https://lewisins.com/wp-content/uploads/2014/07/IMG_3118.a1.jpg (About page)
+- assets/lia-logo.png: their logo, https://lewisins.com/wp-content/uploads/2011/07/logo-trans-fav-3.png
+- assets/og.jpg: made from office-sign.jpg plus text
+No stock images. No carrier logos (carrier names are shown as text only).
+
+Fonts: Antonio, Playfair Display, Source Sans 3 (Google Fonts, SIL OFL).
+Text: condensed from https://lewisins.com and its subpages. Reviews come from their own testimonials pages.

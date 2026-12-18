@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lewis Insurance Associates · Independent Insurance Agency · Fredericksburg, VA</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Lewis Insurance Associates is a full service independent insurance agency serving Fredericksburg, Stafford, Spotsylvania, King George and surrounding areas since 1973.">
+<meta property="og:title" content="Lewis Insurance Associates · Insurance Agency · Fredericksburg, VA">
+<meta property="og:description" content="A full service independent insurance agency offering home, auto, business and life policies from several insurance companies, proudly serving since 1973.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/lewis-insurance-fredericksburg/">
+<meta property="og:image" content="https://revenuefuel.ai/p/lewis-insurance-fredericksburg/assets/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Antonio:wght@500;600;700&family=Playfair+Display:ital,wght@1,500;1,600&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#123a7a; --navy-d:#0d2550; --ink:#14213a; --mute:#55607a;
+  --silver:#c7ccd4; --paper:#f5f3ee; --card:#ffffff; --brass:#b98a3e; --brass-l:#e4c88f;
+  --line:#e2ddd2; --r:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Source Sans 3",system-ui,sans-serif;color:var(--ink);background:var(--paper);font-size:17px;line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:Antonio,"Arial Narrow",sans-serif;font-weight:700;letter-spacing:.01em;line-height:1.05;text-wrap:balance}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--brass)}
+.serif-i{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:500}
+
+/* ribbon */
+.ribbon{background:#0a1a38;color:#dfe5f1;font-size:12.5px;text-align:center;padding:7px 12px;letter-spacing:.02em}
+
+/* header */
+header.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:30}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:12px;padding-bottom:12px}
+.top img{height:46px;width:auto}
+.top nav{display:none;gap:26px;font-weight:600;font-size:15px}
+.top nav a{text-decoration:none;color:var(--mute)}
+.top nav a:hover{color:var(--navy)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:700;text-decoration:none;border-radius:999px;padding:14px 24px;font-size:16px;border:0;cursor:pointer;font-family:inherit;transition:transform .15s,box-shadow .15s}
+.btn:active{transform:scale(.98)}
+.btn-call{background:var(--brass);color:#fff;box-shadow:0 8px 22px rgba(185,138,62,.35)}
+.btn-call:hover{background:#a67a31}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.btn-navy{background:var(--navy);color:#fff}
+.top .btn{padding:10px 16px;font-size:14.5px}
+.ico{width:18px;height:18px;flex:none}
+
+/* hero */
+.hero{position:relative;background:var(--navy-d);color:#fff;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:url(assets/office-sign.jpg) center/cover;opacity:.16;filter:grayscale(1) contrast(1.1)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(160deg,rgba(13,37,80,.55) 0%,rgba(13,37,80,.95) 70%)}
+.hero .wrap{position:relative;z-index:2;padding-top:44px;padding-bottom:40px;display:grid;gap:30px}
+.hero h1{font-size:clamp(44px,12vw,86px);text-transform:uppercase;margin:14px 0 14px}
+.hero h1 .serif-i{display:block;text-transform:none;font-size:.5em;color:var(--brass-l);letter-spacing:0;margin-top:10px;line-height:1.15}
+.hero p.lead{font-size:18.5px;color:#d9e1ef;max-width:34em}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.cta-row .btn{flex:1 1 220px}
+.hero .since{display:flex;gap:22px;margin-top:28px;padding-top:22px;border-top:1px solid rgba(255,255,255,.16);flex-wrap:wrap}
+.since div{min-width:120px}
+.since b{display:block;font-family:Antonio,sans-serif;font-size:34px;line-height:1;color:#fff}
+.since span{font-size:13.5px;color:#aebbd3}
+.hero-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:22px;padding:18px;display:flex;gap:16px;align-items:center;backdrop-filter:blur(4px)}
+.hero-card img{width:96px;height:120px;object-fit:cover;object-position:50% 18%;border-radius:14px;flex:none}
+.hero-card h3{font-size:24px;text-transform:uppercase}
+.hero-card p{font-size:14.5px;color:#c6d1e4;line-height:1.45}
+.hero-card .cred{color:var(--brass-l);font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+
+/* areas marquee */
+.areas{background:#fff;border-bottom:1px solid var(--line);overflow:hidden}
+.areas .track{display:flex;gap:34px;white-space:nowrap;padding:14px 0;animation:slide 40s linear infinite;width:max-content;font-family:Antonio,sans-serif;font-size:19px;text-transform:uppercase;color:var(--navy);letter-spacing:.04em}
+.areas .track span::after{content:"◆";color:var(--brass);font-size:10px;margin-left:34px;vertical-align:middle}
+@keyframes slide{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.areas .track{animation:none}}
+
+section{padding:64px 0}
+.sec-head{max-width:640px;margin-bottom:30px}
+.sec-head h2{font-size:clamp(36px,9vw,56px);text-transform:uppercase;color:var(--navy-d);margin-top:8px}
+.sec-head p{color:var(--mute);margin-top:10px}
+
+/* picker */
+.picker{background:#fff;border:1px solid var(--line);border-radius:24px;padding:24px;box-shadow:0 18px 40px rgba(18,58,122,.08)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 20px}
+.chip{border:1.5px solid var(--silver);background:var(--paper);border-radius:999px;padding:10px 16px;font:600 15px "Source Sans 3",sans-serif;color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.chip[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.chip[aria-pressed=true]::before{content:"✓";font-weight:700}
+.picker-foot{display:flex;flex-wrap:wrap;align-items:center;gap:14px;justify-content:space-between;border-top:1px dashed var(--line);padding-top:18px}
+.picker-foot p{font-size:15px;color:var(--mute)}
+.picker-foot b{color:var(--navy)}
+
+/* coverage */
+.cov-grid{display:grid;gap:18px}
+.cov{background:#fff;border-radius:var(--r);border:1px solid var(--line);padding:24px;position:relative;overflow:hidden;scroll-margin-top:90px;transition:box-shadow .25s,border-color .25s}
+.cov.flash{border-color:var(--brass);box-shadow:0 0 0 4px rgba(185,138,62,.2)}
+.cov .num{position:absolute;right:18px;top:10px;font-family:Antonio,sans-serif;font-size:64px;color:#eef0f4;line-height:1}
+.cov h3{font-size:30px;text-transform:uppercase;color:var(--navy);position:relative}
+.cov > p{color:var(--mute);margin:8px 0 14px;position:relative}
+.cov ul{list-style:none;display:grid;gap:10px}
+.cov li{border-top:1px solid var(--line);padding-top:10px}
+.cov li b{display:block;font-size:16px}
+.cov li span{font-size:14.5px;color:var(--mute);line-height:1.45;display:block}
+
+/* john */
+.john{background:var(--navy-d);color:#fff;position:relative;overflow:hidden}
+.john .wrap{display:grid;gap:34px;align-items:center}
+.john-photo{position:relative;max-width:300px}
+@media (min-width:760px){.john-photo{max-width:380px}}
+.john-photo img{height:auto;border-radius:24px;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;width:100%}
+.john-photo::before{content:"";position:absolute;inset:14px -14px -14px 14px;border:1.5px solid var(--brass);border-radius:24px;z-index:0}
+.john-photo img{position:relative;z-index:1}
+.john h2{font-size:clamp(36px,9vw,56px);text-transform:uppercase}
+.john .sec-head p,.john p{color:#cfd8e8}
+.john .name{font-family:Antonio,sans-serif;font-size:26px;text-transform:uppercase;margin-top:18px;color:#fff}
+.john .role{color:var(--brass-l);font-weight:600}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.facts div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:14px}
+.facts b{font-family:Antonio,sans-serif;font-size:30px;display:block;line-height:1;color:#fff}
+.facts span{font-size:13.5px;color:#aebbd3;line-height:1.35;display:block;margin-top:6px}
+
+/* timeline */
+.timeline{position:relative;display:grid;gap:22px;padding-left:28px}
+.timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brass),var(--silver))}
+.t{position:relative}
+.t::before{content:"";position:absolute;left:-28px;top:6px;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--brass)}
+.t .yr{font-family:Antonio,sans-serif;font-size:28px;color:var(--navy);line-height:1}
+.t p{color:var(--mute);margin-top:4px}
+.story-grid{display:grid;gap:34px}
+.signcard{border-radius:20px;overflow:hidden;background:#fff;border:1px solid var(--line)}
+.signcard img{height:auto;aspect-ratio:2/1;object-fit:cover;width:100%}
+.signcard div{padding:20px}
+.signcard p{color:var(--mute);font-size:15.5px}
+.signcard .serif-i{font-size:22px;color:var(--navy);display:block;margin-bottom:8px;line-height:1.3}
+
+/* carriers */
+.carriers{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.car-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.car{border:1px solid var(--line);border-radius:12px;padding:14px 12px;text-align:center;font-weight:600;font-size:15px;color:var(--navy-d);background:var(--paper);display:flex;align-items:center;justify-content:center;min-height:58px;line-height:1.25}
+
+/* clients */
+.client-grid{display:grid;gap:14px}
+.client{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.client:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(18,58,122,.1)}
+.client .ic{width:44px;height:44px;border-radius:12px;background:var(--navy);color:#fff;display:grid;place-items:center;flex:none}
+.client b{display:block;font-size:17px;color:var(--navy-d)}
+.client span{font-size:14.5px;color:var(--mute);line-height:1.45;display:block}
+
+/* reviews */
+.reviews{background:linear-gradient(180deg,var(--paper),#ebe7dd)}
+.rev-grid{display:grid;gap:16px}
+.rev{background:#fff;border-radius:var(--r);padding:26px;border:1px solid var(--line);position:relative}
+.rev::before{content:"\201C";font-family:"Playfair Display",serif;font-size:80px;line-height:.6;color:var(--brass-l);display:block;height:30px}
+.rev q{quotes:none;font-size:17.5px;display:block}
+.rev cite{display:block;margin-top:14px;font-style:normal;font-size:14px;color:var(--mute)}
+.rev cite b{color:var(--navy)}
+
+/* contact */
+.contact{background:var(--navy-d);color:#fff}
+.contact .wrap{display:grid;gap:30px}
+.contact h2{font-size:clamp(38px,10vw,64px);text-transform:uppercase}
+.contact p{color:#cfd8e8}
+.big-phone{font-family:Antonio,sans-serif;font-size:clamp(44px,13vw,72px);color:#fff;text-decoration:none;display:inline-block;margin:10px 0 6px;letter-spacing:.02em}
+.contact .row{display:flex;flex-direction:column;gap:6px;margin-top:18px;font-size:15.5px}
+.contact .row a{color:var(--brass-l)}
+.cform{background:#fff;color:var(--ink);border-radius:22px;padding:24px;display:grid;gap:12px}
+.cform h3{font-size:28px;text-transform:uppercase;color:var(--navy)}
+.cform label{font-size:13.5px;font-weight:700;color:var(--mute);display:grid;gap:5px}
+.cform input,.cform textarea{font:inherit;font-size:16px;border:1.5px solid var(--silver);border-radius:12px;padding:11px 13px;width:100%;background:#fbfaf7}
+.cform textarea{min-height:92px;resize:vertical}
+
+footer{background:#081733;color:#93a2bf;font-size:13.5px;padding:34px 0 110px}
+footer .wrap{display:grid;gap:14px}
+footer .flogo{background:#fff;border-radius:12px;padding:10px 14px;display:inline-block;justify-self:start}
+footer img{height:38px;width:auto}
+footer a{color:#c9d3e6}
+
+/* sticky call */
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:flex;gap:8px;background:rgba(10,26,56,.96);border-radius:999px;padding:7px;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.sticky a,.sticky button{flex:1;padding:12px 10px;font-size:15px}
+.sticky .btn-ghost{border-color:rgba(255,255,255,.3)}
+
+/* dialog */
+dialog{border:0;border-radius:22px;padding:0;max-width:440px;width:calc(100% - 32px);box-shadow:0 30px 80px rgba(0,0,0,.35)}
+dialog::backdrop{background:rgba(8,23,51,.6)}
+.dlg{padding:26px;display:grid;gap:12px}
+.dlg h3{font-size:30px;text-transform:uppercase;color:var(--navy)}
+.dlg p{color:var(--mute);font-size:15.5px}
+.dlg .sel{display:flex;flex-wrap:wrap;gap:6px}
+.dlg .sel span{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:13.5px;font-weight:600;color:var(--navy)}
+.dlg label{font-size:13.5px;font-weight:700;color:var(--mute);display:grid;gap:5px}
+.dlg input{font:inherit;font-size:16px;border:1.5px solid var(--silver);border-radius:12px;padding:10px 12px}
+.dlg .note{display:none;background:#fff7e8;border:1px solid var(--brass-l);border-radius:12px;padding:12px;font-size:14.5px;color:#6b4e1c}
+.dlg .acts{display:flex;gap:10px;flex-wrap:wrap}
+.dlg .acts .btn{flex:1}
+.x{position:absolute;right:12px;top:10px;background:none;border:0;font-size:28px;color:var(--mute);cursor:pointer;line-height:1}
+
+@media (min-width:760px){
+  .top nav{display:flex}
+  .hero .wrap{grid-template-columns:1.35fr .9fr;align-items:end;padding-top:80px;padding-bottom:70px}
+  .cov-grid{grid-template-columns:repeat(3,1fr)}
+  .john .wrap{grid-template-columns:.8fr 1.2fr;gap:60px}
+  .story-grid{grid-template-columns:1fr 1fr;align-items:start}
+  .car-grid{grid-template-columns:repeat(4,1fr)}
+  .client-grid{grid-template-columns:repeat(3,1fr)}
+  .rev-grid{grid-template-columns:repeat(3,1fr)}
+  .contact .wrap{grid-template-columns:1fr 1fr;align-items:start}
+  .sticky{display:none}
+  footer{padding-bottom:34px}
+  section{padding:90px 0}
+}
+</style>
+<script src="/rf-track.js" defer></script>
+<script src="/rf-interest.js" defer></script>
+</head>
+<body>
+
+<div class="ribbon">Free preview built for Lewis Insurance Associates by Revenue Fuel · Not live yet</div>
+
+<header class="top">
+  <div class="wrap">
+    <a href="#top" aria-label="Lewis Insurance Associates home"><img src="assets/lia-logo.png" alt="Lewis Insurance Associates logo" width="1156" height="275"></a>
+    <nav aria-label="Main">
+      <a href="#coverage">Coverage</a><a href="#about">About</a><a href="#clients">Clients</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-call" href="tel:5406592121"><svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Independent insurance agency · Proudly serving since 1973</span>
+      <h1>Lewis Insurance Associates<span class="serif-i">Large enough to serve, small enough to care.</span></h1>
+      <p class="lead">Home, auto, business and life policies from several different insurance companies, and we focus on educating you on what you're buying. Serving Fredericksburg, Stafford, Spotsylvania, King George and surrounding areas.</p>
+      <div class="cta-row">
+        <a class="btn btn-call" href="tel:5406592121"><svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 540-659-2121</a>
+        <button class="btn btn-ghost" type="button" data-quote>Request a quote</button>
+      </div>
+      <div class="since">
+        <div><b>1973</b><span>Opened for business</span></div>
+        <div><b>Independent</b><span>Policies from several insurance companies</span></div>
+      </div>
+    </div>
+    <div class="hero-card">
+      <img src="assets/john-atkins.jpg" alt="John W. Atkins, III, CIC" width="800" height="1200">
+      <div>
+        <span class="cred">President · CIC</span>
+        <h3>John W. Atkins, III</h3>
+        <p>Has led the agency since April 12, 2004, carrying on what James A. Lewis started in 1973.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="areas" aria-label="Areas served">
+  <div class="track">
+    <span>Fredericksburg</span><span>Stafford</span><span>Spotsylvania</span><span>King George</span><span>Caroline</span><span>Colonial Beach</span><span>Prince William</span><span>Fairfax</span><span>Hanover</span><span>Richmond</span>
+    <span>Fredericksburg</span><span>Stafford</span><span>Spotsylvania</span><span>King George</span><span>Caroline</span><span>Colonial Beach</span><span>Prince William</span><span>Fairfax</span><span>Hanover</span><span>Richmond</span>
+  </div>
+</div>
+
+<section id="picker">
+  <div class="wrap">
+    <div class="picker">
+      <span class="eyebrow">Start here</span>
+      <h2 style="font-size:clamp(32px,8vw,46px);text-transform:uppercase;color:var(--navy-d);margin-top:6px">What do you need covered?</h2>
+      <p style="color:var(--mute);margin-top:6px">Tap everything that applies. We'll show you where it lives below and add it to your quote request.</p>
+      <div class="chips" id="chips">
+        <button class="chip" type="button" aria-pressed="false" data-go="personal">Auto</button>
+        <button class="chip" type="button" aria-pressed="false" data-go="personal">Home or condo</button>
+        <button class="chip" type="button" aria-pressed="false" data-go="personal">Renters</button>
+        <button class="chip" type="button" aria-pressed="false" data-go="personal">Motorcycle, RV or ATV</button>
+        <button class="chip" type="button" aria-pressed="false" data-go="personal">Boat &amp; watercraft</button>
+        <button class="chip" type="button" aria-pressed="false" data-go="personal">Flood</button>
+        <button class="chip" type="button" aria-pressed="false" data-go="personal">Personal umbrella</button>
+        <button class="chip" type="button" aria-pressed="false" data-go="business">My business</button>
+        <button class="chip" type="button" aria-pressed="false" data-go="business">Workers' comp</button>
+        <button class="chip" type="button" aria-pressed="false" data-go="business">A surety bond</button>
+        <button class="chip" type="button" aria-pressed="false" data-go="life">Life</button>
+        <button class="chip" type="button" aria-pressed="false" data-go="life">Disability</button>
+        <button class="chip" type="button" aria-pressed="false" data-go="life">Long term care</button>
+      </div>
+      <div class="picker-foot">
+        <p id="pickSummary">Nothing picked yet.</p>
+        <button class="btn btn-navy" type="button" data-quote>Request a quote</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="coverage" style="padding-top:10px">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Insurance coverage</span>
+      <h2>Home, auto, business &amp; life</h2>
+      <p>As an independent agency, we offer policies from several different insurance companies and help you find the coverage that fits.</p>
+    </div>
+    <div class="cov-grid">
+      <article class="cov" id="personal">
+        <span class="num" aria-hidden="true">01</span>
+        <h3>For you &amp; your family</h3>
+        <p>Cars, trucks, boats and more, plus the home at the center of your daily life.</p>
+        <ul>
+          <li><b>Auto</b><span>Helps get you back on the road if your car is damaged by accident, fire, theft or another covered event.</span></li>
+          <li><b>Home, condo, renters &amp; landlords</b><span>A policy that fits whether you own, rent or rent out.</span></li>
+          <li><b>Motorcycle, classic car, motor home &amp; RV, ATV</b><span>Plus snowmobiles, dirt bikes, golf carts and other off-road vehicles.</span></li>
+          <li><b>Boat &amp; watercraft</b><span>Protection for you, your friends and family, your watercraft and your boating equipment.</span></li>
+          <li><b>Flood</b><span>No matter the flood zone, we'll help you through buying a flood policy.</span></li>
+          <li><b>Personal umbrella</b><span>An extra layer of liability protection above your other policies.</span></li>
+        </ul>
+      </article>
+      <article class="cov" id="business">
+        <span class="num" aria-hidden="true">02</span>
+        <h3>For your business</h3>
+        <p>Just as your customers rely on you, you can rely on LIA for your business insurance.</p>
+        <ul>
+          <li><b>Commercial property</b><span>Coverage for buildings, inventory, equipment, tools and more.</span></li>
+          <li><b>General liability</b><span>For claims of bodily injury or property damage to others.</span></li>
+          <li><b>Commercial auto</b><span>Covers a mix of vehicle types and drivers, and some motorized equipment.</span></li>
+          <li><b>Workers' compensation</b><span>Medical care, rehabilitation and lost wages for employees hurt on the job.</span></li>
+          <li><b>Commercial umbrella</b><span>Extra liability protection for a catastrophic loss.</span></li>
+          <li><b>Bonds</b><span>From complex bid bonds for contractors to simple license and permit bonds.</span></li>
+        </ul>
+      </article>
+      <article class="cov" id="life">
+        <span class="num" aria-hidden="true">03</span>
+        <h3>For the future</h3>
+        <p>One day they will be on their own. What if that day were tomorrow?</p>
+        <ul>
+          <li><b>Life insurance for individuals</b><span>Assurance for your family, and some policies offer benefits while you are living.</span></li>
+          <li><b>Life insurance for businesses</b><span>If your employees and clients are counting on you, cover you as the owner.</span></li>
+          <li><b>Disability</b><span>Protects one very important asset: your ability to work and earn a living.</span></li>
+          <li><b>Long term care</b><span>A plan for extended care after an unforeseen event.</span></li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="john" id="about">
+  <div class="wrap">
+    <div class="john-photo"><img src="assets/john-atkins.jpg" alt="John W. Atkins, III, CIC, President of Lewis Insurance Associates" width="800" height="1200" loading="lazy"></div>
+    <div>
+      <span class="eyebrow">The person behind the agency</span>
+      <h2>Meet our President</h2>
+      <p class="name">John W. Atkins, III, CIC</p>
+      <p class="role">President</p>
+      <p style="margin-top:14px">When James and Mrs. Lewis decided to retire, they met with a long-time personal friend and professional insurance agent, and knew their agency would move forward as they always envisioned. John purchased the agency on April 12, 2004.</p>
+      <p style="margin-top:12px">Our licensed agents attend continuing education classes and seminars to stay on top of insurance changes, because we believe education is directly related to the quality of care we give our clients.</p>
+      <div class="facts">
+        <div><b>VA · MD · DC</b><span>And other surrounding states</span></div>
+        <div><b>Since 1973</b><span>Proudly serving the region</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="story">
+  <div class="wrap story-grid">
+    <div>
+      <div class="sec-head">
+        <span class="eyebrow">Our history</span>
+        <h2>Five decades in Stafford County</h2>
+      </div>
+      <div class="timeline">
+        <div class="t"><div class="yr">1973</div><p>On February 23, James A. Lewis Insurance Agency, Inc. opened as a full-service Property, Casualty, Life &amp; Disability agency, with two full-time employees.</p></div>
+        <div class="t"><div class="yr">1980</div><p>Mrs. Lewis joined as an equal stockholder and corporate treasurer, and the agency became Lewis Insurance Associates (LIA).</p></div>
+        <div class="t"><div class="yr">2004</div><p>On April 12, the agency was purchased by current President John W. Atkins, III, CIC.</p></div>
+        <div class="t"><div class="yr">2008</div><p>The office moved 3 miles south within Stafford County, giving agents private offices and more room to meet with clients.</p></div>
+        <div class="t"><div class="yr">Today</div><p>Serving clients throughout Virginia, Maryland, Washington, D.C. and other surrounding states.</p></div>
+      </div>
+    </div>
+    <div class="signcard">
+      <img src="assets/office-sign.jpg" alt="Lewis Insurance Associates lettering on a wall" width="1600" height="800" loading="lazy">
+      <div>
+        <span class="serif-i">"Large enough to serve, small enough to care" says it all.</span>
+        <p>Our mission is friendly, personalized service in protecting the assets of families, individuals, organizations and businesses. You'll find us supporting local organizations such as Hope House, the YMCA and others.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="carriers" id="companies">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Our companies</span>
+      <h2>Many companies. One local agency.</h2>
+      <p>The insurance companies on our Our Companies page.</p>
+    </div>
+    <div class="car-grid">
+      <div class="car">Erie Insurance</div>
+      <div class="car">Progressive</div>
+      <div class="car">Liberty Mutual</div>
+      <div class="car">Travelers</div>
+      <div class="car">Grange Insurance</div>
+      <div class="car">Foremost Insurance</div>
+      <div class="car">Hagerty</div>
+      <div class="car">Philadelphia Insurance Companies</div>
+      <div class="car">Wright Flood</div>
+      <div class="car">RT Specialty</div>
+      <div class="car">JSA</div>
+      <div class="car">American Collectors</div>
+    </div>
+  </div>
+</section>
+
+<section id="clients">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Already a client?</span>
+      <h2>Payments, claims &amp; forms</h2>
+      <p>It is always best to send your payment directly to your insurance carrier. Remember to include your policy number on all correspondence.</p>
+    </div>
+    <div class="client-grid">
+      <a class="client" href="https://lewisins.com/services/payment-and-claims/" target="_blank" rel="noopener">
+        <span class="ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span>
+        <span><b>Make a payment or file a claim</b><span>Direct payment and claim links and numbers for each of our companies.</span></span>
+      </a>
+      <a class="client" href="https://lewisins.com/request-certificate-insurance/" target="_blank" rel="noopener">
+        <span class="ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg></span>
+        <span><b>Request a certificate of insurance</b><span>For business clients who need proof of coverage.</span></span>
+      </a>
+      <a class="client" href="https://lewisins.com/services/" target="_blank" rel="noopener">
+        <span class="ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span>
+        <span><b>Policy change forms</b><span>Homeowners change requests, the personal auto renewal questionnaire and adding a driver.</span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">From our clients</span>
+      <h2>"I feel like family"</h2>
+    </div>
+    <div class="rev-grid">
+      <blockquote class="rev"><q>I've been a customer so long, I feel like family. Quick answers, smiling faces, friendly, and trustworthy.</q><cite><b>J. Smoot</b> · King George, VA · From our clients</cite></blockquote>
+      <blockquote class="rev"><q>The agents are knowledgeable. They explain benefits in layman terms so you understand your coverage. They return your calls promptly.</q><cite><b>37 Year Client</b> · Manassas, VA · From our clients</cite></blockquote>
+      <blockquote class="rev"><q>Every time I have had to call or get a claim taken care of everyone is so friendly and helpful.</q><cite><b>A. Lloyd</b> · Fredericksburg, VA · From our clients</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Talk to us today</span>
+      <h2>Do you know if you're covered?</h2>
+      <p>Lewis Insurance can help. Call us, or send a note and the first available agent will contact you as soon as possible.</p>
+      <a class="big-phone" href="tel:5406592121">540-659-2121</a>
+      <div class="row">
+        <span>Email: <a href="mailto:contact@lewisins.com">contact@lewisins.com</a></span>
+        <span>Fredericksburg &amp; Stafford, Virginia</span>
+        <span>Serving Fredericksburg, Stafford, Spotsylvania, King George, Caroline, Colonial Beach, Prince William, Fairfax, Hanover, Richmond and surrounding areas.</span>
+      </div>
+    </div>
+    <form class="cform" id="cform">
+      <h3>Request a consultation</h3>
+      <label>Name<input name="name" autocomplete="name" required></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+      <label>Email<input name="email" type="email" autocomplete="email"></label>
+      <label>What can we help you with? Tell us the best way to reach you between 8:30 am and 4:30 pm.<textarea name="msg" id="msg"></textarea></label>
+      <button class="btn btn-call" type="submit">Send to an agent</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="flogo"><img src="assets/lia-logo.png" alt="Lewis Insurance Associates" width="1156" height="275" loading="lazy"></span>
+    <p>Lewis Insurance Associates · Independent insurance agency · Fredericksburg &amp; Stafford, VA · <a href="tel:5406592121">540-659-2121</a></p>
+    <p>The information on this site is not intended as legal advice, but is provided for general, public information. Facts, circumstances, and the application of particular state laws will differ in individual circumstances.</p>
+    <p><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></p>
+  </div>
+</footer>
+
+<div class="sticky">
+  <a class="btn btn-call" href="tel:5406592121">Call 540-659-2121</a>
+  <button class="btn btn-ghost" type="button" data-quote>Get a quote</button>
+</div>
+
+<dialog id="dlg">
+  <form method="dialog" class="dlg" id="dlgForm" style="position:relative">
+    <button class="x" value="cancel" aria-label="Close">×</button>
+    <h3>Request a quote</h3>
+    <p id="dlgIntro">Tell us how to reach you and a licensed agent will follow up.</p>
+    <div class="sel" id="dlgSel"></div>
+    <label>Name<input autocomplete="name"></label>
+    <label>Phone<input type="tel" autocomplete="tel"></label>
+    <div class="note" id="dlgNote">This is a preview of the new Lewis Insurance Associates website, so nothing was sent. For a quote today, call <a href="tel:5406592121">540-659-2121</a>.</div>
+    <div class="acts">
+      <button class="btn btn-call" type="button" id="dlgSend">Send request</button>
+    </div>
+  </form>
+</dialog>
+
+<script>
+(function(){
+  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  var sum=document.getElementById('pickSummary');
+  function picked(){return chips.filter(function(c){return c.getAttribute('aria-pressed')==='true'}).map(function(c){return c.textContent.trim()})}
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      var on=c.getAttribute('aria-pressed')!=='true';
+      c.setAttribute('aria-pressed',on);
+      var p=picked();
+      sum.innerHTML=p.length?'Your quote will include: <b>'+p.join(', ')+'</b>':'Nothing picked yet.';
+      if(on){
+        var t=document.getElementById(c.dataset.go);
+        if(t){t.classList.add('flash');setTimeout(function(){t.classList.remove('flash')},1600)}
+      }
+    });
+  });
+  var dlg=document.getElementById('dlg'),sel=document.getElementById('dlgSel'),note=document.getElementById('dlgNote');
+  function openQuote(){
+    var p=picked();
+    sel.innerHTML=p.map(function(x){return '<span>'+x+'</span>'}).join('');
+    sel.style.display=p.length?'flex':'none';
+    note.style.display='none';
+    if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','');
+  }
+  [].forEach.call(document.querySelectorAll('[data-quote]'),function(b){b.addEventListener('click',openQuote)});
+  document.getElementById('dlgSend').addEventListener('click',function(){note.style.display='block'});
+  document.getElementById('cform').addEventListener('submit',function(e){
+    e.preventDefault();openQuote();note.style.display='block';
+  });
+})();
+</script>
+</body>
+</html>

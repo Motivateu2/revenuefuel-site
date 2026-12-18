@@ -1,0 +1,16 @@
+Jeff Leopold General Contractors - preview image credits (Dec 18 2026)
+
+All project photos are the business's own, from https://jeffleopoldcontractors.com/our-work/ (WordPress uploads /wp-content/uploads/2010/08/), resized to max 1600px:
+hero.jpg=100_1447.jpg, stone-addition-2.jpg=100_1448.jpg, deck-stone.jpg=100_1449.jpg,
+kitchen-island.jpg=100_0885.jpg, kitchen-pendants.jpg=100_0890.jpg, kitchen-cherry.jpg=100_1733.jpg, kitchen-window.jpg=100_2271.jpg, kitchen-arch.jpg=ktichen-2.jpg,
+bath-shower.jpg=100_1224.jpg, bath-vanities.jpg=100_1229.jpg, bath-tile.jpg=100_1231.jpg, bath-pedestal.jpg=000_0177.jpg,
+sunroom-ext.jpg=100_0336.jpg, sunroom-int.jpg=100_0328.jpg, sunroom-arbor.jpg=100_0342.jpg, vaulted.jpg=100_1671.jpg, arch-window.jpg=100_1674.jpg, sunroom-brick.jpg=100_0269.jpg,
+basement-stair.jpg=000_0187.jpg, basement-room.jpg=100_0313.jpg, garage-floor.jpg=000_0157.jpg,
+siding-cape.jpg=100_1660.jpg, colonial-brick.jpg=100_1728.jpg, siding-gray.jpg=000_0209.jpg, addition-after.jpg=3-after.jpg,
+deck-cedar.jpg=cedar-deck.jpg, deck-two-level.jpg=deck-after.jpg, wainscot.jpg=100_0275.jpg, stair-rail.jpg=100_0876.jpg
+
+Logo: logo.png = https://jeffleopoldcontractors.com/wp-content/uploads/2021/03/leopold_logo.png
+og.jpg: composed from hero.jpg + logo.png.
+
+No stock images used. The stock-looking images on their current site (2021/03 header and card images, 2013 slider banners) were deliberately not used.
+Fonts: Google Fonts (Archivo, Public Sans, Playfair Display), SIL Open Font License.

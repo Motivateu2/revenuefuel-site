@@ -1,0 +1,16 @@
+Every photo comes from Michael's Construction's own website (http://www.michaelsconstructionllc.net/images/), resized and cropped. No stock images were used.
+- logo.jpg: logo1.jpg (their logo)
+- fleet.jpg: slider6.jpg (their trucks and yard; hero)
+- mike-jr-mike-sr.jpg: crop of about-pics.png (Mike Jr and Mike Sr, about.html)
+- shop-yard.jpg: crop of about-pics.png (their shop and equipment)
+- remodel-before.jpg / remodel-after.jpg: project9.jpg / project8.jpg (Residential Remodel, projects.html)
+- pinterest-patio-1.jpg / pinterest-patio-2.jpg: project1.jpg / project2.jpg
+- quilt-patio.jpg / quilt-patio-wide.jpg: project3.jpg / project3-sm.jpg
+- roofing-crane.jpg: project4.jpg (Residential Roofing)
+- herringbone-walk.jpg: project5.jpg
+- hail-repour.jpg: project7.jpg
+- mayan-cobblestone.jpg: project2-sm.jpg
+- roofing-crew.jpg: slider3.jpg
+- siding-crew.jpg: siding.jpg
+- og.jpg: a composite of fleet.jpg and logo.jpg
+Fonts: Big Shoulders Display and Source Sans 3 (Google Fonts, OFL).

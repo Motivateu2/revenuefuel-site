@@ -1,0 +1,8 @@
+All photos are Barks-An-Bubbles' own, saved from their Facebook Page (https://www.facebook.com/BarksAnBubblesLLC/):
+assets/frenchie-bandana.jpg  - French bulldog in orange bandana in the shop (hero, gallery)
+assets/three-pups.jpg        - three groomed shih-tzus in harnesses/bandanas (bottom strip with screen-capture cursor cropped off)
+assets/shihtzu-table.jpg     - shih-tzu mix on grooming table, teal wall (bottom cropped to remove cursor)
+assets/fluffy-table.jpg      - fluffy shih-tzu on grooming table (bottom cropped to remove cursor)
+assets/storefront.jpg        - storefront with B-AN-B sign and door lettering
+assets/og.jpg                - share image built from three-pups.jpg with the business name set on it
+No stock images used. Fonts: Fredoka, Nunito Sans (Google Fonts).

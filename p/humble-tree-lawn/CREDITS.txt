@@ -1,0 +1,14 @@
+Humble Tree & Lawn preview: image credits
+
+ALL PHOTOS ARE HUMBLE TREE & LAWN'S OWN, saved from their Facebook Page (https://www.facebook.com/humbletree.dk/), gathered 2026-12-17 into desk/photos/humble-tree-lawn/. Confirm use with the owner before launch.
+  assets/saw-crew.jpg     from tree-1.jpg (crew member in hi-vis + ear defenders bucking a big trunk; unnamed)
+  assets/saw-rounds.jpg   from tree-2.jpg (same job, trunk rounds + splitting maul; same crew member)
+  assets/boxwoods.jpg     from shrubs-1.jpg (trimmed boxwoods at stone entry). Mouse pointer retouched out; edge trimmed.
+  assets/maple-bed.jpg    from bed-1.jpg (mulched bed with Japanese maple). Mouse pointer retouched out; edge trimmed.
+  assets/side-bed.jpg     from bed-2.jpg (mulched side bed). Edge trimmed.
+  assets/storm-limbs.jpg  from cleanup-1.jpg (limbs down beside a pool). Mouse pointer retouched out; edge trimmed.
+  assets/stone-house.jpg  from yard-1.jpg (stone house landscape, orange tractor bucket). Edge trimmed.
+  assets/og.jpg           1200x630 share image built from saw-crew.jpg with their name set on it.
+
+NO STOCK PHOTOS. Tree-ring mark, snowflake, gutter icon and the firewood-pile graphic are drawn in CSS/SVG.
+Not used: profile picture (three crosses at sunset) and their flyer tagline (small text, uncertain).

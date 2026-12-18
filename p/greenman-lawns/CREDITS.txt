@@ -1,0 +1,15 @@
+GreenMan Lawns LLC preview: image credits
+
+ALL PHOTOS ARE GREENMAN LAWNS' OWN, saved from their Facebook Page (https://www.facebook.com/GreenManLawns316/), gathered 2026-12-17 into desk/photos/greenman-lawns/. Confirm use with the owner before launch.
+  assets/lawn-stripes.jpg  from lawn-1.jpg (striped backyard). Cropped to remove Facebook carousel arrows and a mouse pointer.
+  assets/lawn-wall.jpg     from lawn-2.jpg (striped lawn along block wall). Edge trimmed.
+  assets/hosta-bed.jpg     from bed-1.jpg (hosta bed, brick house). Mouse pointer retouched out.
+  assets/tree-bed.jpg      from bed-2.jpg (river rock + mulch tree bed; a worker partly in frame at right). Mouse pointer retouched out.
+  assets/island-bed.jpg    from bed-3.jpg (mulched island bed). Mouse pointer retouched out; bottom trimmed.
+  assets/mulch-edge.jpg    from mulch-1.jpg (stone-edged mulch bed).
+  assets/block-bed-1.jpg   middle-left panel of hardscape-1.jpg (their collage)
+  assets/block-bed-2.jpg   middle-right panel of hardscape-1.jpg
+  assets/block-wall.jpg    bottom panel of hardscape-1.jpg
+  assets/og.jpg            1200x630 share image built from lawn-stripes.jpg with their name set on it.
+
+NO STOCK PHOTOS. Snowflakes and the snowflake icon are drawn in CSS/SVG. "GML" mark rebuilt in type from their neon-green-on-black logo colours.

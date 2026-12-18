@@ -1,0 +1,15 @@
+Waltham Dental Center preview: image credits
+
+All photos are the practice's own, from https://www.walthamdentalcenter.com/ (no stock images used):
+- assets/office.jpg: storefront sign. Source: https://www.walthamdentalcenter.com/editor/Waltham%20Office%20Pic%20with%20address.jpg (office-tour.html). Cropped to remove the street-address text overlay and date stamp.
+- assets/og.jpg: built from the same storefront photo (1200x630).
+- assets/dr-tam.jpg: Dr. John Tam (dr-john-tam-dmd.html, P7446_DP629PS_T.png)
+- assets/dr-tang.jpg: Dr. Shih Ming Tang (dr-shih-ming-tang-dmd.html, P7447_DP630PS_T.png)
+- assets/dr-sham.jpg: Dr. Chi Yun Sham (dr-chi-yun-sham-dmd.html, P7448_DP631PS_T.png)
+- assets/dr-yang.jpg: Dr. Yung Lien Yang (yung-lien-yang-dmd.html, P9240_DP625PS_T.png)
+- assets/dr-mesgarzadeh.jpg: Dr. Marmar Mesgarzadeh (marmar-mesgarzadeh-dmd.html, P9242_DP627PS_T.png)
+- assets/dr-kim.jpg: Dr. Myung Eun Kim (myung-eun-kim-dmd.html, P9244_DP628PS_T.png)
+- assets/joan.jpg: Joan, Office Manager (meet-the-staff.html, P7450_SP1695PS_T.png)
+- assets/team.jpg: staff group photo (meet-the-staff.html, /editor/333.jpg). Staff only, no patients.
+Not used: home-page banner (stock models), smile-gallery before/after photos (patients), plaza photo (shows a neighbouring business's sign).
+Icons and blossom shape: drawn inline SVG. Fonts: Newsreader, Manrope (Google Fonts, OFL).

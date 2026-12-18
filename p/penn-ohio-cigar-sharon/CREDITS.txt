@@ -1,0 +1,20 @@
+Image credits: The Penn-Ohio Cigar Company preview (penn-ohio-cigar-sharon)
+
+All images are the business's own, taken from their current website. No stock images are used.
+
+assets/storefront.jpg   From https://www.thepennohiocigarcompany.com/img/events/11-16/buildings3.jpg
+                        (home page storefront photo). Cropped to remove the baked-in "New & Improved"
+                        caption and the neighbouring optometrist's sign. Used in hero, lounge section and og.jpg.
+assets/gift-certificate.jpg                      https://www.thepennohiocigarcompany.com/img/brands-gifts/gift-certificate.jpg (home page Gifts box)
+assets/gift-two-tone-humidor.jpg                 https://www.thepennohiocigarcompany.com/img/brands-gifts/two-tone-humidor.jpg
+assets/gift-savaneli-humidor-200-ct.jpg          https://www.thepennohiocigarcompany.com/img/brands-gifts/savaneli-humidor-200-ct.jpg
+assets/gift-pyramid-humidor.jpg                  https://www.thepennohiocigarcompany.com/img/brands-gifts/pyramid-humidor.jpg
+assets/gift-high-lacquer-humidor-100-125-ct.jpg  https://www.thepennohiocigarcompany.com/img/brands-gifts/high-lacquer-humidor-100-125-ct.jpg
+assets/gift-rocky-patel-triple-torch.jpg         https://www.thepennohiocigarcompany.com/img/brands-gifts/rocky-patel-triple-torch.jpg
+assets/gift-travel-holders-cutters.jpg           https://www.thepennohiocigarcompany.com/img/brands-gifts/travel-holders-cutters.jpg
+   (gift photos from their Gift Ideas page https://www.thepennohiocigarcompany.com/cigars-brands-gifts.html, resized to 480px)
+assets/logo.png         https://www.thepennohiocigarcompany.com/img/poc_mainlogo.png (kept for reference; the page header
+                        redraws their "POC" mark in CSS because the file is only 213x55)
+assets/og.jpg           Composite of storefront.jpg with the page's type, rendered for social sharing.
+
+Fonts: Young Serif, Newsreader, Figtree (Google Fonts, SIL Open Font License).

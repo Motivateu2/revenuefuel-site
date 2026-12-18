@@ -1,0 +1,14 @@
+All photos and the logo are Palm Bay Cabinet Company's own, downloaded from https://www.palmbaycc.com/ (GoDaddy image host nebula.wsimg.com). No stock images used.
+logo.png — site header logo (ab7249...)
+hero.jpg (964423) — home page slideshow / kitchen gallery
+kit-1..kit-9 — home + https://www.palmbaycc.com/kitchen-pictures.html (13e410, 79cc88, dc36fb, 1165a3, a51752, 9045a7, 546193, 2c0b6e, 1daa02)
+bath-1..bath-6 — https://www.palmbaycc.com/bathrooms.html (8809c9, f7005f, a2b458, 74dcc5, 205c45, ba50d9)
+closet-1..3 — https://www.palmbaycc.com/closets-1.html (1c7310, 650528, 1d5641)
+laundry-1..3 — https://www.palmbaycc.com/laundry-rooms.html (1a1461, b376c5, 091148)
+bar-1..3 — https://www.palmbaycc.com/wetbar.html (1866e9, 9a866b, 9de832)
+built-1..3 — home / residential pages (336160, a2eab0, 01fe79)
+com-1..4 — https://www.palmbaycc.com/commercial-1.html (edae7b, 7e68c6, ff1d15, 4d8c90)
+shop-1..3, team.jpg — https://www.palmbaycc.com/our-people.html slideshow (35c897, 7701ea, 6f8c9d, a88184)
+p-*.jpg headshots — https://www.palmbaycc.com/our-people.html (Dustin 388cd7, Brandon 13394a, Josh 3efd01, Jesse cb3959, Forrest 5c64d6, John 93b12d, Clayton 9a6a79, Isis 0558c5)
+og.jpg — crop of hero.jpg
+Fonts: Literata, Manrope, Playfair Display (Google Fonts, OFL)

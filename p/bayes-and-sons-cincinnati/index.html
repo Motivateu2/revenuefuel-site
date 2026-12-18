@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bayes &amp; Sons Custom Remodelers · Remodeling Contractor · Cincinnati, OH</title>
+<meta name="description" content="Family-owned residential remodeling contractor serving greater Cincinnati since 1988: kitchens, baths, room additions, whole-house, exterior and outdoor living.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bayes &amp; Sons Custom Remodelers · Remodeling Contractor · Cincinnati, OH">
+<meta property="og:description" content="A family-owned remodeling contractor serving homeowners in greater Cincinnati since 1988.">
+<meta property="og:url" content="https://revenuefuel.ai/p/bayes-and-sons-cincinnati/">
+<meta property="og:image" content="https://revenuefuel.ai/p/bayes-and-sons-cincinnati/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ox:#6e1f24; --ox2:#8c2a30; --oxdk:#3f1114;
+  --stone:#f4efe6; --stone2:#e9e1d3; --paper:#fbf8f2;
+  --ink:#231c19; --mute:#6b5f57; --line:#dcd2c2; --brass:#b88a4a;
+  --head:"Libre Caslon Text",Georgia,serif; --body:"Figtree",system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 17px/1.6 var(--body);color:var(--ink);background:var(--paper);overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.12;text-wrap:balance;letter-spacing:-.01em}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.eyebrow{font:700 12px/1 var(--body);letter-spacing:.18em;text-transform:uppercase;color:var(--ox2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:700 17px/1 var(--body);padding:17px 24px;border-radius:999px;text-decoration:none;border:0;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}
+.btn:active{transform:scale(.98)}
+.btn-ox{background:var(--ox);color:#fff;box-shadow:0 10px 24px -10px rgba(110,31,36,.7)}
+.btn-ox:hover{background:var(--ox2)}
+.btn-light{background:#fff;color:var(--ox)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1.5px solid rgba(255,255,255,.55);backdrop-filter:blur(4px)}
+.btn-line{background:transparent;color:var(--ox);border:1.5px solid var(--ox)}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* ribbon + header */
+.ribbon{background:var(--oxdk);color:#f3e6d6;font:600 13px/1.35 var(--body);text-align:center;padding:8px 14px}
+header.top{position:sticky;top:0;z-index:40;background:rgba(251,248,242,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:44px;width:auto;border-radius:3px}
+.brand span{font:700 15px/1.15 var(--head);color:var(--ox);display:none}
+.top nav{display:none;gap:26px;font:600 15px/1 var(--body)}
+.top nav a{text-decoration:none;color:var(--ink)}
+.top nav a:hover{color:var(--ox)}
+.top .call-sm{display:inline-flex;align-items:center;gap:8px;font:700 15px/1 var(--body);color:#fff;background:var(--ox);padding:11px 16px;border-radius:999px;text-decoration:none}
+.top .call-sm svg{width:16px;height:16px}
+
+/* hero */
+.hero{position:relative;color:#fff;min-height:640px;display:flex;align-items:flex-end;overflow:hidden;background:#2a1a14}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 50%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,12,10,.25) 0%,rgba(30,12,10,.15) 30%,rgba(30,12,10,.78) 68%,rgba(30,12,10,.94) 100%)}
+.hero .wrap{position:relative;z-index:2;padding:120px 0 40px}
+.stamp{display:inline-flex;align-items:center;gap:10px;font:700 12px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:9px 14px;border-radius:999px;backdrop-filter:blur(6px)}
+.stamp b{color:#f1c98f}
+.hero h1{font-size:clamp(38px,9.4vw,64px);margin:18px 0 16px;max-width:15ch}
+.hero h1 em{font-style:italic;font-weight:400;color:#f1c98f}
+.hero p.lead{font-size:18px;max-width:40ch;color:#f4ebe0}
+.hero .ctas{display:flex;flex-direction:column;gap:12px;margin-top:26px;max-width:420px}
+.hero .area{margin-top:18px;font:600 14px/1.4 var(--body);color:#e6d7c6;display:flex;gap:8px;align-items:center}
+.hero .area svg{width:16px;height:16px;flex:none}
+.hero .cap{position:absolute;right:16px;top:16px;z-index:2;font:600 11px/1 var(--body);letter-spacing:.06em;color:rgba(255,255,255,.85);background:rgba(0,0,0,.35);padding:7px 10px;border-radius:6px}
+
+/* trust strip */
+.trust{background:var(--oxdk);color:#f3e6d6}
+.trust .wrap{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,.12)}
+.trust .t{background:var(--oxdk);padding:20px 14px;text-align:center}
+.trust .t b{display:block;font:700 22px/1.1 var(--head);color:#fff}
+.trust .t span{display:block;font:500 13px/1.35 var(--body);margin-top:6px;color:#e3cfb9}
+
+section{padding:76px 0}
+.sec-h{margin-bottom:30px}
+.sec-h h2{font-size:clamp(30px,6.6vw,46px);margin-top:12px}
+.sec-h p{color:var(--mute);margin-top:12px;max-width:58ch}
+
+/* planner */
+.planner{background:var(--stone)}
+.chips{display:flex;gap:10px;overflow-x:auto;padding:4px 2px 14px;scrollbar-width:none;margin-inline:-20px;padding-inline:20px}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;font:700 15px/1 var(--body);padding:13px 18px;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;transition:all .15s}
+.chip[aria-pressed="true"]{background:var(--ox);border-color:var(--ox);color:#fff;box-shadow:0 8px 18px -10px rgba(110,31,36,.8)}
+.plan-card{display:grid;background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 30px 60px -40px rgba(63,17,20,.45);border:1px solid var(--line);margin-top:10px}
+.plan-card .ph{aspect-ratio:4/3;overflow:hidden;background:var(--stone2)}
+.plan-card .ph img{width:100%;height:100%;object-fit:cover;transition:opacity .25s}
+.plan-card .tx{padding:26px 22px 28px}
+.plan-card h3{font-size:28px;margin-bottom:10px}
+.plan-card p{color:var(--mute)}
+.plan-card ul{list-style:none;margin:16px 0 22px;display:grid;gap:9px}
+.plan-card li{display:flex;gap:10px;align-items:flex-start;font-weight:500}
+.plan-card li::before{content:"";flex:none;width:8px;height:8px;margin-top:9px;background:var(--brass);transform:rotate(45deg)}
+.plan-card .acts{display:flex;flex-direction:column;gap:10px}
+.src{font-size:12.5px;color:var(--mute);margin-top:14px}
+
+/* gallery */
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:20px}
+.tab{font:700 14px/1 var(--body);padding:11px 15px;border-radius:10px;border:0;background:var(--stone);color:var(--ink);cursor:pointer}
+.tab[aria-pressed="true"]{background:var(--ink);color:#fff}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;grid-auto-flow:dense}
+.grid button{position:relative;border:0;padding:0;border-radius:14px;overflow:hidden;cursor:zoom-in;aspect-ratio:1/1;background:var(--stone2)}
+.grid button.wide{grid-column:span 2;aspect-ratio:16/10}
+.grid img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.grid button:hover img{transform:scale(1.04)}
+.grid button span{position:absolute;left:8px;bottom:8px;font:700 11px/1 var(--body);letter-spacing:.06em;text-transform:uppercase;color:#fff;background:rgba(35,28,25,.66);padding:6px 8px;border-radius:6px}
+.grid button[hidden]{display:none}
+.gal-note{font-size:13px;color:var(--mute);margin-top:16px}
+
+/* family */
+.family{background:var(--ink);color:#f2e9dd}
+.family .eyebrow{color:#e0b47a}
+.family .sec-h p{color:#cbbcaa}
+.people{display:grid;gap:18px}
+.person{display:flex;gap:18px;align-items:center;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:18px}
+.person .pic{flex:none;width:104px;height:128px;border-radius:14px;overflow:hidden;background:var(--ox)}
+.person .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.person .mono{display:flex;align-items:center;justify-content:center;font:700 40px/1 var(--head);color:#f1c98f;background:linear-gradient(145deg,var(--ox),var(--oxdk))}
+.person h3{font-size:22px;color:#fff}
+.person .role{font:700 12px/1.3 var(--body);letter-spacing:.12em;text-transform:uppercase;color:#e0b47a;margin:6px 0 8px}
+.person p{font-size:15px;color:#cbbcaa;line-height:1.5}
+.story{margin-top:34px;display:grid;gap:22px}
+.story blockquote{font:400 22px/1.45 var(--head);color:#fff;border-left:3px solid var(--brass);padding-left:18px}
+.story p{color:#cbbcaa}
+.diff{display:grid;gap:12px;margin-top:6px}
+.diff div{background:rgba(255,255,255,.05);border-radius:16px;padding:18px}
+.diff b{display:block;color:#fff;font:700 18px/1.25 var(--head);margin-bottom:6px}
+.diff span{font-size:15px;color:#cbbcaa}
+
+/* services */
+.svc{display:grid;gap:14px}
+.svc article{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
+.svc h3{font-size:21px;margin-bottom:8px;color:var(--ox)}
+.svc p{font-size:15.5px;color:var(--mute)}
+.also{margin-top:26px;background:var(--stone);border-radius:18px;padding:22px;display:grid;gap:10px}
+.also b{font:700 18px/1.2 var(--head)}
+.also ul{list-style:none;display:grid;gap:8px}
+.also li{display:flex;gap:10px;font-weight:500}
+.also li svg{flex:none;width:20px;height:20px;color:var(--ox);margin-top:2px}
+
+/* process */
+.process{background:var(--stone)}
+.steps{list-style:none;display:grid;gap:0;counter-reset:s}
+.steps li{position:relative;padding:0 0 28px 64px;counter-increment:s}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:44px;height:44px;border-radius:50%;background:var(--ox);color:#fff;font:700 18px/44px var(--head);text-align:center}
+.steps li::after{content:"";position:absolute;left:21px;top:50px;bottom:6px;width:2px;background:var(--line)}
+.steps li:last-child::after{display:none}
+.steps h3{font-size:21px;margin:8px 0 6px}
+.steps p{color:var(--mute);font-size:15.5px}
+
+/* reviews */
+.quotes{display:grid;gap:16px}
+.q{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px 22px;position:relative}
+.q::before{content:"\201C";position:absolute;top:-6px;left:18px;font:700 72px/1 var(--head);color:var(--brass);opacity:.55}
+.q p{font:400 19px/1.5 var(--head);margin-top:18px}
+.q cite{display:block;margin-top:14px;font:700 13px/1.3 var(--body);font-style:normal;letter-spacing:.06em;text-transform:uppercase;color:var(--ox)}
+.q cite small{display:block;font-weight:500;text-transform:none;letter-spacing:0;color:var(--mute);margin-top:3px}
+
+/* credentials */
+.creds{display:grid;gap:12px;margin-top:34px}
+.cred{display:flex;gap:14px;align-items:flex-start;padding:18px;border-radius:16px;border:1px dashed var(--line);background:var(--paper)}
+.cred .ic{flex:none;width:44px;height:44px;border-radius:12px;background:var(--stone);display:flex;align-items:center;justify-content:center;color:var(--ox);font:700 14px/1 var(--head)}
+.cred b{display:block;font:700 17px/1.25 var(--head)}
+.cred span{font-size:14.5px;color:var(--mute)}
+
+/* contact */
+.contact{background:linear-gradient(160deg,var(--ox) 0%,var(--oxdk) 100%);color:#fff}
+.contact .eyebrow{color:#f1c98f}
+.contact h2{font-size:clamp(32px,7vw,50px);margin:12px 0 14px}
+.contact p{color:#ecd9c6;max-width:48ch}
+.contact .big{display:block;font:700 clamp(34px,9vw,54px)/1 var(--head);color:#fff;text-decoration:none;margin:26px 0 8px}
+.contact .acts{display:flex;flex-direction:column;gap:12px;margin-top:24px;max-width:420px}
+.contact .meta{margin-top:28px;display:grid;gap:10px;font-size:15px;color:#ecd9c6}
+.contact .meta a{color:#fff}
+
+footer{background:#1a1311;color:#b9a998;padding:34px 0 110px;font-size:14px}
+footer .wrap{display:grid;gap:10px}
+footer a{color:#f1c98f}
+
+/* sticky call */
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1.25fr 1fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(251,248,242,.96);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.callbar .btn{padding:15px 10px;font-size:16px}
+
+/* lightbox + dialog */
+.lb{position:fixed;inset:0;z-index:80;background:rgba(20,12,10,.92);display:none;align-items:center;justify-content:center;padding:20px}
+.lb.on{display:flex}
+.lb img{max-height:82vh;border-radius:10px;width:auto;max-width:100%}
+.lb button{position:absolute;top:14px;right:14px;width:46px;height:46px;border-radius:50%;border:0;background:#fff;font:700 22px/1 var(--body);cursor:pointer}
+.lb p{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#e9dccd;font-size:14px}
+dialog{border:0;border-radius:22px;padding:0;width:min(480px,calc(100% - 28px));max-height:calc(100% - 28px);box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
+dialog::backdrop{background:rgba(30,12,10,.6);backdrop-filter:blur(3px)}
+.dlg{padding:26px 22px 24px}
+.dlg h3{font-size:26px;margin-bottom:6px}
+.dlg .sub{color:var(--mute);font-size:15px;margin-bottom:18px}
+.dlg label{display:block;font:700 13px/1 var(--body);margin:14px 0 7px}
+.dlg input,.dlg select,.dlg textarea{width:100%;font:500 16px/1.3 var(--body);padding:13px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink)}
+.dlg textarea{min-height:84px;resize:vertical}
+.dlg .row{display:flex;gap:10px;margin-top:20px}
+.dlg .row .btn{flex:1;padding:15px 12px;font-size:16px}
+.dlg .x{position:absolute;top:12px;right:12px;width:38px;height:38px;border-radius:50%;border:0;background:var(--stone);font:700 18px/1 var(--body);cursor:pointer}
+.done{display:none;text-align:center;padding:10px 0}
+.done b{display:block;font:700 24px/1.2 var(--head);margin-bottom:10px}
+.done p{color:var(--mute)}
+
+@media (min-width:760px){
+  .brand span{display:block}
+  .hero{min-height:720px}
+  .hero .ctas{flex-direction:row;max-width:none}
+  .trust .wrap{grid-template-columns:repeat(4,1fr)}
+  .plan-card{grid-template-columns:1.1fr 1fr}
+  .plan-card .ph{aspect-ratio:auto;min-height:440px}
+  .plan-card .tx{padding:38px 36px}
+  .plan-card .acts{flex-direction:row;flex-wrap:wrap}
+  .chips{flex-wrap:wrap;overflow:visible;margin:0;padding:4px 0 14px}
+  .grid{grid-template-columns:repeat(4,1fr);gap:12px}
+  .grid button.wide{grid-row:span 2;aspect-ratio:auto}
+  .people{grid-template-columns:1fr 1fr}
+  .story{grid-template-columns:1.1fr 1fr;align-items:start;gap:40px}
+  .svc{grid-template-columns:repeat(3,1fr)}
+  .steps{grid-template-columns:repeat(5,1fr);gap:22px}
+  .steps li{padding:62px 0 0}
+  .steps li::after{left:52px;right:-14px;top:21px;bottom:auto;width:auto;height:2px}
+  .quotes{grid-template-columns:repeat(3,1fr)}
+  .creds{grid-template-columns:repeat(3,1fr)}
+  .contact .acts{flex-direction:row;max-width:none}
+  .callbar{display:none}
+  footer{padding-bottom:40px}
+  section{padding:100px 0}
+}
+@media (min-width:980px){
+  .top nav{display:flex}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script src="/rf-track.js" defer></script>
+<script src="/rf-interest.js" defer></script>
+</head>
+<body>
+
+<div class="ribbon">Free preview built for Bayes &amp; Sons Custom Remodelers by Revenue Fuel · Not live yet</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Bayes &amp; Sons Custom Remodelers, home">
+      <img src="assets/logo.jpg" alt="Bayes &amp; Sons Custom Remodelers logo" width="84" height="44">
+      <span>Bayes &amp; Sons<br>Custom Remodelers</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#plan">Plan a project</a>
+      <a href="#work">Our work</a>
+      <a href="#family">The family</a>
+      <a href="#process">Process</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="call-sm" href="tel:5135217166"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>(513) 521-7166</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <img src="assets/hero-screened-porch.jpg" alt="A screened porch with a tongue-and-groove wood ceiling built by Bayes &amp; Sons" fetchpriority="high">
+  <span class="cap">Their work · screened porch</span>
+  <div class="wrap">
+    <span class="stamp">Family owned · <b>Since 1988</b></span>
+    <h1>Setting the standard for <em>quality craftsmanship</em></h1>
+    <p class="lead">Kitchens, baths, room additions, whole-house remodels and outdoor living, from the design process through the final stages of construction.</p>
+    <div class="ctas">
+      <a class="btn btn-ox" href="tel:5135217166"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Call (513) 521-7166</a>
+      <button class="btn btn-ghost" type="button" data-estimate="">Request an estimate</button>
+    </div>
+    <p class="area"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Serving homeowners in and around greater Cincinnati &amp; Southwest Ohio</p>
+  </div>
+</section>
+
+<div class="trust">
+  <div class="wrap">
+    <div class="t"><b>Since 1988</b><span>Family owned &amp; operated</span></div>
+    <div class="t"><b>BBB A+</b><span>Accredited since 1989</span></div>
+    <div class="t"><b>Design / build</b><span>In-house design, permits secured</span></div>
+    <div class="t"><b>Warranty</b><span>Complete warranty on all work</span></div>
+  </div>
+</div>
+
+<section class="planner" id="plan">
+  <div class="wrap">
+    <div class="sec-h">
+      <span class="eyebrow">Start here</span>
+      <h2>What are you planning?</h2>
+      <p>Tap a project to see what we do and work we've finished, then ask for an estimate with your project already filled in.</p>
+    </div>
+    <div class="chips" role="group" aria-label="Choose a project type" id="chips"></div>
+    <article class="plan-card" aria-live="polite">
+      <div class="ph"><img id="pl-img" src="assets/kitchen-white-island.jpg" alt=""></div>
+      <div class="tx">
+        <span class="eyebrow" id="pl-eye">Kitchen &amp; bath</span>
+        <h3 id="pl-h">Kitchen remodeling</h3>
+        <p id="pl-p"></p>
+        <ul id="pl-ul"></ul>
+        <div class="acts">
+          <button class="btn btn-ox" type="button" id="pl-btn">Request an estimate</button>
+          <a class="btn btn-line" href="tel:5135217166">Call (513) 521-7166</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <div class="sec-h">
+      <span class="eyebrow">Portfolio</span>
+      <h2>Homes we've transformed</h2>
+      <p>Every photo here is a Bayes &amp; Sons project. Tap any one to see it larger.</p>
+    </div>
+    <div class="tabs" role="group" aria-label="Filter projects" id="tabs">
+      <button class="tab" type="button" data-f="all" aria-pressed="true">All</button>
+      <button class="tab" type="button" data-f="kitchen" aria-pressed="false">Kitchens</button>
+      <button class="tab" type="button" data-f="bath" aria-pressed="false">Baths</button>
+      <button class="tab" type="button" data-f="addition" aria-pressed="false">Additions</button>
+      <button class="tab" type="button" data-f="outdoor" aria-pressed="false">Outdoor</button>
+      <button class="tab" type="button" data-f="interior" aria-pressed="false">Interior &amp; custom</button>
+    </div>
+    <div class="grid" id="grid">
+      <button class="wide" data-c="kitchen"><img loading="lazy" src="assets/kitchen-white-island.jpg" alt="White kitchen with a marble-topped island and lantern pendants"><span>Kitchen</span></button>
+      <button data-c="bath"><img loading="lazy" src="assets/bath-tiled-tub.jpg" alt="Tiled soaking tub with glass mosaic surround"><span>Bath</span></button>
+      <button data-c="addition"><img loading="lazy" src="assets/addition-sunroom.jpg" alt="Sunroom addition with arched windows"><span>Addition</span></button>
+      <button data-c="outdoor"><img loading="lazy" src="assets/exterior-outdoor-kitchen.jpg" alt="Stone outdoor kitchen with grill and pizza oven"><span>Outdoor</span></button>
+      <button class="wide" data-c="interior"><img loading="lazy" src="assets/custom-library.jpg" alt="Floor-to-ceiling custom wood library shelving"><span>Custom carpentry</span></button>
+      <button data-c="kitchen"><img loading="lazy" src="assets/kitchen-glass-uppers.jpg" alt="Kitchen with leaded-glass upper cabinets and granite island"><span>Kitchen</span></button>
+      <button data-c="bath"><img loading="lazy" src="assets/bath-glass-shower.jpg" alt="Frameless glass walk-in shower with mosaic band"><span>Bath</span></button>
+      <button class="wide" data-c="outdoor"><img loading="lazy" src="assets/exterior-porch-night.jpg" alt="Covered porch lit at night"><span>Outdoor</span></button>
+      <button data-c="addition"><img loading="lazy" src="assets/addition-three-season.jpg" alt="Three-season room addition"><span>Addition</span></button>
+      <button data-c="interior"><img loading="lazy" src="assets/interior-living-room.jpg" alt="Bright living room with stacked-stone fireplace"><span>Interior</span></button>
+      <button data-c="kitchen"><img loading="lazy" src="assets/kitchen-open-cherry.jpg" alt="Open kitchen with cherry island and travertine floor"><span>Kitchen</span></button>
+      <button data-c="bath"><img loading="lazy" src="assets/bath-corner-shower.jpg" alt="Tiled corner shower with glass enclosure"><span>Bath</span></button>
+      <button data-c="outdoor"><img loading="lazy" src="assets/exterior-covered-patio.jpg" alt="Covered paver patio"><span>Outdoor</span></button>
+      <button data-c="interior"><img loading="lazy" src="assets/interior-basement-bar.jpg" alt="Finished basement with a curved bar"><span>Basement</span></button>
+      <button class="wide" data-c="addition"><img loading="lazy" src="assets/addition-rear.jpg" alt="Large rear addition on a two-story home"><span>Whole house</span></button>
+      <button data-c="interior"><img loading="lazy" src="assets/custom-spiral-stair.jpg" alt="Custom wood spiral staircase"><span>Custom carpentry</span></button>
+      <button data-c="bath"><img loading="lazy" src="assets/bath-clawfoot.jpg" alt="Clawfoot tub in a remodeled bath"><span>Bath</span></button>
+      <button data-c="outdoor"><img loading="lazy" src="assets/exterior-deck-stairs.jpg" alt="Stained deck and stairs"><span>Outdoor</span></button>
+      <button data-c="addition"><img loading="lazy" src="assets/addition-screen-room.jpg" alt="Screen room addition on the back of a home"><span>Addition</span></button>
+      <button data-c="interior"><img loading="lazy" src="assets/custom-theater.jpg" alt="Home theater with tiered recliners"><span>Custom</span></button>
+    </div>
+    <p class="gal-note">Photos from the Bayes &amp; Sons project albums.</p>
+  </div>
+</section>
+
+<section class="family" id="family">
+  <div class="wrap">
+    <div class="sec-h">
+      <span class="eyebrow">The Bayes family</span>
+      <h2>Two generations, one standard</h2>
+      <p>A small, family-owned company that treats clients and employees like family, and still gets most of its work from referrals and repeat clients.</p>
+    </div>
+    <div class="people">
+      <div class="person">
+        <div class="pic mono" aria-hidden="true">DB</div>
+        <div>
+          <h3>Walter &ldquo;Doug&rdquo; Bayes II</h3>
+          <div class="role">Owner</div>
+          <p>Terry Sr.'s son, and the current owner of Bayes &amp; Sons.</p>
+        </div>
+      </div>
+      <div class="person">
+        <div class="pic"><img src="assets/terry-bayes-sr.jpg" alt="Terry Bayes, Sr." loading="lazy"></div>
+        <div>
+          <h3>Terry Bayes, Sr.</h3>
+          <div class="role">Retired owner · Sales, part-time</div>
+          <p>Retired as owner, but still works in sales part-time. Pictured with the company's BBB 25-year accreditation award.</p>
+        </div>
+      </div>
+    </div>
+    <div class="story">
+      <blockquote>&ldquo;Since 1988, our commitment to our clients has remained the same; to listen to their needs, work within their budget and complete the project beyond their expectations and on time.&rdquo;</blockquote>
+      <div class="diff">
+        <div><b>Our customers come first</b><span>We've never tried to be the largest remodeling firm in Southwest Ohio, just one built on values, honesty and loyalty.</span></div>
+        <div><b>Our own crews</b><span>Long-time, multi-skilled employees do the work. Sub-contractors are used sparingly (typically mechanical), so quality, timing and professionalism stay in our hands.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-h">
+      <span class="eyebrow">Services</span>
+      <h2>From top to bottom, we have it covered</h2>
+    </div>
+    <div class="svc">
+      <article><h3>Major remodeling &amp; additions</h3><p>Full design/build: room additions and dormers, new bedrooms, dens and garages, finished basements and entirely new floor plans.</p></article>
+      <article><h3>Kitchen &amp; bath</h3><p>Custom or semi-custom wood cabinetry with solid surface, granite or quartz tops. Baths with brand-name fixtures and licensed master plumbers and electricians.</p></article>
+      <article><h3>Interior remodeling</h3><p>Wall removal, vaulted, coffered or beamed ceilings, space-efficient storage, basement renovation, built-in entertainment units.</p></article>
+      <article><h3>Exterior remodeling</h3><p>Siding, roof repair and replacement, entry doors, trim, shutters and gutters, designed so it looks like it was built that way originally.</p></article>
+      <article><h3>Outdoor living</h3><p>Decks, stamped concrete and paver patios, covered patios, three-season screen rooms, retaining walls, gas grills and storage sheds.</p></article>
+      <article><h3>Custom carpentry &amp; homes</h3><p>Custom woodwork and built-ins, plus custom homes built on your lot.</p></article>
+    </div>
+    <div class="also">
+      <b>You'll also appreciate our</b>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Design assistance</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Meticulous work site ethics and site safety</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Commitment to start and finish schedules</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Complete warranty on all work</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="process" id="process">
+  <div class="wrap">
+    <div class="sec-h">
+      <span class="eyebrow">Our process</span>
+      <h2>How a Bayes &amp; Sons project runs</h2>
+    </div>
+    <ol class="steps">
+      <li><h3>Consultation &amp; estimate</h3><p>Our estimator meets you at your home to review ideas, needs and budget, takes dimensions, then comes back to go over cost and ideas.</p></li>
+      <li><h3>Initial fees</h3><p>Most projects have no up-front fees. If one applies, the estimator quotes it at the first on-site meeting.</p></li>
+      <li><h3>Design &amp; permits</h3><p>We secure the permits and file the applications with the building department (variance requests excepted).</p></li>
+      <li><h3>Construction</h3><p>From demolition to cleanup, built to your exact specifications.</p></li>
+      <li><h3>Completion</h3><p>We walk through every square foot with you to make sure everything was completed as agreed.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="sec-h">
+      <span class="eyebrow">Client letters</span>
+      <h2>What homeowners tell us</h2>
+    </div>
+    <div class="quotes">
+      <div class="q"><p>We knew from the beginning that this was no ordinary company when you came out to the house to do the estimate.</p><cite>Chris &amp; Amy E.<small>From our clients</small></cite></div>
+      <div class="q"><p>Margaret and I were impressed by the craftsmanship and gentlemanly behavior of your construction crew.</p><cite>Joe &amp; Margaret B.<small>From our clients</small></cite></div>
+      <div class="q"><p>The kitchen looks great, It's showroom quality!</p><cite>Ron &amp; Brenda R.<small>From our clients</small></cite></div>
+    </div>
+    <div class="creds">
+      <div class="cred"><div class="ic">A+</div><div><b>BBB Accredited</b><span>A+ rating, accredited since 1989</span></div></div>
+      <div class="cred"><div class="ic">N</div><div><b>NARI founding member</b><span>Founding member of our local chapter of the National Association of the Remodeling Industry</span></div></div>
+      <div class="cred"><div class="ic">MH</div><div><b>Mount Healthy Business Association</b><span>Proud member</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <span class="eyebrow">Let's talk about your home</span>
+    <h2>Tell us what you're dreaming up</h2>
+    <p>Call to set up a consultation. Our estimator will come to your home, listen, measure and talk through your budget.</p>
+    <a class="big" href="tel:5135217166">(513) 521-7166</a>
+    <div class="acts">
+      <a class="btn btn-light" href="tel:5135217166">Call now</a>
+      <button class="btn btn-ghost" type="button" data-estimate="">Request an estimate</button>
+    </div>
+    <div class="meta">
+      <span>Serving greater Cincinnati &amp; Southwest Ohio</span>
+      <span><a href="mailto:info@bayesandsons.com">info@bayesandsons.com</a></span>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; Bayes &amp; Sons Custom Remodelers · Cincinnati, OH · <a href="tel:5135217166">(513) 521-7166</a></span>
+    <span><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></span>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-ox" href="tel:5135217166">Call (513) 521-7166</a>
+  <button class="btn btn-line" type="button" data-estimate="">Free estimate</button>
+</div>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Project photo">
+  <button type="button" id="lb-x" aria-label="Close">&times;</button>
+  <img id="lb-img" alt="">
+  <p id="lb-p"></p>
+</div>
+
+<dialog id="dlg" aria-labelledby="dlg-h">
+  <form class="dlg" method="dialog" id="dlg-f">
+    <button class="x" type="button" id="dlg-x" aria-label="Close">&times;</button>
+    <div id="dlg-body">
+      <h3 id="dlg-h">Request an estimate</h3>
+      <p class="sub">Tell us a little about your project and we'll call to set up a consultation at your home.</p>
+      <label for="f-proj">Project</label>
+      <select id="f-proj"></select>
+      <label for="f-name">Your name</label>
+      <input id="f-name" autocomplete="name">
+      <label for="f-phone">Phone</label>
+      <input id="f-phone" type="tel" autocomplete="tel">
+      <label for="f-msg">What do you have in mind?</label>
+      <textarea id="f-msg"></textarea>
+      <div class="row">
+        <button class="btn btn-ox" type="submit" id="f-go">Send request</button>
+      </div>
+    </div>
+    <div class="done" id="dlg-done">
+      <b>This is a preview</b>
+      <p>On the live site this sends your request straight to Bayes &amp; Sons. Nothing was sent from this preview. To reach them now, call <a href="tel:5135217166">(513) 521-7166</a>.</p>
+      <div class="row"><button class="btn btn-line" type="button" id="dlg-ok">Close</button></div>
+    </div>
+  </form>
+</dialog>
+
+<script>
+(function(){
+  var P=[
+    {k:"Kitchen",eye:"Kitchen & bath",h:"Kitchen remodeling",img:"kitchen-white-island",p:"Tired of the 1970s cabinets and appliances? Our kitchen team designs cooking and dining areas for today's busy life.",li:["Custom or semi-custom wood cabinetry","Solid surface, granite or quartz countertops","Today's major appliance brands","Paint or stain finishes in current styles"]},
+    {k:"Bathroom",eye:"Kitchen & bath",h:"Bathroom remodeling",img:"bath-tiled-tub",p:"Luxury finishes, brand-name fixtures and current design ideas for a truly updated bath.",li:["Complete bathroom remodeling","New master baths","Licensed master plumbers and electricians","Our own employees on the job"]},
+    {k:"Room addition",eye:"Major remodeling",h:"Room additions & dormers",img:"addition-sunroom",p:"More living space and more value. We design the addition to blend with your home, so it looks like it was always there.",li:["New bedroom, den or garage","Dormers","In-house design/build","Permits handled for you"]},
+    {k:"Whole house",eye:"Major remodeling",h:"Whole-house renovation",img:"addition-rear",p:"Transform your existing home into beautiful new living space, to your style, specifications and budget.",li:["Entirely new floor plans","Complete exterior renovations","Wall removal","Work with a leading Cincinnati residential architectural firm"]},
+    {k:"Basement",eye:"Interior remodeling",h:"Basement renovation",img:"interior-basement-bar",p:"We estimate, design and build the lower-level upgrade you've been looking for.",li:["Finished basement areas","Built-in entertainment units","Space-efficient storage","Custom woodwork"]},
+    {k:"Exterior",eye:"Exterior remodeling",h:"Exterior & curb appeal",img:"exterior-entry-doors",p:"A beautiful, functional exterior, as part of a total remodel or a standalone upgrade.",li:["Siding","Roof repair and replacement","Entry doors","Trim, shutters and gutters"]},
+    {k:"Outdoor living",eye:"Outdoor living",h:"Decks, patios & screen rooms",img:"exterior-outdoor-kitchen",p:"Extend your living space outdoors with a space designed around how you live.",li:["Decks and covered patios","Stamped concrete and paver patios","Three-season screen rooms","Retaining walls, gas grills, sitting areas and sheds"]},
+    {k:"Custom carpentry",eye:"Custom projects",h:"Custom carpentry & built-ins",img:"custom-library",p:"The detail work that makes a house yours.",li:["Vaulted, coffered or beamed ceilings","Custom woodwork","Built-in entertainment units","Space-efficient storage"]}
+  ];
+  var chips=document.getElementById('chips'),sel=document.getElementById('f-proj'),cur=0;
+  var o=document.createElement('option');o.textContent='Not sure yet';o.value='';sel.appendChild(o);
+  P.forEach(function(x,i){
+    var b=document.createElement('button');b.type='button';b.className='chip';b.textContent=x.k;b.setAttribute('aria-pressed',i===0?'true':'false');
+    b.onclick=function(){show(i)};chips.appendChild(b);
+    var op=document.createElement('option');op.textContent=x.h;op.value=x.h;sel.appendChild(op);
+  });
+  function show(i){
+    cur=i;var x=P[i];
+    [].forEach.call(chips.children,function(c,j){c.setAttribute('aria-pressed',j===i?'true':'false')});
+    var im=document.getElementById('pl-img');im.src='assets/'+x.img+'.jpg';im.alt=x.h+' by Bayes & Sons';
+    document.getElementById('pl-eye').textContent=x.eye;
+    document.getElementById('pl-h').textContent=x.h;
+    document.getElementById('pl-p').textContent=x.p;
+    var ul=document.getElementById('pl-ul');ul.innerHTML='';x.li.forEach(function(t){var l=document.createElement('li');l.textContent=t;ul.appendChild(l)});
+    document.getElementById('pl-btn').textContent='Get an estimate: '+x.k.toLowerCase();
+  }
+  show(0);
+
+  var dlg=document.getElementById('dlg');
+  function openD(v){
+    document.getElementById('dlg-body').style.display='';document.getElementById('dlg-done').style.display='none';
+    sel.value=v||'';
+    if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','');
+  }
+  document.getElementById('pl-btn').onclick=function(){openD(P[cur].h)};
+  [].forEach.call(document.querySelectorAll('[data-estimate]'),function(b){b.onclick=function(){openD('')}});
+  document.getElementById('dlg-f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('dlg-body').style.display='none';document.getElementById('dlg-done').style.display='block'});
+  function closeD(){dlg.close?dlg.close():dlg.removeAttribute('open')}
+  document.getElementById('dlg-x').onclick=closeD;document.getElementById('dlg-ok').onclick=closeD;
+
+  var tabs=document.getElementById('tabs'),grid=document.getElementById('grid');
+  tabs.addEventListener('click',function(e){var t=e.target.closest('.tab');if(!t)return;var f=t.dataset.f;
+    [].forEach.call(tabs.children,function(c){c.setAttribute('aria-pressed',c===t?'true':'false')});
+    [].forEach.call(grid.children,function(g){g.hidden=!(f==='all'||g.dataset.c===f)});});
+  var lb=document.getElementById('lb');
+  grid.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var i=b.querySelector('img');
+    document.getElementById('lb-img').src=i.src;document.getElementById('lb-img').alt=i.alt;document.getElementById('lb-p').textContent=i.alt;lb.classList.add('on')});
+  function closeL(){lb.classList.remove('on')}
+  document.getElementById('lb-x').onclick=closeL;lb.addEventListener('click',function(e){if(e.target===lb)closeL()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeL()});
+})();
+</script>
+</body>
+</html>

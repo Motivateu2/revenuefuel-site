@@ -1,0 +1,34 @@
+Bayes & Sons Custom Remodelers preview: image credits
+
+All project photos are from Bayes & Sons' own Flickr account ("Bayes & Sons Custom Remodelers", https://www.flickr.com/photos/89833127@N07/), the albums their own Portfolio pages embed (bayesandsons.com/portfolio/*.php via /js/functions.galleria.*.js).
+
+assets/hero-screened-porch.jpg  <- Flickr photo 27637520361, album https://www.flickr.com/photos/89833127@N07/sets/72157631962186113/
+assets/kitchen-white-island.jpg  <- Flickr photo 28742563240, album https://www.flickr.com/photos/89833127@N07/sets/72157631963076936/
+assets/kitchen-glass-uppers.jpg  <- Flickr photo 15282321060, album https://www.flickr.com/photos/89833127@N07/sets/72157631963076936/
+assets/kitchen-open-cherry.jpg  <- Flickr photo 14928548864, album https://www.flickr.com/photos/89833127@N07/sets/72157631963076936/
+assets/bath-tiled-tub.jpg  <- Flickr photo 15702636956, album https://www.flickr.com/photos/89833127@N07/sets/72157648077355459/
+assets/bath-glass-shower.jpg  <- Flickr photo 15489813815, album https://www.flickr.com/photos/89833127@N07/sets/72157648077355459/
+assets/bath-corner-shower.jpg  <- Flickr photo 15660322325, album https://www.flickr.com/photos/89833127@N07/sets/72157648077355459/
+assets/bath-clawfoot.jpg  <- Flickr photo 16638926236, album https://www.flickr.com/photos/89833127@N07/sets/72157648077355459/
+assets/addition-sunroom.jpg  <- Flickr photo 8167547738, album https://www.flickr.com/photos/89833127@N07/sets/72157631962186113/
+assets/addition-three-season.jpg  <- Flickr photo 15702719526, album https://www.flickr.com/photos/89833127@N07/sets/72157631962186113/
+assets/addition-screen-room.jpg  <- Flickr photo 24331919493, album https://www.flickr.com/photos/89833127@N07/sets/72157631962186113/
+assets/addition-rear.jpg  <- Flickr photo 15539104259, album https://www.flickr.com/photos/89833127@N07/sets/72157631962186113/
+assets/exterior-porch-night.jpg  <- Flickr photo 15303299410, album https://www.flickr.com/photos/89833127@N07/sets/72157631963002926/
+assets/exterior-outdoor-kitchen.jpg  <- Flickr photo 24932629446, album https://www.flickr.com/photos/89833127@N07/sets/72157631963002926/
+assets/exterior-covered-patio.jpg  <- Flickr photo 15363418217, album https://www.flickr.com/photos/89833127@N07/sets/72157631963002926/
+assets/exterior-deck-stairs.jpg  <- Flickr photo 15489874785, album https://www.flickr.com/photos/89833127@N07/sets/72157631963002926/
+assets/exterior-entry-doors.jpg  <- Flickr photo 15302782427, album https://www.flickr.com/photos/89833127@N07/sets/72157631963002926/
+assets/interior-living-room.jpg  <- Flickr photo 15727871262, album https://www.flickr.com/photos/89833127@N07/sets/72157631962262859/
+assets/interior-attic-suite.jpg  <- Flickr photo 15324888844, album https://www.flickr.com/photos/89833127@N07/sets/72157631962262859/
+assets/interior-basement-bar.jpg  <- Flickr photo 8167579974, album https://www.flickr.com/photos/89833127@N07/sets/72157631962262859/
+assets/custom-library.jpg  <- Flickr photo 15758176496, album https://www.flickr.com/photos/89833127@N07/sets/72157631963061176/
+assets/custom-spiral-stair.jpg  <- Flickr photo 15540494849, album https://www.flickr.com/photos/89833127@N07/sets/72157631963061176/
+assets/custom-theater.jpg  <- Flickr photo 15750457216, album https://www.flickr.com/photos/89833127@N07/sets/72157631963061176/
+assets/custom-entertainment.jpg  <- Flickr photo 15637261966, album https://www.flickr.com/photos/89833127@N07/sets/72157631963061176/
+assets/terry-bayes-sr.jpg  <- cropped from Flickr photo 16577477060 (Media album https://www.flickr.com/photos/89833127@N07/sets/72157650754946218/); identified as Terry Bayes by the caption of the newspaper clipping in the same album (photo 16144959793)
+assets/logo.jpg  <- https://www.bayesandsons.com/design/logo.jpg
+assets/og.jpg  <- built from assets/hero-screened-porch.jpg with text overlay
+
+Stock images: none.
+Fonts: Libre Caslon Text + Figtree (Google Fonts, OFL).

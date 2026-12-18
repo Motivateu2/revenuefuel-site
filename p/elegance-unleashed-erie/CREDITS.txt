@@ -1,0 +1,19 @@
+Elegance Unleashed (Erie, PA) preview: image credits
+
+All photos on this page are the business's own, saved from their Facebook Page post of Dec 17, 2026
+(https://www.facebook.com/profile.php?id=61567562366402), gathered in ~/revenue-fuel/website-ads/desk/photos/elegance-unleashed-erie/.
+No stock photos are used.
+
+assets/golden.jpg            hero; lightbox            (Facebook, Dec 17 post)
+assets/golden-tall.jpg       gallery crop of golden.jpg
+assets/sheepdog.jpg          About section; lightbox
+assets/sheepdog-tall.jpg     gallery crop of sheepdog.jpg
+assets/yorkie.jpg            final call section background; lightbox
+assets/yorkie-close.jpg      gallery crop of yorkie.jpg
+assets/pom-green-bandana.jpg gallery; lightbox
+assets/pom-close.jpg         holiday section crop of pom-green-bandana.jpg
+assets/cream-pup-bandana.jpg gallery; lightbox
+assets/cream-close.jpg       holiday section crop of cream-pup-bandana.jpg
+assets/og.jpg                1200x630 share image built from golden.jpg with the business name set on it
+
+Icons and the Lake Erie area sketch are hand-drawn inline SVG. Fonts: Young Serif, Outfit, Newsreader (Google Fonts, OFL).

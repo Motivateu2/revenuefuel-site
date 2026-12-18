@@ -1,0 +1,12 @@
+All photos and the logo are the agency's own, from https://www.katzbachinsurance.com (no stock images used).
+assets/logo-white.png, assets/logo.png  - images/katzbach---logo-from-sam---white.png and katzbach---logo-from-sam.png (site header)
+assets/john-jr.jpg   - images/dad 1.jpg (our-team.html, John Katzbach Jr.)
+assets/gale.jpg      - images/mother 2.jpg (our-team.html, Gale Katzbach)
+assets/jennifer.jpg  - images/jen.jpg (our-team.html, Jennifer Runyon)
+assets/nancy.jpg     - images/nancy 2.jpg (our-team.html, Nancy Baker)
+assets/john-iii.jpg  - images/johnny.jpg (our-team.html, John Katzbach III)
+assets/cooper.jpg    - images/cooper 4.jpg (our-team.html, Cooper)
+assets/office-summer.jpg - images/office flowers 2019 - 2 cover photo.jpg (gallery.html)
+assets/office-fall.jpg   - images/fall office flowers 1.jpg (gallery.html), cropped to remove the building number
+assets/og.jpg        - composed from the logo and team photos above
+Icons: hand-drawn inline SVG. Fonts: Literata and Manrope (Google Fonts, OFL).

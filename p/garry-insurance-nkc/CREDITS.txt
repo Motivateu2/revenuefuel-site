@@ -1,0 +1,9 @@
+All images are the agency's own, from https://www.garryandassoc.com. No stock photos used.
+assets/office.jpg   - /flashbanner/Garry and Associates 3.jpg (their office building)
+assets/og.jpg       - crop of the same office photo, 1200x630
+assets/nkc-arch.jpg - /flashbanner/Welcome to NKC.JPG, cropped to the arch only (removes a neighbouring business's sign)
+assets/logo.jpg     - /Garry Assoc Small Logo.jpg
+assets/assoc-tc.jpg - /My Pics/Logos/Trusted Choice Blue-Black.jpg (shown on their site)
+assets/assoc-mo.jpg - /My Pics/Logos/MO Association Insurance Agents.jpg (shown on their site)
+assets/assoc-ks.jpg - /My Pics/Logos/Kansas Association of Insurance Agent.jpg (shown on their site)
+Fonts: Newsreader, Manrope (Google Fonts, OFL). Icons: hand-drawn inline SVG.

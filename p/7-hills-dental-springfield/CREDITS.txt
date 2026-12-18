@@ -1,0 +1,10 @@
+Images (all from the practice's own website, http://www.7hillsdental.com/):
+- assets/logo.png: http://www.7hillsdental.com/images/logo.png (resized)
+- assets/dr-paulomi-naik.jpg: http://www.7hillsdental.com/images/doctor.png (Meet the Doctor page)
+- assets/operatory-cerec.jpg: http://www.7hillsdental.com/tour/CEREC_Unit5.png (Office Tour page; treatment room)
+- assets/cerec-milling-unit.jpg: http://www.7hillsdental.com/tour/Milling_Unit7.png (Office Tour page)
+- assets/office-exterior.jpg: http://www.7hillsdental.com/tour/office3.png (Office Tour page; cropped to remove the street number)
+- assets/og.jpg: composed for this preview from the logo and doctor photo above.
+No stock photos used. Sun and hill shapes are drawn SVG/CSS.
+Not used: the smile-gallery and home-slider images on their site are stock (not real patients); the "Sign Board" tour photo shows a neighboring bank's sign; the "Front Entrance" door photo prints hours that differ from the website.
+Fonts: Bricolage Grotesque, Figtree (Google Fonts, OFL).

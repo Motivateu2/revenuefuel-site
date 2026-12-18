@@ -1,0 +1,5 @@
+assets/logo.png - Ed Nason Insurance Group logo, from http://ednasoninsurancegroup.com/images/logo-trans.png (their site)
+assets/ed-nason.jpg - Ed Nason photo, from http://ednasoninsurancegroup.com/images/ed-and-dave.jpg (their home page)
+assets/carriers-a.png, assets/carriers-b.png - their carrier logo strip, split in two, from http://ednasoninsurancegroup.com/images/companies.gif (shown on every page of their site)
+assets/og.jpg - composed from the logo and the Ed Nason photo above
+No stock images used. Icons are inline SVG drawn for this page.

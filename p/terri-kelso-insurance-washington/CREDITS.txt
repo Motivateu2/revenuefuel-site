@@ -1,0 +1,7 @@
+All images are from the business's own website; no stock images used.
+assets/terri-kelso.jpg  - Terri Kelso headshot, https://0201.nccdn.net/4_2/000/000/07a/dbb/Terri_Kelso.jpg (terrikelso.com)
+assets/office.jpg       - Washington office exterior, cropped to exclude the neighbouring business and the street number, https://0201.nccdn.net/1_2/000/000/0e0/b71/new-office-location-in-washington-jan2022.jpg (terrikelso.com)
+assets/logo.png         - Terri Kelso Insurance clover logo, background removed, https://0201.nccdn.net/4_2/000/000/071/260/terri-kelso-logo.jpg (terrikelso.com)
+assets/erie.png, nationwide.png, progressive.jpg, safeco.jpg, foremost.png, ambetter.png - carrier logos as shown on https://www.terrikelso.com/payments.html
+assets/og.jpg           - composed from the headshot and office photo above
+Fonts: DM Serif Display, Figtree (Google Fonts, OFL)

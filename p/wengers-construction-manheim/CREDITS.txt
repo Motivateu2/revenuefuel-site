@@ -1,0 +1,3 @@
+All photographs, the owner portraits and testimonial text come from Wenger's Construction's current website, https://www.wengersconstruction.com/ (pages: home, about, home-additions, home-remodeling, kitchen-bath-remodeling, gallery, contact), resized only. No stock images are used.
+Files in assets/: hero, before1/after1, before2/after2, before3/after3, kit*, bath*, add*, base*, nh*, deck, sun, hearth, bonus, ext1, aw2, sherwin, sherwin2, og.jpg (hero crop).
+Fonts: Young Serif and Outfit (Google Fonts, OFL).

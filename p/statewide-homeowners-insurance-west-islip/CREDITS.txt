@@ -1,0 +1,4 @@
+carriers-a.jpg and carriers-b.jpg: halves of their own carrier logo strip, http://www.statewidehomeowners.com/img/~www.statewidehomeowners.com/carriers.jpg (trademarks of the carriers).
+Icons and waves: hand-drawn inline SVG. Initial avatars are CSS (no photos of their staff exist on their site). og.jpg: screenshot of this preview.
+Fonts: Google Fonts (DM Serif Display, DM Sans), OFL.
+No stock images.

@@ -1,0 +1,4 @@
+assets/logo.jpg: Southland Insurance Agency logo, from https://www.southlandinsagency.com/img/logo.jpg (their own site)
+assets/og.jpg: generated for this preview (logo + text)
+No other photos used. Their site's photos are generic stock and were not carried over.
+Fonts: Fraunces, Source Sans 3 (Google Fonts, OFL)

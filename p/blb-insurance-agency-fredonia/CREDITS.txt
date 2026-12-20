@@ -1,0 +1,8 @@
+assets/logo.png: https://www.blb-insurance.com/i/u/10244915/i/blb_insurance_agency_500w.png (their own site)
+assets/sham.jpg: https://www.blb-insurance.com/zirw/1509067905611/i/u/10244915/i/Sham_s_picture.jpg (their Our Staff page; 160px source, shown small)
+assets/louann.jpg: https://www.blb-insurance.com/zirw/1509067868103/i/u/10244915/i/BLB-550px300dpi-01.jpg (their Our Staff page)
+assets/luann.jpg: https://www.blb-insurance.com/i/u/10244915/i/LuAnn_picture.jpg (their Our Staff page)
+assets/carrier-*.jpg: carrier logos cropped from https://www.blb-insurance.com/zirw/10/i/u/10244915/i/pdir/826/*.png (their Carriers We Represent page)
+assets/og.jpg: generated for this preview
+No stock photos used. Their site's stock slider photos were not carried over.
+Fonts: Cormorant Garamond, Mulish (Google Fonts, OFL)

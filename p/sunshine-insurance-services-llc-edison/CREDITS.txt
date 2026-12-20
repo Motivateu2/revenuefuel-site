@@ -1,0 +1,4 @@
+assets/logo.png: Sunshine Insurance Services LLC logo, from http://www.sunshine-njinsurance.com/img/logo.png (their own site; small source file)
+assets/og.jpg: generated for this preview (logo + text)
+No other photos used. Their site's images are generic stock (car, house, family, buildings) and were not carried over.
+Fonts: DM Serif Display, Plus Jakarta Sans (Google Fonts, OFL)

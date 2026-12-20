@@ -1,0 +1,4 @@
+Carrier logos (safeco, aic, progressive, dairyland, foremost, travelers, hartford, pfamerica) downloaded from their own bill-pay page http://insurancecenterbaltimore.com/make-a-payment.html; trademarks of the respective carriers, shown only as links their site already lists.
+Icons: hand-drawn inline SVG. og.jpg: screenshot of this preview.
+Fonts: Google Fonts (Libre Franklin, Newsreader), OFL.
+No stock images; the stock family photos on their current site were not used.

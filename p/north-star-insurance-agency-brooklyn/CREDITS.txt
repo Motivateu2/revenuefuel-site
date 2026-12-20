@@ -1,0 +1,4 @@
+logo.jpg: their logo, http://www.ns-insurance.com/elements/north-star-logo.jpg (left edge trimmed).
+Star motif: inline SVG. og.jpg: screenshot of this preview.
+Fonts: Google Fonts (Manrope), OFL.
+No stock images; the stock photos on their current site were not used.

@@ -1,0 +1,6 @@
+Insource Insurance Agency preview. Image sources:
+assets/logo.png - Insource logo, from insourceagency.com (their site)
+assets/group.jpg - group photo from https://insourceagency.com/who-we-are.html (their site; people not named on the site)
+assets/carrier-*.png - carrier logos as shown on insourceagency.com footer "Our Carriers" strip (carrier trademarks)
+assets/pier.jpg, assets/og.jpg - pier at sunset mood image, a stock photo used on their own site (insourceagency.com/home.html); used as background texture only, not presented as their work
+Fonts: Manrope, Source Serif 4 (Google Fonts, OFL)

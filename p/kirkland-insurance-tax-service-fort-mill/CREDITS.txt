@@ -1,0 +1,5 @@
+Kirkland Insurance & Tax Service preview. Image sources:
+assets/ilesha.jpg - owner portrait, https://www.kirklandinsurance.biz/company.html (their site)
+assets/c-*.png/jpg - carrier logos as shown on kirklandinsurance.biz/homes.html and /personal-auto.html (carrier trademarks)
+assets/house.jpg, assets/og.jpg - brick house stock photo used on their own home page (kirklandinsurance.biz); decorative only, not presented as a client or their work
+Fonts: DM Serif Display, Figtree (Google Fonts, OFL)

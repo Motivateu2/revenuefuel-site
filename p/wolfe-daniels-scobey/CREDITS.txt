@@ -1,0 +1,4 @@
+assets/storefront.jpg - storefront.jpg from http://www.wolfedaniels.com/ (the agency's own photo, shown at native size)
+assets/logo.png - wolfedaniels-logo-2025.png from http://www.wolfedaniels.com/ (their own logo)
+assets/og.jpg - made for this preview (text card)
+Fonts: Zilla Slab, Source Serif 4, Work Sans (Google Fonts, SIL OFL)

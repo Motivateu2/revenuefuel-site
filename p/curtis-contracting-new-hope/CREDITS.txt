@@ -1,0 +1,8 @@
+Curtis Contracting preview: image credits
+
+All photos are the practice's own project photos from http://www.curtisremodeling.com/ (the footer project gallery, no stock images used):
+- assets/bath-tub.jpg, bath-shower.jpg (022, 023), kitchen-open.jpg (055), kitchen.jpg (058), stairs.jpg (063), garage.jpg (2014-08-04-11.26.30).
+- assets/logo-c.png: the red C mark cropped from the site logo (curtis-contracting-logo-main.png).
+- assets/og.jpg: built from kitchen.jpg (1200x630).
+Not used: the home page slider photos (kitchen and others that look like stock), the iStock images on the service pages, the BBB, Yelp and Google badge images.
+Fonts: Bricolage Grotesque, Manrope (Google Fonts, OFL). Icons: drawn inline SVG.

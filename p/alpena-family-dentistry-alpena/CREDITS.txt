@@ -1,0 +1,6 @@
+assets/logo.png - cropped from the practice's own header banner (https://www.alpenafamilydentistry.com/flash/flash1-1.jpg)
+assets/forest.jpg - right-hand crop of the practice's own header banner (same file), used blurred as hero texture
+assets/dr-secrest-page-photo.jpg - https://www.alpenafamilydentistry.com/images/family-photo.jpg (photo on the practice's Dr. Secrest page)
+assets/office.jpg - https://www.alpenafamilydentistry.com/images/office.jpg (practice's Our Office page)
+assets/og.jpg - composed for this preview from the practice logo and forest banner
+No stock images used. Fonts: Newsreader, DM Sans (Google Fonts, OFL).

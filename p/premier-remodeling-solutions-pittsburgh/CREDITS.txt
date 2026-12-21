@@ -1,0 +1,12 @@
+All photos are Premier Remodeling Solutions' own, from their current site (https://www.pittsburghremodelingsolutions.com/):
+bar.jpg = https://www.pittsburghremodelingsolutions.com/wp-content/uploads/2022/08/tempImagersI7mb.jpg
+deck.jpg = https://www.pittsburghremodelingsolutions.com/wp-content/uploads/2017/09/tempImageqC1kUi.jpg
+kitchen.jpg = https://www.pittsburghremodelingsolutions.com/wp-content/uploads/2017/09/Kitchen-Backsplash-Installation-After-2-Erika-Washington.jpeg
+basement-full.jpg = https://www.pittsburghremodelingsolutions.com/wp-content/uploads/2022/10/Premier-Remodeling-Solutions-Full-Basement-Remodel.jpg
+basement-2.jpg = https://www.pittsburghremodelingsolutions.com/wp-content/uploads/2017/09/PRS-Basement-Remodel-Renovation-for-Melissa-S.-after.jpg
+bath.jpg = https://www.pittsburghremodelingsolutions.com/wp-content/uploads/2019/06/Tona-Bathroom-Remodel-After.jpg
+office.jpg = https://www.pittsburghremodelingsolutions.com/wp-content/uploads/2019/01/412-Dental-office-remodel-after-1.jpg
+dave.jpg = https://www.pittsburghremodelingsolutions.com/wp-content/uploads/2017/09/Dave-M.-Premier-Remodeling-Headshot.jpg
+logo.png = https://www.pittsburghremodelingsolutions.com/wp-content/uploads/2018/10/Premier-Remodeling-Solutions-logo.png
+og.jpg = composite of bar.jpg and the logo.
+No stock images. Fonts: Big Shoulders Display, Public Sans (Google Fonts, OFL).

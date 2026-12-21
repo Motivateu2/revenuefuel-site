@@ -1,0 +1,4 @@
+All photos and the logo are from the shop's own website (https://www.originalseedcigar.com/): sign (assets/sign.jpg), humidor wall (humidor.jpg), locker wall (lockers.jpg), lounge (lounge.jpg), logo (logo.png).
+assets/leaf-stock.jpg: stock images (Wix library) that the shop's own site uses as background texture; used here only as a faint section texture (leaf-stock) and not shown as the shop's product or people.
+og.jpg: composed from the humidor photo and logo.
+Fonts: Young Serif and Outfit (Google Fonts, SIL OFL).

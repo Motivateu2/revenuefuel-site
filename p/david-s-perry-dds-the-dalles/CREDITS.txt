@@ -1,0 +1,11 @@
+David S. Perry, DDS preview: image credits
+
+All photos are the practice's own, from http://www.drdavidperry.com/ (no stock images used):
+- assets/dr-perry.jpg: Dr. Perry portrait (DavidPerryfinal26 copy no text.jpg, home page / Meet Dr. Perry), cropped; near-white background evened out.
+- assets/team.jpg: the team group portrait on the home page (DavidPerryfinal26 final.jpg), cropped.
+- assets/nancy.jpg, mary.jpg, teri.jpg: hygienist portraits (Meet Hygienists page); jessie.jpg, beth.jpg, jenny.jpg: staff portraits (Meet Staff page). Names as printed there.
+- assets/office.jpg: street view of the office (20190610_174035 cropped.jpg on the site).
+- assets/cbct.jpg: 3D cone beam scan image from the Technology page (3d scan.jpg).
+- assets/og.jpg: built from the Dr. Perry portrait (1200x630).
+Not used: equipment and product shots (Wieland, Premise, Biosonic, Ritter, Statim) that are manufacturer images.
+Fonts: Source Serif 4, Public Sans (Google Fonts, OFL). Icons: drawn inline SVG.

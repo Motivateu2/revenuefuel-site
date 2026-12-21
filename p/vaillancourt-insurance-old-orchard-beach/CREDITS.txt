@@ -1,0 +1,4 @@
+assets/adam.jpg - Adam.jpg from https://www.vaillancourtinsurance.com/?page_id=11 (Vaillancourt Insurance's own photo)
+assets/logo.png - v_logo.png from https://www.vaillancourtinsurance.com/ (their own logo)
+assets/og.jpg - made for this preview from Adam's photo
+Fonts: Bricolage Grotesque, Newsreader, Figtree (Google Fonts, SIL OFL)

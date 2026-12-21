@@ -1,0 +1,9 @@
+All photos are from Nickleby's own website, https://www.nicklebyscigars.com (Wix media), resized:
+assets/humidor-aisle.jpg    humidor interior (home/humidor pages)
+assets/humidor-corner.jpg   humidor interior
+assets/humidor-shelves.jpg  humidor interior
+assets/humidor-center.jpg   humidor interior
+assets/lounge.jpg           lounge interior
+assets/og.jpg               crop of this preview's own desktop screenshot
+Not used: the site's stock-style cigar/pipe/hands photos, brand logos (other companies') and the Oct 2025 event flyer.
+Fonts: DM Serif Display + Outfit (Google Fonts, OFL). Icons: inline SVG. No stock images.

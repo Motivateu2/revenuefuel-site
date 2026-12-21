@@ -1,0 +1,4 @@
+assets/team.jpg - 9496d49701e4149b9f136bf253725366.jpg from http://www.mytruckinsurance.biz/ (the agency's ribbon-cutting photo)
+assets/dump.jpg - home page truck photos from the same site
+assets/og.jpg - made for this preview from the team photo
+Fonts: Barlow Condensed, Merriweather, Barlow (Google Fonts, SIL OFL)

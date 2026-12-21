@@ -1,0 +1,14 @@
+All photos are from The Farmer's Daughter's own website, https://www.thefarmersdaughterwbl.com/ (wixstatic media):
+assets/spring-display.jpg   3f64a3_2d1899cad88446f19f998f5fef1b30f7 (our-products)
+assets/porch-display.jpg    3f64a3_5a95dc02f9074069a07dd70d1e1fa15d (home)
+assets/tabletop.jpg         3f64a3_6a0a2ad482c745dabd78453a92cd8952 (our-products)
+assets/christmas-tree.jpg   3f64a3_8e6f7a51ed494b179c9fd2c8edd4aad9 (home)
+assets/family-sign.jpg      3f64a3_c4ead829580e4e548b77c7b5cdf54d00 (home)
+assets/candles-soaps.jpg    3f64a3_e3409ba08c5744068311fb9b36f629fb (our-products)
+assets/clock-wreath.jpg     3f64a3_e6693d15482e485d8fce37ebaf0e5287 (our-products)
+assets/beer-bread.jpg       3f64a3_3e0b33244c74441aa1ca8707e67de14f (our-products)
+assets/plant-sign.jpg       3f64a3_34eb7d7bcb5c4b15a8f6b772d8521831 (our-products)
+assets/owners.jpg           3f64a3_a941f5a095204702a96b9edc09a1960c (our-story)
+assets/team.jpg             3f64a3_ad6273d3ff9749d1937e050c406d2d80 (our-story)
+assets/og.jpg               crop of the new preview's own desktop screenshot
+Fonts: Zilla Slab + Karla (Google Fonts, OFL). Icons: inline SVG. No stock images.

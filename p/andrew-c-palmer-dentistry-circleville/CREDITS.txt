@@ -1,0 +1,6 @@
+All photos are the practice's own, downloaded from https://www.circlevillesmiles.com/ (images hosted at c2-preview.prosites.com and styles.prosites.com):
+assets/logo.png - practice logo (site header)
+assets/palmer.jpg, altier.jpg, saikali.jpg, turner.jpg - doctor portraits, /our-office/meet-the-doctors/
+assets/building.jpg (and og.jpg crop) - exterior, home page panel image / /our-office/gallery/ "office picture 1"
+assets/waiting.jpg, hall.jpg, operatory.jpg, front-desk.jpg, aerial.jpg - /our-office/gallery/ "office picture 2-8"
+No stock images used. Fonts: Bricolage Grotesque, Public Sans (Google Fonts, OFL).

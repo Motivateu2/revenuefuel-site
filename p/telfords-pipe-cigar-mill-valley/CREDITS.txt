@@ -1,0 +1,18 @@
+All photos are from Telford's Pipe & Cigar's own website, http://telfordspipeandcigar.com/ (images/ folder):
+assets/sign.jpg             images/Telford outside sign.jpg (events.html)
+assets/humidor-aisle.jpg    images/long_cases.jpg (home page slideshow), frame cropped
+assets/cigar-boxes.jpg      images/humidors.jpg (home page slideshow), frame cropped
+assets/pipe-case.jpg        images/case.jpg (home page slideshow), frame cropped
+assets/tobacco-wall.jpg     images/cigarettes.jpg (home page slideshow), frame cropped
+assets/lockers.jpg          images/brian_lockers.jpg (home page slideshow), frame cropped
+assets/mural.jpg            images/TelfordsMural.jpg (lounge.html)
+assets/owners.jpg           images/BrianSusie.jpg (aboutUs.html)
+assets/parrish.jpg          images/parrishInStockroom.jpg (home page)
+assets/antique-humidor.jpg  images/humidor01.jpg
+assets/meerschaum.jpg       images/meerschaum.jpg (pipes page)
+assets/accessories-wall.jpg images/cigarettesWall.jpg
+assets/lighters.jpg         images/lighters.jpg
+assets/cutters.jpg          images/xikar-cutter.jpg
+assets/logo.png             crop of their header banner images/header-bkg.jpg
+assets/og.jpg               crop of the new preview's own desktop screenshot
+Fonts: Cormorant Garamond + Work Sans (Google Fonts, OFL). Icons: inline SVG. No stock images.

@@ -1,0 +1,9 @@
+Dover Dental Arts preview: image credits
+
+All photos are the practice's own, from http://www.doverdentalarts.com/ (home page, doctor pages and Office Photo Gallery). No stock images used.
+- assets/team.jpg: the team photo on the home page. dr-seda.jpg, dr-gerber.jpg: doctor portraits from their doctor pages.
+- assets/waiting-room.jpg, front-desk.jpg, operatory.jpg, sterilization.jpg: Office Photo Gallery.
+- assets/logo.png: the practice logo from the site header.
+- assets/og.jpg: built from the team photo and logo (1200x630).
+Not used: the building photo (the sign shows the street number), the family stock photos (istock) on the home and insurance pages.
+Fonts: Newsreader, Nunito Sans (Google Fonts, OFL). Icons: drawn inline SVG.

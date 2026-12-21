@@ -1,0 +1,4 @@
+assets/sign.jpg - cropped from DSCN0365 on http://pragueokinsurance.com/about_us (the agency's own photo of its sign, address and date stamp cropped out)
+assets/cow.jpg - the agency's own cow logo, from http://pragueokinsurance.com/
+assets/og.jpg - made for this preview from the sign photo
+Fonts: Rokkitt, Merriweather, Nunito Sans (Google Fonts, SIL OFL)

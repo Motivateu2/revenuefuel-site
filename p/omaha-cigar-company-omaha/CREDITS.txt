@@ -1,0 +1,8 @@
+All images are the shop's own, downloaded from their website https://www.theomahacigarcompany.com (Wix media), resized. No stock images.
+lounge-wide, lounge-tv, lounge-room: https://www.theomahacigarcompany.com/lounge (and home)
+cigars-stack, cigars-stack2, cigar-bands, humidor-a, humidor-b, humidor-c: https://www.theomahacigarcompany.com/humidor, https://www.theomahacigarcompany.com/gallery, home
+cutters, pipes, lighters: https://www.theomahacigarcompany.com/smoking-accessories
+owner: https://www.theomahacigarcompany.com (home page image alt text "Owner")
+storefront, shelves: https://www.theomahacigarcompany.com (home)
+og.jpg: made from lounge-wide.jpg with text overlay.
+Fonts: Young Serif and Figtree (Google Fonts, OFL).

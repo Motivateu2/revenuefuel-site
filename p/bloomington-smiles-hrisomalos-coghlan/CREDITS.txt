@@ -1,0 +1,10 @@
+Bloomington Smiles preview: image credits
+
+All photos are the practice's own, from https://www.bloomingtonsmiles.com/ (home, Meet the Dentists, Meet the Team: Hygienists / Dental Assistants / Front Office Staff, Services and Dental Exams pages). No stock images used.
+- assets/doctors.jpg, karen.jpg, elaine.jpg: doctor photos (Meet the Dentists pages).
+- assets/team-table.jpg: home page team photo. team-mural.jpg, team-studio.jpg, office-team.jpg, exam.jpg, hygienist-patient.jpg: team and treatment photos from the Meet the Team, Services and Dental Exams pages.
+- assets/chris, nicole, mandy, kyra, lexie, farrah, vickic, karend, joni, michelle, krista, debbie, jessica, stephanie, vickim .jpg: individual staff portraits from the Meet the Team pages.
+- assets/logo-full.png: the practice logo (white), cropped by CSS to the laurel monogram.
+- assets/og.jpg: built from doctors.jpg (1200x630).
+Not used: the dental x-ray photo (a manufacturer name is visible on the machine).
+Fonts: Cormorant Garamond, Mulish (Google Fonts, OFL).

@@ -1,0 +1,4 @@
+assets/family.jpg - DSC04616.JPG from http://www.ludlowinsurance.net/about.aspx (Ludlow Insurance Agency's own photo)
+assets/logo.png - logo mark cropped from header.jpg on http://www.ludlowinsurance.net/ (their own logo)
+assets/og.jpg - made for this preview from the family photo
+Fonts: Fraunces, Playfair Display, Public Sans (Google Fonts, SIL OFL)

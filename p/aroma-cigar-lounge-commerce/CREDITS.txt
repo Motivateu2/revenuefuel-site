@@ -1,0 +1,8 @@
+All photos are from Aroma Cigar Lounge's own website, http://aromacigarlounge.com/ (home slideshow, images/aroma/):
+assets/humidor.jpg         images/aroma/slide4.jpg (walk-in humidor)
+assets/lounge-seating.jpg  images/aroma/slide1.jpg
+assets/lounge-leather.jpg  images/aroma/slide2.jpg
+assets/counter.jpg         images/aroma/slide5.jpg (person unnamed on their site)
+assets/og.jpg              made from humidor.jpg with text, by Revenue Fuel
+Their tiny logo and stock slider images were not used; wordmark is set in type. No stock images.
+Fonts: Big Shoulders Display + DM Sans (Google Fonts, OFL). Icons: inline SVG.

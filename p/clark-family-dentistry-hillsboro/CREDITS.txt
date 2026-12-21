@@ -1,0 +1,7 @@
+Clark Family Dentistry preview: image credits
+All photos are the practice's own, from http://www.hillsborosmiles.com/
+- assets/dr-clark.jpg: Dr. Clark portrait, https://C2-preview.prosites.com/186302/wy/images/clark.png (Meet The Doctors page). Small original (179x220), used small.
+- assets/team.jpg: team photo, https://C2-preview.prosites.com/186302/wy/images/GROUP%20REG%20BEST.jpg (Meet The Team page), resized to 1600px.
+- assets/og.jpg: built from the team photo (1200x630) with text.
+No stock images used.
+Not used: fb-art.jpg (250x250 social image) and the template banner stock photos (including the stock model in the old hero).

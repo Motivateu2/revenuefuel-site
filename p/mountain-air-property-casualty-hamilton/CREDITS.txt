@@ -1,0 +1,4 @@
+assets/valley.jpg - index__element31.jpg from http://www.mountainairpc.com/ (the agency's own header photo)
+assets/storefront.jpg - index__element32.png from the same page (their building), converted to jpg
+assets/og.jpg - made for this preview from the valley photo
+Fonts: Bitter, Lora, Source Sans 3 (Google Fonts, SIL OFL)

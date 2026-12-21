@@ -1,0 +1,15 @@
+All photos are from Tobacco Cove's own website, https://tobaccocove.weebly.com/ (uploads folder):
+assets/logo.jpg            published/tobaccocovelogo.jpg
+assets/skyline.jpg         header_images/1338606736.jpg (hero background)
+assets/event-crowd.jpg     7363194.jpg (oktoberfest-event page)
+assets/event-counter.jpg   1706594.jpg (espinosa-and-xikar page)
+assets/trip-field.jpg      0130231023a_orig.jpg (home page)
+assets/aladino.jpg         img-2696_orig.jpg (home page, Aladino factory trip)
+assets/humidor-cherry.jpg  1954403.jpg (humidors page)
+assets/humidor-glass.jpg   8278051.jpg (humidors page)
+assets/lighter.jpg         1241541.jpg (lighters page)
+assets/ashtray.jpg         1443981.jpg
+assets/pipe-set.jpg        1517414.jpg (pipe accessories page)
+assets/pipe-pouch.jpg      9303148.jpg (pipe accessories page)
+assets/og.jpg              crop of the new preview's own desktop screenshot
+Fonts: Bitter + DM Sans (Google Fonts, OFL). Icons: inline SVG. No stock images.

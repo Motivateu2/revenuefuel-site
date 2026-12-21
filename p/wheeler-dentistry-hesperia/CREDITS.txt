@@ -1,0 +1,8 @@
+Wheeler Dentistry preview: image credits
+
+All photos are the practice's own, from http://www.wheelerdentistry.com/
+- assets/dr-wheeler.jpg: Dr. Kevin Wheeler portrait from the Meet The Doctor page (captioned "Dr. Kevin Wheeler").
+- assets/team.jpg: team photo from the Meet The Team page (the site prints no names for the team).
+- assets/og.jpg: built from team.jpg plus type (1200x630).
+No stock images used. No photo of Dr. Ayala is on their site. The family stock photo on their home page was not used.
+Fonts: DM Serif Display, Figtree (Google Fonts, OFL). Icons and dunes: drawn inline SVG.

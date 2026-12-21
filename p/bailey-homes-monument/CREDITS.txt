@@ -1,0 +1,8 @@
+Bailey Homes preview: image credits
+
+All photos are Bailey Homes' own project photos and the photo of John Bailey from http://baileyhomesmonument.com/ (Photo Gallery and About pages). No stock images used.
+- assets/*.jpg: gallery photos, renamed (full-size gallery files, not the thumbnails).
+- assets/john.jpg: John Bailey, from the site (small original).
+- assets/og.jpg: built from the bar and game room photo plus text (1200x630).
+Not used: the slider crops (duplicates of gallery photos), the unlabeled empty-room and finished-room shots (no clear before/after pairing).
+Fonts: Spectral, Work Sans (Google Fonts, OFL). Icons: drawn inline SVG.

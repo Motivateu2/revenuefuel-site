@@ -1,0 +1,13 @@
+All photos and the logo are from Ehrecke Construction's own current website (http://www.ehreckeconstruction.com/), gallery and testimonial pages, downloaded Dec 21 2026 and resized only.
+No stock photos are used.
+
+assets/logo.jpg  - /images/ehrecke_new_sm.jpg
+assets/kit-*.jpg - /images/gallery/kitchen/, /images/gallery/new_construction/ and /images/slideshow/after/ (kitchen projects)
+assets/bath-*.jpg - /images/gallery/bath/ and /images/gallery/new_construction/062.jpg
+assets/fam-*.jpg - /images/gallery/new_construction/ (family room, fireplace, ceiling) and /images/slideshow/3season/rm-1/kroeger_int4.jpg
+assets/deck-*.jpg, front-*.jpg - /images/gallery/outdoors/ and /images/gallery/outdoors/before/
+assets/win-*.jpg - /images/gallery/windows/
+assets/sid-*.jpg - /images/gallery/siding/ and /images/gallery/outdoors/after/
+assets/new-*.jpg - /images/gallery/new_construction/
+assets/og.jpg - composed from kit-slate.jpg and logo.jpg
+Fonts: Barlow and Barlow Condensed (Google Fonts, SIL Open Font License).

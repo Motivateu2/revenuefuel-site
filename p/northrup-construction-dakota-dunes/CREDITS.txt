@@ -1,0 +1,15 @@
+All photos are from Northrup Construction's own website (https://www.northrup-construction.com/assets/images/), used at native size, no upscaling:
+assets/kitchen-window.jpg   26175049_1490966407690046_261204810_n.10881533_std.jpg (services page)
+assets/kitchen-bar.jpg      26133445_1490966427690044_424015049_n.10881707_std.jpg
+assets/kitchen-island.jpg   26175121_1490966447690042_1198724164_n.10880209_std.jpg
+assets/bath-tub.jpg         26134979_1490969837689703_2079418576_n.10881022_std.jpg
+assets/bath-tub-wide.jpg    26135149_1490969937689693_1827196905_n.10880016_std.jpg
+assets/shower-tile.jpg      26176478_1490969864356367_1030777164_n.10880927_std.jpg
+assets/fireplace.jpg        26103139_1490969891023031_1978640887_n.10881627_std.jpg (cropped to remove a worker at the bottom)
+assets/hall-floor.jpg       Floor_revised_2.10880733_std.jpg
+assets/tile-herringbone.jpg Bathroom.10872253_std.jpg (home page)
+assets/tile-stone.jpg       Brick.10882823_std.jpg (about page)
+assets/shower-glass.jpg     tile_shower.28192854_std.png (white margin cropped)
+assets/logo.png             logo1.28171554_logo.png
+assets/og.jpg               made from kitchen-window.jpg
+No stock photos. Fonts: Young Serif, Instrument Sans (Google Fonts, OFL).

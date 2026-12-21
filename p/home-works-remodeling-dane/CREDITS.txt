@@ -1,0 +1,11 @@
+Home Works Remodeling preview credits
+All photos are Home Works Remodeling project photos downloaded from their own site, http://www.homeworksremodeling.com/galleries/ (kitchens, bathrooms-2, basements, additions-exteriors, other-projects, award-winning-projects), resized.
+assets/hero-kitchen.jpg  - Kitchen-9.jpg (kitchens gallery)
+assets/kitchen-2..8.jpg  - kitchens gallery (DSC08971-2, Kitchen-9, Kitchen, DSC07278-smaller1, Kitchen-12, Kitchen-17-2, Kitchen-30)
+assets/bath-1..7.jpg     - bathrooms gallery (Bath-Remodel-26-Powder-Room, Bathroom-3, Bathroom-5, Bathroom-9, Bathroom-13, Bath-Remodel-19, Bathroom-1)
+assets/base-1..5.jpg     - basements gallery (IMG_1069, Basement-Remodel-7, DSC05077, Basement-13, Basement-Remodel-10-1)
+assets/add-1..5.jpg      - additions/exteriors gallery (Exterior-1, Residential-Exterior-Screen-Porch-2, Read-interior-2, Sullivan-1, Ross-test-1-for-website)
+assets/oth-1..4,6.jpg    - other-projects gallery (Laundry-Room, Closet, Temprano-1, Condo-Living-Room, Sunroom-and-Laundry)
+assets/nari-coty-2019.jpg - their "NARI CotY 2019 National Winner, Basement $50,000 to $100,000" badge, from their award-winning-projects gallery
+assets/og.jpg - built from hero-kitchen.jpg
+No stock photos. Fonts: Bricolage Grotesque, Hanken Grotesk, Newsreader (Google Fonts, OFL).

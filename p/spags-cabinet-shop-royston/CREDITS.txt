@@ -1,0 +1,9 @@
+Spags Cabinet Shop preview: image credits
+
+All photos are the shop's own project photos from http://spagscabinets.net/ (Gallery and Home pages), served from its site-builder CDN (no stock images used):
+- assets/hero-built-ins.jpg (Somerville after), before-fireplace.jpg (Somerville before).
+- assets/kitchen-*.jpg, bath-*.jpg, closet-*.jpg, mudroom.jpg, entry-cabinet.jpg, storage.jpg, bookcase.jpg, fireplace*.jpg, credenza.jpg, desk.jpg, bar-*.jpg, wet-bar.jpg, wine-bar.jpg: gallery photos, named as on the site (kitchen layout and view-thru-kitchen cropped to remove their white frame).
+- assets/logo.png: the Spags Cabinet Shop logo from the site header (logo_2.croped.png).
+- assets/og.jpg: built from the hero photo and logo (1200x630).
+Not used: the showroom photos (the sign in them names a different place), the Angi's List badge, the unlabeled fireplace "before" shot (no matching after), site-builder UI images.
+Fonts: Lora, Karla (Google Fonts, OFL). Icons: drawn inline SVG.

@@ -1,0 +1,4 @@
+assets/team.jpg - P3.jpg from http://www.proctorinsurance.biz/AboutPIA.htm (the agency's own group photo, native size)
+assets/office.jpg - P6.jpg from http://www.proctorinsurance.biz/ContactPIA.htm (their office; used for the og card)
+assets/og.jpg - made for this preview
+Fonts: Arvo, Karla (Google Fonts, SIL OFL)

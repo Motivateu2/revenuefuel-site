@@ -1,0 +1,9 @@
+Family Dental Care (Aberdeen, SD) preview: image credits
+
+All photos are the practice's own, from https://aberdeenfamilydentalcare.com/ (home slideshow, Our Team, Technology pages). No stock images used.
+- assets/team.jpg (all-staff photo), dentists.jpg (the four dentists), hygienists.jpg, assistants.jpg, front-office.jpg: team photos from the home slideshow, named as on the site.
+- assets/lobby.jpg, technology.jpg, sterilization.jpg: office photos from the home slideshow.
+- assets/logo.png: the logo from the site header.
+- assets/og.jpg: built from the team photo and logo (1200x630).
+Not used: family snapshots on the dentist bios (low resolution), 2013-era small crops, construction-page photos.
+Fonts: Literata, Mulish (Google Fonts, OFL). Icons: drawn inline SVG.

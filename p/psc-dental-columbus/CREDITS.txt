@@ -1,0 +1,10 @@
+Porter, Singley & Crane Family Dentistry preview: image credits
+
+All photos are the practice's own, from https://pscdental.com/ (Our Team, Office Tour and home pages). No stock images used.
+- assets/porter.jpg, singley.jpg, crane.jpg, dentists.jpg: the doctor bio photos and group photo from the Our Team page.
+- assets/reception.jpg, entry.jpg, hallway.jpg, operatory.jpg, zoom.jpg, same-day-crowns.jpg, logo-wall.jpg, kid.jpg, hygienist.jpg: Office Tour photos (resized).
+- assets/award.jpg: the 2021 WCBI Viewer's Choice award photo from the home page.
+- assets/logo.png: the Singley & Crane logo from the site header.
+- assets/og.jpg: built from the reception photo and logo (1200x630).
+Not used: the iStock people photos on the home page slider, the 2023 Dr. Singley award photo, treatment-diagram images.
+Fonts: Fraunces, Figtree (Google Fonts, OFL). Icons: drawn inline SVG.

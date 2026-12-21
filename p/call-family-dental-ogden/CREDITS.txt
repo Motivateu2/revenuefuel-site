@@ -1,0 +1,11 @@
+Call Family Dental preview: image credits
+
+All photos are the practice's own, from https://www.callfamilydental.com/ (no stock images used):
+- assets/dr-call-office.jpg, dr-call-chair.jpg, hygiene-patient.jpg, hygienist.jpg, hallway.jpg: office photos (call_office_2..5 on the site's Contact/Practice pages, irp.cdn-website.com/b1a30987/DESKTOP/jpg/).
+- assets/team.jpg: staff group photo (call_staff_2020.jpg, Meet our Team page).
+- assets/clara.jpg, jeni.jpg, tori.jpg, hayden.jpg: staff portraits (staff_1..4.jpg, Meet our Team page), names and titles as printed there.
+- assets/family.jpg: the family photo that is the hero slide on the practice's home page (call_family.jpg).
+- assets/logo.png: practice logo from their home page.
+- assets/og.jpg: built from the office photo and logo (1200x630).
+Not used: call_office_1 and call_office_7 (exterior shot shows another business's name on the door), the Healthy Smiles brochure image (prices).
+Fonts: Young Serif, Figtree (Google Fonts, OFL). Icons: drawn inline SVG.

@@ -1,0 +1,18 @@
+All photos are from Kitty Deluxe's own website, https://www.kittydeluxe.com/ (wixstatic media, ids prefixed 937f35_):
+assets/house.jpg        fe2a2fcab3434544aab620003582236b (pink house and sign)
+assets/wall.jpg         215afe9b4ad44fcc81e1c941f2658a32
+assets/shelf.jpg        8c07c111ba76484eb6a9b747fe5d6d66
+assets/earring-wall.jpg b574eb72dcd649ad85fb4c9da8c3cf79
+assets/rack.jpg         95197d8c3fde4640817c723386e1255a
+assets/holiday.jpg      55dc7f41375843c59d9fc121394b0b05
+assets/e-leaf.jpg       0023e45b9b884993a3706e9c2f50e533
+assets/e-diamond.jpg    d4e4d54fb18f49038657081eecc90d35
+assets/b-gem.jpg        01479f8b8b2542358595a7e74bc3cb58
+assets/b-diffuser.jpg   74c3807b22944f7abd4b881571392e1b
+assets/b-unicorn.jpg    a8cd2f3c65934eebad6a52391ed75438
+assets/gift-mask.jpg    77582d2d1e354adc890ebf597e3f649c
+assets/gift-glow.jpg    82ff2a668d3343eeac5752de591db861
+assets/chakra.jpg       c13ec0a67df34d018e51df65fdb3f54d
+assets/logo.png         9fd1a9c84eea47e4a1ed4ad626d35b50 (their own logo)
+assets/og.jpg           crop of the new preview's own desktop screenshot
+Fonts: Fredoka + Nunito Sans (Google Fonts, OFL). Icons: inline SVG. No stock images.

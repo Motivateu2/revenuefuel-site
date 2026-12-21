@@ -1,0 +1,4 @@
+assets/storefront.jpg - SorgStorefront.jpg from http://www.sorginsurance.com/ (the agency's own photo)
+assets/logo.png - SorgLogo.jpg from the same site, recolored from white on grey to red on transparent
+assets/og.jpg - made for this preview from the storefront photo
+Fonts: Alegreya, Alegreya Sans (Google Fonts, SIL OFL)

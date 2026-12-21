@@ -1,0 +1,4 @@
+assets/chad.jpg, lance.jpg, larry.jpg - portraits from http://www.verdught.com/ (the agency's own photos, shown at native size)
+assets/office.jpg - left side of header2.jpg from the same site (their building), text cropped off
+assets/og.jpg - made for this preview from the office photo
+Fonts: Domine, Lora, Libre Franklin (Google Fonts, SIL OFL)

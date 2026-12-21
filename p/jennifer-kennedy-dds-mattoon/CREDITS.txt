@@ -1,0 +1,5 @@
+All images are from the practice's own current site (http://www.mattoonmoderndental.com/), resized:
+assets/building.jpg, assets/og.jpg: home page photo of the office entrance (//C2-preview.prosites.com/214061/wy/images/IMG_5729cwl.JPG)
+assets/jennifer-kennedy.jpg: /meet-the-doctor/ photo
+assets/lena-e.jpg, jamie-a.jpg, jennifer-d.jpg, crystal-p.jpg, amy-h.jpg, shelby-d.jpg: /meet-the-team/ photos
+Fonts: DM Serif Display, Hanken Grotesk (Google Fonts, OFL). No stock photos used.

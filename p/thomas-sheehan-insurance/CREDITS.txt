@@ -1,0 +1,6 @@
+Thomas Sheehan Insurance preview: image credits. All images are theirs, from https://www.sheehanins.com/
+- assets/station.jpg, tom-1960s.jpg, tom-2015.jpg: about_us_2.html (Tom captions as printed there). The Shell lettering is on Tom's own station in their photo; the page tints it green.
+- assets/debbie.jpg, alaina.jpg: our_staff_9.html (cropped)
+- assets/storefront.jpg: cropped from the home page banner (img/hp/main/mi1_1.jpg)
+- assets/og.jpg: built from station.jpg
+No stock images. No carrier logos used. Fonts: Barlow, Barlow Condensed (Google Fonts, OFL).

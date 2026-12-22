@@ -1,0 +1,9 @@
+All photos are On The Spot Mobile Grooming's own, saved from their Facebook Page. No stock images.
+assets/trailer-cutout.webp, wheel-a.webp, wheel-b.webp: trailer photo, background removed; the expired web address under the phone number painted out and the phone number moved down slightly to centre it
+assets/og.jpg: same trailer cutout with their name set beside it
+assets/black-lab.jpg: "Life is gourd" bandana photo, cropped at the chest
+assets/lab-turkey-bandana.jpg: turkey bandana photo, cropped
+assets/pointer.jpg: "Falling in Love" bandana photo, cropped
+assets/christmas-beagles.jpg: their Christmas portrait of Dexter & Tucker, cropped above the editing-app watermark
+Dryer hoods, dog faces, paw and ribbon: original SVG drawings made for this page, based on the trailer artwork.
+Fonts: Grandstander, Hanken Grotesk (Google Fonts, OFL)

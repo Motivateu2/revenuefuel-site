@@ -1,0 +1,7 @@
+Bowen & Associates CPAs preview: image credits. All images are theirs, from https://bowencpas.com/
+- assets/logo.jpg: site header
+- assets/sign.jpg: home page banner (cropped)
+- assets/randy, kim, april, joe, debi, bryan, zach, cricket, meleah .jpg: https://bowencpas.com/about
+- assets/og.jpg: built from the logo and the Randy, Kim and Joe photos
+Not used: their stock images (calculator, word cloud, contact button), AICPA / GSCPA / IRS e-file logos.
+No stock images. Fonts: Rokkitt, Source Sans 3 (Google Fonts, OFL).

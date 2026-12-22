@@ -1,0 +1,4 @@
+assets/logo.png   the firm's own logo, cropped from the header image on https://www.steinertcpas.com/
+assets/og.jpg     drawn from type and the logo's S-curve
+The hero curve is drawn in SVG from the logo's S shape. No photos are used: every photo on the firm's site looks like stock.
+Fonts: Schibsted Grotesk, Source Serif 4 (Google Fonts)

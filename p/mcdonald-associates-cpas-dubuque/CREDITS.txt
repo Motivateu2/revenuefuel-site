@@ -1,0 +1,8 @@
+All photos are the firm's own, from http://www.mcdonaldandassociatescpas.com (no stock photos used)
+assets/maryjo.jpg    /mary-jo-mcdonald.html
+assets/zack.jpg      /zachary-mcdonald.html
+assets/kristena.jpg  /kristena-montgomery.html
+assets/amanda.jpg    /amanda-steines.html
+assets/logo-dark.png, logo-light.png  site logo, background removed
+assets/og.jpg        made from the photos above
+Candy drawing: original SVG. Fonts: Bricolage Grotesque, Figtree (Google Fonts, OFL)

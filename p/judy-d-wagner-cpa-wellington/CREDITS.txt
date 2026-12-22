@@ -1,0 +1,5 @@
+All photos are the firm's own, from http://judydwagnercpa.com (no stock photos used)
+assets/team.jpg   home page (office_23.jpg, 477x300, enlarged 2x)
+assets/judy.jpg renee.jpg bill.jpg sheryl.jpg tiph.jpg mary.jpg   /about_us.html
+assets/og.jpg     made from the team photo
+Quilt patterns: original CSS. Fonts: Zilla Slab, Karla (Google Fonts, OFL)

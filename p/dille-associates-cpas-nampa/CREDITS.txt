@@ -1,0 +1,7 @@
+All images come from the firm's own website (https://www.dillecpa.com/). No stock images added.
+assets/logo.png           site logo
+assets/office.jpg         nampa-idaho-tax-accounting-firm.jpg, About Us page: their storefront and sign (400x300, enlarged 2x)
+assets/taxcalculator.jpg  home page photo (185x185, black border cropped, shown at 138 to 160px)
+assets/taxpens.jpg        home page photo (185x185, black border cropped, shown at 138 to 160px)
+assets/og.jpg             made from office.jpg
+Fonts: Goudy Bookletter 1911, Hanken Grotesk (Google Fonts)

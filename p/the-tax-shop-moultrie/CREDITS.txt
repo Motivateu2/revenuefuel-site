@@ -1,0 +1,5 @@
+The Tax Shop preview: image credits
+- assets/dennis.jpg: theirs, home page https://www.thetaxshop.net/ (DennisPhoto.jpg, 250x225, not altered).
+- assets/og.jpg: built from dennis.jpg.
+- Logo: redrawn in CSS after the red slanted stripe in their header image (header1a.jpg).
+No stock images. Fonts: Archivo, Spline Sans Mono (Google Fonts, OFL).

@@ -1,0 +1,6 @@
+Gaines Insurance Agency preview: image credits
+- assets/scott.jpg (161x203): theirs, http://www.gainesinsurance.com/ (Scott2.jpg)
+- assets/billijo.jpg, paula.jpg, val.jpg, jamie.jpg (120x172 each): theirs, http://www.gainesinsurance.com/GainesAbout.html
+- assets/valley.jpg: theirs, their page banner (GainesBanner2.jpg)
+- Hero landscape and the "what you own" drawing: original SVG drawn for this preview. assets/og.jpg is built from the same drawing.
+No stock images. No carrier logos used. Fonts: Young Serif, Figtree (Google Fonts, OFL).

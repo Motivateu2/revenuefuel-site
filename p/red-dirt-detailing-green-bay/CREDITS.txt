@@ -1,0 +1,13 @@
+Red Dirt Detailing preview: image credits
+All photos are the business's own, saved from their Facebook Page (https://www.facebook.com/p/Red-Dirt-Detailing-100093875466858/) on Dec 22 2026. Confirm use with Beau before launch. No stock photos.
+
+assets/hero-peterbilt.jpg   Red and white Peterbilt in the shop. Right side cropped off to remove the licence plate.
+assets/beau.jpg             Beau with his lettered red Ford. Bottom cropped off to remove the licence plate.
+assets/red-truck-shop.jpg   Red pickup in the shop
+assets/interior.jpg         Truck back seat
+assets/wheel.jpg            Gloss black wheel
+assets/red-truck-panel.jpg  Red pickup paint panel, cropped in on the paint
+assets/og.jpg               Link image made from beau.jpg (no plate) with the name set in Sofia Sans Extra Condensed
+
+The red "wipe the salt" panel is drawn in code, not a photo.
+Fonts: Sofia Sans and Sofia Sans Extra Condensed (Google Fonts, OFL).

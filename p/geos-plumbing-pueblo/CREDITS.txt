@@ -1,0 +1,7 @@
+All photos are Geo's Plumbing Inc's own, saved from their Facebook Page
+(https://www.facebook.com/p/Geos-Plumbing-Inc-100057278447401/):
+assets/bathroom.jpg, shower.jpg, tub.jpg, kitchen-sink.jpg, water-system.jpg, plumber-at-work.jpg
+assets/og.jpg: composed from bathroom.jpg.
+No stock photos. The pipe lettering, floor drawing and house drawing are original SVG made for this page,
+the lettering inspired by their chrome pipe logo.
+Fonts: Unbounded and Figtree (Google Fonts).

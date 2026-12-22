@@ -1,0 +1,10 @@
+All photos are the business's own, from https://www.facebook.com/carlysbeautypawlor/ (saved Dec 22 2026). No stock images.
+assets/carly-with-dog.jpg   Carly's Beauty Pawlor Facebook Page, Nov 24 2026 post
+assets/cavalier-chair.jpg   Carly's Beauty Pawlor Facebook Page
+assets/fluffy-on-table.jpg  Carly's Beauty Pawlor Facebook Page
+assets/golden.jpg           Carly's Beauty Pawlor Facebook Page
+assets/shepherd.jpg         Carly's Beauty Pawlor Facebook Page
+assets/dog-hero.png         fluffy-on-table.jpg with the background removed
+assets/og.jpg               share image made from dog-hero.png
+Logo mark, bandana print and icons: drawn as SVG for this preview (mark follows the round coral heart-and-paw logo on their Page).
+Fonts: Bagel Fat One, Figtree (Google Fonts).

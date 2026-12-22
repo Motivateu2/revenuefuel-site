@@ -1,0 +1,5 @@
+All photos are the business's own, from https://www.facebook.com/blinkdogpetgrooming/
+assets/cocker.jpg, assets/shepherd.jpg, assets/gigi-pink-ears.jpg, assets/gray-cat.jpg, assets/storefront-snow.jpg
+assets/og.jpg: link image made from their cocker photo with the name set in type.
+No stock photos. Waves, bubbles and the winking "i" are drawn in code.
+Fonts: Titan One, Figtree (Google Fonts, Open Font License).

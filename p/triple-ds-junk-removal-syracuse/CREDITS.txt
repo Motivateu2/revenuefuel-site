@@ -1,0 +1,12 @@
+All photos are Triple D's Junk Removal and Property Management's own, saved from their Facebook Page:
+https://www.facebook.com/p/Triple-Ds-Junk-Removal-and-Property-Management-100071111108096/
+
+assets/full-load-trailer.jpg  their photo (hero)
+assets/crew-demo.jpg          their photo
+assets/gutted-room.jpg        their photo
+assets/carpet-before.jpg      their photo, cropped and perspective-aligned to match the after photo's angle
+assets/hardwood-after.jpg     their photo, cropped
+assets/og.jpg                 share image made from full-load-trailer.jpg with their name set on it
+
+No stock photos. The trailer drawing and town map are original inline SVG.
+Fonts: Big Shoulders Display, Public Sans (Google Fonts).

@@ -1,0 +1,5 @@
+assets/jack-w-curnow.jpg  the firm's own photo, https://www.curnowcpa.com/ourpeople.asp (250x350, enlarged 2x)
+assets/mark.png           the firm's logo mark, cropped from the site header
+assets/og.jpg             made from the two above
+Lake and kayak scene: original SVG drawing, echoing the kayak picture on their home page. No stock photos used.
+Fonts: Marcellus, Source Sans 3 (Google Fonts, OFL)

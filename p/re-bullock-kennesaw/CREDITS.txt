@@ -1,0 +1,7 @@
+All images come from the agency's own website (https://www.rebullock.net/). No stock images added.
+assets/logo.png        logo.gif, site header
+assets/building.jpg    slideshow-placeholder.jpg, home page (enlarged 1.6x). The site does not caption it, so the preview does not call it their office.
+assets/tim.jpg, michael.jpg, sharon.jpg, brian.jpg, jack.jpg, eric.jpg, kaye.jpg, julie.jpg, lindsey.jpg
+                       staff portraits, https://www.rebullock.net/agents.php (enlarged 1.5x to 2.5x, shown at about 110px wide or smaller)
+assets/og.jpg          made from the portraits above
+Fonts: Zilla Slab, Public Sans (Google Fonts)

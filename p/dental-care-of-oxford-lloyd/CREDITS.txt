@@ -1,0 +1,6 @@
+All images are from the practice's own site, https://www.oxfordhealthcentereddentistry.com (nothing added from a stock library by us)
+assets/oxford-autumn.jpg  home page banner (AnimationImage01.jpg), cropped to remove the lettering. Photographer not stated on their site.
+assets/rhonda.jpg susan.jpg deanna.jpg tanda.jpg  /meetstaff.htm (file names say 2013; 200x267, enlarged 2x)
+assets/tooth.png          logo mark cropped from the site header
+assets/og.jpg             made from the banner
+Fonts: Young Serif, DM Sans (Google Fonts, OFL)

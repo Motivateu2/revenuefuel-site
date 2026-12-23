@@ -1,0 +1,6 @@
+Images, all from http://kentgroupcpa.com
+- larry-kent.jpg, beckie-grube.jpg: Meet Our Team page (their real photos, named there)
+- logo.png: site header
+- saguaro-sunset.jpg: home page banner. Probably a stock photo; used only as scenery, not presented as their office or work
+- og.jpg: made from the logo and the banner
+compare.jpg: the street line of their address is blurred in the old-site half.

@@ -1,0 +1,6 @@
+Isham & Sprague Insurance preview: image credits
+All photos are the agency's own, from https://www.ishamandspragueinsurance.com/. No stock images.
+- office-team.jpg, og.jpg: cropped from the home page banner (the Allstate sign above the porch is cropped out). team.jpg, building.jpg: home page tiles.
+- shane, paulette, shaun, jennifer, nonni .jpg: each agent's own page. Paulette's is cropped from a photo of two people.
+- logo.png: home page.
+Fonts: Aleo, Figtree (Google Fonts, OFL).

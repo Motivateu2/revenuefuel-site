@@ -1,0 +1,6 @@
+All photos and the logo are the business's own, from http://www.chrobinsontileworks.com. No stock images.
+- blue-mosaic, white-herringbone: home page slides and gallery
+- tub, above-range, shower, bath-shelf, entryway, staircase, bar, bath: Designer House page and home page gallery
+- storefront: About Us page (house number on the porch blurred). showroom-1, showroom-2: Tile Showroom page
+- logo.png: site header (kept on file, not shown). og.jpg: made from blue-mosaic
+- Mosaic band and radiant-heat drawing: drawn in code

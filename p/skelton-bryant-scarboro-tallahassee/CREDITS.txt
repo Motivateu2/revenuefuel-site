@@ -1,0 +1,2 @@
+ficpa.jpg, aicpa.jpg: membership logos from https://www.bryantcpa.com/
+og.jpg: text on a drawn ledger. No photos of people exist on their site, so none are shown. No stock images. Fonts: Zilla Slab, IBM Plex Sans (Google Fonts).

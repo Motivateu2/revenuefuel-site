@@ -1,0 +1,7 @@
+Design First preview: image credits
+All photos are from the business's own site, http://www.ckdesignfirst.com/ (home, services, portfolio and contact pages). No stock images.
+- hero, k-*.jpg, bath-*.jpg: Portfolio page (Kitchens / Bathrooms) and home page "Our Projects"; bath-glass is the contact page photo Use_3.jpg, the same bathroom as the portfolio's 20221116_122208.jpg.
+- d-samples, d-drawer, d-trays, d-divide, d-potfill: Services page.
+- og.jpg: crop of hero.jpg (portfolio Use_4.jpg).
+The sample-board countertop and cabinet are CSS drawings, not photos.
+Fonts: Young Serif, Instrument Sans (Google Fonts, OFL).

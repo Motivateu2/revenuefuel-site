@@ -1,0 +1,7 @@
+All photos are the practice's own, from https://smileforevernyc.com/ (About Us page, Dr. Mehrdad Noorani and Associates page). No stock images.
+- lamp.jpg, og.jpg: PA131722.jpg (About Us page), cropped and brightened
+- reception.jpg: Reception-Corner.jpg (/dr-mehrdad-noorani/), cropped
+- treatment-room.jpg: Operatory2-pic2-USE-this.jpg (About Us page), slightly brightened
+Not used: the stock families, stock portrait, toothbrush holder, product shots and before/after close-ups on the current site.
+Subway-style lines, dots and tile pattern are drawn in CSS/SVG; no transit agency logo is used.
+Font: Archivo (Google Fonts, OFL).

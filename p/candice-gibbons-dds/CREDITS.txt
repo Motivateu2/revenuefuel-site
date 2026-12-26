@@ -1,0 +1,6 @@
+Candice L. Gibbons DDS preview: image credits
+- assets/logo.png: the practice's own hand-drawn family logo ("Dentistry for your family"), used on the home page of http://www.doctorgibbons.com/. The live file no longer loads, so it was taken from the Internet Archive's copy of the same image address (nebula.wsimg.com/54af8ee9e3078425ad39912178b087f0). Recolored to one green, background removed.
+- Hero family drawing: original vector drawing made for this preview, in the spirit of that logo.
+- assets/og.jpg: made from the hero drawing.
+No stock photos. No photo of Dr. Gibbons was found (the two pictures on her page do not load).
+Fonts: Young Serif, Nunito Sans, Caveat (Google Fonts, OFL).

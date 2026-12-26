@@ -1,0 +1,6 @@
+assets/logo.jpg    Marie B. Kelly & Associates logo, from https://www.mariekellyandassoc.com/ (their own file)
+assets/office.jpg  Their building photo, from https://www.mariekellyandassoc.com/about.html, cropped so the painted street number is not shown
+assets/og.jpg      Made for this preview from their logo and the drawn tile pattern
+Tile pattern       Drawn for this preview (inline SVG)
+Fonts              Young Serif, Instrument Sans (Google Fonts, OFL)
+Stock photos       None

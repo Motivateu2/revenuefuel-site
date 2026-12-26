@@ -1,0 +1,8 @@
+All photos are the practice's own, from https://milwaukeedentistoffice.com/ (home page slider, Dental Services, Emergency and About pages, and the site's own upload folder /wp-content/uploads/2011/08/ and /2014/10/). No stock images.
+- team-door.jpg, dr-schmidt.jpg, og.jpg: DSC00277.jpg (team at the red-tiled front door; Dr. Schmidt cropped from the same photo)
+- front-desk.jpg: milwaukee-dentist-reception.jpg (home page slider photo)
+- exam.jpg: milwaukee-dentist-office2.jpg (home page slider photo)
+- office.jpg: office.jpg (Emergency Dental Services page); the house number beside the door was covered over
+- race-day.jpg: dentist-milwaukee-wi.jpg (About page)
+The pine-tree line drawing was redrawn from the practice's own wooden sign. Tile pattern drawn in CSS/SVG after the office's red tile entry.
+Fonts: Bree Serif, Figtree (Google Fonts, OFL).

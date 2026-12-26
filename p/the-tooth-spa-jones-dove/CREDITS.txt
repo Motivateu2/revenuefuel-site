@@ -1,0 +1,4 @@
+logo.png: the practice's own logo, https://www.thetoothspa.com/ (images/ttspa_logo.gif)
+smile-1 to smile-6 before/after: the practice's own patient portfolio, https://www.thetoothspa.com/portfolio.html (200px originals, shown small; files renamed so no patient names appear)
+Hero drawing and og.jpg: original illustration made for this preview.
+Stock images: none. Fonts: Gabarito and Karla (Google Fonts, OFL).

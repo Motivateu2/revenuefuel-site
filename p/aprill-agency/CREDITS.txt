@@ -1,0 +1,4 @@
+assets/sunrise-wide.jpg, assets/sunrise-window.jpg: banner photo from their own site (http://www.aprillagency.com/images/img_0856-crop-u4141.jpg). Scenery, probably stock; used only as background.
+assets/og.jpg: drawn for this preview, using the same photo.
+Shop window and directory board: drawn in code for this preview.
+Fonts: Rokkitt, Public Sans (Google Fonts, OFL).

@@ -1,0 +1,7 @@
+Robert L. Sweet DDS preview: image credits
+- assets/dr-sweet.jpg: Dr. Robert Sweet, from https://www.drsweetsmiles.com/meetstaff.htm (images/DrSweet2013.jpg)
+- assets/sign.jpg: the office sign, from https://www.drsweetsmiles.com/ (images/ExteriorSign2020.jpg)
+- Prairie scene, truck and denture drawing: original vector drawings made for this preview. The grain elevator and wind turbines are illustrations, not specific places.
+- assets/og.jpg: made from the prairie drawing.
+No stock photos. The stock faces and denture couple on the current site were not used.
+Fonts: Zilla Slab, Work Sans (Google Fonts, OFL).

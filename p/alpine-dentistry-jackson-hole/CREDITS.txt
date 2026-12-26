@@ -1,0 +1,8 @@
+All images come from the practice's own current site, http://www.alpinedentistryjh.com/
+- assets/tyler-bergien.jpg: /images/dr_bergien.jpg (doctors.html), frame and caption cropped off
+- assets/lisa-nehring.jpg: /images/staff_anderson.jpg (doctors.html, alt text "Dr. Lisa Nehring"), frame and caption cropped off
+- assets/liliana-bulat.jpg: /images/staff_Liliana.jpg (staff.html); street address on the door sign blurred out
+- assets/itzel-mora.jpg, megan-chermak.jpg, tracy-mendez.jpg, meta.jpg: matching files on staff.html
+- assets/basin.jpg, lake.jpg: /images/stock-home.jpg and stock-home3.jpg (home page slider), cropped to remove the logo and slogan. File names say "stock": landscape only, used as scenery.
+- assets/og.jpg: made from the images above. Trail map, trees and ridge lines: drawn in SVG for this page.
+Fonts: Rokkitt, Libre Franklin (Google Fonts, OFL).

@@ -1,0 +1,7 @@
+All photos and artwork are from the shop's own website (http://www.fourcornersframingco.com/). No stock images.
+afternoon-light.jpg, shop-counter.jpg, sign.jpg, patchwork.jpg: home page ("Afternoon Light" by Michelle Calkins, as credited there)
+shadowbox.jpg, collage.jpg, mirror.jpg, prints.jpg: /services.html
+corners.jpg, gold.jpg, mats.jpg, glass.jpg: /studio.html
+windmill.jpg: /contact.html (uncaptioned there)
+og.jpg: composed from afternoon-light.jpg and patchwork.jpg
+Fonts: Alegreya Sans, Alegreya Sans SC, Public Sans (Google Fonts)

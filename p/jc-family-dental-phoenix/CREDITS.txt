@@ -1,0 +1,5 @@
+All images are the practice's own, from http://www.jcfamilydentalaz.com/. No stock images used (the site's stock photos were left out).
+chung.jpg, alysha.jpg, edgar.jpg: Our Team page, each beside that person's name
+mark.png: tooth mark from their logo (home page)
+og.jpg: built from chung.jpg
+Fonts: Gabarito, Nunito Sans (Google Fonts, OFL).

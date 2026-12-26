@@ -1,0 +1,4 @@
+All photos are the shop's own, from https://www.horsesoldier.com/ (cropped and compressed):
+tintype.jpg <- item 56070; canteen.jpg <- 56087; case.jpg <- 56059; plate.jpg <- 56080; boots.jpg <- 56061; jacket.jpg <- 56069; shop.jpg <- about-us; sam.jpg, wes.jpg <- the staff photos on about-us.
+tag.png: their sign art set on a drawn paper tag. og.jpg made from the above. No stock images.
+Fonts: Schibsted Grotesk, Courier Prime (Google Fonts).

@@ -1,0 +1,3 @@
+All images are from the shop's own website, https://www.arabesqueofnaples.com/ (product pages, About Us, Contact Us, header). No stock images added by us. Several product photos on their site look like maker photos; they are shown only as the kinds of goods the shop carries.
+assets/stamp.jpg: storefront watercolor from the Contact page, cropped above the door. assets/og.jpg: built from desk.jpg and logo.png.
+Fonts: Marcellus, Karla (Google Fonts, OFL).

@@ -1,0 +1,5 @@
+Legacy Jewelers preview: image credits
+All photos are the shop's own jewelry and gemstone photos from http://www.legacyjewelers.net/ (home, Colored Stones, Custom Design and Diamonds pages), captioned from the site's own image titles or file names. Originals are 250x187 px, so they are only shown small. No stock images.
+Not used: the wall-texture page background (a purchased stock file), award logos, newspaper and photo-host logos, and the corporate emblem pieces that show another business's logo.
+og.jpg: built from the nine loose-stone photos.
+Fonts: Marcellus, Figtree (Google Fonts, OFL).

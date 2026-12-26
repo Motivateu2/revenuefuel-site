@@ -1,0 +1,3 @@
+store.jpg, inside.jpg, cases.jpg, figures.jpg, carved.jpg: Henderson Store website (hendersonstore.com home, about and contact pages)
+pottery.jpg, rug.jpg: Henderson Store member listing, turquoisetrail.org/stops/detail/henderson-store
+No stock images. Fonts: Antonio, Karla (Google Fonts).

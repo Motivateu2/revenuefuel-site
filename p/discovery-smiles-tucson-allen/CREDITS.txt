@@ -1,0 +1,5 @@
+assets/dr-allen.jpg: the practice's own portrait of William G. Allen, DDS, home page of https://www.discoverysmiles.com/ (cropped to a circle).
+assets/logo.png: their logo, site header.
+assets/og.jpg: made from those two.
+Desert drawing: SVG drawn for this page. No stock photos.
+Fonts: Josefin Sans, Figtree (Google Fonts, OFL).

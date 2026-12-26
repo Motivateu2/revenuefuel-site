@@ -135,7 +135,7 @@ dialog input,dialog textarea,dialog select{font:400 17px "Public Sans";padding:1
 <script src="/rf-interest.js" defer></script>
 </head>
 <body>
-<div class="rib">Free preview built for Four Corners Framing Company by Revenue Fuel · Not live yet</div>
+<div class="ribbon rib">Free preview built for Four Corners Framing Company by Revenue Fuel · Not live yet</div>
 <header><div class="w">
  <a class="mark" href="#top"><i aria-hidden="true"></i><span>Four Corners<small>Framing Company</small></span></a>
  <nav aria-label="Main"><a href="#frame">What we frame</a><a href="#materials">Materials</a><a href="#framers">The framers</a><a href="#gallery">Gallery</a><a href="#visit">Hours</a></nav>
@@ -230,7 +230,7 @@ dialog input,dialog textarea,dialog select{font:400 17px "Public Sans";padding:1
 <div class="bar"><a class="btn" href="tel:+16163966300">Call the shop</a><button class="btn o" data-ask="">Ask about a piece</button></div>
 
 <dialog id="dlg" aria-labelledby="dt">
- <form method="dialog"><button class="x" value="close" formnovalidate>Close</button>
+ <form method="dialog"><button class="x" type="button" onclick="this.closest('dialog').close()">Close</button>
   <h3 id="dt">What would you like framed?</h3>
   <label>The piece<select id="kind"><option>Artwork, print or poster</option><option>Shadow box or memorabilia</option><option>Needlework</option><option>Canvas to stretch</option><option>Mirror</option><option>Something else</option></select></label>
   <label>Tell us about it<textarea id="msg" rows="3"></textarea></label>
@@ -251,7 +251,7 @@ document.querySelectorAll('[data-open]').forEach(e=>{e.classList.toggle('y',!!y)
 document.querySelectorAll('tr[data-d]').forEach(r=>{if(r.dataset.d.split(' ').includes(''+d))r.className='now'})})();
 const dlg=document.getElementById('dlg'),fm=dlg.querySelector('form'),dn=dlg.querySelector('.done');
 document.querySelectorAll('[data-ask]').forEach(b=>b.onclick=()=>{fm.hidden=false;fm.style.display='';dn.hidden=true;dn.style.display='none';dlg.showModal()});
-document.getElementById('go').onclick=()=>{fm.style.display='none';dn.hidden=false;dn.style.display=''};
+fm.onsubmit=e=>{e.preventDefault();document.getElementById('go').click()};document.getElementById('go').onclick=()=>{fm.style.display='none';dn.hidden=false;dn.style.display=''};
 document.getElementById('ok').onclick=()=>dlg.close();
 </script>
 </body></html>

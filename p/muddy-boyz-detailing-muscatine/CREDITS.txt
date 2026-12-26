@@ -1,0 +1,4 @@
+All photos are the business's own, from https://www.facebook.com/muddyboyzdetailing (Nov 22 post):
+assets/truck-front.jpg (hero), assets/truck-cockpit.jpg (services), assets/truck-angle.jpg (light), assets/truck-at-shop.jpg (shop)
+assets/og.jpg: share image made from truck-front.jpg with the business name set in type.
+No stock photos. The logo was used as a color and style reference only. Fonts: Saira, Instrument Sans (Google Fonts, OFL).

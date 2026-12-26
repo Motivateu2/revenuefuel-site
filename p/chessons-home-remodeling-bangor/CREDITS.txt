@@ -1,0 +1,11 @@
+All photos are the business's own, from the Chesson's Home Remodeling LLC Facebook Page
+https://www.facebook.com/p/Chessons-Home-Remodeling-LLC-100090301335538/
+assets/newburgh-gable.jpg  Newburgh new build (also used in the hero)
+assets/newburgh-side.jpg   Newburgh new build, cropped at the bottom
+assets/porch-after.jpg     Little City porch, after (cropped)
+assets/porch-before.jpg    Little City porch, before (cropped)
+assets/entry-stairs.jpg    Stairs and entry
+assets/kitchen.jpg         Kitchen
+assets/og.jpg              Link image made from newburgh-gable.jpg
+House drawing: original SVG made for this page. No stock photos.
+Fonts: Hepta Slab, Instrument Sans (Google Fonts, OFL).

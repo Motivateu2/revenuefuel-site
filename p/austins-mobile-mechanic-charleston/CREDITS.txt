@@ -1,0 +1,5 @@
+All photos: Austin's Mobile Mechanic's own, from their Facebook Page, https://www.facebook.com/p/Austins-Mobile-Mechanic-61576002624455/
+van-roadside.jpg (left edge cropped to remove a yard sign), brake-caliper.jpg, brake-rotor.jpg, engine-bay.jpg
+og.jpg: the van photo beside the business name.
+Stock images: none. The hen, windshield and icons are drawn in code.
+Fonts: Archivo, Yellowtail, Kalam (Google Fonts).

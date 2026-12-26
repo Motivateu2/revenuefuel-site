@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Endless Treasures · Vintage and handmade in Mount Holly, NJ</title>
+<meta name="description" content="Vintage finds, handmade jewelry, painted furniture and decorative painting in historic Mill Race Village, Mount Holly, New Jersey.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Endless Treasures · Vintage &amp; gift shop · Mount Holly, NJ">
+<meta property="og:description" content="Vintage finds, handmade jewelry and painted furniture in historic Mill Race Village.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/endless-treasures-mount-holly/">
+<meta property="og:image" content="https://revenuefuel.ai/p/endless-treasures-mount-holly/assets/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;500;600;700&family=Federo&display=swap" rel="stylesheet">
+<style>
+:root{--red:#ad3f48;--redD:#8d2f39;--trim:#75857a;--trimD:#46554c;--door:#2f5b54;--paper:#fbf8f1;--ink:#2a2523;--soft:#655d57;--sky:#a9dbe0}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 17px/1.6 Cabin,"Gill Sans",sans-serif;color:var(--ink);background:var(--paper);overflow-x:hidden}
+h1,h2,h3{font-family:Federo,Cabin,sans-serif;font-weight:400;line-height:1.08;text-wrap:balance;letter-spacing:-.005em}
+h2{font-size:clamp(2.1rem,5.2vw,3.5rem)}h3{font-size:1.5rem}
+p{text-wrap:pretty}img{display:block;max-width:100%}a{color:inherit}
+.w{width:min(1160px,100% - 44px);margin-inline:auto}
+section{padding:76px 0}
+:focus-visible{outline:3px solid #e6b64c;outline-offset:3px;border-radius:4px}
+.rib{background:var(--ink);color:#fff;text-align:center;font-size:13px;line-height:1.4;padding:8px 16px;text-wrap:balance}
+/* clapboard siding, drawn from the building */
+.clap{background-color:var(--red);background-image:repeating-linear-gradient(180deg,rgba(255,255,255,.07) 0 1px,transparent 1px 25px,rgba(60,8,14,.22) 26px,rgba(60,8,14,.08) 28px);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:12px 24px;border-radius:6px;border:2px solid transparent;font:600 17px/1.2 Cabin,sans-serif;text-decoration:none;cursor:pointer;transition:transform .15s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.b1{background:#fff;color:var(--redD)}.b2{background:transparent;border-color:rgba(255,255,255,.75);color:#fff}
+.b3{background:var(--door);color:#fff}.b4{background:transparent;border-color:var(--door);color:var(--door)}
+.btn svg{width:19px;height:19px;flex:none}
+/* header */
+.top{background:var(--paper)}
+.top .w{display:flex;align-items:center;gap:14px;min-height:74px}
+.top img{width:84px;height:auto;filter:drop-shadow(0 2px 4px rgba(0,0,0,.18))}
+.top b{font:400 1.35rem/1 Federo,sans-serif}
+.top nav{margin-left:auto;display:flex;gap:26px;align-items:center;font-weight:600;font-size:16px}
+.top nav a{text-decoration:none}.top nav a:not(.btn):hover{text-decoration:underline;text-underline-offset:5px}
+.top nav .btn{min-height:46px;padding:8px 18px}
+/* hero */
+.hero{padding:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.18fr);min-height:600px}
+.hero .txt{padding:64px 48px 64px max(22px,calc((100vw - 1160px)/2));display:flex;flex-direction:column;justify-content:center;border-right:16px solid var(--trim)}
+.hero h1{font-size:clamp(2.7rem,5.1vw,4.5rem)}
+.hero p{font-size:1.15rem;margin:22px 0 28px;max-width:31em}
+.hero .pic{position:relative;min-height:300px}
+.hero .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:42% 40%}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.hrs{margin-top:28px;padding-top:20px;border-top:1px solid rgba(255,255,255,.35);display:flex;flex-wrap:wrap;gap:4px 26px;font-weight:600}
+.hrs small{flex-basis:100%;font-weight:400;font-size:15px;opacity:.95}
+/* color hunt */
+#color{background:var(--bg,#dfeef4);transition:background .5s}
+.hunt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.hunt p.lead{margin:18px 0 28px;font-size:1.1rem;max-width:32em}
+.chips{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:440px}
+.chip{border:0;padding:0;background:#fff;border-radius:4px;overflow:hidden;box-shadow:0 2px 7px rgba(40,30,20,.2);cursor:pointer;font:600 16px/1 Cabin,sans-serif;color:var(--ink);transition:transform .2s,box-shadow .2s;text-align:left}
+.chip i{display:block;height:66px;background:var(--c)}
+.chip span{display:block;padding:11px 11px 12px}
+.chip[aria-pressed=true]{transform:translateY(-6px) rotate(-1.5deg);box-shadow:0 0 0 3px var(--ink),0 12px 20px rgba(40,30,20,.28)}
+.show{position:relative;aspect-ratio:1/1.06;border:14px solid #fff;box-shadow:0 18px 40px rgba(40,30,20,.24);overflow:hidden;background:#fff}
+.show img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .45s}
+.show img.on{opacity:1}
+.cap{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;margin-top:20px}
+.cap p{flex:1 1 200px;font-weight:500;min-height:3.2em}
+/* gallery wall */
+.wall{background:#dfe5dc}
+.wall .intro{display:grid;grid-template-columns:1.1fr 1fr;gap:20px 56px;align-items:end;margin-bottom:44px}
+.frames{display:grid;grid-template-columns:repeat(12,1fr);gap:34px 28px;align-items:end}
+.fr{margin:0}.fr div{overflow:hidden;box-shadow:0 12px 24px rgba(40,50,40,.28)}
+.fr img{width:100%;height:100%;object-fit:cover}
+.fr figcaption{margin-top:14px;font:400 1.22rem/1.2 Federo,sans-serif;text-align:center}
+.f1{grid-column:span 4}.f1 div{aspect-ratio:3/4;border:14px solid #5b3a26}
+.f2{grid-column:span 4}.f2 div{aspect-ratio:3/4.3;border:12px solid #b98f3f}
+.f3{grid-column:span 4}.f3 div{aspect-ratio:3/3.7;border:14px solid #26231f}
+.f4,.f5{grid-column:span 3}.f4 div,.f5 div{aspect-ratio:2/2.9;border:10px solid #b98f3f;border-radius:50%;max-width:200px;margin-inline:auto}
+.f5 div{border-color:#fff}
+.f6{grid-column:span 6}.f6 div{aspect-ratio:3/2.1;border:14px solid #fff}.f6 img{object-position:50% 78%}
+/* family */
+.fam{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:64px;align-items:start}
+.fam blockquote{font:400 clamp(1.75rem,3.6vw,2.6rem)/1.2 Federo,sans-serif;color:var(--redD);margin:0 0 26px;text-wrap:balance}
+.fam p+p{margin-top:16px}
+.ppl{display:grid;gap:22px}
+.per{display:grid;grid-template-columns:116px 1fr;gap:20px;align-items:center}
+.per img{width:116px;height:146px;object-fit:cover;border-radius:50%;border:5px solid #fff;box-shadow:0 0 0 2px var(--trim),0 8px 16px rgba(0,0,0,.14)}
+.per em{font-style:normal;color:var(--redD);font-weight:600;display:block;margin:2px 0 6px}
+.per p{font-size:16px;line-height:1.5}
+.per.no{grid-template-columns:1fr;border-top:1px solid #d9d2c4;padding-top:20px}
+/* painting */
+.paint{background:var(--door);color:#fff}
+.paint .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:60px;align-items:center}
+.paint p{margin-top:18px}
+.paint ul{list-style:none;padding:0;margin:26px 0 30px;display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
+.paint li{padding:11px 0;border-bottom:1px solid rgba(255,255,255,.25);font-weight:600}
+.tabs{display:flex;gap:8px;margin-bottom:14px}
+.tabs button{flex:1;min-height:48px;border-radius:6px;border:2px solid rgba(255,255,255,.5);background:none;color:#fff;font:600 16px Cabin,sans-serif;cursor:pointer}
+.tabs button[aria-pressed=true]{background:#fff;color:var(--door);border-color:#fff}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ba figure{margin:0;position:relative;aspect-ratio:3/4;overflow:hidden;border-radius:4px}
+.ba img{width:100%;height:100%;object-fit:cover}
+.ba figcaption{position:absolute;left:0;bottom:0;background:#fff;color:var(--ink);font-weight:700;font-size:15px;padding:7px 14px}
+/* class */
+.cls .in{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:64px;align-items:center}
+.cls .in>img{width:100%;aspect-ratio:3/4.4;object-fit:cover;object-position:50% 35%;border-radius:150px 150px 4px 4px}
+.cls p{margin:18px 0 26px;max-width:36em;font-size:1.1rem}
+/* visit */
+.vis .in{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.vis p{margin-top:18px}.vis .acts{margin-top:28px}
+.door{background:var(--paper);color:var(--ink);border:16px solid var(--trim);padding:30px 28px;box-shadow:0 18px 34px rgba(60,8,14,.4)}
+.door dl{display:grid;gap:14px;margin:18px 0}
+.door dl div{display:flex;justify-content:space-between;gap:16px;font-size:1.12rem;border-bottom:1px dashed #c5bca9;padding-bottom:12px}
+.door dt{font-weight:600}.door dd{margin:0}
+.door p{margin:0;font-size:16px;color:var(--soft)}
+.links{margin-top:22px;display:flex;gap:10px 24px;flex-wrap:wrap;font-weight:600}
+.links a{text-underline-offset:5px;padding:6px 0}
+footer{background:var(--ink);color:#e9e2d8;padding:34px 0;font-size:15px}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+.bar{display:none}
+dialog{border:0;border-radius:8px;padding:28px 24px;width:min(440px,calc(100vw - 32px));margin:auto;color:var(--ink);background:var(--paper);box-shadow:0 30px 80px rgba(0,0,0,.4)}
+dialog::backdrop{background:rgba(42,30,28,.6)}
+dialog label{display:block;font-weight:600;margin-top:14px;font-size:15px}
+dialog input,dialog textarea{width:100%;font:400 17px Cabin,sans-serif;padding:12px;border:1.5px solid #b9afa0;border-radius:6px;margin-top:5px;background:#fff;color:var(--ink)}
+dialog .acts{margin-top:20px}
+@media(max-width:860px){
+section{padding:58px 0}
+.top nav a:not(.btn){display:none}.top img{width:72px}.top b{font-size:1.2rem}
+.top nav .btn{padding:8px 14px;font-size:15px}.top nav .btn .lg{display:none}
+.hero{grid-template-columns:1fr;min-height:0}
+.hero .pic{order:-1;height:320px;border-bottom:12px solid var(--trim)}
+.hero .pic img{object-position:46% 50%}
+.hero .txt{border:0;padding:34px 22px 42px}
+.hero .btn{width:100%}
+.hunt,.wall .intro,.fam,.paint .in,.cls .in,.vis .in{grid-template-columns:minmax(0,1fr);gap:34px}
+.wall .intro{gap:14px;margin-bottom:32px}
+.chips{max-width:none;gap:10px}.chip i{height:54px}
+.show{border-width:9px}
+.frames{grid-template-columns:1fr 1fr;gap:30px 18px}
+.fr{grid-column:auto!important}.f1 div,.f2 div,.f3 div{border-width:9px}
+.f1 div,.f2 div{aspect-ratio:3/4.2}
+.f3,.f6{grid-column:1/-1!important}.f3 div{aspect-ratio:1/1}.f3 img{object-position:50% 72%}
+.f4 div,.f5 div{border-width:7px}
+.fr figcaption{font-size:1.12rem}
+.cls .in>img{width:220px;margin-inline:auto}
+.cls .btn,.vis .btn,.paint .b1{width:100%}
+.door{border-width:11px;padding:24px 18px}.door dl div{font-size:1.05rem}
+.bar{display:grid;grid-template-columns:1.25fr 1fr;gap:8px;position:fixed;inset:auto 0 0;z-index:20;padding:9px 12px calc(9px + env(safe-area-inset-bottom));background:var(--paper);box-shadow:0 -4px 18px rgba(0,0,0,.18)}
+.bar .btn{min-height:50px;padding:8px;font-size:16px}
+body{padding-bottom:70px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script src="/rf-track.js" defer></script>
+<script src="/rf-interest.js" defer></script>
+</head>
+<body>
+<div class="ribbon rib">Free preview built for Endless Treasures by Revenue Fuel · Not live yet</div>
+<header class="top"><div class="w">
+<img src="assets/logo.webp" width="240" height="161" alt="Endless Treasures logo, an open treasure chest"><b>Endless Treasures</b>
+<nav aria-label="Main"><a href="#color">By color</a><a href="#shop">In the shop</a><a href="#family">Family</a><a href="#painting">Painting</a><a href="#visit">Visit</a>
+<a class="btn b3" href="tel:+16096677119"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.400 11.400 0 0 0 3.600.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.500a1 1 0 0 1 1 1c0 1.250.2 2.450.57 3.570a1 1 0 0 1-.25 1z"/></svg><span>Call<span class="lg"> the shop</span></span></a></nav>
+</div></header>
+<main>
+<section class="hero clap">
+<div class="txt">
+<h1>Gatherers of all things vintage and cool</h1>
+<p>One of a kind jewelry, home decor, painted furniture and vintage finds, in historic Mill Race Village, Mount Holly.</p>
+<div class="acts"><a class="btn b1" href="tel:+16096677119"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.400 11.400 0 0 0 3.600.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.500a1 1 0 0 1 1 1c0 1.250.2 2.450.57 3.570a1 1 0 0 1-.25 1z"/></svg>(609) 667-7119</a><button class="btn b2" data-ask="">Ask about a treasure</button></div>
+<div class="hrs"><span>Thursday to Saturday, 12 to 6</span><span>Sunday, 11 to 3</span><small>Call to confirm hours, holidays included.</small></div>
+</div>
+<div class="pic"><img src="assets/storefront.webp" width="800" height="535" alt="The red clapboard Endless Treasures shop with its hanging oval sign and wicker baskets out front"></div>
+</section>
+
+<section id="color"><div class="w hunt">
+<div>
+<h2>Go on a treasure hunt by color</h2>
+<p class="lead">Every month the shop picks a new color of the month. Tap a paint chip to see the kind of thing Linda gathers in each one.</p>
+<div class="chips" role="group" aria-label="Pick a color">
+<button class="chip" aria-pressed="true" data-k="blue" style="--c:#1f56b3"><i></i><span>Blue</span></button>
+<button class="chip" aria-pressed="false" data-k="yellow" style="--c:#efc02f"><i></i><span>Yellow</span></button>
+<button class="chip" aria-pressed="false" data-k="green" style="--c:#8fa62a"><i></i><span>Green</span></button>
+<button class="chip" aria-pressed="false" data-k="white" style="--c:#f1ece0"><i></i><span>White</span></button>
+<button class="chip" aria-pressed="false" data-k="brown" style="--c:#7a4526"><i></i><span>Brown</span></button>
+<button class="chip" aria-pressed="false" data-k="gold" style="--c:#c4952f"><i></i><span>Gold</span></button>
+</div>
+</div>
+<div class="side">
+<div class="show">
+<img class="on" id="i-blue" src="assets/c-blue.webp" alt="Blue glass, vases and vintage hats on a table in the shop">
+<img id="i-yellow" src="assets/c-yellow.webp" alt="Yellow figurines, a bud vase and a flowered hat">
+<img id="i-green" src="assets/c-green.webp" alt="A green swan planter with a string of green beads">
+<img id="i-white" src="assets/c-white.webp" alt="White pitchers, gloves, pearls and a small mirror">
+<img id="i-brown" src="assets/c-brown.webp" alt="A painted vase lamp, leather gloves and a brown teapot">
+<img id="i-gold" src="assets/c-gold.webp" alt="A golden animal figure draped with jewelry">
+</div>
+<div class="cap"><p id="cap" aria-live="polite"></p><button class="btn b3" id="askc" data-ask="Something blue">Ask about blue</button></div>
+</div>
+</div></section>
+
+<section class="wall" id="shop"><div class="w">
+<div class="intro"><h2>What you’ll find inside</h2><p>Vintage furniture, housewares, clothing, jewelry, cameras and collectibles, next to pieces made by hand. It’s all one of a kind and always changing, so what you see here is a taste, not a stock list.</p></div>
+<div class="frames">
+<figure class="fr f1"><div><img loading="lazy" src="assets/w-handmade.webp" alt="Handmade hoops of lace, yarn and ribbon hanging in the shop"></div><figcaption>Handmade treasures</figcaption></figure>
+<figure class="fr f2"><div><img loading="lazy" src="assets/w-furniture.webp" alt="A white painted curved glass cabinet filled with glassware"></div><figcaption>Painted furniture</figcaption></figure>
+<figure class="fr f3"><div><img loading="lazy" src="assets/w-jewelry.webp" alt="Necklaces, bracelets, milk glass and a vintage camera on a glass counter"></div><figcaption>Jewelry and treasures</figcaption></figure>
+<figure class="fr f4"><div><img loading="lazy" src="assets/w-clothing.webp" alt="A long dark coat and matching hat on a dress form"></div><figcaption>Vintage clothing</figcaption></figure>
+<figure class="fr f5"><div><img loading="lazy" src="assets/w-linens.webp" alt="Folded linens and tiny vintage clothes on a painted rack"></div><figcaption>Vintage linens</figcaption></figure>
+<figure class="fr f6"><div><img loading="lazy" src="assets/w-corner.webp" alt="A corner of the shop with kitchen scales, bowls and a cane back chair"></div><figcaption>Housewares</figcaption></figure>
+</div>
+</div></section>
+
+<section id="family"><div class="w fam">
+<div>
+<blockquote>“Come on by and enjoy our treasures, share a story, reminisce and travel back in time. We welcome browsers. It’s like a hug from the past.”</blockquote>
+<p>Endless Treasures opened in 2008 in Highlands, New Jersey, and later moved to Mount Holly. Linda grew up in a large family full of artists and seekers, and the shop grew from there: rescuing vintage things, then using them as they are or turning them into something new.</p>
+<p>Vintage buttons, vintage lace and semi-precious stones are a few of the family’s favorites to work with. They welcome custom orders, too.</p>
+</div>
+<div class="ppl">
+<div class="per"><img loading="lazy" src="assets/linda.webp" alt="Linda Smith"><div><h3>Linda Smith</h3><em>Owner / Artist</em><p>Decorative painting, handmade jewelry, macramé, decoupage and floral design.</p></div></div>
+<div class="per no"><div><h3>Abigail</h3><em>Artist, Linda’s daughter</em><p>Hand-poured soy candles with organic oils, botanicals and crystals, plus bath salts and sprays.</p></div></div>
+<div class="per no"><div><h3>Mike</h3><em>Linda’s husband</em><p>An “insightful and skilled treasure hunter” who fills the shop with unique finds.</p></div></div>
+</div>
+</div></section>
+
+<section class="paint" id="painting"><div class="w in">
+<div>
+<h2>Have a piece you love, but not the finish?</h2>
+<p>Linda also runs Endless Paintabilities, decorating homes and businesses since 1997. She’ll paint any furniture piece in the shop, or one of yours, to suit your style.</p>
+<ul><li>Painted furniture</li><li>Faux finishes</li><li>Custom murals</li><li>Marbling</li><li>Stone finishes</li><li>Moldings</li></ul>
+<button class="btn b1" data-ask="Painting: ">Ask for a free estimate</button>
+</div>
+<div>
+<div class="tabs" role="group" aria-label="Choose a project"><button aria-pressed="true" data-p="desk">Secretary desk</button><button aria-pressed="false" data-p="cab">Built-in cabinet</button></div>
+<div class="ba"><figure><img id="bb" src="assets/desk-before.webp" alt="Secretary desk in dark wood, before painting"><figcaption>Before</figcaption></figure><figure><img id="aa" src="assets/desk-after.webp" alt="Secretary desk painted cream, after"><figcaption>After</figcaption></figure></div>
+</div>
+</div></section>
+
+<section class="cls"><div class="w in">
+<img loading="lazy" src="assets/macrame.webp" alt="A white macramé wall hanging on driftwood, holding flowers and trailing vines">
+<div><h2>Learn to make something yourself</h2><p>Linda has been creating and teaching macramé for over 40 years, and the shop offers classes in a variety of mediums. Call for what’s being taught next and to save a seat.</p><button class="btn b4" data-ask="Classes: ">Ask about classes</button></div>
+</div></section>
+
+<section class="vis clap" id="visit"><div class="w in">
+<div><h2>Come browse. Linda would love to meet you.</h2>
+<p>You’ll find the shop in Mill Race Village, Mount Holly, among many other unique shops. Pick up a Customer Loyalty Card while you’re in.</p>
+<div class="acts"><a class="btn b1" href="tel:+16096677119">Call (609) 667-7119</a><a class="btn b2" href="https://www.google.com/maps/search/?api=1&amp;query=Endless+Treasures+Mill+Race+Village+Mount+Holly+NJ" target="_blank" rel="noopener">Get directions</a></div>
+<div class="links"><a href="https://www.etsy.com/shop/EndlessTreasuresNJ" target="_blank" rel="noopener">Etsy shop</a><a href="https://www.facebook.com/endless.treasures.52/" target="_blank" rel="noopener">Facebook</a><a href="mailto:endlesstreasures@live.com">endlesstreasures@live.com</a></div></div>
+<div class="door"><h3>Shop hours</h3><dl><div><dt>Thursday to Saturday</dt><dd>12 to 6 pm</dd></div><div><dt>Sunday</dt><dd>11 am to 3 pm</dd></div></dl><p>Linda is often there extra hours, and is happy to stay late or come in early when she can. Just call ahead, and call to confirm holiday hours.</p></div>
+</div></section>
+</main>
+<footer><div class="w"><span>Endless Treasures · Mount Holly, New Jersey</span><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></div></footer>
+<div class="bar"><a class="btn b3" href="tel:+16096677119">Call the shop</a><button class="btn b4" data-ask="">Ask</button></div>
+
+<dialog id="dlg" aria-labelledby="dt"><form id="frm" novalidate>
+<h3 id="dt">What are you looking for?</h3>
+<label>Your name<input name="n" autocomplete="name"></label>
+<label>Phone or email<input name="c" autocomplete="off"></label>
+<label>Tell Linda about it<textarea name="m" id="msg" rows="3"></textarea></label>
+<div class="acts"><button class="btn b3" type="submit">Send to the shop</button><button class="btn b4" type="button" data-x>Close</button></div>
+</form><div id="ok" hidden tabindex="-1"><h3>This is a preview</h3><p style="margin:12px 0 20px">Nothing was sent. On the live site, this note would go straight to the shop.</p><button class="btn b3" type="button" data-x>Got it</button></div></dialog>
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)},$$=function(s){return [].slice.call(document.querySelectorAll(s))};
+var C={blue:["Blue glass, a turquoise planter and hats on a dark wood table.","#dcebf3"],yellow:["Yellow birds, a slim bud vase and a hat full of flowers.","#fbefc4"],green:["A green swan planter and a string of beads on crochet lace.","#e6ebc6"],white:["White pitchers, gloves, pearls and a little framed mirror.","#ece7dc"],brown:["A painted vase lamp, leather gloves and a glossy brown teapot.","#ead9c8"],gold:["A golden figure draped in sparkling jewelry.","#f1e2b8"]};
+function pick(k){$$('.chip').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.k===k)});$$('.show img').forEach(function(i){i.classList.toggle('on',i.id==='i-'+k)});$('#cap').textContent=C[k][0];$('#color').style.setProperty('--bg',C[k][1]);var a=$('#askc');a.textContent='Ask about '+k;a.dataset.ask='Something '+k}
+$$('.chip').forEach(function(b){b.onclick=function(){pick(b.dataset.k)}});pick('blue');
+var P={desk:'Secretary desk',cab:'Built-in cabinet'};
+$$('[data-p]').forEach(function(b){b.onclick=function(){var k=b.dataset.p;$$('[data-p]').forEach(function(x){x.setAttribute('aria-pressed',x===b)});const A={desk:['assets/desk-before.webp','assets/desk-after.webp'],cab:['assets/cab-before.webp','assets/cab-after.webp']}[k];$('#bb').src=A[0];$('#aa').src=A[1];$('#bb').alt=P[k]+' before painting';$('#aa').alt=P[k]+' after painting'}});
+var d=$('#dlg'),f=$('#frm'),ok=$('#ok');
+$$('[data-ask]').forEach(function(b){b.addEventListener('click',function(){f.hidden=false;ok.hidden=true;$('#msg').value=b.dataset.ask;d.showModal()})});
+$$('[data-x]').forEach(function(b){b.onclick=function(){d.close()}});
+f.addEventListener('submit',function(e){e.preventDefault();f.hidden=true;ok.hidden=false;ok.focus()});
+d.addEventListener('click',function(e){if(e.target===d)d.close()});
+})();
+</script>
+</body>
+</html>

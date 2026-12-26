@@ -1,0 +1,3 @@
+All images are the shop's own, from http://www.shoeflyandsox.com/ : shop.jpg, sign.jpg, socks.jpg, soaps.jpg (Gallery page); window.jpg, bags.jpg, open.jpg (home page); aisle.jpg (About page).
+mark.png, fly.png, birds.png: line art lifted from their site header and footer (logo by Gwen Murray).
+og.jpg: composed from the above. No stock photos used. Fonts: Grandstander, Nunito Sans (Google Fonts).

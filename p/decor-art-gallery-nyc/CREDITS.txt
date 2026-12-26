@@ -1,0 +1,7 @@
+All photos are from the shop's own website (http://www.decorartgallerynyc.com/). No stock images.
+shop.jpg: home page. jacob.jpg: /About-Us.html (captioned "Jacob, Owner").
+matcut.jpg, walls.jpg: /Products.html
+guitar, dress, jersey, flag, record, ketubah, team, elephant, big: /Photo-Gallery.html ("examples of our latest work")
+og.jpg: composed from guitar.jpg
+Font: Archivo (Google Fonts)
+big.jpg: the number on the shop door behind the picture was painted out.

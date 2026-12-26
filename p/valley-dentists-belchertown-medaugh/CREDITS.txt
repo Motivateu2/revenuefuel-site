@@ -1,0 +1,6 @@
+All photos are from the business's own website, https://www.belchertown-dentist.com/
+dr-m.webp: meet-the-doctor.html and home page
+raven.jpg, shelby.jpg, cynthia.jpg: meet-the-staff.html
+kids-table.jpg, rings.jpg, outside.jpg, room.jpg, hall.jpg, entrance.jpg: office-tour.html
+Plate, mountains and Zero Cavity Club badge: drawn for this preview.
+No stock photos. Fonts: Bricolage Grotesque, Instrument Sans (Google Fonts, OFL).

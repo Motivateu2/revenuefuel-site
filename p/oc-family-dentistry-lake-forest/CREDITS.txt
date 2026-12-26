@@ -1,0 +1,7 @@
+All images are the practice's own, from https://ocfamilydentistryca.com/. No stock images used (the stock beach and models on their home page were left out).
+hero.jpg, kidszone.jpg: "Our office for kids" page (hero is cropped to the dentist only, no child shown; the kids zone photo is cropped to leave out the TV)
+lounge.jpg, desk.jpg, chair.jpg: "Our office for adults" page (chair.jpg cropped to leave out the TV)
+rahimpour.jpg: Meet the Staff page
+logo.png: sun and moon mark from their logo
+og.jpg: built from hero.jpg and logo.png
+Fonts: Literata, Figtree (Google Fonts, OFL).

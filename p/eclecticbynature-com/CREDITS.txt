@@ -1,0 +1,2 @@
+Images are the shop's own, from http://www.eclecticbynature.com/ : art.jpg (EBNCard-1.jpg, their watercolor, cropped above the street name), house.jpg (porch at night), tavane.jpg (Tavane by the sign; the street number was painted out). og.jpg made from art.jpg. The moon is drawn in SVG.
+No stock images. Fonts: Federo, Cabin (Google Fonts, OFL).

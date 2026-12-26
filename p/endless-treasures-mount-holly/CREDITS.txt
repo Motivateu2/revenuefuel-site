@@ -1,0 +1,9 @@
+All images are the shop's own, from http://www.endlesstreasuresnj.com/ . No stock.
+storefront, w-corner, w-handmade, w-furniture: /gallery/ and /products-and-services/
+c-blue, c-yellow, c-green, c-white, c-brown, c-gold, w-jewelry: /specials-and-events/
+w-clothing, w-linens, logo: home page
+linda: /meet-us/
+desk-before, desk-after, cab-before, cab-after: /endless-paintabilties/
+macrame: /classes/
+og.jpg: made from the storefront photo
+Fonts: Federo, Cabin (Google Fonts, OFL)

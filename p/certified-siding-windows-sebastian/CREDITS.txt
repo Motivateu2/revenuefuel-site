@@ -1,0 +1,8 @@
+Certified Siding and Windows preview: image credits
+All photos are the business's own, from https://certifiedsidingandwindows.com/ . No stock images.
+- hero-blue (Gallery 3.png), p-cottage, p-soffit, p-sliders, p-sunroom (12.png), p-view, p-mint (10.png), p-bay (6.png): Gallery page
+- showroom.jpg: a frame of the home page banner animation; van.jpg: home page photo, cropped (a second phone number and a lead-time claim are out of frame)
+- logo.png: their logo, cropped; "Siding and Windows Inc." set in text beside it
+- og.jpg from Gallery 3.png
+Not used: the vented-soffit close-up and the blurred testimonial portraits (look like stock), 13.png (house number visible), manufacturer logos.
+House drawing: made in code. Fonts: Lexend, Source Sans 3 (Google Fonts, OFL).

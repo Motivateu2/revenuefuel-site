@@ -1,0 +1,4 @@
+All photos and the logo are Crystal Mountain Gem Mine's own, from http://www.crystalmarketminingcompany.com/ (home, our-story, menu pages). No stock used.
+The dirt over the gem photo is drawn in code. Flume and bucket bars are drawn in CSS.
+Fonts: Bevan and Karla, Google Fonts (SIL Open Font License).
+Review, Dec 25: flume, wow, family and party.jpg now hold crops of the mine's own photos with no children in them (sifting tray, gold pan, raw stones, Gem Mine wall sign).

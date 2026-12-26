@@ -1,0 +1,5 @@
+All images are from the store's own website, https://saykllys.com. No stock images.
+hero.jpg and c-*.jpg: product photos (Custom Assortment and Milk Pecan Snappies pages).
+soda.jpg: home page banner. joe-mary.jpg, kirby.jpg: Our History page. kettles.jpg: The Factory page. street.jpg: Our Location page ("Sayklly's in 1959"). logo.png: site header.
+kirby.jpg was cropped to the Kirby Family snapshot only.
+Fonts: Barlow, Barlow Condensed (Google Fonts, OFL).

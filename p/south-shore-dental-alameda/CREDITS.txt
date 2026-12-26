@@ -1,0 +1,8 @@
+All photos are the practice's own, from https://www.alameda.dental/
+dr-lau.jpg    images/serv_6.jpg (about-us.html, alt text "Matthew Lau")
+garden.jpg    images/about_us.jpg (about-us.html banner)
+walkway.jpg   images/services.jpg (services.html banner)
+apple.jpg     their logo (home page)
+og.jpg        made from the walkway and Dr. Lau photos
+Door and guitar fretboard: drawn in code. No stock images (their stock family and children photos were not used).
+Fonts: Epilogue, Atkinson Hyperlegible (Google Fonts, OFL)

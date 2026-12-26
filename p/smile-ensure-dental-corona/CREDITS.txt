@@ -1,0 +1,2 @@
+No photos and no stock images. The two teeth and og.jpg are drawn in code, based on the practice's own logo at https://www.smileensure.com/img/logo1.png (184 x 78 pixels, too small to reuse at size).
+Fonts: Fredoka, Nunito Sans (Google Fonts, OFL).

@@ -1,0 +1,3 @@
+logo.png: the practice's own logo, https://www.mywillowglendentist.com/
+Tree drawing and og.jpg: drawn in code for this page. No photos and no stock images are used, because the current site has no photo of the doctors or office.
+Fonts: Lexend, Source Sans 3 (Google Fonts, OFL).

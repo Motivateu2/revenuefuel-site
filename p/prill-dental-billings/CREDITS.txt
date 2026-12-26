@@ -1,0 +1,6 @@
+All photos are from the practice's own site, resized only. No stock images.
+christopher-prill.jpg  https://www.prilldental.com/images/dr2.jpeg (About Us page)
+matthew-prill.jpg      https://www.prilldental.com/images/dr3.jpeg (About Us page)
+building.jpg           https://www.prilldental.com/images/staff.jpg (home page)
+og.jpg                 made from the two portraits above
+House and roof drawings are original CSS/SVG. Fonts: Familjen Grotesk, Instrument Sans (Google Fonts, OFL).

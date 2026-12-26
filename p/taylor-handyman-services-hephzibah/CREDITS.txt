@@ -1,0 +1,8 @@
+All photos: Taylor Handyman Services' own Facebook Page
+https://www.facebook.com/p/Taylor-Handyman-Services-100083564672776/
+- assets/red-door.jpg (theirs)
+- assets/shutters-before.jpg, assets/shutters-after.jpg (theirs)
+- assets/ramp-during.jpg, assets/ramp-after.jpg (theirs; cropped, and the "during" photo perspective-aligned to the "after" for the slider)
+- assets/og.jpg: their red-door photo with their name set beside it
+No stock images. Toolbox icon drawn for this preview, based on the description of their black and white logo; it is not their logo file.
+Fonts: Rokkitt, Figtree, Patrick Hand (Google Fonts)

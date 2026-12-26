@@ -1,0 +1,2 @@
+All photos and the logo are Eagle Street Market's own, from http://www.eaglestmkt.com/index.html and http://www.eaglestmkt.com/photos.html. No stock images.
+Pegboard and checkered floor are drawn in CSS.

@@ -1,0 +1,9 @@
+All images come from the practice's own current site, https://www.kinderee.com/
+- assets/logo.png: home page logo, cropped
+- assets/waiting-room.jpg, storefront.jpg, chair.jpg, front-desk.jpg: gallery.html
+- assets/janice-lau.jpg, amanda-dewundarah.jpg, jesse-wright.jpg, sara-fikree.jpg, jacob-eisdorfer.jpg: doctors.html, cropped square
+- assets/dr-lau-newborn.jpg: feedingbreathingsleepspeech.html (embroidered "Dr Lau"; baby is wrapped and wearing eye shields)
+- assets/og.jpg: made from the logo and waiting-room photo
+- Shop-window frame, wall dots and travel icons: drawn in CSS/SVG for this page
+No stock images.
+Fonts: Grandstander, Figtree (Google Fonts, OFL).

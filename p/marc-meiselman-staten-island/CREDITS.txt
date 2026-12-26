@@ -1,0 +1,6 @@
+All photos are the practice's own, from http://www.imakesmiles.com/ (home and About Us pages). No stock images.
+building.jpg, desk.jpg, waiting.jpg, fireplace.jpg, chair.jpg: office photos (About Us)
+chairside.jpg, phone.jpg, scrubs.jpg, welcome.jpg: staff photos (About Us), no names given there, so none shown
+marc.jpg: portrait beside Dr. Meiselman's letter (home page)
+og.jpg: built from building.jpg
+Fonts: Hepta Slab, Instrument Sans (Google Fonts, OFL).

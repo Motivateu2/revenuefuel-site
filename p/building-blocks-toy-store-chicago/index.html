@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Building Blocks Toy Store · Toy store · Chicago, IL</title>
+<meta name="description" content="Two neighborhood toy stores in Chicago, in Lakeview and Wicker Park, with toys, books and products for kids and adults.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="format-detection" content="telephone=no">
+<meta property="og:title" content="Building Blocks Toy Store · Toy store · Chicago, IL">
+<meta property="og:description" content="Two neighborhood toy stores in Chicago, in Lakeview and Wicker Park, with toys, books and products for kids and adults.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/building-blocks-toy-store-chicago/">
+<meta property="og:image" content="https://revenuefuel.ai/p/building-blocks-toy-store-chicago/assets/og.jpg">
+<meta name="theme-color" content="#c8372d">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--red:#c8372d;--red2:#a32a22;--yel:#f6b52c;--navy:#1c3354;--grn:#1f7a4d;--blu:#2f7fc1;--pap:#fff9ec;--ink:#22293a;--mut:#5a6274}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 16.5px/1.58 "Nunito Sans",system-ui,sans-serif;color:var(--ink);background:var(--pap);overflow-x:hidden}
+img{display:block;max-width:100%}a{color:inherit}
+h1,h2,h3{font-family:"Lilita One",system-ui,sans-serif;font-weight:400;line-height:1.04;text-wrap:balance}
+.ribbon{background:var(--navy);color:#dfe7f3;font-size:12px;text-align:center;padding:7px 14px;text-wrap:balance}
+.w{max-width:1140px;margin:0 auto;padding:0 20px}
+header{background:var(--pap);position:sticky;top:0;z-index:20;box-shadow:0 1px 0 #eadfc4}
+header .w{display:flex;justify-content:space-between;align-items:center;height:70px}
+header img{height:54px;width:auto}
+header nav{display:none}
+.pill{background:var(--red);color:#fff;border-radius:12px;font-weight:800;text-decoration:none;padding:11px 18px;font-size:15px;box-shadow:0 4px 0 var(--red2)}
+.btn{display:block;text-align:center;border:0;font:800 17px/1.2 "Nunito Sans",sans-serif;border-radius:14px;padding:17px 22px;text-decoration:none;cursor:pointer}
+.b1{background:var(--yel);color:#2b1d00;box-shadow:0 5px 0 #c98a0b}.b2{background:#fff;color:var(--red);box-shadow:0 5px 0 #7e1d17}
+.hero{background:var(--red);color:#fff;background-image:linear-gradient(rgba(255,255,255,.09) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.09) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.09) 2px,transparent 2px);background-size:100% 26px,64px 52px,64px 52px;background-position:0 0,0 0,32px 26px}
+.hero:before{content:none}
+.hero .w{padding-top:26px;padding-bottom:40px;display:grid;gap:24px}
+.win{border:9px solid var(--yel);border-radius:6px;box-shadow:0 14px 34px rgba(60,8,4,.45);overflow:hidden;background:var(--yel)}
+.win img{width:100%;aspect-ratio:55/60;object-fit:cover;object-position:50% 20%}
+.txt{background:var(--red);box-shadow:0 0 26px 22px var(--red)}
+h1{font-size:clamp(45px,13.2vw,80px)}
+.txt p{font-size:18px;margin:12px 0 20px;max-width:34em}
+.cta{display:grid;gap:14px}
+.open{display:inline-flex;gap:9px;align-items:center;font-weight:800;font-size:14.5px;margin-top:18px;line-height:1.35}
+.dot{width:11px;height:11px;border-radius:50%;background:#ffd66b;flex:none}.dot.on{background:#7cf0a7}
+section{padding:54px 0}
+h2{font-size:clamp(35px,9.6vw,54px);color:var(--navy)}
+.lead{margin-top:10px;color:var(--mut);max-width:38em}
+.bday{background:var(--navy);color:#fff}.bday h2{color:var(--yel)}.bday .lead{color:#cbd6e6}
+.blocks{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:26px 0 22px}
+.bk{aspect-ratio:1;border:0;border-radius:10px;background:#f3e3c0;font:400 34px/1 "Lilita One",sans-serif;cursor:pointer;padding:0;position:relative;box-shadow:0 6px 0 #b99a5f;color:var(--c)}
+.bk:after{content:"";position:absolute;inset:7px;border:4px solid var(--c);border-radius:6px}
+.bk[aria-pressed=true]{background:var(--c);color:#fff;transform:translateY(5px) rotate(-3deg);box-shadow:0 1px 0 #b99a5f}.bk[aria-pressed=true]:after{border-color:rgba(255,255,255,.75)}
+.bk:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.pick{background:#fff;color:var(--ink);border-radius:16px;padding:22px}
+.pick h3{font-size:28px;color:var(--red)}.pick p{margin:8px 0 14px}
+.pick li{list-style:none;padding:11px 0 11px 30px;border-top:2px dashed #eadfc4;font-weight:700;position:relative;line-height:1.35}
+.pick li:before{content:"";position:absolute;left:3px;top:15px;width:14px;height:14px;border-radius:3px;background:var(--yel)}
+.pick li:nth-child(2):before{background:var(--grn)}.pick li:nth-child(3):before{background:var(--blu)}
+.more{display:inline-block;font-weight:800;color:var(--red);margin-top:12px;text-underline-offset:3px}
+.fav{display:grid;grid-template-columns:1fr 1fr;gap:22px 16px;margin-top:28px}
+.fav figure{min-width:0}.fav .ph{background:#fff;border-radius:16px;overflow:hidden;aspect-ratio:1;border:1px solid #efe4cb;display:grid;place-items:center}
+.fav img{width:100%;height:100%;object-fit:contain;padding:8px}.fav .full img{object-fit:cover;padding:0}
+.fav b{display:block;font-weight:800;line-height:1.25;margin-top:10px;font-size:15.5px}.fav span{font-size:13.5px;color:var(--mut)}
+.crew{background:var(--yel)}.crew h2{color:#3a2600}.crew .lead{color:#4d3a0d}
+.katie{margin-top:26px;background:#fff;border-radius:20px;overflow:hidden}
+.katie img{width:100%;aspect-ratio:1/1.12;object-fit:cover}.katie div{padding:20px 22px 24px}
+.crew h3{font-size:30px;color:var(--red)}
+.caps{display:grid;gap:14px;margin-top:16px}.caps div{background:#fff3d0;border-radius:16px;padding:18px 20px}
+[hidden]{display:none!important}
+.caps .pp{display:grid;grid-template-columns:96px 1fr;gap:16px;align-items:center;padding:14px}.caps .pp div{background:none;padding:0}.caps .pp img{width:96px;height:96px;border-radius:14px;object-fit:cover}
+.duo{display:grid;gap:14px;margin-top:20px}.duo img{border-radius:18px;width:100%;object-fit:cover}
+.duo img:first-child{aspect-ratio:663/426}.duo img:last-child{aspect-ratio:1.25}
+.vals{display:grid;gap:0;margin-top:22px}.vals p{border-top:2px solid #eadfc4;padding:15px 0;font-weight:700;font-size:17.5px;line-height:1.4}
+.stores{background:var(--grn);color:#fff}.stores h2{color:#fff}.stores .lead{color:#d5ecdf}
+.two{display:grid;gap:18px;margin-top:26px}.st{background:#fff;color:var(--ink);border-radius:18px;padding:22px}
+.st h3{font-size:32px;color:var(--grn)}.st dl{display:grid;grid-template-columns:auto 1fr;gap:7px 18px;margin:14px 0 6px}.st dd{text-align:right;font-weight:800}
+.st .n{font:400 27px/1.2 "Lilita One",sans-serif;color:var(--navy);margin-top:14px;display:block;text-decoration:none}
+.fine{font-size:14px;margin-top:16px;color:#d5ecdf}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.tags a{background:#fff;border:2px solid var(--navy);color:var(--navy);border-radius:10px;padding:9px 13px;font-weight:800;font-size:15px;text-decoration:none}
+.brands{margin-top:24px;color:var(--mut);font-weight:600}
+.end{background:var(--red);color:#fff;text-align:center}.end h2{color:#fff}.end p{margin:12px auto 22px;max-width:32em}.end .cta{max-width:380px;margin:0 auto}
+.end .soc{margin-top:26px;font-weight:700}.end .soc a{margin:0 8px}
+footer{background:var(--navy);color:#c3cfe0;text-align:center;padding:30px 20px 104px;font-size:14.5px}footer a{color:#fff}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--navy);padding:10px 14px;display:grid;grid-template-columns:1fr}
+.bar .btn{padding:14px;font-size:16px;box-shadow:none}
+dialog{margin:auto;border:0;border-radius:18px;padding:24px;width:min(420px,calc(100vw - 32px));color:var(--ink)}dialog::backdrop{background:rgba(20,30,50,.6)}
+dialog h3{color:var(--red);font-size:28px;margin-bottom:8px}dialog label{display:block;font-weight:700;font-size:14px;margin-top:12px}dialog input,dialog textarea{width:100%;font:16px "Nunito Sans",sans-serif;padding:11px;border:2px solid #e2d7bd;border-radius:10px;margin-top:4px}dialog .btn{width:100%;margin-top:16px}
+@media(min-width:860px){footer{padding-bottom:30px}.bar{display:none}header nav{display:flex;gap:26px;font-weight:800}header nav a{text-decoration:none}
+.hero .w{grid-template-columns:1.1fr .9fr;align-items:center;gap:54px;padding-top:44px;padding-bottom:56px}.win{order:2}.win img{aspect-ratio:55/54}.cta{display:flex;flex-wrap:wrap}.end .cta{justify-content:center;max-width:none}
+section{padding:84px 0}.blocks{grid-template-columns:repeat(6,1fr);margin:0}.pg{display:grid;grid-template-columns:1.2fr 1fr;gap:44px;margin-top:34px;align-items:start}
+.fav{grid-template-columns:repeat(4,1fr)}.crewg{display:grid;grid-template-columns:.85fr 1fr;gap:28px;align-items:start}.caps{margin-top:26px}.duo{grid-template-columns:1.55fr 1fr}.duo img{height:340px;aspect-ratio:auto!important}
+.two{grid-template-columns:1fr 1fr}.vals{grid-template-columns:1fr 1fr;column-gap:50px}}
+@media(prefers-reduced-motion:no-preference){.bk{transition:transform .15s,background .15s}}
+</style>
+<script src="/rf-track.js" defer></script>
+<script src="/rf-interest.js" defer></script>
+</head>
+<body>
+<div class="ribbon">Free preview built for Building Blocks Toy Store by Revenue Fuel · Not live yet</div>
+<header><div class="w"><img src="assets/logo.png" alt="Building Blocks Toy Store"><nav><a href="#age">Birthday picks</a><a href="#fav">Staff favorites</a><a href="#crew">The captains</a><a href="#stores">Stores &amp; hours</a></nav><a class="pill" href="tel:7735256200">Call</a></div></header>
+<div class="hero"><div class="w"><div class="win"><img src="assets/storefront.jpg" alt="The Building Blocks Toy Store front window, with a painted unicorn and flowers"></div>
+<div class="txt"><h1>We believe in the power of play.</h1><p>Two neighborhood toy stores in Chicago, Lakeview and Wicker Park, with well-curated toys, books and products for kids and adults.</p>
+<div class="cta"><a class="btn b1" href="tel:7735256200">Call 773-525-6200</a><a class="btn b2" href="#age">Find a birthday gift</a></div>
+<div class="open"><i class="dot"></i><span id="op">Open 7 days a week. Call to confirm holiday hours.</span></div></div></div></div>
+<section class="bday" id="age"><div class="w"><h2>How old is the birthday kid?</h2><p class="lead">Pick a block. You’ll see what our Birthday Ideas pages say about that age, and a few toys from the list.</p>
+<div class="pg"><div class="blocks"><button class="bk" style="--c:#c8372d" aria-pressed="false" aria-label="Age 1" data-a="1">1</button><button class="bk" style="--c:#2f7fc1" aria-pressed="false" aria-label="Age 2" data-a="2">2</button><button class="bk" style="--c:#1f7a4d" aria-pressed="true" aria-label="Age 3" data-a="3">3</button><button class="bk" style="--c:#b97700" aria-pressed="false" aria-label="Age 4" data-a="4">4</button><button class="bk" style="--c:#2f7fc1" aria-pressed="false" aria-label="Age 5" data-a="5">5</button><button class="bk" style="--c:#1f7a4d" aria-pressed="false" aria-label="Age 6" data-a="6">6</button><button class="bk" style="--c:#b97700" aria-pressed="false" aria-label="Age 7" data-a="7">7</button><button class="bk" style="--c:#c8372d" aria-pressed="false" aria-label="Age 8" data-a="8">8</button><button class="bk" style="--c:#1f7a4d" aria-pressed="false" aria-label="Age 9" data-a="9">9</button><button class="bk" style="--c:#b97700" aria-pressed="false" aria-label="Age 10" data-a="10">10</button><button class="bk" style="--c:#c8372d" aria-pressed="false" aria-label="Age 11" data-a="11">11</button><button class="bk" style="--c:#2f7fc1" aria-pressed="false" aria-label="Age 12" data-a="12">12</button></div><div class="pick" aria-live="polite"><h3 id="pt"></h3><p id="pp"></p><ul id="pl"></ul><a class="more" id="pm" href="https://www.buildingblockstoys.com/shop/26/birthday-ideas">See the whole list</a></div></div></div></section>
+<section id="fav"><div class="w"><h2>Staff favorites, all-time edition</h2><p class="lead">“These are our go-to gifts for kids we don’t know well because so many children enjoy them. Some are classics, some are cutting-edge, all are solid bets for good times.”</p>
+<div class="fav"><figure><div class="ph full"><img src="assets/playtab.jpg" alt="PlayTab board with tiles" loading="lazy"></div><b>PlayTab Empty Starter Board</b><span>Fat Brain Toys, ages 12m+</span></figure><figure><div class="ph"><img src="assets/squigz.jpg" alt="Squigz Starter Set" loading="lazy"></div><b>Squigz Starter Set</b><span>Fat Brain Toys</span></figure><figure><div class="ph"><img src="assets/hape.jpg" alt="Build Up & Away Blocks" loading="lazy"></div><b>Build Up &amp; Away Blocks</b><span>Hape, 100 wooden pieces</span></figure><figure><div class="ph"><img src="assets/goose.jpg" alt="Classic ABC Blocks" loading="lazy"></div><b>Classic ABC Blocks</b><span>Uncle Goose</span></figure><figure><div class="ph"><img src="assets/railcube.jpg" alt="Magnetic Monorail Starter Set" loading="lazy"></div><b>Magnetic Monorail Starter Set</b><span>Rail Cube</span></figure><figure><div class="ph full"><img src="assets/woobles.jpg" alt="Beginner Crochet Kits" loading="lazy"></div><b>Beginner Crochet Kits</b><span>The Woobles</span></figure><figure><div class="ph"><img src="assets/corolle.jpg" alt="Bébé Calin Baby Doll" loading="lazy"></div><b>Bébé Calin Baby Doll</b><span>Corolle, unicorn onesie</span></figure><figure><div class="ph full"><img src="assets/spirograph.jpg" alt="Spirograph Deluxe Kit" loading="lazy"></div><b>Spirograph Deluxe Kit</b><span></span></figure></div><a class="more" href="https://www.buildingblockstoys.com/shop/59/all-time-staff-favorites">See all the staff favorites</a><p class="lead" style="font-size:15px">Call the store to check what’s on the shelf today.</p></div></section>
+<section class="crew" id="crew"><div class="w"><h2>Meet the captains</h2><p class="lead">Who’s driving this thing!?</p><div class="crewg"><div class="katie"><img src="assets/katie.jpg" alt="Katie in her red Building Blocks apron, holding a giant toy slice of pizza" loading="lazy"><div><h3>Katie</h3><p>When she isn’t being the Director of Fun, she is definitely the fastest pricer in the wild, wild Midwest!</p></div></div>
+<div class="caps"><div class="pp"><img src="assets/cassandra.jpg" width="240" height="240" alt="Cassandra hugging two plush bunnies" loading="lazy"><div><h3>Cassandra</h3><p>Certified play expert since 2008, tries to be the Chief Inspiration Officer on the daily!</p></div></div><div class="pp"><img src="assets/katherine.jpg" width="240" height="240" alt="Katherine in a Darth Vader helmet under the Building Blocks sign" loading="lazy"><div><h3>Katherine</h3><p>The Sith leader of Sales, the captain of the ship, the wizard of lightbulb moments, the marketing rockstar.</p></div></div><div class="pp"><img src="assets/simone.jpg" width="240" height="240" alt="Simone holding up a toy sword" loading="lazy"><div><h3>Simone</h3><p>Those beautiful window displays? You can bet our in-house Creativity Analyst had her hand in it!</p></div></div><div><h3>Suzy</h3><p>The overall Retail Jedi of Wicker Park. We like to call her Queen of Inventory!</p></div></div></div>
+<div class="duo"><img src="assets/team-goggles.jpg" alt="Building Blocks staff in yellow shirts, blue overalls and goggles outside the store" loading="lazy"><img src="assets/team-snow.jpg" alt="Building Blocks staff playing with sleds and a toy shovel on a snowy sidewalk" loading="lazy"></div></div></section>
+<section><div class="w"><h2>What we stand on</h2><p class="lead">Our purpose is to empower adults and children through play. A few of our core values:</p><div class="vals"><p>All children deserve access to play-rich toys.</p><p>Children learn and grow in a positive way when they have access to play.</p><p>We support our local community.</p><p>Because we know the value of shopping local, we shop local when it is feasible.</p></div></div></section>
+<section class="stores" id="stores"><div class="w"><h2>Two stores, same hours</h2><p class="lead">“We are small, but we are mighty so call us for your needs.”</p><div class="two"><div class="st"><h3>Lakeview</h3><dl><dt>Monday to Friday</dt><dd>10am to 6pm</dd><dt>Saturday</dt><dd>9:30am to 6pm</dd><dt>Sunday</dt><dd>9:30am to 5pm</dd></dl><a class="n" href="tel:7735256200">773-525-6200</a></div><div class="st"><h3>Wicker Park</h3><dl><dt>Monday to Friday</dt><dd>10am to 6pm</dd><dt>Saturday</dt><dd>9:30am to 6pm</dd><dt>Sunday</dt><dd>9:30am to 5pm</dd></dl><span class="n">773-235-1888</span></div></div><p class="fine">Hours are subject to change. Call to confirm holiday hours.</p></div></section>
+<section><div class="w"><h2>Wander the aisles</h2><p class="lead">Browse the online shop by category, then call or come in. Gift wrapping is free.</p><div class="tags"><a href="https://www.buildingblockstoys.com/shop/3/arts-crafts">Arts &amp; Crafts</a><a href="https://www.buildingblockstoys.com/shop/4/books">Books</a><a href="https://www.buildingblockstoys.com/shop/47/bruder-trucks">Bruder Trucks</a><a href="https://www.buildingblockstoys.com/shop/46/calico-critters">Calico Critters</a><a href="https://www.buildingblockstoys.com/shop/1/cars-trains-vehicles">Cars, Trains &amp; Vehicles</a><a href="https://www.buildingblockstoys.com/shop/62/chicago-authors">Chicago Authors</a><a href="https://www.buildingblockstoys.com/shop/5/construction">Construction</a><a href="https://www.buildingblockstoys.com/shop/64/dress-up">Dress Up</a><a href="https://www.buildingblockstoys.com/shop/8/games">Games</a><a href="https://www.buildingblockstoys.com/shop/49/made-in-the-usa">Made in the USA</a><a href="https://www.buildingblockstoys.com/shop/14/musical-toys">Musical Toys</a><a href="https://www.buildingblockstoys.com/shop/2/puppets-plush">Puppets &amp; Plush</a><a href="https://www.buildingblockstoys.com/shop/17/puzzles-brain-teasers">Puzzles &amp; Brain Teasers</a><a href="https://www.buildingblockstoys.com/shop/15/science-nature">Science &amp; Nature</a><a href="https://www.buildingblockstoys.com/shop/51/toys-for-children-with-special-needs">Toys for Children with Special Needs</a></div><p class="brands">Brands on the shop list include Brio, Bruder, Epoch, Corolle, Crazy Aaron’s Putty, eeBoo, Hape, LEGO, Melissa &amp; Doug, Ravensburger, Schylling, Thames &amp; Kosmos, ThinkFun and Tonies.</p></div></section>
+<section class="end"><div class="w"><h2>Not sure what to get?</h2><p>“We can serve you faster and better by phone or in person.” Tell us who it’s for and we’ll help you pick.</p><div class="cta"><a class="btn b1" href="tel:7735256200">Call 773-525-6200</a><button class="btn b2" data-d>Ask for a gift idea</button></div><p class="soc"><a href="mailto:toys2@buildingblockstoys.com">toys2@buildingblockstoys.com</a><br><a href="https://www.facebook.com/bbtoystore">Facebook</a></p></div></section>
+<footer>Building Blocks Toy Store · Lakeview and Wicker Park, Chicago<br><br><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></footer>
+<div class="bar"><a class="btn b1" href="tel:7735256200">Call 773-525-6200</a></div>
+<dialog id="d"><form method="dialog"><h3>Ask for a gift idea</h3><label>Your name<input></label><label>Who is the gift for?<textarea rows="3" id="who"></textarea></label><p id="dn" role="status" hidden><b>This is a preview, so nothing was sent.</b> On the live site this goes straight to the store.</p><button class="btn b1" type="button" id="sd">Send</button><button class="btn b2" value="close">Close</button></form></dialog>
+<script>
+const A={"1": ["27/youre-one-year-old", "“Babies are like little scientists, constantly exploring the world around them.”", ["Custom Wooden Name Train", "Dynamite Daisy Push Along Truck by Wow Toys", "Blinkity Bot Light Up Busy Board"]], "2": ["28/youre-two", "“Any toy which encourages active play” is their pick at two, when children “want to examine” everything.", ["BRIO Classic Figure 8 Set", "BRUDER Roadmax Dump Truck", "Uncle Goose Portuguese Language Blocks"]], "3": ["29/three-thats-big", "“At this age children engage in play that stimulates creativity.”", ["BRIO Farm Train", "Corolle Bébé Calin Maria", "BRIO Viaduct Bridge"]], "4": ["30/your-fourth-birthday", "Costumes, child-size kitchen toys, toolboxes and doctor kits are “wonderful props” for imaginary play.", ["BRIO Metro Railway Set", "MACK Granite Snow Plow", "Constance Ballerina Corolle Doll"]], "5": ["31/happy-fifth", "“This is a good age to introduce scientific and natural materials like magnets, magnifying glasses and simple science kits.”", ["BRIO Lumber Truck", "BRIO Remote Control Engine", "Brio Signal Station"]], "6": ["32/someone-is-six", "Six-year-olds “can be very curious and eager to learn.” Music, dance, art and writing all fit.", ["8-in-1 Solar Robot STEM Kit", "Aqua Maze Twist", "Brio Labyrinth Game"]], "7": ["33/seven", "“Kids love to get together to build forts or play houses.”", ["Calico Critters Family Cruising Car", "Build-A-Bubble", "Brio Mechanical Switches"]], "8": ["34/eight", "“Math manipulatives, science kits, and strategy games help with expanding attention spans.”", ["Big Boggle", "Cat Crimes", "Creative Artist Suitcase Art Set"]], "9": ["35/nine", "Board games, making things and sports “keep 9-year-olds learning through play.”", ["Dragonwood dice game", "Flippin’ Rings Toss Game", "Friendship bracelet maker"]], "10": ["36/ten", "“This is a good time to try more-involved craft or science projects.”", ["Catan", "Crystal Growing STEM Science Kit", "Doink it Darts Magnetic Dart Board"]], "11": ["37/eleven", "“Playful and talkative, 11-year-olds are active both in pursuing complicated projects with their friends and in their own pursuits.”", ["Forbidden Island Tin", "Heishi Beads Bracelet Case", "Cat Stax The Purrfect Puzzle"]], "12": ["38/twelve", "“Far from leaving play behind, 12 is an age where pre-teens sharpen the skills they’ve gained through play.”", ["Forbidden Desert", "Herd Mentality party game", "Robotic Dragon Bank Kit"]]},$=s=>document.querySelector(s),names=['','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve'];let cur=3;
+function show(n){cur=n;const a=A[n];$('#pt').textContent='Turning '+names[n];$('#pp').textContent=a[1];$('#pl').innerHTML='';a[2].forEach(t=>{const l=document.createElement('li');l.textContent=t;$('#pl').append(l)});$('#pm').href='https://www.buildingblockstoys.com/shop/'+a[0];document.querySelectorAll('.bk').forEach(b=>b.setAttribute('aria-pressed',b.dataset.a==n))}
+document.querySelectorAll('.bk').forEach(b=>b.onclick=()=>show(+b.dataset.a));show(3);
+document.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{$('#who').value='A '+cur+'-year-old';$('#dn').hidden=true;$('#sd').hidden=false;$('#d').showModal()});
+const sent=()=>{$('#dn').hidden=false;$('#sd').hidden=true};$('#sd').onclick=sent;$('#d').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.tagName==='INPUT'){e.preventDefault();sent()}});
+(()=>{const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date()),g=t=>p.find(x=>x.type==t).value,d=g('weekday'),m=(+g('hour')%24)*60+ +g('minute'),h=d=='Sun'?[570,1020,'9:30am','5pm']:d=='Sat'?[570,1080,'9:30am','6pm']:[600,1080,'10am','6pm'],o=m>=h[0]&&m<h[1];
+$('.dot').classList.toggle('on',o);$('#op').textContent=(o?'Open now, until '+h[3]:'Closed now. Regular hours today: '+h[2]+' to '+h[3])+'. Call to confirm holiday hours.'})();
+</script>
+</body></html>

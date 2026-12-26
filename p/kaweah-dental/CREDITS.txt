@@ -1,0 +1,6 @@
+- assets/sign.jpg, lobby.jpg, chair.jpg: three frames of the animated picture on the practice's own home page, https://kaweahdental.com/images/animated.gif (280x196 original, enlarged to 810 px and shown small)
+- assets/pebbles.jpg: stone texture generated for this page
+- assets/og.jpg: made from this page
+- Brass-letter sign, flowers, vases and skylight: drawn in CSS/SVG for this page, after the real wall in their lobby and the gerbera in their banner
+No stock images. Their site's stock photos (smile, child exam, family) were not used.
+Fonts: Cinzel, Libre Caslon Text, Source Sans 3 (Google Fonts, OFL).

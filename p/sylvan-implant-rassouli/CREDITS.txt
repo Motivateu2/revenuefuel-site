@@ -1,0 +1,4 @@
+assets/dr-rassouli.jpg: the practice's own photo, https://www.sylvanimplant.com/rassouli/
+assets/og.jpg: made from that photo.
+Implant drawing, apple and diamond mark: drawn in SVG for this page (the diamond follows their logo). No stock photos.
+Fonts: Literata, Hanken Grotesk (Google Fonts, OFL).

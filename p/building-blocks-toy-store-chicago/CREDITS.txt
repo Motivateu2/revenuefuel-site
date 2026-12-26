@@ -1,0 +1,8 @@
+All photos are from Building Blocks Toy Store's own website (buildingblockstoys.com):
+storefront.jpg /images/banners/storefront.png
+katie.jpg /images/stories/katie 3.jpg (shown under "Hi, I'm Katie!")
+cassandra.jpg, katherine.jpg, simone.jpg: photos shown under each name on /read/90/meet-the-captains
+team-goggles.jpg, team-snow.jpg: cropped from their "Join our team" banner (door number blurred)
+logo.png /templates/images/logo.png
+playtab, squigz, hape, goose, railcube, woobles, corolle, spirograph: product photos on their All Time Staff Favorites list
+No stock images. Fonts: Lilita One, Nunito Sans (Google Fonts).

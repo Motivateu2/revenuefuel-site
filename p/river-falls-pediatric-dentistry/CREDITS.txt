@@ -1,0 +1,8 @@
+All photos are the practice's own, from http://www.rfpd4kids.com/
+team.jpg            /meet-staff.php (staff-photo.jpg)
+dr-chana.jpg, dr-lee.jpg   /meet-doctors.php
+arellano, crookshanks, stewart, pulley, jackman, hayes, nava, santana, smith, kazadaev .jpg   /meet-staff.php (cropped)
+logo.png            their logo, home page
+og.jpg              made from their logo and team photo
+Waterfall bars and foam: drawn in code after the falls in their logo. No stock images.
+Fonts: Fredoka, Mulish (Google Fonts, OFL)

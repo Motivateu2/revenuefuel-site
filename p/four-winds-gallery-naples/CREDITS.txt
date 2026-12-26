@@ -1,0 +1,5 @@
+All images are from the gallery's own website, https://fourwindsnaples.com. No stock images.
+Pieces (rug, vase, cuff, bag, lucas, maria, tlingit, ring, lucario, salish): product photos in /images/products/detail/.
+Artist portraits (p-*.jpg): /images/categories/ shown on /Artist.aspx (150 px originals; the live site would need larger ones).
+logo.png: site header, border trimmed. og.jpg built from rug.jpg and the logo.
+Fonts: Red Hat Display, Red Hat Text (Google Fonts, OFL).

@@ -1,0 +1,5 @@
+tarters.jpg: crop of about-1.jpg, their About page (http://www.chabertofgretna.com/about-us.html)
+jordan-tarter.jpg, evan-tarter.jpg: their About page
+logo.jpg: their logo, http://www.chabertofgretna.com/img/chabert-gretna.jpg (web address and phone line cropped off)
+og.jpg: made from tarters.jpg
+Umbrella drawing: made for this page. No stock photos. Font: Archivo (Google Fonts)

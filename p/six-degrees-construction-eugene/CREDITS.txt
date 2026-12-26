@@ -1,0 +1,7 @@
+Six Degrees Construction preview: image credits
+All photos are the business's own, from https://sixdegreesconstruction.com/portfolio/ project pages. No stock images.
+- hero, river-road, og: River Road House; urban-farm: Fairmount Urban Farm; fairmount: Fairmount House; marcola: Marcola House; fern-ridge: Fern Ridge House; mckenzie-view: McKenzie View House; eugene: Eugene House; timberidge: Timberidge Home
+- rick.jpg: https://sixdegreesconstruction.com/crew
+- logo.jpg: their site icon (6D logo)
+Not used: certification and trade-group logos.
+Fonts: Red Hat Display, Red Hat Text (Google Fonts, OFL).

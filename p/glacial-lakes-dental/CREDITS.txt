@@ -1,0 +1,8 @@
+Glacial Lakes Dental preview: image credits
+- assets/dr-iverson.jpg: Dr. John Iverson, from https://glaciallakesdental.com/ (Dr.Iverson-404x559-1.jpg). Theirs.
+- assets/office-sign.jpg: the office sign, from https://glaciallakesdental.com/contact-us/ (EXTSIGN.jpg). Theirs.
+- assets/logo.png: practice logo, from https://glaciallakesdental.com/ (GlacialLakesDental.png), trimmed.
+- assets/og.jpg: crop of this preview's desktop hero.
+- Trees and lake: drawn in SVG for this preview. No stock photos.
+Not used: stock photos on their site (lake, forest, family, smile models).
+Fonts: Jost, Source Sans 3 (Google Fonts, OFL).

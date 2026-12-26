@@ -1,0 +1,10 @@
+All photos are the business's own, from its Facebook Page:
+https://www.facebook.com/p/Furry-Friends-Mobile-Dog-Grooming-61575849531767/
+assets/trailer.jpg   their trailer and truck
+assets/logo.jpg      their logo, cropped from the trailer photo
+assets/sophie.jpg    groomed dog, their caption "Sophie"
+assets/owners.jpg    the people behind Furry Friends
+assets/giraffes.jpg  costume photo, side bars cropped off, licence plate blurred
+assets/og.jpg        share image made from trailer.jpg
+Service icons, paw prints and bone: drawn for this page (SVG). No stock photos.
+Fonts: Grandstander, Figtree (Google Fonts, Open Font License)

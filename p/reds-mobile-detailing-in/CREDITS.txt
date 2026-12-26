@@ -1,0 +1,10 @@
+All photos are the business's own, saved from https://www.facebook.com/redsmobiledetailing/ . No stock images are used.
+chopper-after.jpg          Red's Facebook Page (hero, bike section)
+chopper-foam.jpg           Red's Facebook Page (bike section)
+truck-interior-before.jpg  Red's Facebook Page (slider)
+truck-interior-after.jpg   Red's Facebook Page (slider)
+utv-before.jpg             Red's Facebook Page (side-by-side section)
+utv-after.jpg              Red's Facebook Page (side-by-side section)
+og.jpg                     Made for this preview from chopper-after.jpg
+Town map: drawn in code from approximate town coordinates and a simplified outline.
+Fonts: Anybody, Hanken Grotesk (Google Fonts)

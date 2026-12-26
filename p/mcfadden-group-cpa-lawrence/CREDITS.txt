@@ -1,0 +1,6 @@
+All images come from the firm's own site; no stock is used.
+assets/brenda.jpg, emily.jpg, roseann.jpg: staff portraits, http://www.cpamcfadden.com/about-us/ (resized and cropped)
+assets/door.jpg, adder.jpg, lamps.jpg, lantern.jpg: cropped from the home page banner, http://www.cpamcfadden.com/images/homeimage.png
+assets/logo.png: cropped from the header image on http://www.cpamcfadden.com/
+assets/og.jpg: made from brenda.jpg
+Fonts: Newsreader, Instrument Sans (Google Fonts, open licence).

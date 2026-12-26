@@ -1,0 +1,5 @@
+assets/welcome.jpg  Photo on the iTrade Inc home page, https://itradeincs.com/ ("images/Picture 061.jpg", 144x93). Their page does not name the person, so neither do we. Cropped square, shown small.
+assets/og.jpg       Made for this preview (type and drawn line only)
+Line map            Drawn in CSS for this preview. Not affiliated with any transit agency; no transit logos or route symbols used.
+Fonts               Archivo, Albert Sans (Google Fonts, OFL)
+Stock photos        None. Their header collage and handshake stock photo were not used.

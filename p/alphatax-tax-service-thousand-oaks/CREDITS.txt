@@ -1,0 +1,8 @@
+AlphaTax Tax Service preview: image credits
+All photos come from the firm's own site, http://www.alphataxusa.com/ (home page). No stock images were added.
+- assets/ocean.jpg: bannerpic_oceanw.jpg, their "Relax with AlphaTax" banner (rock, seabirds, windsurfer). Mood image only; the site does not say who took it or where.
+- assets/storefront.jpg: storefront1w700new.jpg, cropped to leave out the unit number, and narrowed because the copy on their site is stretched sideways.
+- assets/wayne.jpg: waynecpa_pic.jpg, Wayne W. Smith, C.P.A.
+- assets/og.jpg: built from ocean.jpg and wayne.jpg.
+- The tide chart and sailboat are drawn in code.
+Fonts: Solway, Albert Sans (Google Fonts, OFL).

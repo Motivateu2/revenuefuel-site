@@ -1,0 +1,4 @@
+assets/og.jpg   Made for this preview (type and ruled lines only)
+Ledger pad, bars and rules drawn in CSS for this preview
+Fonts           Zilla Slab, Libre Franklin (Google Fonts, OFL)
+Photos          None. Their site has no photos of the partners or office. Its one large photo is a Fotolia stock image and was not used.

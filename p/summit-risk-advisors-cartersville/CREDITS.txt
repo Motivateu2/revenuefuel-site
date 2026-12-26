@@ -1,0 +1,6 @@
+Summit Risk Advisors preview: image credits
+- assets/logo.png: the agency's own logo, https://www.summitriskadvisors.com/ (summit_risk_advisors_logo.png), trimmed.
+- assets/contours.svg: an original contour map drawn in code for this page. It is not a map of a real place.
+- assets/og.jpg: built from the logo and contour map.
+No photos are used. Their site has no staff or office photos, only a banner of stock pictures, which was left out.
+Fonts: Vollkorn, Overpass (Google Fonts, OFL).

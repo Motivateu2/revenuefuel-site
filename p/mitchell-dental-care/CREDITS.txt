@@ -1,0 +1,11 @@
+Mitchell Dental Care preview: image credits
+All photos are the practice's own, from https://www.mitchelldentalcare.com/ (none are stock).
+- assets/dr-mitchell.jpg: Meet Dr. Mitchell page.
+- assets/child.jpg, teen.jpg, senior.jpg: home page.
+- assets/jenny.jpg, jessie.jpg, kelly.jpg, emily.jpg, linda.jpg: Meet Our Staff page (resized; Emily's cropped).
+- assets/veneers-before/after.jpg, crowns-before/after.jpg: cropped from the practice's Before & After Pictures page ("Veneers and Whitening", "Ceramic Crowns").
+- assets/building.jpg: Handicap Accessible page.
+- assets/og.jpg: built from dr-mitchell.jpg (1200x630).
+- Shell and wave drawings: SVG drawn for this preview, after the shell in the practice logo.
+Not used: Rachel's photo and bio (hidden in the page code, so no longer shown), the older unnamed group photo with a What's Up? Media badge, and the small menu pictures (they look like stock).
+Fonts: Young Serif, Hanken Grotesk (Google Fonts, OFL).

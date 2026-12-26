@@ -1,0 +1,7 @@
+Altavista Dental preview: image credits
+- assets/fields.jpg: Dr. Julian Fields, from http://www.virginiacrowns.com/virginia-dentist-meet-the-team.html (green border cropped)
+- assets/office.jpg: the office building, from http://www.virginiacrowns.com/virginia-dentist-contact-us.html (border cropped)
+- assets/og.jpg: made from fields.jpg
+- Turning crown in the hero: original wireframe drawn in code for this preview. Not a scan or a patient's tooth.
+No stock photos. The stock family photo on their current home page was not used.
+Fonts: Red Hat Display, Red Hat Text (Google Fonts, OFL).

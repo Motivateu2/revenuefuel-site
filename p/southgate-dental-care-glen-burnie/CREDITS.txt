@@ -1,0 +1,5 @@
+assets/dr-huang.jpg      Their own photo, https://www.southgatedental.com/dr-eugene-huang.html
+assets/drreveley.jpg     Their own photo, https://www.southgatedental.com/dr-shannon-reveley.html
+assets/dr-eisenberg.jpg  Their own photo, https://www.southgatedental.com/dr-mark-eisenberg.html
+assets/og.jpg            Made from this preview's own first screen.
+Lake scene drawn for this page (SVG). No stock photos. Fonts: Gabarito, Nunito Sans (Google Fonts, OFL).

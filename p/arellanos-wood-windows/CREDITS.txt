@@ -1,0 +1,6 @@
+Every photo is from arellanoswoodwindows.com (hosted at nebula.wsimg.com; first 8 characters of the file id given).
+curve.jpg 1b1d60ff (home page background) / street.jpg ebcec9c6 (home) / logo.jpg 349989c9 (home)
+open.jpg 906ca548, done.jpg d62cdc81, bay-day.jpg 91cbe47b (projects, set 2)
+sunny-dusk.jpg c555e472, sunny-in.jpg 245ca2ff, sunny-day.jpg d0890601 (projects, set 3)
+arch-in.jpg 2c5f65ad, arch-out.jpg ce6f7dfe (projects, set 1)
+og.jpg: made from curve.jpg and logo.jpg. No stock images. The window sketch is drawn in code.

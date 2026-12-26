@@ -1,0 +1,4 @@
+All images are the shop's own. No stock images.
+storefront.jpg, logo.jpg, necklace.jpg: their Square Online store, https://vivid-boutique.square.site (necklace is a product photo there).
+bags, soap, apron, sign, scarves, cards, decanter, owl, jar, damask: cropped from the photo collage in the header of https://www.vividdecatur.com/home.html
+og.jpg: built from storefront.jpg and logo.jpg. Fonts: Josefin Sans, Figtree (Google Fonts, OFL).

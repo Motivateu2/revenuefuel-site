@@ -1,0 +1,10 @@
+All photos are JDS Hauling & Junk Removal LLC's own, from its Facebook Page:
+https://www.facebook.com/people/JDS-Hauling-Junk-Removal-LLC/61560254257608/
+No stock photos.
+barn-before.jpg, barn-after.jpg: cropped, licence plate blurred; the after photo was rotated/scaled slightly so both line up in the slider.
+trailer-loaded.jpg: licence plate blurred.
+yard-before.jpg, yard-loaded.jpg, yard-after.jpg: cropped so another business's name on a food trailer is not shown.
+cabinets.jpg, bags.jpg, garage.jpg: cropped.
+og.jpg: barn-before.jpg with the business name.
+Trailer and item drawings, tailgate sign: drawn for this page in SVG/CSS.
+Fonts: Saira, Figtree (Google Fonts).

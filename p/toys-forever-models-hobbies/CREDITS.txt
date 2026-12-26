@@ -1,0 +1,8 @@
+All images are from the business's own website, toysforeverhobbies.com. No stock images were added.
+trucks.jpg: Bruder toys photo (a neighbour's door number was softened)
+sign.jpg: street sign photo
+airboat.jpg: Cajun Commander photo (may be a maker's product photo)
+kite.jpg: Box Delta Kite photo
+logo.png: their navbar logo
+og.jpg: composed from trucks.jpg
+Kit icons: drawn in code (SVG). Fonts: Barlow, Barlow Condensed (Google Fonts)

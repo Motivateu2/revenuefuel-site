@@ -1,0 +1,7 @@
+All images are from the business's own website, tenfinejewelry.com. No stock images were added.
+hero.jpg and logo.png: cropped from their 2016-17 mailer (/email/images/2016_01.jpg), hero enlarged 2x
+garnet.jpg, tanzanite.jpg: cropped from the home page banner
+matthew.jpg: about_hoffmann.gif on the About page (247x160, enlarged 2x). The photo has no caption; the file name and page are about him.
+gem*, per*, fos*, gen* .jpg: their catalog photos, cropped square and enlarged up to about 2x
+og.jpg: composed from hero.jpg
+Ammonite line art: drawn in code (SVG). Fonts: Marcellus, Karla (Google Fonts)

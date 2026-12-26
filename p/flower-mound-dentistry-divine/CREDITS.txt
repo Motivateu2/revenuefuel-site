@@ -1,0 +1,5 @@
+dr-mcclellan.jpg: portrait from their own doctor page (223x230 original, cropped and enlarged 2x)
+logo.png: their own logo, from the home page sidebar
+og.jpg: composed from the portrait
+Lotus: drawn in code (SVG). No stock photos used. The families in their site banners look like stock and were not used.
+Fonts: Young Serif, Nunito Sans (Google Fonts)

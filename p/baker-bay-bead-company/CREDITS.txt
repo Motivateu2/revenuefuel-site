@@ -1,0 +1,7 @@
+All images are from the business's own website, bakerbay.com. No stock images were added.
+logo.png: images/logo.gif
+wheel.jpg: images/color_box.jpg (home page)
+store.jpg: UserFiles/DSCN4341(1).jpg (store tour article)
+all bead, trade bead, metal, tool and book photos: /products/ category photos from online.cfm and trade_beads.cfm
+og.jpg: composed from wheel.jpg
+Fonts: Caprasimo, Figtree (Google Fonts)

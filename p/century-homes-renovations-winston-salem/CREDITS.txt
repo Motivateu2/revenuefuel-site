@@ -1,0 +1,8 @@
+All images are from the business's own website, resized.
+logo.png, house.png: theme header graphics on buildcentury.com (background removed)
+matt.jpg: about_img2.jpg on https://buildcentury.com/about/ (beside "About the Owner")
+kitchen.jpg: Sherwood-Forest-Kitchen-Remodeling-After.jpg on https://buildcentury.com/about/
+vanity.jpg: Bath-Remodel-Winston-Salem.jpg on https://buildcentury.com/our-advantage/
+shower.jpg: Bathroom-Remodel-Shower2.jpg on https://buildcentury.com/our-process/
+basement.jpg: Bathroom-Remodel-Basement1.jpg on https://buildcentury.com/our-process/during-renovation/
+og.jpg: made from kitchen.jpg. No stock images. Fonts: Archivo, Figtree (Google Fonts).

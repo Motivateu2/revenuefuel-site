@@ -1,0 +1,5 @@
+All images are R.H. Nicholson & Company's own, from rhnicholson.com:
+logo.png: site header logo
+nancy, roger, aida, brian, george, allison, eli, allison-vallejo .jpg: staff photos beside each name on /ourstaff.htm, cropped
+og.jpg: those photos and the logo
+No stock images (their stock banner photos are not used). Fonts: Red Hat Display, Red Hat Text (Google Fonts, OFL).

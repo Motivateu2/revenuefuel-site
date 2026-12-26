@@ -1,0 +1,7 @@
+Pella Tax Service preview: image credits
+All photos and the logo are the business's own, from http://www.pellataxservice.com/. No stock images.
+- assets/storefront.jpg: home page storefront photo, enlarged. The house number on the door glass was painted out (no street address on previews).
+- assets/craig.jpg: portrait on the About page, enlarged. The page has no caption under it; the page is about owner Craig Van Vark.
+- assets/logo.png: their logo, recoloured to dark ink on a transparent background.
+- assets/og.jpg: made from the storefront photo and logo.
+Windmill: drawn in code for this page. Fonts: Hepta Slab, Figtree (Google Fonts, OFL).

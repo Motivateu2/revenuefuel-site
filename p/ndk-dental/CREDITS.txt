@@ -1,0 +1,6 @@
+All photos are from the practice's own site, ndkdental.com. No stock images are used.
+team.jpg - staff photo, https://ndkdental.com/7.html (500px original, shown up to ~560px wide)
+dr-nic.jpg, dr-barry.jpg - headshots, https://ndkdental.com/the_doctor.html
+room-castle.jpg, room-venice.jpg, waiting.jpg - office photos, https://ndkdental.com/the_office.html
+og.jpg - made from team.jpg
+Fonts: Bricolage Grotesque, Figtree (Google Fonts)

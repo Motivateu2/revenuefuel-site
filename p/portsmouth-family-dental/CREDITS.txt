@@ -1,0 +1,7 @@
+Portsmouth Family Dental preview: image credits
+- assets/sign.jpg: the practice's own photo of its sign, from the home page slideshow and About Us page of https://www.portsmouthfamilydental.com/ (lightly brightened).
+- assets/ri-monthly.jpg: the Rhode Island Monthly Top Dentists badge exactly as the practice shows it on its home page.
+- assets/og.jpg: built from sign.jpg (1200x630).
+- Toothbrush, tooth-grid and logo drawings: SVG drawn for this preview, based on the sign.
+No stock photos used. Not used: two CEREC product images (manufacturer pictures) and the clip-art toothbrush rack.
+Fonts: Marcellus, Figtree (Google Fonts, OFL).

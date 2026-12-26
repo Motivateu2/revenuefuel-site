@@ -1,0 +1,7 @@
+Art Dental Centre preview: image credits
+- assets/huynh.jpg: Dr. Loc Q. Huynh, from https://artdentalcentre.com/our-doctor.html
+- assets/case*-before.jpg and case*-after.jpg: the practice's own patient before-and-after photos (cases 2, 5, 10, 20, 24, 30), from https://artdentalcentre.com/smile.html (smile-gall/ folder). Resized only; Dr. Huynh's name marks kept.
+- Tooth sketch in the hero: original vector drawing made for this preview. Not his artwork.
+- assets/og.jpg: made from huynh.jpg and the sketch.
+No stock photos. The stock couples and families on the current home page were not used.
+Fonts: Syne, Instrument Sans (Google Fonts, OFL).

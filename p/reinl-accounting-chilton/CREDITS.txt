@@ -1,0 +1,7 @@
+Reinl Accounting preview: image credits
+All images are the firm's own, from http://www.reinlaccounting.com/. No stock images.
+- assets/office.jpg: the firm's building artwork from the home page, cropped to the photo part and enlarged. The street address on the wall sign was painted out (no street address on previews). The lime curve is redrawn in code over theirs.
+- assets/mark.png: their logo mark, taken from the site header and cleaned up.
+- assets/natp.png, assets/qb.jpg: membership logos shown on their Firm Profile page.
+- assets/og.jpg: made from office.jpg and the logo mark.
+Fonts: Red Hat Display, Red Hat Text (Google Fonts, OFL).

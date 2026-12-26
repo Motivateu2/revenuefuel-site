@@ -1,0 +1,6 @@
+University Dental preview: image credits
+- assets/dentists.jpg: the practice's own photo, captioned "Dr. Angela Niknam & Dr. Ashish Naik" on http://www.keeproundrocksmiling.com/ (scan dust lightly cleaned, nothing else changed).
+- assets/logo.png: the practice's logo from the same site.
+- assets/og.jpg: built from the photo and logo (1200x630).
+No stock photos used. The smiling models in the old site's banners are template stock and were left out.
+Fonts: Bricolage Grotesque, Instrument Sans (Google Fonts, OFL).

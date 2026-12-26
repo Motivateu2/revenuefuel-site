@@ -1,0 +1,4 @@
+assets/building.jpg: their own photo, https://wozins.com/ (building-2.jpg). House number painted out; cropped.
+assets/sign.jpg: their own photo, https://wozins.com/ (pic-7_2_.jpg), cropped.
+assets/og.jpg: made from building.jpg.
+Icons drawn for this page. Fonts: Archivo (Google Fonts, OFL). No stock images.

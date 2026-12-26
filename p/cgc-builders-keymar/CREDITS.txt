@@ -1,0 +1,9 @@
+All photos are CGC Builders' own, from www.cgcbuilders.net. No stock images.
+bethesda-1/2/3.jpg: jobs/full IMG_2954, IMG_6454, IMG_0594 (2) (project.php?id=47)
+kensington-before/after.jpg: IMG_7280, IMG_2799 (project.php?id=50). House number and licence plate blurred.
+clarksville-before/after.jpg: DIRMEYER BEFORE5, Dirmeyer after (project.php?id=21)
+scaggs-before/after.jpg: before text, Scaggs complete (project.php?id=15)
+k1/k2/k3.jpg: beforepic_lg, planshotLG, afterpic_lg (design/build page)
+frederick.jpg: home-banner.jpg (home page); frederick-bar.jpg: IMG_9531 (custom.php?id=27)
+people.jpg: aboutuspic.jpg (About page); logo.jpg: logo.jpg + header.jpg joined; og.jpg from home-banner.jpg
+Fonts: Archivo, Public Sans (Google Fonts, OFL)

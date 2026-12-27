@@ -1,0 +1,10 @@
+All photos come from the store's own website, http://tonysshoestore.com/
+assets/logo.png                       their logo (header)
+assets/storefront.jpg                 About page storefront photo, cropped to the ground floor
+assets/repair-dept.jpg                About page, Shoe Repair Department counter
+assets/dogs.jpg                       Footwear page photo, cropped (the original has a banner and address strip)
+assets/bench-sole, bench-glove, bench-lift, bench-seat, bench-western, bench-spikes, bench-stool   Repairs page slideshow
+assets/claim-1 to claim-4             Unclaimed page, captions as printed there
+assets/og.jpg                         composed from storefront.jpg
+No stock images used. The repair ticket is drawn in code.
+Fonts: Saira Semi Condensed, Barlow (Google Fonts).

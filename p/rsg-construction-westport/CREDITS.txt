@@ -1,0 +1,13 @@
+All images come from the business's own website, rsgconstruction.com, resized and cropped. No stock images.
+assets/harbor.jpg: http://www.rsgconstruction.com/img/projects/additions/33644d1e258a5225b482fdfb576a1768/large/matlack_07.JPG
+assets/sun.jpg: http://www.rsgconstruction.com/img/projects/additions/33644d1e258a5225b482fdfb576a1768/large/MatlackSunRoom.jpg
+assets/bed.jpg: http://www.rsgconstruction.com/img/projects/additions/33644d1e258a5225b482fdfb576a1768/large/MatlackMasterview-1.jpg
+assets/hk.jpg: http://www.rsgconstruction.com/img/projects/additions/d8227b4a65d7d8e38fee6276b4115525/large/MatlackKitchen4.jpg
+assets/k0.jpg: http://www.rsgconstruction.com/img/projects/additions/17773cb6717dc9cbf0ff3ef8dbbb64f6/large/GouveiaKitchenBefore1.jpg
+assets/k1.jpg: http://www.rsgconstruction.com/img/projects/additions/17773cb6717dc9cbf0ff3ef8dbbb64f6/large/GouveiaKitchen2.jpg
+assets/b0.jpg: http://www.rsgconstruction.com/img/projects/additions/17773cb6717dc9cbf0ff3ef8dbbb64f6/large/GouveiaBathroomBefore1.jpg
+assets/b1.jpg: http://www.rsgconstruction.com/img/projects/additions/17773cb6717dc9cbf0ff3ef8dbbb64f6/large/GouveiaBathroom.jpg
+assets/garage.jpg: http://www.rsgconstruction.com/img/projects/additions/243dca97c238ec68d24f755ce2d1d88e/large/Carpenter.jpg
+assets/hick.jpg: http://www.rsgconstruction.com/img/projects/additions/84729238b02f15e98dd7740c902521a2/large/FonsecaKitchen.jpg
+assets/deck.jpg: http://www.rsgconstruction.com/img/projects/additions/171969afd940f08fa8fce89c4b56ec92/large/BoyerAddition.jpg
+assets/og.jpg: http://www.rsgconstruction.com/img/projects/additions/33644d1e258a5225b482fdfb576a1768/large/matlack_07.JPG (cropped, with name added)

@@ -1,0 +1,15 @@
+All images come from the business's own website, alaskancounterfitters.com, resized and cropped. No stock images.
+assets/sill.jpg: http://www.alaskancounterfitters.com/images/774_countertops_163_2_.JPG
+assets/van.jpg: http://www.alaskancounterfitters.com/images/391_van5677.JPG
+assets/kitchen.jpg: http://www.alaskancounterfitters.com/images/774_countertops_122_2_.JPG
+assets/vanity.jpg: http://www.alaskancounterfitters.com/images/580_IMG1855.JPG
+assets/tub.jpg: http://www.alaskancounterfitters.com/images/774_countertops_060_2_.JPG
+assets/shower.jpg: http://www.alaskancounterfitters.com/images/580_IMG_0374.JPG
+assets/box.jpg: http://www.alaskancounterfitters.com/images/774_Jim_009.JPG
+assets/win.jpg: http://www.alaskancounterfitters.com/images/774_countertops_151_2_.JPG
+assets/desk.jpg: http://www.alaskancounterfitters.com/images/774_IMG1787.JPG
+assets/curve.jpg: http://www.alaskancounterfitters.com/images/580_IMG1803.JPG
+assets/station.jpg: http://www.alaskancounterfitters.com/images/580_IMG1739.JPG
+assets/wide.jpg: http://www.alaskancounterfitters.com/images/774_Charlie_Siri_086.JPG
+assets/board.jpg: http://www.alaskancounterfitters.com/images/774_11.13_053.JPG
+assets/og.jpg: http://www.alaskancounterfitters.com/images/774_countertops_163_2_.JPG (cropped, with name added)

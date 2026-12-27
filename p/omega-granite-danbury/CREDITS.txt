@@ -1,0 +1,15 @@
+All images come from the business's own website, omegagranite.com, resized and cropped. No stock images.
+assets/wave.jpg: http://www.omegagranite.com/data4/images/om4.jpg
+assets/kitchen.jpg: http://www.omegagranite.com/data4/images/om7.jpg
+assets/wave-job.jpg: http://www.omegagranite.com/data4/images/om4.jpg
+assets/wave-sw.jpg: http://www.omegagranite.com/data4/images/om4.jpg
+assets/gray-job.jpg: http://www.omegagranite.com/data4/images/om3.jpg
+assets/gray-sw.jpg: http://www.omegagranite.com/data4/images/om3.jpg
+assets/speck-job.jpg: http://www.omegagranite.com/data4/images/om7.jpg
+assets/speck-sw.jpg: http://www.omegagranite.com/data4/images/om7.jpg
+assets/dark-job.jpg: http://www.omegagranite.com/data4/images/om9.jpg
+assets/dark-sw.jpg: http://www.omegagranite.com/data4/images/om9.jpg
+assets/pale-job.jpg: http://www.omegagranite.com/data4/images/om5.jpg
+assets/pale-sw.jpg: http://www.omegagranite.com/data4/images/om5.jpg
+assets/island.jpg: http://www.omegagranite.com/data4/images/om6.jpg
+assets/og.jpg: http://www.omegagranite.com/data4/images/om7.jpg (cropped, with name added)

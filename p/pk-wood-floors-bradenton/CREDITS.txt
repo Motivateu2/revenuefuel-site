@@ -1,0 +1,5 @@
+All photos are PK Wood Floors' own. No stock images.
+medallion.jpg and og.jpg: their gallery photo img_0162, straightened with a perspective correction and cropped to the circle, light color adjustment. Nothing was drawn in.
+herringbone, parquet, compass, border, inlay, strip: gallery page. draw, rout: about page (the men are not named on their site, so not named here). stair1-3, pine1-3: services page.
+Pattern tiles are drawn in SVG for this page. The small mark is redrawn from their logo.
+Fonts: Marcellus, Karla (Google Fonts, OFL).

@@ -1,0 +1,3 @@
+All photos are Cruz Cabinet Shop's own, from http://www.cruzcabinets.com/ (home, cabinets.htm, doors.htm, about.htm). No stock.
+door-*.jpg: doors.htm. k*, b*, s*, h*.jpg: cabinets.htm and doors.htm. shop.jpg: about.htm (their building). logo.png: cropped from the site header. og.jpg: from their kitchen photo.
+Fonts: Marcellus, Albert Sans (Google Fonts, OFL).

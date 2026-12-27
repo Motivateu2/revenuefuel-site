@@ -1,0 +1,8 @@
+Fuller Dental preview: image credits
+All images are the practice's own, from https://efdds.com/. No stock images.
+- office.jpg, og.jpg: home page (OfficeOutside1.jpg), right edge cropped off (neighbor's sign and street number)
+- lobby.jpg, scanner.jpg, hall.jpg, exam.jpg: Our Facility page
+- dr-fuller.jpg, dr-stabbert.jpg: About Us page
+- 13 staff portraits: Our Staff page
+- mark.png: triangle from their logo
+Font: Archivo (Google Fonts, OFL).

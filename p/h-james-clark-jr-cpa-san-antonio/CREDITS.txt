@@ -1,0 +1,4 @@
+jim-clark.jpg: images/jim_sm.png on the firm's own site, jimclarkcpa.com (200 px original, border cropped, enlarged 2x)
+og.jpg: made from jim-clark.jpg
+Plaid: drawn in CSS from the shirt in the photo. No stock images.
+Fonts: Sofia Sans, Sofia Sans Condensed (Google Fonts, OFL)

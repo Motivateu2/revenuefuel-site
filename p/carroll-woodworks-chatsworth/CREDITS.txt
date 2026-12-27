@@ -1,0 +1,6 @@
+All photos and the logo are Carroll Woodworks' own, from https://www.carrollwoodworks.com/ (images folder). No stock images.
+hero-stairs = stairs_lg | stair-1 = stair16_lg | stair-2 = stair5_lg | stair-3 = stair10_lg | stair-4 = stair11_lg | stair-5 = stair9_lg | stair-6 = stair8_lg
+door = frontdoor_lg | desk = desk_lg | bureau = kidsbureau_lg | cab-antique = cabinets3_lg | cab-glass = cabinets2_lg | cab-builtin = Cabinets_lg
+mantle-granite = mantle_lg | mantle-marble = mantle2_lg | media = mediacenter2_lg | logo = cww_logo
+Edits: cropped (family pictures and a holiday wreath cropped out), dark photos brightened, hero enlarged 1.4x.
+og.jpg = their logo and staircase photo. Font: Commissioner (Google Fonts).

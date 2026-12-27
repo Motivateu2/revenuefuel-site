@@ -1,0 +1,4 @@
+All photos are the shop's own, from http://eleganceintime.com/ (saved Dec 26-27 2026), resized:
+wall-hero, grandfather, wall, cuckoo, table, steins, og = frames of anim_products.gif on the home page (light smoothing to hide GIF grain)
+shop.jpg = 3477.jpg on the home page (the unit number on the wall was painted out so no address shows)
+Stock images: none. The clock dial and pendulum are drawn in SVG. Fonts: Bricolage Grotesque, Figtree (Google Fonts).

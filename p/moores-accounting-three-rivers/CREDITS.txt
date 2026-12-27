@@ -1,0 +1,3 @@
+assets/bill.jpg: not used on the page (removed in review).
+assets/og.jpg: picture of this preview page.
+River drawing: made for this page (SVG). No stock images. Fonts: Gabarito, Instrument Sans (Google Fonts, OFL).

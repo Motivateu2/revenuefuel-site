@@ -1,0 +1,7 @@
+Main Line Smiles preview: image credits
+All images are the practice's own, from https://mainlinesmiles.com/. No stock images.
+- hero.jpg, hero-m.jpg, og.jpg: home page banner photo of Dr. Sexton (taraslideshow_orig.png)
+- case1.jpg to case11.jpg: Smile Gallery page, shown at their original size
+- honors-clinic.jpg: Meet Dr. Sexton page
+- front-desk.jpg, building.jpg: home page banner slideshow
+Fonts: Marcellus, Figtree (Google Fonts, OFL).

@@ -1,0 +1,3 @@
+assets/office.jpg: the firm's own office photo, http://www.rebeccamangoldstaxservice.com/ (index__element32.jpeg). Edited: the house number on the wall plaque was blanked so no street address shows.
+assets/og.jpg: picture of this preview page.
+No stock images. Fonts: Barlow, Barlow Semi Condensed (Google Fonts, OFL).

@@ -1,0 +1,5 @@
+simone.jpg, janice.jpg: the firm's own photos, https://www.busibeebookkeeping.com/about-us/index.html (cropped)
+bee.jpg: the firm's own bee drawing, https://www.busibeebookkeeping.com/ (cropped)
+og.jpg: crop of this preview page (Simone's photo)
+Fonts: Fredoka, Figtree (Google Fonts, OFL)
+No stock photos.

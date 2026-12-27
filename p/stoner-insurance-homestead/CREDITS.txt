@@ -1,0 +1,6 @@
+storefront.jpg: their own photo from stonerins.com (street number above the door painted out)
+notary-kit.jpg: their own photo from the stonerins.com home page (cropped below the red lettering)
+logo.png: their logo, stonerins.com
+pia.jpg: Professional Insurance Agents of Florida logo as shown on stonerins.com
+og.jpg: crop of this preview
+Font: Archivo (Google Fonts). No stock photos.

@@ -1,0 +1,4 @@
+marilou-filoteo.jpg: her photo from letsqbo.com (caption and frame cropped off)
+logo.png: their logo, letsqbo.com
+og.jpg: crop of this preview
+Fonts: M PLUS Rounded 1c, Nunito Sans (Google Fonts). Icons drawn for this page. No stock photos.

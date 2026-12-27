@@ -1,0 +1,4 @@
+sammy.jpg: Sammy Stamm's portrait from his own home page, https://www.sammylstamm.com/
+og.jpg: crop of this preview page (same portrait)
+Fonts: Schibsted Grotesk, Hanken Grotesk, Spline Sans Mono (Google Fonts, OFL)
+No stock photos.

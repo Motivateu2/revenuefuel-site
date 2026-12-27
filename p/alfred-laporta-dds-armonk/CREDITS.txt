@@ -1,0 +1,4 @@
+Photos and logo: from the business's own current website, http://www.alfredlaportadds.com/
+porch.jpg and building.jpg from contactus.html; dr-laporta.jpg, at-work.jpg (cropped to remove photos of children on the wall) and gold.jpg from aboutus.html. The tooth chart is drawn for this page.
+No stock photos.
+Fonts: Google Fonts (open licence).

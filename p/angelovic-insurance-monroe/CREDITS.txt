@@ -1,0 +1,5 @@
+carl.jpg, shannon.jpg, tracy.jpg, elisabeth.jpg, joel-courtenay.jpg: the agency's own photos, https://angelovic.com/meet-us.html (tracy.jpg cropped)
+logo.jpg: the agency's logo, https://angelovic.com/index.html
+og.jpg: crop of this preview page (Carl's photo)
+Fonts: Antonio, Barlow (Google Fonts, OFL)
+No stock photos. The house, car, boat, truck and barn pictures on their site look like stock and were not used.

@@ -1,0 +1,6 @@
+doctors.jpg   their photo, http://www.watsonsfamilydentistry.com/images/index_14.jpg (enlarged 2x)
+office.jpg    their photo, http://www.watsonsfamilydentistry.com/images/office.jpg (frame cropped off, street number painted out)
+dawson.jpg    their photo, http://www.watsonsfamilydentistry.com/images/brucegrad.jpg
+logo.jpg      their logo, http://www.watsonsfamilydentistry.com/images/index_03.jpg
+og.jpg        made from this preview
+Fonts: Josefin Sans, Mulish (Google Fonts, OFL). No stock images.

@@ -1,0 +1,6 @@
+All pictures are from sgopro.com, owner or photographer not stated there:
+vineyard.jpg (1-agribusiness.jpg), excavator.jpg (2-cont-bond.jpg), capitol.jpg (slid-cap.jpg), sunrise.jpg (slid-sun.jpg)
+john.jpg, aaron.jpg   named portraits from their Meet our Team page, cropped
+logo.jpg              their logo
+The mountain map, signs and og.jpg are drawn in SVG/CSS. No stock images added by us.
+Fonts: National Park, Work Sans (Google Fonts, OFL)

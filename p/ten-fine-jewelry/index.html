@@ -21,7 +21,7 @@ body{font:400 17px/1.65 Karla,system-ui,sans-serif;color:var(--ink);background:#
 img,svg{display:block;max-width:100%}
 h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.1;text-wrap:balance}
 .w{max-width:1160px;margin:auto;padding:0 22px}
-.rib{background:var(--nd);color:#c9d3db;font-size:12px;text-align:center;padding:7px 12px}
+.ribbon{text-wrap:balance;background:var(--nd);color:#c9d3db;font-size:12px;text-align:center;padding:7px 12px}
 .dark{background:var(--n);color:#fff}
 .top .w{display:flex;align-items:center;justify-content:space-between;padding-top:8px;padding-bottom:4px}
 .top img{width:92px}.top nav{display:none}
@@ -83,7 +83,7 @@ label{display:block;font-weight:600;font-size:14.5px;margin-top:13px}input,texta
 <script src="/rf-interest.js" defer></script>
 </head>
 <body>
-<div class="rib">Free preview built for Ten Fine Jewelry by Revenue Fuel · Not live yet</div>
+<div class="ribbon">Free preview built for Ten Fine Jewelry by Revenue Fuel · Not live yet</div>
 <main>
 <div class="hero dark"><svg class="sp" viewBox="-110 -110 220 220" aria-hidden="true"><g id="sp" fill="none" stroke="#e3b79e" stroke-width="1"></g></svg>
 <header class="top"><div class="w"><img src="assets/logo.png" alt="Ten Fine Jewelry &amp; Design"><nav><a href="#work">The work</a><a href="#maker">Matthew</a><a href="#custom">Custom design</a></nav><a class="b ln" href="tel:7346657692">Call</a></div></header>
@@ -117,5 +117,7 @@ const U='assets/',g=document.getElementById('grid'),d=document.getElementById('d
 g.innerHTML=I.map(([f,s,n,m])=>`<button class="t" data-c="${f}" data-ask="Something like the ${n}"><img src="${U+s}.jpg" alt="${n}">${n}<span>${m}</span></button>`).join('');
 const show=f=>{g.querySelectorAll('.t').forEach(t=>t.hidden=t.dataset.c!==f);document.querySelectorAll('[data-f]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===f))};show('gem');
 document.addEventListener('click',e=>{const f=e.target.closest('[data-f]'),a=e.target.closest('[data-ask]');if(f)show(f.dataset.f);if(a){q.value=a.dataset.ask;d.showModal()}});
+// Enter in a field shows the "nothing was sent" message instead of closing the form
+d.querySelector('form').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.tagName==='INPUT'){e.preventDefault();d.querySelector('.pv').innerHTML='<b>This is only a preview, so nothing was sent.</b> For now, please call.'}});
 </script>
 </body></html>

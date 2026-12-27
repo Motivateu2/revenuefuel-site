@@ -21,7 +21,7 @@ body{font:400 17px/1.65 "Nunito Sans",system-ui,sans-serif;color:var(--ink);back
 img,svg{display:block;max-width:100%}
 h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.12;text-wrap:balance;color:var(--plum)}
 .w{max-width:1080px;margin:auto;padding:0 22px}
-.rib{background:var(--plum);color:#f3e3f0;font-size:12px;text-align:center;padding:7px 14px}
+.ribbon{text-wrap:balance;background:var(--plum);color:#f3e3f0;font-size:12px;text-align:center;padding:7px 14px}
 .top .w{display:flex;align-items:center;gap:12px;padding-top:14px;padding-bottom:14px}
 .top img{width:44px}
 .top b{font:400 18px/1.1 "Young Serif",serif;color:var(--plum);flex:1}
@@ -98,7 +98,7 @@ input,textarea{width:100%;font:600 16px "Nunito Sans",sans-serif;padding:12px;bo
 <script src="/rf-interest.js" defer></script>
 </head>
 <body>
-<div class="rib">Free preview built for Flower Mound Dentistry DiVine by Revenue Fuel · Not live yet</div>
+<div class="ribbon">Free preview built for Flower Mound Dentistry DiVine by Revenue Fuel · Not live yet</div>
 <header class="top"><div class="w"><img src="assets/logo.png" alt="Flower Mound Dentistry DiVine logo"><b>Flower Mound Dentistry DiVine</b><nav><a href="#care">Care</a><a href="#doctor">Dr. McClellan</a><a href="#visit">Visit</a></nav><a class="b p" href="tel:9725394290">Call</a></div></header>
 <main>
 <div class="hero"><div class="w">
@@ -149,5 +149,7 @@ const d=document.getElementById('d'),q=document.getElementById('q');
 document.addEventListener('click',e=>{const f=e.target.closest('[data-f]'),a=e.target.closest('[data-ask]');
 if(f){document.querySelectorAll('.t').forEach(t=>t.hidden=t.dataset.c!==f.dataset.f);document.querySelectorAll('[data-f]').forEach(b=>b.setAttribute('aria-pressed',b===f))}
 if(a){q.value=a.dataset.ask;d.showModal()}});
+// Enter in a field shows the "nothing was sent" message instead of closing the form
+d.querySelector('form').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.tagName==='INPUT'){e.preventDefault();d.querySelector('.pv').innerHTML='<b>This is only a preview, so nothing was sent.</b> For now, please call.'}});
 </script>
 </body></html>

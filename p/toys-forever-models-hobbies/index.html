@@ -21,7 +21,7 @@ body{font:400 17px/1.6 Barlow,system-ui,sans-serif;color:var(--ink);background:#
 img,svg{display:block;max-width:100%}
 h1,h2,h3{font-family:"Barlow Condensed",Impact,sans-serif;font-weight:800;line-height:.96;text-wrap:balance;text-transform:uppercase}
 .w{max-width:1160px;margin:auto;padding:0 20px}
-.rib{background:#000;color:#ddd;font-size:12px;text-align:center;padding:7px 12px;border-bottom:1px solid #333}
+.ribbon{text-wrap:balance;background:#000;color:#ddd;font-size:12px;text-align:center;padding:7px 12px;border-bottom:1px solid #333}
 .top{background:#000;color:#fff}
 .top .w{display:flex;align-items:center;justify-content:space-between;padding-top:6px;padding-bottom:6px}
 .top img{width:108px}
@@ -95,7 +95,7 @@ label{display:block;font-weight:600;font-size:14.5px;margin-top:12px}input,texta
 <script src="/rf-interest.js" defer></script>
 </head>
 <body>
-<div class="rib">Free preview built for Toys Forever Models &amp; Hobbies by Revenue Fuel · Not live yet</div>
+<div class="ribbon">Free preview built for Toys Forever Models &amp; Hobbies by Revenue Fuel · Not live yet</div>
 <header class="top"><div class="w"><img src="assets/logo.png" alt="Toys Forever Models and Hobbies logo"><nav><a href="#kit">What we carry</a><a href="#people">Who we are</a><a href="#visit">Hours</a></nav><a class="b r" href="tel:7652886505">Call</a></div></header>
 <main>
 <div class="hero"><div class="im"><img src="assets/trucks.jpg" alt="Toy dump truck and excavator on gravel in front of the Toys Forever storefront"></div>
@@ -138,5 +138,7 @@ const d=document.getElementById('d'),q=document.getElementById('q');
 document.addEventListener('click',e=>{const f=e.target.closest('[data-f]'),a=e.target.closest('[data-ask]');
 if(f){document.querySelectorAll('.t').forEach(t=>t.hidden=t.dataset.c!==f.dataset.f);document.querySelectorAll('[data-f]').forEach(b=>b.setAttribute('aria-pressed',b===f))}
 if(a){q.value=a.dataset.ask?a.dataset.ask+': ':'';d.showModal()}});
+// Enter in a field shows the "nothing was sent" message instead of closing the form
+d.querySelector('form').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.tagName==='INPUT'){e.preventDefault();d.querySelector('.pv').innerHTML='<b>This is only a preview, so nothing was sent.</b> For now, please call.'}});
 </script>
 </body></html>

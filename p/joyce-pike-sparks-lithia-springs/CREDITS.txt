@@ -1,0 +1,7 @@
+All photos are the business's own, from https://jpsea.com/ (enlarged 2x for sharp phone screens, not altered otherwise).
+assets/office.jpg  their yellow office (sitebuilder/images/DSC04033-253x134.jpg)
+assets/sign.jpg    their sign (sitebuilder/images/DSC04034-176x112.jpg)
+assets/plaque.jpg  their office plaque, not used on the page
+assets/og.jpg      made for this preview from office.jpg
+No stock photos. Siding, sign, shutters and railing are drawn in CSS from their office photo.
+Fonts: Sansita, Nunito Sans (Google Fonts, open licence).

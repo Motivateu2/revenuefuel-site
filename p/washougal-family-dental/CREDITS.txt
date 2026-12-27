@@ -1,0 +1,3 @@
+logo.png, chairside.jpg, xrays-dr.jpg (cropped from xrays.jpg), dr-cochell.jpg: washougalfamilydental.com
+og.jpg: made from the same photos.
+Fonts: Google Fonts. Drawings (SVG) made for this preview. No stock photos used.

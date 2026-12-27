@@ -1,0 +1,8 @@
+Michael P. Cheng D.D.S. preview: image credits
+
+All photos are the practice's own, from https://michaelchengdds.com. No stock images used.
+- dr-cheng.jpg, vicky.jpg, judy.jpg: About Us page
+- reception.jpg, room.jpg, kids.jpg: Office Technology page
+- logo-mark.jpg: cropped from the home page logo
+- og.jpg: built from dr-cheng.jpg
+Fonts: Archivo (Google Fonts, OFL).

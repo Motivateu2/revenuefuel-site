@@ -1,0 +1,15 @@
+Every picture below was taken from https://www.rockgardenantiquebarn.com/ and resized:
+- assets/barn.jpg
+- assets/bluecab.jpg
+- assets/carved.jpg
+- assets/chair.jpg
+- assets/coal.jpg
+- assets/coke.jpg
+- assets/drawers.jpg
+- assets/hutch.jpg
+- assets/lamp.jpg
+- assets/parabola.jpg
+assets/og.jpg is a picture of the preview page itself.
+Not used on the page: team.jpg, crock.jpg.
+No stock pictures.
+Fonts: Google Fonts.

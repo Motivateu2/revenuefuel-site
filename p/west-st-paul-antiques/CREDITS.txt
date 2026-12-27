@@ -1,0 +1,7 @@
+All photos are West St Paul Antiques' own, from http://www.weststpaulantiques.com/
+cape.jpg, coats.jpg, og.jpg: Winter Carnival museum page (wintercarnival.html)
+grocery.jpg: Grocery Store museum page (grocerystore.html); oddfellows.jpg: Museums page (websitesotherareas/museums.html, labelled "Odd Fellows")
+gallery.jpg, corner.jpg, steins.jpg: June 21, 2025 walking tour (walkingtour6212025.html); corner.jpg cropped above a sale sign
+owners.jpg: About Us page (labelled "Floyd and Linda Ruggles")
+The building with lit floors is a drawing in the page code. No stock photos. Photos credited to the West St Paul Centennial book were not used.
+Fonts: Marcellus, Mulish (Google Fonts).

@@ -1,0 +1,7 @@
+Sean H. Yu DDS Inc. preview: image credits
+
+All photos are the practice's own, from https://seanyudds.com. No stock images used.
+- dr-yu.jpg: img/headshot.png (About Us)
+- office1-4.jpg: img/office/ (Our Office page)
+- og.jpg: built from dr-yu.jpg
+Fonts: Gabarito, DM Sans (Google Fonts, OFL).

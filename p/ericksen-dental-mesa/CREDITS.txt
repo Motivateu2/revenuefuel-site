@@ -1,0 +1,8 @@
+Ericksen Dental preview: image credits
+
+All photos are the practice's own, from https://ericksendental.com. No stock images used.
+- team.jpg: images/ericksen-dental-staff.png (home page, alt text "Ericksen Family Dental Staff"), enlarged 2x; decorative corner flourishes hidden by the angled crop
+- dr-ericksen.jpg: images/mesa-family-dentist.png (About page)
+- flower mark: drawn in SVG, inspired by the flower medallions on their page headers
+- og.jpg: built from team.jpg
+Fonts: Lexend, Atkinson Hyperlegible (Google Fonts, OFL).

@@ -1,0 +1,5 @@
+- portrait.jpg: NOT USED on the page (removed in review; their site does not say who it is).
+- logo.png: their footer logo.
+- Breeze blocks, sun and ridge line are drawn in code. No stock images added.
+- og.jpg: agency name with the drawn sun and breeze blocks
+Fonts: Josefin Sans, Nunito Sans (Google Fonts, OFL)

@@ -1,0 +1,6 @@
+Cohen Dental preview: image credits
+
+All photos are the practice's own, from https://beverlyhillsdentist90210.com. No stock images used.
+- dr-cohen.jpg: doctor.jpg (Meet Dr. Cohen page)
+- og.jpg: built from dr-cohen.jpg
+Fonts: Source Serif 4, Karla (Google Fonts, OFL).

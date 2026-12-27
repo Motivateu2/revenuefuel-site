@@ -1,0 +1,6 @@
+All photos come from the business's own website, http://www.sixstarjewelry.com/ . No stock images.
+
+assets/hero.jpg, og.jpg (photo): 33_SEVIMS_CAMERA_248_jpg.jpg, product.php?pid=33
+assets/counter.jpg: images/sixstar-about-image.jpg, information.php?info_id=2
+assets/p*.jpg: product photos on jewelry.php and its product pages
+assets/ring and step drawings: drawn for this preview (SVG)

@@ -1,0 +1,5 @@
+All photos are the firm's own, from https://schulzcpas.com/ and https://schulzcpas.com/our-team/. No stock images.
+- office.jpg: home page header photo (Beatrice/Fairbury office not stated on their site, so the page does not say which)
+- christy, colt, wayne, kerby, stacy, heather, mark, mitchell, kalie, andrew, rachael, cindy, teresa, lois .jpg: portraits, cropped, matched to names in page order
+- og.jpg: office photo with the firm name set in type
+Font: Archivo (Google Fonts, OFL)

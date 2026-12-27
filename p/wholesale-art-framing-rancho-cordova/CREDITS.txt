@@ -1,0 +1,5 @@
+All photos are Wholesale Art & Framing's own work, from their Idea Gallery page: http://www.wholesaleframing.com/index.cfm?pageid=406
+axe.jpg (firemans_axe.jpg), police.jpg (Pol00033.JPG), cycling.jpg (12.3jersey.JPG), basketball.jpg (w_20s_20frame_202_20kings1.JPG), racing.jpg (valvoline.JPG), antler.jpg (sample5.jpg). Cropped and squared up to the frame edge.
+logo.png: their logo, http://www.wholesaleframing.com/images/waf_01.gif
+og.jpg: composed from axe.jpg. The "Try a frame" pictures are simple drawings in the page code, not their products.
+No stock photos. Fonts: Sofia Sans, Sofia Sans Extra Condensed (Google Fonts).

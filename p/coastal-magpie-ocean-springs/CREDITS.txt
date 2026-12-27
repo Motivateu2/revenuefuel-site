@@ -1,0 +1,13 @@
+Every picture below was taken from https://www.coastalmagpie.com/ and resized:
+- assets/arrow.jpg
+- assets/logo.jpg
+- assets/lunch.jpg
+- assets/pelican.jpg
+- assets/people.jpg
+- assets/pottery.jpg
+- assets/rexall.jpg
+- assets/robots.jpg
+- assets/shop.jpg
+assets/og.jpg is a picture of the preview page itself.
+No stock pictures.
+Fonts: Google Fonts.

@@ -1,0 +1,4 @@
+All photos are Trentwood Farms' own, cropped from the home page slideshow and header at http://www.trentwoodfarms.com/
+sign.jpg (index__element13.JPG, cropped so the street number is not shown), produce.jpg (Slide8.JPG), deli.jpg (Slide4.JPG), steaks.jpg (Slide2.JPG), trays.jpg (Slide11.JPG), flowers.jpg (Floralpics.JPG), wine.jpg (Slide7.JPG)
+og.jpg: composed from sign.jpg and produce.jpg.
+No stock photos. Fonts: Jost, Source Sans 3 (Google Fonts).

@@ -1,0 +1,6 @@
+All photos are from the firm's own site. No stock images added.
+- office.jpg: home page photo of the office
+- nancy.jpg, kelli.jpg: portraits from the About page (matched by position above each bio; Nancy's picture-frame border cropped off)
+- falls.jpg: black and white waterfall photo from their Key Filing Dates page, used only as a dark background; the place is not named on their site, so it is not named here
+- og.jpg: office photo with the firm name set in type
+Font: Alegreya Sans (Google Fonts, OFL)

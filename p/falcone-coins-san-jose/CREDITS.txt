@@ -1,0 +1,7 @@
+Every picture used on the page was taken from https://www.falconecoins.com/ and resized:
+- assets/sal.jpg
+- assets/trade.jpg and assets/trade-sm.jpg (their own photo, /products/us_coins)
+assets/og.jpg is a picture of the preview page itself.
+Not used on the page: crab.jpg, hare.jpg, note.jpg, quarter.jpg, relief.jpg (may be catalogue pictures).
+Eight coins in the tray are drawn. No stock pictures.
+Fonts: Google Fonts.

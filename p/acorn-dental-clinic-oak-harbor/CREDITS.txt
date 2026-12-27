@@ -1,0 +1,5 @@
+Photos are the clinic's own, from http://oakharbordentist.com/ (none are stock).
+clinic.jpg: outside_office.jpg
+Acorn mark: drawn for this preview (SVG), it is not the clinic's logo
+og.jpg: lettering and acorn drawn for this preview
+Fonts: Gabarito, Karla, Google Fonts (OFL)

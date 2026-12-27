@@ -1,0 +1,5 @@
+All photos come from the business's own website, http://www.babydoesclothing.com/ . No stock images.
+
+assets/wall.jpg, wallstrip.jpg, og.jpg (photo): shop photo with the wall mural, aboutbabydoes.htm
+assets/scarves.jpg, m8.jpg, m9.jpg, m10.jpg: fiberarts.htm artist photos
+assets/m0.jpg to m7.jpg: artisanjewelry.htm artist photos

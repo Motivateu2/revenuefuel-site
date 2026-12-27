@@ -1,0 +1,7 @@
+All photos are Rich Man Poor Man Antiques' own, from http://www.richmanpoormanantiques.com/
+store.jpg, og.jpg: header photo on every page (80436466.png, cropped)
+owners.jpg: newsletter.html (79001457.jpg, shown under "JoAnna & Myles")
+dog.jpg: pet-customers.html (Auggie)
+find0 to find8: new-streetside-addition.html and what-s-inside.html
+The billboard, pointing hand and pine trees are drawings in the page code, inspired by the billboard photo on their home page. No stock photos.
+Fonts: Sansita, Public Sans (Google Fonts).

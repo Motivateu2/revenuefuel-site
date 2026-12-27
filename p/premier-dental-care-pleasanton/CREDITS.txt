@@ -1,0 +1,8 @@
+Premier Dental Care preview: image credits
+
+All photos are the practice's own, from https://premierdental.us. No stock images used.
+- dr-chen.jpg, award.jpg: About Doctor page
+- waiting.jpg, reception.jpg, treatment.jpg, sterilization.jpg: Office Tour page, cropped from the round thumbnails
+- dental chair: original SVG drawing
+- og.jpg: built from dr-chen.jpg
+Fonts: M PLUS Rounded 1c, Nunito Sans (Google Fonts, OFL).

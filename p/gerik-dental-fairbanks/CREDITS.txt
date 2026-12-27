@@ -1,0 +1,13 @@
+Gerik Dental preview: image credits
+
+All photos are the practice's own, from https://gerikdental.com. No stock images used.
+- team.jpg: gerik_content/officestaff2019final.jpg (home and About pages)
+- sunrise.jpg: Picture 063A, home page slider
+- lake.jpg: Alaska 206a, home page slider
+- fishing.jpg: JaxJon1.jpg, About page
+- building.jpg: GD Building.jpg, Location page, cropped so the street number sign is out of frame
+- logo.jpg: Gerik Sign.jpg, home page
+- dr-gerik.jpg: Dr. Gerik cut out of officestaff2019final.jpg (home page), plain gradient behind him
+- og.jpg: built from dr-gerik.jpg
+- team.jpg: no longer used on the page
+Fonts: Bricolage Grotesque, Instrument Sans (Google Fonts, OFL).

@@ -1,0 +1,8 @@
+All images come from the shop's own website, https://www.nesbitswatchservice.com/
+assets/logo.png      their logo, images/logo.png
+assets/tom.jpg       Tom Nesbit, labelled "Tom Nesbit" on about.html (images/tom1-2.jpg)
+assets/jan.jpg       Jan Nesbit, labelled "Jan Nesbit" on about.html (images/jan-pic.jpg)
+assets/movement.jpg  watch movement in a vise, on faqs.html (images/omega_faqs.jpg). Origin not stated; may be a stock or brand photo. Shown without a claim that it is their work.
+assets/og.jpg        composed from the logo and Tom's photo
+Clock face and railway line are drawn in code. No other stock used.
+Fonts: Jost, Source Sans 3 (Google Fonts).

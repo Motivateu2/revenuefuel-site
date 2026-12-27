@@ -1,0 +1,4 @@
+All photos and the elevation drawing are Paul F. Williams Building & Remodeling's own, from paulwilliamsbuilder.com. No stock images.
+hero PWBuild006 (mailbox and house numbers painted out), beach PWBuild003 (name sign blurred), poolhouse PWBuild001, add-out / add-in / add-under PWRenovation009, 006, 008, porch PWRenovation003, kitchen PWRenovation016, great PWDesign005, plan PWHouseBackScreen (page background drawing, recolored for contrast), logo PW_Header2
+The numbered house drawing in the picker is ours, drawn in SVG for this page.
+Fonts: Red Hat Display, Red Hat Text (Google Fonts, OFL)

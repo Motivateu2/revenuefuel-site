@@ -1,0 +1,9 @@
+All photos are the agency's own, from bedfordmutual.com:
+wanda.jpg   https://bedfordmutual.com/wp-content/uploads/2022/05/wanda-pic.jpg (rotated and cropped)
+sheila.jpg  https://bedfordmutual.com/wp-content/uploads/2022/05/sheila-pic.jpg (rotated and cropped)
+karen.jpg   https://bedfordmutual.com/wp-content/uploads/2026/07/Karen-Severs.jpg (cropped)
+sign.jpg    https://bedfordmutual.com/wp-content/uploads/2020/02/bmia-sign-996x2048.jpg (cropped)
+office.jpg  https://bedfordmutual.com/wp-content/uploads/2010/11/bedford2.jpg
+og.jpg      drawn (CSS letterboard), no photo
+No stock images. The hero letterboard is drawn in CSS after their real sign.
+Fonts: League Gothic, Barlow, Barlow Semi Condensed (Google Fonts, OFL)

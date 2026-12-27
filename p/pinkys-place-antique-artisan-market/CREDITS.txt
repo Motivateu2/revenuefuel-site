@@ -1,0 +1,12 @@
+All photos come from the market's own website, http://pinkysplacegr.com/ (home page unless noted)
+assets/logo.jpg            their red truck logo
+assets/booth-tins.jpg      "Website 7" booth photo
+assets/booth-farmhouse.jpg "Website 4" booth photo
+assets/booth-china.jpg     "PB Booth" photo, Pinky's Palace page
+assets/booth-signs.jpg     "Website 8" booth photo
+assets/booth-plaid.jpg     "Website 2" booth photo
+assets/pantry.jpg          "Food 2" photo
+assets/palace.jpg          Pinky's Palace page, cropped to the top of the wall
+assets/og.jpg              composed from booth-tins.jpg
+The truck in the "What are you hunting for?" section is drawn in code. No stock images used.
+Fonts: Bricolage Grotesque, Figtree (Google Fonts).

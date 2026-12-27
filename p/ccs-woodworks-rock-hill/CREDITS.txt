@@ -1,0 +1,14 @@
+All images come from the business's own website, ccswoodworks.com, resized and cropped. No stock images.
+assets/library.jpg: http://www.ccswoodworks.com/Seyfarth_Bookcase.jpg
+assets/english.jpg: http://www.ccswoodworks.com/IMG_0661_tonemapped_LARGE_op_800x528.jpg
+assets/shaker.jpg: http://www.ccswoodworks.com/IMG_0043.JPG
+assets/contemp.jpg: http://www.ccswoodworks.com/IMG_0014_TM___800x526_.jpg
+assets/trad.jpg: http://www.ccswoodworks.com/IMG_0026Enhance_op_800x533.jpg
+assets/euro.jpg: http://www.ccswoodworks.com/IMG_0564_5_tonemapped_LARGE_op_800x1200.jpg
+assets/trans.jpg: http://www.ccswoodworks.com/IMG_0022_3_4_tonemapped.jpg
+assets/bar.jpg: http://www.ccswoodworks.com/side1crop__Large_.jpg
+assets/render.jpg: http://www.ccswoodworks.com/Salus_Sample_Render.jpg
+assets/elev.jpg: http://www.ccswoodworks.com/001_West_Elevation.jpg
+assets/wall.jpg: http://www.ccswoodworks.com/IMG_0793_edited__Medium_.jpg
+assets/morris.jpg: http://www.ccswoodworks.com/IMG_0028_op_800x533.jpg
+assets/og.jpg: http://www.ccswoodworks.com/Seyfarth_Bookcase.jpg (cropped, with name added)

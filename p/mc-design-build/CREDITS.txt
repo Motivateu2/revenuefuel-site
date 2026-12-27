@@ -1,0 +1,10 @@
+MC Design Build preview: image credits
+All images are from the firm's own site, https://www.mcdesignbuild.com/. No stock images. Photographer credits on their pages are kept on the preview.
+built.webp, og.jpg (right half): finished back porch, Greg Hadley Photography (portfolio/backporch).
+model.webp, og.jpg (left half): MC Design Build 3D model of the same porch (portfolio/backporch), scaled to line up with the photo.
+bung0, bung1: bungalow to colonial, Chevy Chase (portfolio).
+att0, att1: attic remodel, Gaithersburg (portfolio/attic).
+kit: whole house renovation, Chevy Chase, Greg Hadley Photography. home: custom home, Darnestown, R.B. Hill Photography.
+bath: owner's bath, Greg Hadley Photography. fire: family room built-in (portfolio).
+Logo tiles redrawn in CSS from their MCDB logo.
+Fonts: Red Hat Display, Red Hat Text (Google Fonts, OFL).

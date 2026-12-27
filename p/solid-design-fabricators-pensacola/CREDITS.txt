@@ -1,0 +1,3 @@
+All photos and drawings: Solid Design Fabricators' own site, http://www.sdfgranite.com/ (edge gallery, Our Shop, Commercial, home page). No stock images used. Edge drawings are drawn in code after their own "Edge treatment" chart.
+round34=three_quarter_round, bullnose=bullnose_2, bevel=gbeveled_edge, round12=half_round_2, ogee, ogeebull=ogee_bull, waterfall, island=ogee_bull_laminated, slab=Warren slabs (cropped), drawing=Sample.jpg (title block with address cropped off), waterjet, yard=slab_viewing, stairs=saenger_marble_stairs. og.jpg from three_quarter_round.
+Fonts: Saira Semi Condensed, IBM Plex Sans (Google Fonts).

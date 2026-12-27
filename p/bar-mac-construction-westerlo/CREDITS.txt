@@ -1,0 +1,3 @@
+kitchen-after.jpg: their Photo Gallery page (dad_kitt.JPG). kitchen-plan.jpg: a line drawing made by image filter from that same photo, labeled on the page as an illustration. island.jpg: their home page (sara_057). og.jpg: from kitchen-after. No stock used.
+Not used because they look like manufacturer or stock pictures: large-kitchens_439x600.jpg, class_shower.jpg.
+Fonts: Red Hat Display, Red Hat Text (Google Fonts, OFL).

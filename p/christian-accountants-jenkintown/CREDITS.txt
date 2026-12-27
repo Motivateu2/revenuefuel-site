@@ -1,0 +1,4 @@
+assets/office-building.jpg  Their own site: http://christianaccountants.com/ (assets/Pavilion_Building_2.png, 500x370, enlarged 1.8x). Photo of the office building the firm's home page says it is located in.
+assets/og.jpg               Made from the same photo.
+No stock photos used. Left out because they look like stock: monak-services-2.jpg (two people in suits), calculators, dollar bills.
+Fonts: Archivo Narrow, Public Sans (Google Fonts, open licence).

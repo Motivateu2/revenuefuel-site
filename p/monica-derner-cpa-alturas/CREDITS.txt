@@ -1,0 +1,8 @@
+All photos are from their own site, https://www.dernercpa.com (none are stock):
+assets/monica-derner.jpg   about-us page, published/monica.jpg (96x121, enlarged 2x, shown at 92px)
+assets/abigail-gracia.jpg  about-us page, published/abby.jpg (97x104, enlarged 2x, shown at 92px)
+assets/alturas-office.jpg  contact page, published/430-s-main.jpg (199x157, enlarged 2x, shown at 262px on phones)
+assets/logo.jpg            their logo, corp-logo.jpg
+assets/og.jpg              made from the two portraits above
+The hill shapes are drawn in code. Claire Martin has a silhouette, not a photo, on their site, so her initials are shown.
+Fonts: Bricolage Grotesque, Figtree (Google Fonts, open licence).

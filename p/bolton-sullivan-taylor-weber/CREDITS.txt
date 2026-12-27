@@ -1,0 +1,10 @@
+All photos are the firm's own, from bstwcpa.com. No stock photos used.
+assets/partners.jpg  https://www.bstwcpa.com/ (Images/0E9A8068_r.JPG)
+assets/office.jpg    https://www.bstwcpa.com/ (Images/building.gif)
+assets/sullivan.jpg  https://www.bstwcpa.com/dsmain.htm
+assets/taylor.jpg    https://www.bstwcpa.com/rtmain.htm
+assets/weber.jpg     https://www.bstwcpa.com/lwmain.htm
+assets/mccomas.jpg   https://www.bstwcpa.com/tmmain.htm
+11 staff portraits   https://www.bstwcpa.com/staff.htm
+assets/og.jpg        composed from partners.jpg
+Bookshelf drawing: CSS, made for this page. Fonts: Sofia Sans, Sofia Sans Extra Condensed (Google Fonts, OFL).

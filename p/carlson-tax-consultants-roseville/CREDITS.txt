@@ -1,0 +1,8 @@
+All photos come from the firm's own current website, carlsontaxconsultants.com. No stock added.
+office-front.jpg: /wp-content/uploads/2019/10/OFFICE-FRONT.jpg (house number retouched out, enlarged from 640 px)
+office-sign.jpg: /wp-content/uploads/2019/10/OFFICE-PIC.jpg (house number retouched out)
+tom-carlson.jpg: /wp-content/uploads/2011/08/tom-carlson.jpg (150 px original, enlarged 2x)
+roseville.jpg, auburn.jpg, sacramento.jpg: home page slider (Roseville.jpg, Auburn_Courthouse.jpg, Sacramento_Tower_Bridge.jpg). Photographer not stated on the site.
+og.jpg: made from office-front.jpg
+Doors: drawn in CSS. Fonts: Josefin Sans, Figtree (Google Fonts, OFL).
+darlene-carlson.jpg: /wp-content/uploads/2011/08/darlene-carlson.jpg (150 px original, shown at 96 px)

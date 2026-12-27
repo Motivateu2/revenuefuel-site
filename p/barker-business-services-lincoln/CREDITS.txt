@@ -1,0 +1,7 @@
+Barker Business Services preview: image credits
+All images are the business's own, from http://www.barkertax.com/ (home page). No stock images used.
+- assets/driveway.jpg: images/new office 1.jpg (driveway with company sign)
+- assets/office-door.jpg: images/new office 2.jpg (office entrance)
+- assets/logo.png: images/BBS large color transparent.gif
+- assets/og.jpg: built from driveway.jpg and logo.png
+Fonts: IBM Plex Sans, Sans Condensed, Mono (Google Fonts, OFL).

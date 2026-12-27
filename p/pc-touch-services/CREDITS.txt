@@ -1,0 +1,3 @@
+assets/wilson-john.jpg  the firm's own photo, https://www.pctouchservices.com/ (Wilson John Picture), brightened slightly
+assets/og.jpg           composed from the same photo
+No stock photos. Slips, desks and ledger lines are CSS. Font: Public Sans (Google Fonts, OFL).

@@ -1,0 +1,3 @@
+All photos are the mall's own, from http://www.bloomingtonantiquemall.com/inside.htm (saved Dec 26-27 2026), cropped and resized:
+building.jpg, og.jpg = 22.jpg; corner.jpg = 1.jpg; furniture.jpg = 6.jpg; china.jpg = 19.jpg; toys.jpg = 15.jpg; clocks.jpg = 5.jpg; lamps.jpg = 21.jpg; clothing.jpg = 3.jpg; wheels.jpg = 20.jpg
+Stock images: none. Fonts: Big Shoulders Display, Public Sans (Google Fonts). Elevator doors are drawn in CSS.

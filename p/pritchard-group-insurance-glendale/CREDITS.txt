@@ -1,0 +1,8 @@
+Pritchard Group Insurance preview: image credits
+All photos and the logo are the agency's own, from http://pritchardgroupinsurance.com/. No stock images used.
+- assets/mary-pritchard.jpg: images/mary1.jpg (captioned "Mary Pritchard's Team" on the home page)
+- assets/logo.png: images/Logo_final.jpg, cropped to the maroon block
+- assets/og.jpg: built from the two files above
+- Hero ridgeline and card shapes: drawn in code.
+Not used: header.jpg and the topic photos (stock models), carrier logo strip, Teresa Pickering's portrait (page last changed in 2019).
+Fonts: Red Hat Display, Red Hat Text (Google Fonts, OFL).

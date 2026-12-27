@@ -1,0 +1,14 @@
+All photos and the logo are Venable Flooring's own, from http://www.venableflooring.net/ (home, Gallery.html, products.html, about.html). Species names are the captions on Gallery.html.
+kitchen-white-oak.jpg / og.jpg: DSC_0668-1__Medium_.jpg (White Oak)
+cherry.jpg, t-cherry.jpg: files/QuickSiteImages/IMG_0086.JPG (American Cherry)
+hickory.jpg: DSC_0726-1__Small_.jpg (Hickory); stairs.jpg: DSC_0746-1.jpg (Hickory); t-hickory.jpg: Hickory.jpg (products.html)
+heartpine.jpg: IMG_0382.JPG (Antique Heartpine); heartpine-close.jpg, t-heartpine.jpg: IMG_0407.JPG (Walnut pegged Antique Heartpine)
+maple.jpg, t-maple.jpg: IMG_0433__Small_.JPG (Antique Maple)
+bamboo.jpg, t-bamboo.jpg: IMG_0474.JPG (Bamboo)
+redoak.jpg, t-redoak.jpg: IMG_1215_op_566x754.jpg (4" #2 Red Oak)
+distressed.jpg, t-distressed.jpg: IMG_0575.JPG (Engineered Distressed Pine)
+concrete.jpg, t-concrete.jpg: IMG_1559.JPG (Concrete Stain)
+t-oak.jpg: IMG_0591.JPG (Eng. White Oak)
+cat.jpg: IMG_0655.JPG (products.html, engineered flooring section)
+logo.png: Venable_Logo_LG_ps___Medium_.jpg
+No stock images. Fonts: Marcellus, Karla (Google Fonts, OFL).

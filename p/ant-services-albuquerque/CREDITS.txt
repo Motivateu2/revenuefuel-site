@@ -1,0 +1,5 @@
+- assets/oscar.jpg: Oscar M. Marquez, from http://www.antservices.com/AboutUs.html (Oscar_RightFliped.jpg), resized.
+- assets/logo.png: their logo from the home page, on white.
+- assets/og.jpg: made from oscar.jpg.
+No stock images. Not used: their stock tax, payroll and handshake graphics and the coupon.
+Fonts: Lexend, Atkinson Hyperlegible (Google Fonts, OFL).

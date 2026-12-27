@@ -1,0 +1,3 @@
+crew.jpg, steam.jpg, roof.jpg, channel.jpg: Palo Building's own ice dam photos from http://www.palobuilding.com/ and http://www.palobuilding.com/ice_dam_removal.html. logo.jpg: cropped from their header. og.jpg: from crew.jpg. House drawing: made for this page.
+No stock used. Their kitchen, bath, deck, flooring, window and roofing pictures look like stock and were left out.
+Font: Archivo (Google Fonts, OFL).

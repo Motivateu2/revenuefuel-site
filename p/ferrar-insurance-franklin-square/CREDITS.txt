@@ -1,0 +1,6 @@
+All photos are the agency's own.
+- assets/awning.jpg: storefront photo from http://m.ferrarinsurance.com/ (Ferrar_Ins_Bld_Web_Site_2015.jpg), cropped above the door number and above the "save up to 30%" window sign.
+- assets/steve.jpg: Steven Ferrar, from the About page of http://m.ferrarinsurance.com/ (web_site_photo_steve.jpg), cropped.
+- assets/og.jpg: made from awning.jpg.
+Not used: their stock car, house and family photos; insurer logos (names shown as text).
+Fonts: Barlow, Barlow Condensed, DotGothic16 (Google Fonts, OFL).

@@ -1,0 +1,7 @@
+Country Lane Custom Cabinets preview: image credits
+All photos are the shop's own, from http://www.countrylanecabinets.com/ (home slider, About Us/Gallery, Door Styles, Accessories & Options, Contact Us). No stock images.
+hero.webp, og.jpg, k1, k2, b1, b2, f1, f2, m1, m2: finished cabinets from the home slider and gallery.
+in1, in2: pull-outs and drawers from Accessories & Options (shop's own photos, not the maker catalog pictures on that page).
+samples, show, shop: door sample wall, showroom and production shop.
+logo.png: their logo.
+Fonts: Schibsted Grotesk, Libre Franklin (Google Fonts, OFL).

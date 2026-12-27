@@ -1,0 +1,4 @@
+All photos: GMC Construction's own site, http://www.cosciaconstruction.com/ (About page photo gallery, Home, Services). No stock images.
+shower-slab.jpg = c_op_800x1066.jpg; counter.jpg = e_op_800x533.jpg; patio.jpg = IMG_5041.JPG; deck.jpg = IMG_0417.JPG; metal.jpg = IMG_0224.jpg; stove.jpg = dscn0880; kitchen.jpg = DSCN1051-2.jpg; mirror.jpg = DSCN0872.jpg
+tex-*.jpg = crops of the same photos (rust: counter; granite, trav: shower; slate: IMG_5051 patio; wood: IMG_0423 cabinet). og.jpg = shower photo.
+Fonts: Overlock, Karla (Google Fonts). Mosaic menu and compass drawn for this page.

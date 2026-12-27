@@ -1,0 +1,3 @@
+All images are from their own site, idealsolutions-insurance.com. No stock used.
+jacqueline-neal.jpg: portrait beside her name on /company.html | office.jpg: slide on the home page (person not named there, so not named here) | logo.png: site header
+Water, sun and boardwalk are drawn in code. Fonts: Gabarito, Figtree (Google Fonts, OFL).

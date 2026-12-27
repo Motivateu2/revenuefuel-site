@@ -1,0 +1,7 @@
+All photos are the agency's own, from http://www.kramerinsuresit.com/ . No stock images.
+- assets/kurt-kramer.jpg: Kurt Kramer, on every page of their site.
+- assets/kurt-desk.jpg: Kurt Kramer at his desk, About page.
+- assets/k-logo.png: their round K logo, cut from the home page banner.
+- assets/og.jpg: composed from the above.
+Snow, drift and ski track are drawn in code. Font: Archivo (Google Fonts, OFL).
+Not used: the house banner (faded, with lettering over it) and the blog pictures (stock).

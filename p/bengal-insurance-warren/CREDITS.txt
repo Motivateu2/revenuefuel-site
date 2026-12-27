@@ -1,0 +1,5 @@
+All images are the agency's own, from https://www.bengalagency.com/. No stock.
+- assets/storefront.jpg, banner.jpg: crops of the storefront photo on contact.htm (cropped so the street address on the door is not shown).
+- assets/logo.png: logo cut from the home page header, white background removed.
+- assets/og.jpg: made from this preview.
+Sun and rays: drawn in code. Fonts: Bricolage Grotesque, Hanken Grotesk (Google Fonts, OFL).

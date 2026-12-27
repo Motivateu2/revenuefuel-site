@@ -1,0 +1,5 @@
+logo.png: logo cropped from their own video title card (https://www.pehnke.com/index.html).
+robert-pehnke.jpg: headshot from https://www.pehnke.com/index.html (their file is named robert-pehnke-headshot).
+storefront.jpg: storefront photo from https://www.pehnke.com/index.html (original is only 250 px wide, so it is shown small).
+"Missing plate" drawing: SVG drawn for this page. og.jpg built from the logo and headshot. No stock photos.
+Fonts: Big Shoulders Display, Be Vietnam Pro (Google Fonts, OFL).

@@ -1,0 +1,4 @@
+First Carpentry & Painting preview: image credits
+All photos are the business's own, from https://www.firstcarpentry.com/ (home and Project pages). No stock images.
+hero.jpg 20241123_171722.jpg, shelf2.jpg 20241123_171747.jpg (Bookshelf, Dallas, Nov 2024); shelf19.jpg IMG_0056 (Bookshelf, May 2019); station.jpg 044 (Workstations, Plano 2020); porch19.jpg 9.JPG (Porch screening, Apr 2019); house.jpg IMG_60 (120 years old house, Frisco 2019); porch14.jpg SAM_0547 (Screened back porch, White Rock Lake 2014); school.jpg IMG_0317 (School project, Frisco 2020); win.jpg SAM_0243, cropped (Windows, Plano 2013); work.jpg PDR_0071 (header photo). og.jpg from the hero photo.
+Fonts: Familjen Grotesk, DM Mono (Google Fonts, OFL). Tape measure and shelf drawings are CSS.

@@ -1,0 +1,5 @@
+All images are the firm's own, from https://www.robinsonaccounting.com/. No stock.
+- assets/office.jpg: office photo from the home page (their own painted-edge version, slightly sharpened).
+- assets/logo.jpg: logo from the home page.
+- assets/og.jpg: made from this preview.
+Font: Alegreya Sans (Google Fonts, OFL).

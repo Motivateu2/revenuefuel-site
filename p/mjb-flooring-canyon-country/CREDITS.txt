@@ -1,0 +1,8 @@
+M. J. B. Flooring preview: image credits
+All photos are the company's own, from https://www.mjbflooring.com/ (home, services, about, contact pages). No stock images.
+- floor-chestnut.jpg, tread.jpg: DSC03338   - floor-honey.jpg: more_pics_141   - floor-mixed.jpg: DSC03347
+- floor-carpet.jpg, hallcarpet.jpg: DSC02903 (camera date stamp cropped off)   - runner.jpg: DSC02904
+- hall-before.jpg / hall-after.jpg: more_pics_148_2 (Before Refinish) and some_more_pics_007_2 (After Refinish)
+- hearth.jpg: some_more_pics_005_2   - staircase.jpg: lepper_2   - og.jpg: type over the tread texture
+The room in "Try a floor" is drawn in CSS.
+Fonts: Bricolage Grotesque, Instrument Sans (Google Fonts, OFL)

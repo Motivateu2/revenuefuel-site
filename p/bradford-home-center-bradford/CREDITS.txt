@@ -1,0 +1,6 @@
+Bradford Home Center preview: image credits
+All images are from https://www.bhc2020.com/.
+Their project photos: kitchen.jpg (Kitchen Projects page, 20160413_225844, brightened); job1 Peacock Green (SANY0159), job2 Tan Brown (SANY0206), job3 New Caledonia (SANY0156), job4 Cherry Brown (SANY0129), all from the Granite Projects page with that page's own captions.
+Product pictures as shown on their site: door-*.jpg (Standard Cabinets page, supplier door pictures); stone-*.jpg (Tops Colors page, supplier stone swatches).
+og.jpg: made from kitchen.jpg. Logo mark redrawn from their two-block logo. Faucet and wall are drawn.
+Fonts: Red Hat Display, Red Hat Text (Google Fonts, OFL)

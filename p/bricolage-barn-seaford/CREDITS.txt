@@ -1,0 +1,6 @@
+All photos are Bricolage Barn's own, from http://www.bricolagebarn.com/home.html. No stock images used.
+barn.webp and og.jpg: barn front photo; the small hanging door sign is blurred.
+laura.webp: cut-out captioned "Laura Cannon, Owner" on their home page.
+sign, bbsign, welcome, home, window, shelf, counter: home page gallery.
+Eggs and chick: drawn in code for this preview.
+Fonts: Londrina Solid, Cabin (Google Fonts, OFL).

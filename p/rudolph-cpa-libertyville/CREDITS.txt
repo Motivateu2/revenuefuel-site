@@ -1,0 +1,3 @@
+chris, charlie, greg, arturo, karen .jpg: staff portraits from https://www.rudolphcpa.com/about-us/ (cropped to one shape).
+Icons and candy drawing: SVG drawn for this page. og.jpg built from the staff portraits. No stock photos.
+Fonts: Familjen Grotesk, Onest (Google Fonts, OFL).

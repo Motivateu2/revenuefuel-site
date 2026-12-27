@@ -1,0 +1,3 @@
+darrell-diestel.jpg: portrait from http://dwdiestelinsurance.com/ (original 176x223, enlarged 2x, shown small).
+Doors, sailboat and buoy: SVG drawn for this page. og.jpg built from the portrait. No stock photos (their auto, home, boat and other tiles are stock and were not used).
+Fonts: Wix Madefor Display, Wix Madefor Text (Google Fonts, OFL).

@@ -1,0 +1,7 @@
+All images are the firm's own, from http://www.espfin.com/. No stock.
+- assets/erik.jpg, silke.jpg, viktoria.jpg: partner portraits from about.html.
+- assets/sign.jpg, waiting.jpg, desk.jpg, office.jpg: cut from the office photo strip on the home page.
+- assets/logo.png: their logo from the home page, turned white for the dark header.
+- assets/og.jpg: made from this preview.
+Not used: the stock desk photos on their home and services pages; a building photo that shows the street number.
+Fonts: Barlow, Barlow Condensed (Google Fonts, OFL).

@@ -1,0 +1,6 @@
+All photos are the agency's own, from https://www.penteco.com/aboutus.html. No stock.
+- assets/peter.jpg, lori.jpg, veronica.jpg: agent photos, cropped (small originals).
+- assets/og.jpg: made from this preview.
+Flags and poles: drawn in code; they are not any country's flag.
+Not used: the Bigstock photos on their site (cherry blossoms, flags, globe) and stock restaurant, contractor and warehouse photos.
+Fonts: Red Hat Display, Red Hat Text (Google Fonts, OFL).

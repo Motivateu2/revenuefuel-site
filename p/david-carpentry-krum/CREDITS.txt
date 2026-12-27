@@ -1,0 +1,11 @@
+All photos are David Carpentry's own portfolio photos from david-carpentry.com, resized and cropped:
+hero.jpg, og.jpg: office/DFW-custom-home-office-cabinets-1.jpg
+kitchen.jpg, k8.jpg: kitchen/DFW-custom-kitchen-cabinets-18.jpg and -8.jpg
+bookcase.jpg: bookcase/DFW-custom-bookcase-3.jpg
+ent.jpg: entertain/DFW-custom-entertainment-center-cabinets-1.jpg
+office.jpg: office/DFW-custom-home-office-cabinets-7.jpg
+bath.jpg: bath/DFW-custom-bath-vanity-6.jpg
+laundry.jpg: laundry/DFW-custom-laundry-room-cabinets-1.jpg
+closet.jpg: closets/closet6.jpg; seat.jpg: windowseat/windowseat6.jpg; wine.jpg: wine/wine5.jpg; beam.jpg: beams/beam5.jpg
+mark.png: their favicon.png
+Fonts: Marcellus, Instrument Sans (Google Fonts). No stock photos.

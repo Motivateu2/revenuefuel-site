@@ -1,0 +1,4 @@
+kathryn.jpg, steven.jpg: the practice's own portraits, from http://wychfamilydental.com/meet_the_doctor.html . No stock photos used.
+og.jpg: made from this preview's own first screen
+Flames and candles: drawn in code for this preview
+Fonts: Urbanist, Mulish (Google Fonts, OFL)

@@ -1,0 +1,4 @@
+All photos are from the practice's own site; none are stock.
+building.jpg, dr-glaser.jpg, waiting-room.jpg, coffee-bar.jpg, treatment-room.jpg: http://www.glaserfamilydental.com/photo-gallery.html (cropped, resized; street number cropped out)
+og.jpg: screenshot of this page
+Fonts: Proza Libre, Nunito Sans (Google Fonts, OFL)

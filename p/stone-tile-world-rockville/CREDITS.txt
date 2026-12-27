@@ -1,0 +1,4 @@
+Stone & Tile World preview: image credits
+All photos are from the business's own gallery, https://stoneandtileworld.com/gallery.asp (their page credits Bob Narod for most project photos; the preview repeats that credit). No stock images.
+hero.jpg _15, gran.jpg _40, slab.jpg _30, dark.jpg _52, fire.jpg _25, marb.jpg _38, table.jpg _71; og.jpg from _40. logo.png: their logo (logo-new.png), resized.
+Globe: our own canvas drawing, approximate land shapes. Fonts: Urbanist, Albert Sans (Google Fonts, OFL).

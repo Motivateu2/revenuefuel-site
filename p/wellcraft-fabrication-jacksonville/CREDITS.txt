@@ -1,0 +1,9 @@
+All photos are Wellcraft Fabrication's own, from wellcraftfab.com (resized only). No stock images.
+desk.jpg, og.jpg: wp-content/uploads/2026/06/KLS002-3.png (their caption "Front Desk with Shelves")
+shower.jpg: 2026/06/New-Construction010.png ("Shower Walls, Window, and Shelves")
+vanity-white.jpg: 2026/05/KLS-Martin-2.jpg ("Vanity")
+lava-rock.jpg: 2014/02/IMG_00000015.jpg ("Corian Lava Rock")
+jasmine-island.jpg: 2012/07/IMG_3573.jpg ("Corian Jasmine and Wood Island")
+curved-bar.jpg, reception.jpg, green-vanity.jpg, white-vanity.jpg: portfolio page /portfolio-items/countertops/ (IMG_00000274, IMG_00000777, IMG_00000803, IMG_3250; no captions there)
+sahara-crack.jpg, sahara-repaired.jpg: 2019/04/Crack.jpeg and repair-Sahara.jpg ("Corian Sahara Crack - Before and after repair")
+Counter drawings: inline SVG made for this page. Fonts: Lexend, Hanken Grotesk (Google Fonts).

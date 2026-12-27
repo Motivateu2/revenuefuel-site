@@ -1,0 +1,5 @@
+Hockert & Sroga, LLC preview: image credits
+
+office.jpg (home page photo, black border cropped), park.jpg (contact page photo), logo.png: all from hockertsroga.com.
+og.jpg: screenshot of the new page.
+No stock images. Fonts: Archivo, Public Sans (Google Fonts, OFL).

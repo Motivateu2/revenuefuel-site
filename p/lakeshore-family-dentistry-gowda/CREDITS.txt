@@ -1,0 +1,4 @@
+team.jpg, waiting-room.jpg, treatment-room.jpg, hallway.jpg: the practice's own photos, from https://thelakeshorefamilydentistry.com/our-office.html . No stock photos used.
+og.jpg: made from this preview's own first screen
+Lake and tooth mosaics: drawn in code for this preview
+Fonts: Signika, Hind (Google Fonts, OFL)

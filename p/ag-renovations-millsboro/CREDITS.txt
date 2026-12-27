@@ -1,0 +1,5 @@
+A.G. Renovations preview: image credits
+All photos are the company's own, from https://www.agrenovationsinc.com/ (bathrooms and kitchens, interior remodeling, around the house, and project portfolio pages). No stock images. Black frame lines trimmed, enlarged 1.5x and lightly sharpened.
+redbath: agrenovations024 | bluebath: 100_0547 | shower: agrenovations046 | halltile: agrenovations018 | dining: agrenovations036 | kitchen: agrenovations043 | builtins: agrenovations045 | corner: longisland_florida175
+og.jpg: drawn tiles plus redbath. The tile wall and diamond border are drawn in CSS.
+Fonts: Lexend, Source Sans 3 (Google Fonts, OFL)

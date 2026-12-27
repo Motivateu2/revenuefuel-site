@@ -1,0 +1,17 @@
+All photos and the logo come from the business's own website (doubleecabinets.com). No stock images.
+bathrooms.jpg
+closets.jpg
+desks.jpg
+fish-tanks.jpg
+hero.jpg
+kitchens.jpg
+living.jpg
+mantels.jpg
+mud-benches.jpg
+og.jpg
+outdoor.jpg
+shop.jpg
+wet-bars.jpg
+og.jpg is made from the same photos.
+Icons and drawn shapes: made for this preview in SVG/CSS.
+Fonts: Sofia Sans, Sofia Sans Extra Condensed (Google Fonts, open licence)

@@ -1,0 +1,6 @@
+All photos and the logo are the practice's own, from https://www.winnsborosmiles.com/ . No stock photos used.
+wilkins.jpg, warren.jpg, samantha.jpg, megan.jpg, lisa.jpg, michelle.jpg, nicole.jpg, amanda.jpg, linda.jpg, beth.jpg, amy.jpg: Our Team page
+storefront.jpg, logo.png: home page (storefront is the "About Us" picture)
+og.jpg: made from this preview's own first screen
+TV, awning and icons: drawn in code for this preview
+Fonts: Epilogue, Rethink Sans (Google Fonts, OFL)

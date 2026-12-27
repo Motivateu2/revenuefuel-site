@@ -1,0 +1,8 @@
+All photos and the logo come from the business's own website (firstchoicetaxpro.com). No stock images.
+certificate.jpg
+logo.png
+michelle.jpg
+og.jpg
+og.jpg is made from the same photos.
+Icons and drawn shapes: made for this preview in SVG/CSS.
+Fonts: Bricolage Grotesque, Instrument Sans (Google Fonts, open licence)

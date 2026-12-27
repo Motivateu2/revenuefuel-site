@@ -1,0 +1,6 @@
+All photos are from Train Town's own website (https://traintownstl.com/):
+lionel.jpg, og.jpg: ebay-001_2 (Buy Trains page). toys.jpg: ebay-047 (Sell Your Trains page).
+case-1.jpg, case-2.jpg, storefront.jpg, sign.jpg: home page.
+storefront.jpg: the street number on the door was softened. sign.jpg: cropped.
+No stock photos. Track diagram, boxcars and crossing badge are drawn in code.
+Fonts: Big Shoulders Display, Public Sans (Google Fonts, OFL).

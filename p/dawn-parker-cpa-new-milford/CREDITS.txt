@@ -1,0 +1,7 @@
+All photos and the logo come from the business's own website (dawnparkercpa.com). No stock images.
+dawn.jpg
+logo.jpg
+og.jpg
+og.jpg is made from the same photos.
+Icons and drawn shapes: made for this preview in SVG/CSS.
+Fonts: Alegreya Sans, Alegreya (Google Fonts, open licence)

@@ -1,0 +1,6 @@
+All photos are product and shop photos from The Olive Branch's own website (https://theolivebranchruidoso.com/):
+truffle.jpg: Black Truffle olive oil. habanero.jpg: Habanero infused olive oil. lambrusco.jpg: Lambrusco wine vinegar. rosemary bottle (og.jpg only): Rosemary infused olive oil.
+hot-spicy.jpg: Hot and Spicy Collection. bread.jpg: Essential Baking sourdough (November 2024).
+The small address line on the labels was smoothed out; photos are cropped.
+No stock photos. Olive sprig, drips and barrels are drawn in code.
+Fonts: Overlock, Karla (Google Fonts, OFL).

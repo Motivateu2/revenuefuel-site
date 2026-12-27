@@ -1,0 +1,5 @@
+All photos are Badge Frame's own, from http://badgeframe.com/. No stock images.
+family.webp, front.webp, og.jpg: home page (camden-front-counter.jpg, building-front.jpg)
+retire, k9, patch, seal, boards, print: /index-desktop.html (tomich, hilgenberg, garner-pd-60in-patch, ontario-seal-2, clovis staff boards, camden-cotton-gin)
+Shadowbox sketch and its items: drawn in code for this preview.
+Font: Archivo (Google Fonts, OFL).

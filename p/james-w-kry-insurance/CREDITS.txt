@@ -1,0 +1,6 @@
+James W. Kry Insurance preview: image credits
+All images are the agency's own, from http://www.jameskryins.com/. No stock images.
+office.webp, og.jpg: office photo, cropped below the road signs and the shared pole sign; the house number by the door was painted out.
+kim, gail, simona, emily, mikayla: team page portraits (Gail's cropped slightly).
+County sign shapes are drawn in SVG.
+Font: Overpass (Google Fonts, OFL).

@@ -1,0 +1,3 @@
+house.jpg: the firm's office, from http://www.vracpa.com/ (logo_left.jpg), cropped to remove the printed address and rough edge, enlarged 2x.
+Portico and house drawing are CSS. og.jpg built from house.jpg. No stock (their redwood path photo was not used).
+Fonts: Marcellus, Source Sans 3 (Google Fonts, OFL).

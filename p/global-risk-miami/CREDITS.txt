@@ -1,0 +1,4 @@
+partners.jpg: from their home page banner (images/header2_home.jpg), cropped and enlarged 2x.
+bainbridge, martely, portas, mendez, perez .jpg: portraits from partners.php, enlarged 2x.
+Globe and storm drawings are SVG. og.jpg built from the banner. No stock.
+Fonts: Schibsted Grotesk, Public Sans (Google Fonts, OFL).

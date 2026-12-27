@@ -1,0 +1,8 @@
+All photos are the practice's own, from http://www.walnutfamdental.com/
+assets/chuck.jpg: images/Chuck2025.jpg
+assets/hygienists.jpg: images/Hygienists2025.jpg
+assets/assistants.jpg: images/Assistants2025.jpg
+assets/front-office.jpg: images/WEBSITE PHOTO FRONT STAFF2026.jpg (cropped)
+assets/building.jpg: images/Exterior2026.jpg (cropped)
+assets/og.jpg: screenshot of this preview
+No stock photos. Fonts: Google Fonts.

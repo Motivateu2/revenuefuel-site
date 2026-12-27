@@ -1,0 +1,5 @@
+All photos are the practice's own, from https://www.smilewider.com/
+assets/dr-alsawaf.jpg: snj_6429 photo on the Dr. Hasan Alsawaf page (cropped to him alone)
+assets/dr-liz.jpg: wrn_34211 photo on the About Us page (cropped to the two adults)
+assets/og.jpg: screenshot of this preview
+No stock photos. Fonts: Google Fonts.

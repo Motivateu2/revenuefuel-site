@@ -1,0 +1,7 @@
+West Monroe Antiques preview: image credits
+All images are the store's own, from http://www.westmonroeantiques.com/. No stock images.
+front.webp, og.jpg: antiquesforsale15.jpg, cropped at the left to leave out the building number.
+open: antiquesforsale000. deer: 27. lamps: 21. toys: 22. mardi: 9. jewel: 13. cases: 25. fleur: 31.
+truck.webp: truck7.jpg, their own pickup and trailer, lettered Estate Liquidators.
+Metal siding, banners and roll-up doors are drawn in CSS.
+Fonts: Passion One, Archivo (Google Fonts, OFL).

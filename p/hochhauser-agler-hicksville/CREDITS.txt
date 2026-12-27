@@ -1,0 +1,4 @@
+partners.jpg: Stanley Hochhauser and Joel Agler, from the home page banner (m3-home.jpg), enlarged 2x; who is who matched to their separate portraits on aboutus.html.
+sign.jpg: the firm's sign, from contactus.html (m4-contact.jpg), enlarged 2x, street number retouched out.
+og.jpg built from partners.jpg. No stock.
+Fonts: Barlow, Barlow Condensed (Google Fonts, OFL).

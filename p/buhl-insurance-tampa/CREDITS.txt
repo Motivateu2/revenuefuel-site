@@ -1,0 +1,4 @@
+All photos are the agency's own, from http://buhlinsure.com/aboutus.html (history album). No stock.
+sign.jpg = buhl-3 ("New Sign"); office.jpg = buhl-2 ("New Sign"); 1949.jpg = buhl-1 ("1949 Original Building"); corner.jpg = buhl-4 and building.jpg = buhl-5 ("Current Building"); policy-1935.jpg, policy-1957.jpg = headings only of their old policies.
+Street number retouched out of 1949.jpg and building.jpg. Header sign is an SVG drawing based on the sign in their photo. og.jpg built from sign.jpg.
+Fonts: League Spartan, Karla, Oleo Script (Google Fonts, OFL).

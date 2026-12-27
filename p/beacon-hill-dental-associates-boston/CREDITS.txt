@@ -1,0 +1,8 @@
+All photos are the practice's own, from https://www.beaconhilldentalassociates.com/
+assets/crosswalk.jpg: home page slide crosswalk.jpg
+assets/dr-luis.jpg: dr-castillo-2.jpg (cropped)
+assets/dr-maria.jpg: dr-gonzalez-1.jpg (cropped)
+assets/parlor.jpg: office-3.jpg
+assets/fireplace.jpg: home page slide flash1.png (cropped)
+assets/og.jpg: screenshot of this preview
+No stock photos. Fonts: Google Fonts.

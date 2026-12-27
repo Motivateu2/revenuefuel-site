@@ -1,0 +1,5 @@
+All photos are the business's own, from http://clockshopusa.com/ . No stock images.
+beth-chris.jpg, chris.jpg: aboutus.html; wall.jpg: services.html; truck-t.jpg, truck-a.jpg: home page
+p-union.jpg: unionstation1.html; p-lamp.jpg: lamppostclock.html; p-longview.jpg, p-leavenworth.jpg, p-cityhall.jpg, p-plaza.jpg: towerclocks.html albums
+og.jpg: composed from beth-chris photo. Clock dials are drawn in code.
+Cropped and resized. Fonts: Jost, Source Sans 3 (Google Fonts, OFL)

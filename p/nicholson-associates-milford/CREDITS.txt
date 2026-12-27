@@ -1,0 +1,6 @@
+All images are the agency's own, from http://www.nicholsonassoc.com/ . No stock images.
+- assets/office.jpg: their header photo of the office (images/main.jpg). The building number on the small plaque above the sign was covered so no street address shows.
+- assets/sign.jpg: their sign, home page (images/nas_sign1.jpg), cropped.
+- assets/logo.png, mark.png: their logo (Logo.jpg), cropped above the address line.
+- assets/og.jpg: composed from the above.
+Fonts: Jost, Source Sans 3 (Google Fonts, OFL).

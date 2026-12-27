@@ -1,0 +1,7 @@
+All photos are the firm's own.
+- assets/cyndy, jessica, toni, bibiana, alejandra, susana .jpg: staff portraits from http://www.bkunlimited.com/Staff.html, enlarged 1.5x and cropped by CSS. The plant-shelf backgrounds are in their originals.
+- assets/logo.png: their logo from the home page.
+- assets/og.jpg: made from the portraits and logo.
+- Mountain and fir line in the hero: drawn for this page (SVG).
+Not used: their stock tax, payroll and bookkeeping graphics and animated GIFs.
+Fonts: Red Hat Display, Red Hat Text (Google Fonts, OFL).

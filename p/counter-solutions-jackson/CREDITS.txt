@@ -1,0 +1,2 @@
+All images are from yourcountersolutions.com, resized. front.jpg is cropped to leave out the street number by the door. The SlabSmith demo uses three of their own granite slab photos. No stock photos.
+p2.jpg: re-cropped from their step2-img.jpg to leave out a mouse pointer. before-mobile.png: true phone view of the live page (1136 px wide layout).

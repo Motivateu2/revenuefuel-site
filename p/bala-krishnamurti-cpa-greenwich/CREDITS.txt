@@ -1,0 +1,4 @@
+- assets/bala.jpg: his own portrait from http://www.cttaxman.com/ (bala_headshot.jpg), lightly cropped at the bottom.
+- assets/og.jpg: made from bala.jpg.
+No stock images. Not used: his header graphic and the blue icon buttons.
+Font: Hanken Grotesk (Google Fonts, OFL).

@@ -1,0 +1,7 @@
+All photos are the firm's own.
+- assets/office.jpg: Christine and Janice in the office, from http://www.juniperofficeservices.com/contact.html (20160130_143323.jpg), cropped.
+- assets/janice.jpg, christine.jpg: portraits from http://www.juniperofficeservices.com/Meet-Us.html, enlarged 1.8x and shown small.
+- assets/og.jpg: made from office.jpg.
+- Shoe box, grocery bag and backpack: drawn for this page (SVG).
+No stock images. Not used: chamber, AIPB and QuickBooks logos.
+Fonts: Gabarito, Nunito Sans (Google Fonts, OFL).

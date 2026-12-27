@@ -1,0 +1,4 @@
+Every photo is from the business's own current website, katherine-anne.com (saved Dec 27 2026):
+assets/k.png from images/logo.png; mug.jpg from images/hotchoc/bottom.jpg; jars.jpg from images/main/hotchocolate.jpg; ganache.jpg from images/individual/ganaches/medley.jpg; pot.jpg from images/about.jpg; caramel.jpg and marshmallow.jpg from images/collections; t-*.jpg from the truffles page.
+og.jpg made from the photos above. No stock photos.
+Fonts: Jost and Mulish (Google Fonts, SIL OFL).

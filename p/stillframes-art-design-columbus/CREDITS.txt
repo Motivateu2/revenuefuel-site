@@ -1,0 +1,9 @@
+All photos come from the business's own current website, stillframes.com (saved Dec 27 2026):
+assets/logo.jpg            cropped from images/headlogo5.jpg
+assets/corner-wall.jpg     images/framing.jpg (their framing counter and corner sample wall)
+assets/restore-before.jpg  left half of images/restore.png (labelled BEFORE on their site)
+assets/restore-after.jpg   right half of images/restore.png (labelled AFTER on their site)
+assets/og.jpg              made from the photo and logo above
+Drawn in code: frame corners, sofa scene, the landscape inside the sample print.
+Not used: images/printing.jpg, CF1.jpg, CF2.jpg (stock; CF1 and CF2 carry iStock rights data).
+Fonts: Red Hat Display and Red Hat Text (Google Fonts, SIL OFL).

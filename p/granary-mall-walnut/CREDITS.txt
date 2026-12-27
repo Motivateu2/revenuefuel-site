@@ -1,0 +1,7 @@
+Granary Mall preview: image credits
+All photos are the mall's own, from http://www.granarymall.com/ (item pages linked from pages/stone.html, oak.html, mission.html, victorian.html, glassware.html, fireplace.html, store.html, misc.html; front.webp from pages/about.html). No stock.
+- c3, c4, c5, c12, c15, c50, h1: stoneware items (h1 is their 40 gallon Red Wing crock page)
+- oak, mission, victorian, glass, mantel, signs, tins, coke, block: department items
+- og.jpg: made from tins, h1 and c15
+Not used: dealer.jpg and phone.jpg (look like stock).
+Fonts: Big Shoulders Display, Public Sans (Google Fonts, OFL).

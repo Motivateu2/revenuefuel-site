@@ -1,0 +1,4 @@
+All photos are from the business's own site, http://www.allisonscustomcabinets.com/
+hero.jpg, og.jpg = website_kitchen_2.JPG; k1 = website_kitchen.jpg; k2 = website_kitchen_4.jpg; k3 = langfrod2.jpeg; b1 = website_bath_3.jpg; b2 = 1644247024178blob.jpg; b3 = website_bath_2.jpg; l1 = website_laundry.jpg; l2 = website_storage.jpg; l3 = website_bookcase.jpg (Portfolio.html)
+shop.jpg = contact page photo (contact.html)
+Cabinet door: SVG drawn for this preview. No stock photos. Fonts: Bricolage Grotesque, Figtree (Google Fonts, OFL).

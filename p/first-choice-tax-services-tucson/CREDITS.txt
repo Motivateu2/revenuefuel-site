@@ -1,0 +1,4 @@
+assets/<name>.jpg (14)  preparer portraits from https://www.1stchoicetaxservices.com/about.html, matched to the names on that page, cropped square (Errol Quinn's turned upright)
+assets/office.jpg       the firm's own building photo from its site, cropped; the suite number plate by the door is retouched out so no address shows
+assets/og.jpg           composed from the portraits
+No stock photos. Rosettes and logo mark are drawn in SVG after the firm's ribbon logo. Fonts: Gabarito, Nunito Sans (Google Fonts, OFL).

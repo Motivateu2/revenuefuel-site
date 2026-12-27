@@ -1,0 +1,7 @@
+All photos are Valley Remodeling's own project photos, from their site. No stock images.
+logo.jpg: http://www.valleyremodeling.biz/ (Logo_1_.JPG)
+hero.jpg (DSCN0278), kitchen.jpg (DSCN0090), kitchen2.jpg (DSCN0232): http://www.valleyremodeling.biz/
+bath.jpg (bathrooms/DSCN0288), vanity.jpg (bathrooms/DSCN0155), tile.jpg (P1010533): http://www.valleyremodeling.biz/website.html (Kitchen & Baths)
+hutch.jpg (SDC10946), mantel.jpg (P1010837), deck.jpg (Picture_013), patio.jpg (P1010254): http://www.valleyremodeling.biz/projects.html (Interior/Exterior Projects)
+og.jpg: made from hero.jpg
+Cabinet doors and hill line: drawn in CSS/SVG for this page. Fonts: Bricolage Grotesque, Figtree (Google Fonts).

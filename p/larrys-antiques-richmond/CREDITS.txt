@@ -1,0 +1,8 @@
+Larry's Antiques preview: image credits
+All photos are the store's own, from http://www.larrysantiquestore.com/. No stock.
+- assets/storefront.jpg: home page, cropped above a sidewalk board that advertised an old 15% off special
+- assets/sign.jpg: About Us page, cropped so the street address does not show
+- assets/cabinet.jpg: Contact page (file name says "2 piece corner cabinet")
+- assets/og.jpg: made from storefront.jpg
+The enamel signs are drawn in code.
+Fonts: Archivo, Yellowtail (Google Fonts, OFL).

@@ -1,0 +1,9 @@
+All photos are Raymond Arias Construction's own, from their site. No stock images.
+logo.jpg: http://www.santabarbararemodeling.com/ (mertlogo.jpg)
+hero.jpg, h1.jpg, h2.jpg, h3.jpg (house2, house4, house6, house1): http://www.santabarbararemodeling.com/house.htm
+r1.jpg, r2.jpg, r3.jpg, r4.jpg (ray1b, ray1cc, ray1d, ray1y): http://www.santabarbararemodeling.com/%20ray1.htm
+kitchen.jpg (lisagen2600): http://www.santabarbararemodeling.com/rayk.htm
+bath.jpg (bigbath2): http://www.santabarbararemodeling.com/bigbath.htm
+deck.jpg (deck3): http://www.santabarbararemodeling.com/deck.htm
+og.jpg: made from hero.jpg
+Neighborhood line: drawn in CSS for this page, a simple list in coast order, not a map. Fonts: Sofia Sans, Sofia Sans Extra Condensed (Google Fonts).

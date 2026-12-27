@@ -1,0 +1,5 @@
+No stock images. Both portraits are from http://www.irinasahakidds.com/
+dr-sahaki.jpg: contact page portrait. dr-sahaki-2.jpg: home page portrait, cropped.
+og.jpg: made from dr-sahaki.jpg
+Not used: the six small stock faces on her About page.
+Fonts: Urbanist, Noto Sans (Google Fonts, OFL)

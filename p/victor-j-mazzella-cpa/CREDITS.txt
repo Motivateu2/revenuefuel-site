@@ -1,0 +1,4 @@
+assets/office.jpg   the firm's own photo, https://www.mazzellacpa.com/contact.html (enlarged under 2x)
+assets/at-work.jpg  the firm's own photo, https://www.mazzellacpa.com/about.html (cropped; the page does not name the man)
+assets/og.jpg       composed from office.jpg
+No stock photos. Roof tiles are CSS. Fonts: Josefin Sans, Karla (Google Fonts, OFL).

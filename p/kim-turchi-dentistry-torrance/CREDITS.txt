@@ -1,0 +1,5 @@
+settee.jpg - their photo, cropped from http://www.kimturchidentistry.com/images/turchi1.jpg
+room.jpg - their photo, cropped from http://www.kimturchidentistry.com/images/turchi.jpg
+desk.jpg, waiting.jpg - their photos, images/Torrance_Dentist_Kim_Turchi_Family_31.jpg and _36.jpg (home page)
+og.jpg - made from settee.jpg
+Iron scroll drawn for this page. Fonts: Marcellus, Mulish (Google Fonts). No stock images.

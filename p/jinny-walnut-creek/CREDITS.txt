@@ -1,0 +1,7 @@
+jinny preview: image credits
+All photos are the shop's own, from http://shopjinny.com/about.html. No stock.
+- assets/shop.webp (view from the fitting room), window.webp, inside.webp
+- assets/logo.png: their logo from http://shopjinny.com/
+- assets/og.jpg: made from shop.webp and the logo
+Not used: brand campaign banners and product photos.
+Fonts: Tenor Sans, Figtree (Google Fonts, OFL).

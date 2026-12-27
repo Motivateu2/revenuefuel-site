@@ -1,0 +1,5 @@
+All images are from http://www.camanoislanddentalcenter.com/ . None added from stock.
+water.jpg (home page banner, IMG_3473), logo.jpg, christopher-perez.jpg and kimberly-garcia-schmaus.jpg (Our Team), office-chair.jpg (home, IMG_3520), office-xrays.jpg (Our Services, IMG_3506)
+og.jpg: made from water.jpg
+Not used: two stock dental close-ups on their home page, and the photos that show a child.
+Fonts: Josefin Sans, Karla (Google Fonts, OFL)

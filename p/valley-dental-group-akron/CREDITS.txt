@@ -1,0 +1,6 @@
+building.jpg - their photo, cropped from http://www.valleydentalgroupakron.com/headersummer2.jpg (home page header)
+creek.jpg - their photo of the office over the creek, cropped from http://www.valleydentalgroupakron.com/idea3d.png (a design file on their server named in the page code, not displayed on the pages)
+mike.jpg, tyler.jpg - their photos, http://www.valleydentalgroupakron.com/doctors.htm
+doctors.jpg, peter.jpg - not used on the page (removed in review)
+og.jpg - made from building.jpg
+Icon and creek line drawn for this page. Fonts: Jost, Hanken Grotesk (Google Fonts). No stock images.

@@ -1,0 +1,7 @@
+No stock images. All photos and X-rays are from http://www.carlhsmithdds.com/
+dr-smith.jpg: home page portrait (cropped to leave out the text overlay)
+case1-*, case2-*, case3-*: X-rays, before.php
+smile-*: cosmetic.php
+fishing-1.jpg, fishing-2.jpg: about.php (people not named on the site, so not named here)
+og.jpg: made from dr-smith.jpg. Lighthouse and headland: drawn in SVG for this page.
+Fonts: Saira Semi Condensed, Source Sans 3 (Google Fonts, OFL)

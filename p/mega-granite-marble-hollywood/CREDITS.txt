@@ -1,0 +1,5 @@
+All photos are from Mega Granite & Marble's own site. No stock images added.
+hero.jpg (IMG_8015), floor.jpg (IMG_5971), kitchen.jpg (IMG_5980), sink.jpg (IMG_6013), shower.jpg (IMG_5993), fireplace.jpg (IMG_8018), living.jpg (IMG_7979): http://www.choicegranitehollywood.com/Recent-Projects.html ("completed custom home we have done for our customers")
+shop.jpg: http://www.choicegranitehollywood.com/About-Us.html
+og.jpg: made from hero.jpg
+Inlay border: drawn in SVG for this page, after the bands in their own floor photo. Fonts: Josefin Sans, Nunito Sans (Google Fonts).

@@ -1,0 +1,5 @@
+assets/three-cpas.jpg   the firm's own photo, https://www.frankcamposcpa.com/ (cropped, slightly brightened); names matched to the captioned portraits
+assets/<name>.jpg (5)   captioned portraits, https://www.frankcamposcpa.com/accountants.html (cropped)
+assets/office.jpg       the firm's own building photo, https://www.frankcamposcpa.com/ (cropped so the street sign is out of frame)
+assets/og.jpg           composed from three-cpas.jpg
+No stock photos. Fonts: Epilogue, Red Hat Text (Google Fonts, OFL).

@@ -1,0 +1,4 @@
+No stock images. Photos are from http://www.gtfamilydentistry.com/
+dr-tewfik.jpg: About Us page portrait. treatment-room.jpg: Services page.
+og.jpg: made from dr-tewfik.jpg. Tooth: drawn in SVG for this page.
+Fonts: Bricolage Grotesque, Figtree (Google Fonts, OFL)

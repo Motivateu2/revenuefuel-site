@@ -1,0 +1,5 @@
+All photos are from the business's own site, http://www.factorycarpetoutlet.net/
+store.jpg, og.jpg = IMG_0983.JPG; showroom.jpg = SHOWROOM_3.JPG; rolls.jpg = WAREHOUSE_011.JPG
+j1 = 1_ADURA_AES562S.JPG; j2 = 2012-07-16_20-43-09_372.jpg; j3 = IMG_0109.JPG (cropped) (Installed Pictures page)
+truck.jpg = cyclone_no_background_JPEG.JPG
+Roll planner: drawn in CSS for this preview. No stock photos used (manufacturer room scenes on their site were left out). Font: Archivo (Google Fonts, OFL).

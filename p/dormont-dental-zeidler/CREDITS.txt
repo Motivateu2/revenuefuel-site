@@ -1,0 +1,3 @@
+office.jpg, monsters.jpg: the practice's own site, dormontdental.com home page (one storefront photo; street-address line on the door removed)
+dr-zeidler.jpg: about page
+og.jpg: this preview. No stock. Fonts: Barlow, Barlow Condensed (Google Fonts).

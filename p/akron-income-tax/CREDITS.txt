@@ -1,0 +1,3 @@
+assets/storefront.jpg: their own photo, https://apc1040.com/ (income-tax-service-akron.jpg). Suite number painted out; cropped.
+assets/og.jpg: made from storefront.jpg.
+Fonts: Barlow, Barlow Condensed (Google Fonts, OFL). No stock images.

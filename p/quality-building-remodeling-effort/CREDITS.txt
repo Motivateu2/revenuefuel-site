@@ -1,0 +1,1 @@
+Every image in assets/ is from www.qualitydesignbuild.com: gallery photos (their before/after pairs split into two files), Frank's portrait, the guide cover, logo and signature. No stock images. Date stamps cropped where present.

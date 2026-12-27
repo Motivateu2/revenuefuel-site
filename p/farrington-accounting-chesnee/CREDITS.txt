@@ -1,0 +1,5 @@
+All images are from the firm's own site, http://mefaccounting.com/ . No stock images used.
+- assets/beth.jpg: photo in the page header (images/head.gif, shown beside "Mary E. Farrington, EA"), cropped, enlarged 3x, background smoothed to calm the GIF speckle, face kept close to the original.
+- assets/pa-online.png, pa-desktop.png, natp.png: badges on the About page.
+- assets/og.jpg: made from the same header photo.
+Fonts: Literata, Figtree (Google Fonts, OFL).

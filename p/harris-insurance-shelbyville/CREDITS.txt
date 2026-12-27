@@ -1,0 +1,6 @@
+All photos are the agency's own, from http://www.harrisinsurance.net/ . No stock images used.
+- assets/office.jpg: images/officeright.jpg (home page slider), cropped to the sign and windows so the house number on the door does not show; enlarged 2.5x.
+- assets/ron.jpg, assets/tom.jpg: images/staff/ron.jpg, images/staff/tom.jpg (About Us page, printed next to each name), enlarged 2x.
+- assets/og.jpg: made from officeright.jpg.
+Not used: their stock slider photos (fire, yacht, family with children, excavator, couple in car).
+Fonts: Archivo, Public Sans (Google Fonts, OFL).

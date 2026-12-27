@@ -1,0 +1,4 @@
+eric.jpg: fiorentino_headshot_home.jpg, fiorentinocpa.com (119 px original, enlarged 2x)
+pennsylvania.jpg: slider2.jpg, fiorentinocpa.com home page slider. Decorative scene, origin unknown (probably stock); not presented as his office.
+og.jpg: picture of the preview page.
+Fonts: IBM Plex Sans, Sans Condensed, Mono (Google Fonts).

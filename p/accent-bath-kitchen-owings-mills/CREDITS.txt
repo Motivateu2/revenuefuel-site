@@ -1,0 +1,3 @@
+All photos are the business's own gallery pictures from http://www.accentbathandkitchen.com/gallery.html (gray borders trimmed, resized):
+ninety: 90-degree-four-panel-shower-door-19. slate: hinged-shower-door-46. steam: steam-shower-door-48. single: single-panel-shower-door. inline: two-panel-enclosure-51. white: custom-shower-door-17. hero: Corner-shower-door-35. large: large-shower-door-47. rainglass: accent-kitch-bath-7. vanity: bathroom-cabinet-mirror-38. neo: neo-angle-shower-49. kitchen: accent-kitch-bath-27. handle: tubular-shower-door-handle. hinge: CRL-Chrome-Hinge-34.
+logo.jpg: images/logo-akb.jpg. og.jpg made from ninety.jpg. Enclosure drawings and glass effects are drawn in code. No stock images. Fonts: Red Hat Display, Red Hat Text (Google Fonts).

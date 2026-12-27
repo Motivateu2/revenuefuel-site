@@ -1,0 +1,2 @@
+assets/leaf.webp, mark.png, og.jpg: their own logo mark, http://acuitax.com/ (acuitax1.png), cropped.
+Fonts: Red Hat Display, Red Hat Text (Google Fonts, OFL). No photos on their site; no stock images.

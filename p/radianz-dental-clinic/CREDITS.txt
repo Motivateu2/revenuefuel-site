@@ -1,0 +1,5 @@
+All photos are from the practice's own Gallery page, https://www.radianzdental.com/gallery , brightened:
+chair.jpg (dentalclinic4), room.jpg (dentalclinic3), hall.jpg (dentalclinic1), waiting2.jpg (dentalclinic8); logo.png from the site header (white margin trimmed)
+og.jpg: made from chair.jpg
+Stock photos: none
+Fonts: Lexend and Source Sans 3 (Google Fonts, OFL)

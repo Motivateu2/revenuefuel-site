@@ -1,0 +1,4 @@
+assets/family.jpg: their own photo, http://davisandsons.comcastbiz.net/contact-us.shtml (846209-20190528_144355). Original is 576x360, enlarged 1.67x, slight contrast.
+assets/logo.png: their own logo, http://davisandsons.comcastbiz.net/
+assets/og.jpg: made from family.jpg.
+Fonts: Gabarito, Figtree (Google Fonts, OFL). No stock images.

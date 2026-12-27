@@ -1,0 +1,2 @@
+All photographs: Chic to Chic's own shop photos, from https://www.chictochicconsignment.com/images/carousel/ (cropped, resized from 240x320). No stock images.
+Hangers and rail: drawn in SVG/CSS. Fonts: Syne and Instrument Sans (Google Fonts, OFL).

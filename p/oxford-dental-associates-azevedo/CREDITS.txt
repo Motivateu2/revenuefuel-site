@@ -1,0 +1,8 @@
+All photos are the practice's own, taken from oxfordsmiles.com on Dec 26 2026. No stock images (their site's stock photos of smiling models were left out).
+team.jpg: /meet-our-team.html (oda-staff-jan2023.jpg)
+beth.jpg, ashley.jpg, pat.jpg, lois.jpg, megan.jpg, stephanie.jpg, rosie.jpg: /meet-our-team.html
+dr-azevedo.jpg: /meet-dr-azevedo.html
+office.jpg: /contact.html (contact-exterior.jpg)
+logo.png: site header
+og.jpg: made from team.jpg
+Brick pattern, pig and line icons: drawn for this page. Fonts: Barlow, Barlow Condensed (Google Fonts)

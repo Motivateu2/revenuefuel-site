@@ -1,0 +1,7 @@
+All photos and the logo: Walker Kitchen Design's own website, walkerkitchendesign.com (home, kitchen gallery 1 and 2, baths, before & after pages).
+hero.jpg, og.jpg: home page slideshow
+spot-sink, spot-pantry, built-ins: kitchen gallery 2. spot-range, spot-island, spot-bar: kitchen gallery 1
+bath-vanity, bath-shower: baths page. before, after: before & after page
+logo.png: site header, background removed
+Floor plan: drawn for this preview. No stock images.
+Fonts: Red Hat Display and Red Hat Text (Google Fonts, OFL)

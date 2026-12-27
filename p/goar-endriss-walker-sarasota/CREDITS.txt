@@ -1,0 +1,7 @@
+Goar, Endriss & Walker, P.A. preview: image credits
+All images are from the firm's own site, https://www.gewcpa.com/. No stock images.
+- kathleen.jpg, shawn.jpg: Our Team page portraits (originals are only 100 and 110 px wide, so they are shown small).
+- building.jpg: drawing of an office building on the Contact page. It has no caption there, so none is given here.
+- logo.png: the square mark cropped from their header image.
+Not used: the Sarasota bayfront photo (credited on their site to Roger Wollstadt; licence not confirmed).
+Fonts: Red Hat Display, Red Hat Text (Google Fonts, OFL).

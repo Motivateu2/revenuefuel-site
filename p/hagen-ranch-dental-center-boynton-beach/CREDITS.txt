@@ -1,0 +1,7 @@
+All images are the practice's own site images, from http://www.hagenranchdentalcenter.com/ . No stock images added.
+- storefront.jpg: home page. team.jpg: Our Office and Staff page, cropped to leave out the old hours sign.
+- klein.jpg, mishler.jpg: Our Doctors page.
+- waiting.jpg, room.jpg, hall.jpg: Insurance page.
+- posts.jpg, bridge.jpg, arch.jpg: Our Services page (dental models).
+- og.jpg: made from storefront.jpg.
+Fonts: Archivo (Google Fonts, OFL).

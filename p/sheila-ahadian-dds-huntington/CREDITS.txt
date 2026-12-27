@@ -1,0 +1,7 @@
+All images are the practice's own, from https://www.sheilaahadiandds.com/ . No stock images used.
+- doctor.jpg, house.jpg: home page. library.jpg: Little Free Library page, cropped to leave out the sign with the house number.
+- room.jpg: NightLase / LipLase pages, cropped to leave out a wall poster. emface.jpg: EMFACE page.
+- og.jpg: made from doctor.jpg.
+The laser handpiece and beam are drawn in code.
+Not used: manufacturer artwork and before/after pictures.
+Fonts: Marcellus, Figtree (Google Fonts, OFL).

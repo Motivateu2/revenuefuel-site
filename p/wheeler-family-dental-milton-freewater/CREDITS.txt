@@ -1,0 +1,6 @@
+All images are the practice's own, from http://www.carlwheelerdmd.com/ . No stock images used.
+- assets/house.jpg: building photo cropped from the home page banner.
+- assets/apple.png: the apple from their logo, lifted from the same banner.
+- assets/og.jpg: made from the two above.
+Not used: their other pages' photos, which are stock.
+Fonts: Overlock, Karla (Google Fonts, OFL).

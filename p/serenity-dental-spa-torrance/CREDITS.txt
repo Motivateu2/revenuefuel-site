@@ -1,0 +1,10 @@
+All photos are the practice's own, from http://www.angelahuangdmd.com/images/ (none are stock).
+lobby.jpg: serenity-main-bg.jpg
+doctor.jpg: bg_welcome_doctor.jpg
+screen.jpg: bg_services_overview.jpg
+lounge.jpg: bg_contact_apt1.jpg
+desk, hall, chair, wash .jpg: bg_amenities_1 to 4.jpg
+candles.jpg: bg_welcome_about.jpg
+Candles: drawn for this preview (SVG)
+og.jpg: composed for this preview from lobby.jpg
+Fonts: Tenor Sans, Mulish, Google Fonts (OFL)

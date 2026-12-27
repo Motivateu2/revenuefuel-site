@@ -1,0 +1,8 @@
+Indigo Iris Rocks and Stones preview: image credits
+All photos are the shop's own, from https://indigoirisrockshop.com/. No stock.
+- assets/entrance.jpg, assets/og.jpg: "Indigo Iris Entrance-3.jpg"
+- assets/quartz.jpg: "quartz-plate.jpg" (white border and shadow cropped off)
+- assets/inside.jpg: "shop-inside.jpg" (border cropped off)
+- assets/roadside.jpg: "shop-front.jpg" (border cropped off)
+The stones in the specimen tray are drawn in code.
+Fonts: Barlow Condensed, Barlow (Google Fonts, OFL).

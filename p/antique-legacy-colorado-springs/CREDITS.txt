@@ -1,0 +1,5 @@
+All photos come from the business's own website, http://www.antiquelegacy.net/ . No stock images.
+
+assets/front.jpg, og.jpg (photo): sitebuilderpictures/siferd/.pond/Antiquelegacy.jpg.w560h372.jpg, home page
+assets/inside.jpg: sitebuilderpictures/siferd/.pond/antiqueinside.jpg.w560h372.jpg, home page
+assets/awning and tag: drawn for this preview (CSS)

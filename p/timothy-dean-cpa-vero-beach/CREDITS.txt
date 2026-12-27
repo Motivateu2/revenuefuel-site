@@ -1,0 +1,7 @@
+Timothy W. Dean CPA, P.L. preview: image credits
+All from the firm's own site, https://www.tdeancpa.com/. None added.
+- assets/tim.jpg: About Our Firm page (image.jpg), cropped
+- assets/beach.jpg: the beach banner on every page (header.jpg), cropped to the photo. Likely a stock picture; not captioned as Vero Beach.
+- assets/og.jpg: made from tim.jpg
+The three diamonds repeat the firm's TWD logo and are drawn in code, as are the papers.
+Font: Lexend (Google Fonts, OFL).

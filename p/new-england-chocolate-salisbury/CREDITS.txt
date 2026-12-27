@@ -1,0 +1,7 @@
+New England Chocolate Company preview: image credits
+All photos are the company's own, from https://newenglandchocolatecompany.com/. No stock.
+- assets/truffles, caramels, creams, almond-jaws, pecan-paws, peanut-butter-cups, clusters, bark, peppermint, oreos, nonpareils (.jpg): product photos from the chocolate category pages
+- assets/rows.jpg: assets/truffles.jpg on /chocolates.html
+- assets/assorted-box.jpg, og.jpg: /assortedchocolates.html (chocolates76.jpg)
+- assets/case.jpg, assets/sign.jpg: /contact.html (retail2.jpg, sign.jpg)
+Fonts: Gabarito, Nunito Sans (Google Fonts, OFL).

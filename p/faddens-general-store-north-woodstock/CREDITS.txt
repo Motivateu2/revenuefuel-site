@@ -1,0 +1,6 @@
+All photos come from the business's own website, http://www.nhmaplesyrup.com/ . No stock images.
+
+assets/store.jpg, og.jpg (photo): images/Sugarhouse2012_layout_v3[1].pdf
+assets/jugs.jpg, oldstore.jpg, counter.jpg, glass.jpg: images/FaddenSugarhouse_tourprofile_v4[1][1].pdf
+assets/museum.jpg, s4.jpg: images/Sugarhouse2012_layout_v3[1].pdf
+assets/s1.jpg, s2.jpg, s3.jpg: frames of images/slideshow2.gif on the home page

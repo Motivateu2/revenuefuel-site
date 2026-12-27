@@ -1,0 +1,7 @@
+All photos are the practice's own, from https://www.alphaandomegadental.com/ (none are stock).
+store.jpg: storefront photo; the street number and awning address lettering were painted out
+joshua.jpg, sea.jpg: the doctors (aboutus page)
+nut1.jpg, nut2.jpg: before and after (photo-gallery page)
+Awning and letters: drawn for this preview (CSS)
+og.jpg: lettering made for this preview
+Fonts: Commissioner, Google Fonts (OFL)

@@ -1,0 +1,5 @@
+All photos are the firm's own, from conovercpas.com. No stock images.
+assets/front-steps.jpg: https://conovercpas.com/taxtalk/?p=254 (Finding-Conover-003.jpg; resized, shadows lightened)
+assets/office.jpg: https://conovercpas.com/ (featured-img.jpg)
+assets/og.jpg: made from front-steps.jpg and type
+Fonts: Jost, Mulish (Google Fonts, OFL)

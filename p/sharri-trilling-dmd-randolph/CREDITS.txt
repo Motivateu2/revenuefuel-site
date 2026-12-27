@@ -1,0 +1,8 @@
+All pictures are the practice's own, from https://www.toothwoman.com/ (none are stock).
+door.jpg: img_welcome.jpg
+xray.jpg: img_sharri.jpg
+building.jpg: img_outside.jpg, cropped to leave out the road sign
+logo.png: img_logo.gif, her own ToothWoman shield
+Tooth and toothbrush: drawn for this preview (SVG)
+og.jpg: composed for this preview from door.jpg
+Fonts: Bowlby One, Hanken Grotesk, Google Fonts (OFL)

@@ -1,0 +1,4 @@
+McGregor-Caverhill, CPA preview: image credits
+- assets/cliffs.jpg, assets/og.jpg: the landscape banner on the firm's own home page, http://mcgregor-caverhillcpa.com/ (glorywlogo.jpg), cropped to leave out the logo on its right edge. Photographer not named there. No stock added.
+The ridge line, trail signs and rock layers are drawn in code.
+Font: Alegreya Sans (Google Fonts, OFL).

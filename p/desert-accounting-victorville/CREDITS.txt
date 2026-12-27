@@ -1,0 +1,5 @@
+logo.png: DAS logo, cropped from the das1040.com header
+csea.jpg, natp.png, naea.jpg: association logos as shown on das1040.com
+desert-dusk.jpg: Unsplash photo-1545243424-0ce743321e11 (free Unsplash license), background only
+og.jpg: crop of this preview
+Fonts: Lexend, Source Sans 3 (Google Fonts)

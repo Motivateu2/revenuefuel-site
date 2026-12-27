@@ -1,0 +1,3 @@
+assets/shields-agency.webp - images/dandon.gif from http://www.danshieldsinsurance.com/about_us.php, background removed (theirs)
+assets/og.jpg - made from the same photo plus drawn shapes
+Landscape, road sign and road scene: drawn in code. No stock images.

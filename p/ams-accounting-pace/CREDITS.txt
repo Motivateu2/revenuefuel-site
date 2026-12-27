@@ -1,0 +1,4 @@
+assets/gary-ward.jpg - images/Gary-125.jpg from https://www.amstaxpro.com/ (theirs)
+assets/jennifer-morris.jpg - images/Jennifer-125.jpg from https://www.amstaxpro.com/ (theirs)
+assets/og.jpg - made from the same two photos
+Adding machine: drawn in code. No stock images.

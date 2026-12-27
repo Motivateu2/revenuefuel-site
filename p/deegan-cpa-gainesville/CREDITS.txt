@@ -1,0 +1,3 @@
+monogram.png: his TD monogram from ask-tax.com
+og.jpg: crop of this preview
+Fonts: Bricolage Grotesque, DM Sans (Google Fonts). No stock photos.

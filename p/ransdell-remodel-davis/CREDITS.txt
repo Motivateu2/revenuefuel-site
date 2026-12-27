@@ -1,0 +1,3 @@
+All photos: Ransdell Remodel & Home Repair's own site, http://www.ransdellremodel.com/ (home, about us, remodels, additions, kitchens, doors pages). No stock images used.
+fred=421_Fred_Web_Header, truck=422_clean_truck, d1/d2/d3 a+b=door after/before pairs from doors.html, kit/kit2/kit3=Belgum kitchen set, add=529_Copy_10_of_P3300274, addb=218_PA020057, cloa/clob=closet after/before from remodels.html, bike=201_Bike_cart. og.jpg from fred.
+Fonts: Baloo 2, Nunito Sans (Google Fonts).

@@ -1,0 +1,7 @@
+All photos are West Sea Company's own, downloaded from westsea.com and resized. No stock images.
+showroom, gallery: /assets/shop1.jpg, shop4.jpg (Meet Us page, "Our San Diego Showroom, Updated March 2026")
+storefront: right half of /assets/mus.jpg (Meet Us)
+kaohsiung, thelot: /assets/Kaoshiung1.jpg, oldcal.jpg (Meet Us)
+hof-*: item photos on halloffame.html
+departments: the 23 catalogue thumbnails from the home page, trimmed to the picture
+logo: /assets/titlebar.png. Sextant: drawn for this page (SVG). Fonts: Marcellus, Cabin (Google Fonts, OFL).

@@ -1,0 +1,5 @@
+All photos are from the portfolio page on axispropertywi.com, resized and cropped:
+h1: _100_0820_00_resized; h2: 100_1019_resized; h3: COBI_GAME_ONE10_resized; h4: galaxcy_S4_pics_1719
+p1: k6; p2: COBI_GAME_ONE_resized; p3: portfolio_3; p4: COBI_GAME_ONE9_resized; p5: portfolio_5; p6: portfolio_7
+n1: portfolio_6; n2: portfolio_4; og: _100_0820_00_resized and 100_1019_resized
+The crosshair mark is drawn in code. Font: Archivo (Google Fonts). No stock photos.

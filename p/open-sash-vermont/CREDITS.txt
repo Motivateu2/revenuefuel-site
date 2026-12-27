@@ -1,0 +1,5 @@
+All photos are from Open Sash's own site (opensash.com/wp-content), resized and cropped:
+glass: glass_panel_frame; seals: seals4; cavity: weight_cavity; s1-s4: old_paint, wood, seals_groove2, seals_installing
+af-before/after: a_frame_before, a_frame_after; og: a_frame; god: goddard; white: gallery_4; vic: gallery_3; arch: 015
+chris: chris_pratt_small; wagon: window_wagon2
+The window illustration is drawn in code. Font: Overpass (Google Fonts). No stock photos.

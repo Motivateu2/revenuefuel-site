@@ -1,0 +1,16 @@
+All photos and the logo come from the business's own website (yorkriverflooring.com). No stock images.
+advex.jpg
+chkd.jpg
+corporate.jpg
+hero.jpg
+home-living.jpg
+home-stairs.jpg
+kiln-creek.jpg
+logo.jpg
+og.jpg
+old-point.jpg
+retail-1.jpg
+walter-reed.jpg
+og.jpg is made from the same photos.
+Icons and drawn shapes: made for this preview in SVG/CSS.
+Fonts: Red Hat Display, Red Hat Text (Google Fonts, open licence)

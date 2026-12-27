@@ -1,0 +1,3 @@
+All photos and the logo are the practice's own, from wufamilydental.com.
+dr-wu.jpg: Meet Dr. Dennis Wu page. front.jpg: About Us page. desk.jpg, room.jpg: Office Tour page. logo.png, mark.png: site header logo.
+og.jpg: made from these. The stock faces on their old home page were not used. Fonts: Gabarito, Albert Sans (Google Fonts).

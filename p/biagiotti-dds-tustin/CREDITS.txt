@@ -1,0 +1,3 @@
+All photos and the logo are the practice's own, from drbiagiotti.com (files served from nebula.wsimg.com).
+dr-b.jpg: home page portrait. dr-b-office.jpg, michelle.jpg: About Us page. logo.jpg: site header.
+og.jpg: made from dr-b.jpg. No stock images. Fonts: Alegreya Sans, Kalam (Google Fonts).

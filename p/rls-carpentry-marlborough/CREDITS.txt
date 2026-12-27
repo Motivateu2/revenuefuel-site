@@ -1,0 +1,11 @@
+Photos: all photos and logo from rlscarpentryllc.com (header, home and project gallery).
+No stock photos used.
+Fonts: Google Fonts (open licence).
+bath.jpg
+beams.jpg
+garage.jpg
+house.jpg
+kitchen.jpg
+logo.jpg
+og.jpg
+steps.jpg

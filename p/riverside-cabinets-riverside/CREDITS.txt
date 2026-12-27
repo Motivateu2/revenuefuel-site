@@ -1,0 +1,3 @@
+All photos are Riverside Cabinets' own, from https://www.rivcab.com/ (slides, gallery-kitchens, -fireplaces, -bathrooms, -book_entertainment, -closets, -accessories, -shop, about.html). sign.jpg is cropped so the building number does not show.
+Logo lettering: typeset (Yellowtail + Barlow Condensed) after the sign on the shop. Drawers and rays: CSS.
+Fonts: Google Fonts. No stock images.

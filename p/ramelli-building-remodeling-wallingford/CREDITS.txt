@@ -1,0 +1,13 @@
+Photos: all photos and logo from rambuild.net (home gallery, roofing, project gallery). House drawing made in code.
+No stock photos used.
+Fonts: Google Fonts (open licence).
+cedar-1.jpg
+cedar-2.jpg
+deck.jpg
+logo.jpg
+og.jpg
+porch-1.jpg
+porch-2.jpg
+porch-3.jpg
+shelves.jpg
+vanity.jpg

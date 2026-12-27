@@ -1,0 +1,15 @@
+Photos: all photos from adrflooring.com (home page projects, sanding, gym, parquet and stairs pages). Wordmark set in type; court lines drawn in code.
+No stock photos used.
+Fonts: Google Fonts (open licence).
+gym-1.jpg
+loft.jpg
+og.jpg
+parquet.jpg
+s-cherry.jpg
+s-golden.jpg
+s-graphite.jpg
+s-jacobean.jpg
+s-pine.jpg
+s-walnut.jpg
+samples.jpg
+stairs.jpg

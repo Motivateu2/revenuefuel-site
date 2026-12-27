@@ -1,0 +1,3 @@
+All photos are Mayorquin's own, from https://www.mawwinc.com/ project and service pages.
+Drawing lines and title block: CSS/SVG.
+Fonts: Google Fonts (Manrope, IBM Plex Mono). No stock images.

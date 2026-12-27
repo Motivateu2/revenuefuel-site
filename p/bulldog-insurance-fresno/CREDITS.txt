@@ -1,0 +1,6 @@
+All photos are Bulldog Insurance Agency's own, from bulldogins.com:
+joe-window.jpg: aboutusmobile2.png, cropped above the name plate; the suite number on the glass was retouched out so no address shows
+storefront.jpg: aboutus2.jpg, cropped above the words printed on it
+logo.png: logo.png, resized
+og.jpg: the Joe photo
+Line icons drawn in code. No stock images. Font: Rubik (Google Fonts, OFL).

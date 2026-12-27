@@ -1,0 +1,1 @@
+Every image in assets/ is a project photo from the gallery at visionbuildersremodeling.com, cropped (the two hero photos are cropped to line up). No stock images.

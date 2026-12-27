@@ -1,0 +1,16 @@
+All photos are the business's own, from its Facebook Page: https://www.facebook.com/p/Jimbos-handyman-services-100082988179883/
+No stock photos.
+
+assets/drywall-doors.jpg
+assets/drywall-room.jpg
+assets/fence-after.jpg
+assets/fence-before.jpg
+assets/front-after.jpg
+assets/front-before.jpg
+assets/patio-after.jpg
+assets/patio-before.jpg
+assets/trailer.jpg
+assets/og.jpg  link image made from their photo with the business name set on it
+
+Edits: The patio "before" photo was scaled/shifted to line up with the "after". Passer-by cropped out of drywall-doors. House number already painted out of front-before in the saved file.
+Drawings and icons on the page were made for this site.

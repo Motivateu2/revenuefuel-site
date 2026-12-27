@@ -1,0 +1,9 @@
+Kitchen City, Inc. preview: image credits
+All photos are from the business's own site, https://www.kitchencityinc.com/. No stock images.
+- front.jpg, og.jpg, building.jpg: storefront photos (home page: TimesStorefront014.JPG, Timesstorefront022.JPG).
+- white.jpg: Counter Top Division page (id15.html).
+- a0/a1, b0/b1, c0/c1: Before & After page, in the pairs that page shows.
+- ten.jpg: Kitchens page, beside its "10 feet of counter area" caption.
+- v1.jpg, v2.jpg: Project Portfolio page.
+Left out: the light-wood kitchen photo on their home page (1_2.jpg), which looks like a web vendor's stock picture.
+Fonts: Bricolage Grotesque, Instrument Sans (Google Fonts, OFL).

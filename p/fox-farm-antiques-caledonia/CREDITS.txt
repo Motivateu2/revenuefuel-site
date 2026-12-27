@@ -1,0 +1,4 @@
+All photos are from the shop's own site, https://www.foxfarmantiques.com/
+fox.png, name.jpg: painted sign banner on every page (fox cut out of its grey background). coke.jpg: cokeadsign.htm. rack.jpg: gustavstickley.htm. memorial.jpg: mementomori.htm
+og.jpg: made from fox.png and name.jpg. The barn and window icons are drawn in code. No stock images.
+Fonts: Grenze Gotisch, Libre Franklin (Google Fonts).

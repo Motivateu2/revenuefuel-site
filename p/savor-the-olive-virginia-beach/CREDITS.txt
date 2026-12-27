@@ -1,0 +1,4 @@
+All photos are from the shop's own site, http://www.savortheolive.com/
+table.jpg (IMG_1444), olives.jpg, lemons.jpg: home and slideshow photos. lights.jpg: Virginia Beach store page (photo_1). bonnie.jpg: about page (alt text "Bonnie Lawrence, Owner"). logo.png: site logo
+og.jpg: made from table.jpg and the logo. The dish and color dots are drawn in code.
+Their site also uses stock food photos; none are used here. Fonts: League Gothic, Instrument Sans (Google Fonts).

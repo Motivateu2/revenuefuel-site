@@ -1,0 +1,6 @@
+All photos are from the shop's own site, http://www.anatoliarugs.com/
+prayer, sultanabad, gabbeh, kayseri, chichi, qashqai .jpg: rug pages 29, 14, 36, 20, 13, 28 (cropped to the rug)
+shop.jpg: home page picture, cropped above the printed name and address
+kilims.jpg, specialty.jpg, store.jpg, scott.jpg, istanbul.jpg, lighter.jpg, darker.jpg: kilims, specialty-items, contact, about_us and about_carpets pages
+og.jpg: made from prayer.jpg
+No stock images. Fonts: Cinzel, Alegreya Sans (Google Fonts). Room, rail and border are drawn in code.

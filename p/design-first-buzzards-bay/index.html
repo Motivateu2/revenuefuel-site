@@ -25,7 +25,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--oak);outline-offset:3px}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
-.ribbon{background:var(--navy2);color:#d5dae6;font-size:12px;text-align:center;padding:7px 14px}
+.ribbon{text-wrap:balance;background:var(--navy2);color:#d5dae6;font-size:12px;text-align:center;padding:7px 14px}
 header{background:var(--quartz);position:sticky;top:0;z-index:30;border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:14px}
 .brand{text-decoration:none;font-family:"Young Serif",serif;font-size:23px;color:var(--navy);line-height:1;white-space:nowrap}
@@ -239,4 +239,5 @@ $('#gal button').forEach(b=>b.onclick=()=>{const i=b.querySelector('img');id('lb
 $('.opts').forEach(o=>$('button',o).forEach(b=>b.onclick=()=>{$('button',o).forEach(x=>x.setAttribute('aria-pressed',x===b));id('o-'+o.dataset.k).textContent=b.textContent;if(b.dataset.t)id('st').className='top t-'+b.dataset.t;if(b.dataset.h)id('sc').style.background=b.dataset.h}));
 id('send').onclick=()=>ask(['room','top','cab','help'].map((k,i)=>['Room','Countertop','Cabinets','Help with'][i]+': '+id('o-'+k).textContent).join('\n'));
 </script>
+<script>document.getElementById('ask').addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.tagName==='INPUT'){e.preventDefault();e.target.blur();this.querySelector('p').style.fontWeight='700'}});</script>
 </body></html>

@@ -18,7 +18,7 @@ body{font:400 16.5px/1.6 "Nunito Sans",system-ui,sans-serif;color:var(--deep);ba
 img{display:block;max-width:100%}a{color:inherit}
 h1,h2,h3{font-family:Grandstander,system-ui,sans-serif;font-weight:800;line-height:1.05;text-wrap:balance}
 .w{max-width:1120px;margin:0 auto;padding:0 20px}
-.ribbon{background:var(--deep);color:#e9f0dc;font-size:12px;text-align:center;padding:7px 14px}
+.ribbon{text-wrap:balance;background:var(--deep);color:#e9f0dc;font-size:12px;text-align:center;padding:7px 14px}
 header{background:var(--cream);border-bottom:4px solid var(--leaf);position:sticky;top:0;z-index:20}
 header .w{display:flex;align-items:center;justify-content:space-between;height:70px;gap:12px}
 header img{height:56px;width:auto}
@@ -86,7 +86,7 @@ section{padding:88px 0}.hrs .w{grid-template-columns:1fr 1fr;gap:70px;align-item
 <div class="cta"><a class="btn go" href="tel:8593899750">Call (859) 389-9750</a><a class="btn" href="https://shoprebelle.square.site/">Shop online</a></div></div>
 <div class="porch"><img src="assets/shop.jpg" alt="ReBelle's white house with a green and pink door, two pink rocking chairs on the porch and the ReBelle sign out front"></div></div></div>
 <section class="hrs"><div class="w"><div><h2>Come in and squeeze the yarn</h2><p class="lead">We're in Lexington, serving Central Kentucky. Call if you're looking for something specific.</p></div>
-<div><table id="ht"><tr data-d="1"><td>Monday</td><td>Closed</td></tr><tr data-d="2"><td>Tuesday</td><td>11am–5pm</td></tr><tr data-d="3"><td>Wednesday</td><td>11am–5pm</td></tr><tr data-d="4"><td>Thursday</td><td>11am–5pm</td></tr><tr data-d="5"><td>Friday</td><td>11am–5pm</td></tr><tr data-d="6"><td>Saturday</td><td>10am–4pm</td></tr><tr data-d="0"><td>Sunday</td><td>12pm–4pm</td></tr></table><small>Closed December 24, December 25 and January 1. Call to confirm holiday hours.</small></div></div></section>
+<div><table id="ht"><tr data-d="1"><td>Monday</td><td>Closed</td></tr><tr data-d="2"><td>Tuesday</td><td>11am–5pm</td></tr><tr data-d="3"><td>Wednesday</td><td>11am–5pm</td></tr><tr data-d="4"><td>Thursday</td><td>11am–5pm</td></tr><tr data-d="5"><td>Friday</td><td>11am–5pm</td></tr><tr data-d="6"><td>Saturday</td><td>10am–4pm</td></tr><tr data-d="0"><td>Sunday</td><td>12pm–4pm</td></tr></table><small>Call to confirm holiday hours.</small></div></div></section>
 <section class="find" id="yarn"><div class="w"><h2>Find your yarn</h2><p class="lead">Type a yarn or tap a maker to see what we carry. This is most of the list, not all of it, because we keep bringing in something new.</p>
 <input id="q" type="search" placeholder="Try Rios, Noro or alpaca" aria-label="Search yarns"><div class="chips" id="chips"></div><div class="out" id="out" aria-live="polite"></div>
 <div class="strip"><figure><img src="assets/noro.jpg" alt="Basket of multicolored yarn balls" loading="lazy"><figcaption>Traditional to luxury yarns</figcaption></figure><figure><img src="assets/fiber-use.jpg" alt="Spinning fiber and hand carders" loading="lazy"><figcaption>Dyed and undyed fiber for spinning and felting</figcaption></figure><figure><img src="assets/swift.jpg" alt="Yarn swift holding a purple and blue skein" loading="lazy"><figcaption>Swifts, ball winders and needles</figcaption></figure><figure><img src="assets/shawlpins.jpg" alt="Shawl pins with beaded tops" loading="lazy"><figcaption>Shawl pins, project bags and notions</figcaption></figure></div></div></section>
@@ -120,4 +120,5 @@ $('#ht tr[data-d="'+d+'"]').className='t';
 if(hol){s.textContent='Closed today for the holiday';$('#ht tr.t td:last-child').textContent='Closed today'}else if(h&&t>=h[0]&&t<h[1]){b.classList.add('on');s.textContent='Open now until '+f(h[1])}else if(h&&t<h[0])s.textContent='Opens today at '+f(h[0]);else s.textContent=h?'Closed for the day':'Closed Mondays';
 if((p.month==='12'&&+p.day>=20)||(p.month==='1'&&+p.day<=2))s.textContent+=' · call to confirm holiday hours'})();
 const D=$('#dlg');document.querySelectorAll('[data-ask]').forEach(b=>b.onclick=()=>{$('#m').value=b.dataset.ask;$('#msg').hidden=true;D.showModal()});$('#snd').onclick=()=>$('#msg').hidden=false;
-</script></body></html>
+</script><script>document.getElementById('dlg').addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.tagName==='INPUT'){e.preventDefault();document.getElementById('snd').click()}});</script>
+</body></html>

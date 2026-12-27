@@ -24,7 +24,7 @@ h1,h2,h3{font-family:Aleo,Georgia,serif;font-weight:700;line-height:1.14;text-wr
 a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
-.ribbon{background:var(--teal2);color:#d3e1e6;font-size:12px;text-align:center;padding:7px 12px}
+.ribbon{text-wrap:balance;background:var(--teal2);color:#d3e1e6;font-size:12px;text-align:center;padding:7px 12px}
 header{background:#fff;position:sticky;top:0;z-index:30;box-shadow:0 1px 0 var(--shingle)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:70px;gap:12px}
 header img{height:50px;width:auto}
@@ -142,7 +142,7 @@ footer .wrap{grid-template-columns:1fr auto;align-items:center}
 <section id="agents"><div class="wrap"><h2>Your agents in Lincoln City</h2>
 <div class="ag">
 <article class="p"><img src="assets/shane.jpg" alt="Shane Isham"><div><h3>Shane Isham</h3><span>Insurance agent and owner</span><p>Grew up in Lincoln City and joined the agency in 1996. He handles personal lines, including auto and homeowners, and is the agency manager.</p></div></article>
-<article class="p"><img src="assets/paulette.jpg" alt="Paulette Isham-Wolf"><div><h3>Paulette Isham-Wolf</h3><span>Insurance agent and owner</span><p>More than 30 years of experience across personal, commercial and life insurance, and an original board member of the Lincoln City Women's Shelter.</p></div></article>
+<article class="p"><img src="assets/paulette.jpg" alt="Paulette Isham-Wolf" style="object-position:4% 10%"><div><h3>Paulette Isham-Wolf</h3><span>Insurance agent and owner</span><p>More than 30 years of experience across personal, commercial and life insurance, and an original board member of the Lincoln City Women's Shelter.</p></div></article>
 <article class="p"><img src="assets/shaun.jpg" alt="Shaun Isham"><div><h3>Shaun Isham</h3><span>Insurance agent and owner</span><p>Grew up in Lincoln City and has been with the agency since 2003. He specializes in commercial insurance and life insurance.</p></div></article>
 <article class="p"><img src="assets/jennifer.jpg" alt="Jennifer Mewborn"><div><h3>Jennifer Mewborn</h3><span>Insurance agent</span><p>Concentrates on personal lines and handles our accounting. Jennifer speaks Spanish.</p></div></article>
 <article class="p"><img src="assets/nonni.jpg" alt="Nonni Augustine"><div><h3>Nonni Augustine</h3><span>Insurance agent, licensed producer</span><p>Works with the Lincoln City business community, and once owned a retail hardware store herself.</p></div></article>
@@ -187,4 +187,5 @@ L.forEach((l,i)=>{const b=document.createElement('button');b.textContent=l[0];b.
 const ask=m=>{id('msg').value=m;id('ask').showModal()};
 document.querySelectorAll('[data-ask]').forEach(b=>b.onclick=()=>ask(''));id('oq').onclick=()=>ask(L[cur][0]);
 </script>
+<script>document.getElementById('ask').addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.tagName==='INPUT'){e.preventDefault();e.target.blur();this.querySelector('p').style.fontWeight='700'}});</script>
 </body></html>

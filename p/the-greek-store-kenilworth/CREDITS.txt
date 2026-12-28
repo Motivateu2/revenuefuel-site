@@ -1,0 +1,9 @@
+All photos are The Greek Store's own, from eatgreek.com (captions printed under them cropped off, enlarged up to 2x):
+cheese.jpg  <- /docs/cheeses.html
+table.jpg   <- /docs/frozfood.html
+oil.jpg     <- /docs/oils.html
+olives.jpg  <- /docs/olives.html
+tsourekia.jpg <- /docs/pastries.html
+religious.jpg <- /docs/religious.html
+og.jpg: made from cheese.jpg and olives.jpg. Olive bowls and gingham are drawn in code. No stock photos.
+Fonts: Archivo, Kalam (Google Fonts).

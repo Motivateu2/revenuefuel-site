@@ -1,0 +1,10 @@
+All photos and the logo are from the firm's own website. No stock images.
+logo.png, logo-light.png: https://rennieassociates.com/images/logo2.jpg (white background removed; light version recoloured for the dark footer)
+bandstand.jpg: https://rennieassociates.com/images/bandstand-temp.jpg (their page header)
+town.jpg: https://rennieassociates.com/data1/images/bandstandtemp3.jpg (their page header slideshow)
+ligonier.jpg: https://rennieassociates.com/images/lig-outside2.jpg
+greensburg.jpg: https://rennieassociates.com/images/gbg-outside.jpg (bottom edge cropped)
+tim.jpg, tom.jpg: https://rennieassociates.com/images/tim.jpg and tom.jpg
+og.jpg: made from the images above
+Bandstand plan and signboard shapes: drawn for this page
+Fonts: Proza Libre, Source Sans 3 (Google Fonts, SIL Open Font License)

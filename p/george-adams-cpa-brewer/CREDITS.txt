@@ -1,0 +1,7 @@
+George Adams CPA MBA preview: image credits
+All photos are from the firm's own site, http://www.intelligenceforrent.com/. No stock images.
+- assets/george-hero.jpg: /images/George-Adams-Plyers.jpg (About Us), cropped.
+- assets/george-portrait.jpg: /images/howicanhelpyou-picture.jpg (How I Can Help You).
+- assets/og.jpg: made from George-Adams-Plyers.jpg.
+Night office photo removed at review: its sister photo on the same page is signed "Shawn Hill". Family photo removed: it shows the dogs.
+Fonts: Archivo, Doto (Google Fonts, OFL).

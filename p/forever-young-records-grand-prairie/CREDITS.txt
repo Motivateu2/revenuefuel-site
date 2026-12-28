@@ -1,0 +1,7 @@
+assets/logo.png: cropped from https://foreveryoungrecords.com/images/header.jpg, blue background removed
+assets/store-floor.jpg: https://foreveryoungrecords.com/images/store-pic.jpg (their store; a concert banner, a poster and two distant people blurred)
+assets/storefront.jpg: https://foreveryoungrecords.com/images/store-front.jpg (their store, enlarged 2x)
+assets/og.jpg: made from the store photo and logo above
+Format drawings: drawn in code for this page
+Stock photos: none
+Fonts: Sofia Sans, Sofia Sans Extra Condensed (Google Fonts)

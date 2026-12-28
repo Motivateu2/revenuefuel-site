@@ -1,0 +1,7 @@
+assets/showroom.jpg: http://floorsourceinc.com/wp-content/uploads/2018/03/IMG_0008.jpg (their showroom, captioned "Showroom 2018" on their site, brightened slightly, supplier names on the racks blurred or covered)
+assets/boards.jpg, assets/carpet.jpg: details cropped from the same showroom photo (boards.jpg re-cropped at review so no supplier seals show)
+assets/storefront.jpg: http://floorsourceinc.com/wp-content/uploads/2018/03/front-pic.jpg (their building)
+assets/og.jpg: made from the showroom photo
+Vinyl, laminate, sheet vinyl and runner patterns: drawn in code, not product photos
+Stock photos: none
+Font: Archivo (Google Fonts)

@@ -1,0 +1,14 @@
+Landmark Acres Antiques preview: image credits
+All photos are the shop's own, from http://www.landmarkacres.com/. No stock images.
+barn.webp, og.jpg: Landmark Shop.jpg (home page)
+house.webp: landmark house (2).jpg (home page)
+front-room.webp: Antique Shop Front Room.JPG (Chairs and Seating page)
+post-shut / post-open.webp: Postmasters Desk.JPG, Postmasters Sorting Desk.JPG (landmark_acres_antiques.htm)
+music-shut / music-open.webp: Sheet Music Cabinet.JPG, Sheet Music Cabinet Interior.JPG (same page)
+bied-shut / bied-open.webp: Biedermeier Secretary.JPG, Biedermeier Desk Interior.JPG (same page)
+chairs.webp: Japanese Dragon Chair (2).JPG (Chairs and Seating page)
+silver.webp: English Spirit Kettle.JPG (Silver page)
+lighting.webp: Cherub Parlor Lamp Yellow Shade.JPG (Lighting page)
+porcelain.webp: French Majolica Strawberry Platter.JPG (Glass and Porcelains page)
+arts.webp: Horse and Jockey Weathervane.JPG (Decorative Arts page)
+Font: Alegreya Sans (Google Fonts, OFL)

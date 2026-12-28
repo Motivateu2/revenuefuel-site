@@ -1,0 +1,4 @@
+All photos are the mall's own, from https://www.myantiquemall.com/ (cropped and compressed):
+building.jpg <- StarMallJpg.jpg (restaurant name removed from the awning); books.jpg <- bookstoretable.jpg (cropped); main1-3.jpg <- g35, g75, g2; middle1-2.jpg <- space63, space81; upper1-2.jpg <- space36, space48; court1-2.jpg <- space92, space96; new1-2.jpg <- space133, space143 (photo tour pages); sketch.png <- StarMallNoWordsCropped.gif, recolored.
+og.jpg made from the above. No stock images.
+Fonts: Josefin Sans, Karla (Google Fonts).

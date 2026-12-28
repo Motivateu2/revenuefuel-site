@@ -1,0 +1,7 @@
+21 Main preview: image credits
+No stock photos. All photos are the shop's own, from https://www.twentyonemain.com/ (home and index-1.php "Our Store"), fetched Dec 27 2026, cropped and resized:
+- shelves.jpg: slide-6.jpg; hutch.jpg: slide-3.jpg (cropped to leave out a Christmas pillow); piano.jpg: page-1-img.jpg
+- owl.jpg: page-1-img-10; globe.jpg: -14; clock.jpg: -17; petbed.jpg: -7; candle.jpg: -4; table.jpg: -13; glass.jpg: -15; necklace.jpg: -5 (names follow the numbered list on that page)
+- logo.webp: pewter-bluebg-pdf.png, their logo
+- og.jpg: built from shelves.jpg and the logo
+Shelf icons drawn for this page. Fonts: Josefin Sans, Karla (Google Fonts, OFL).

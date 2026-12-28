@@ -1,0 +1,4 @@
+All photos are from the shop's own site, https://swisswatchandclock.com/ (images folder). No stock.
+bench.jpg = IMG_1452; showroom.jpg = IMG_1340 (cropped); atmos.jpg = IMG_1394 (cropped); lathe.jpg = custom_clock_parts; a1/a2.jpg = restorable/restored_alarm_clock; m1/m2.jpg = restorable/restored_mantel_clock; og.jpg built from bench.jpg.
+The take-apart alarm clock is an original drawing.
+Font: Schibsted Grotesk (Google Fonts, OFL).

@@ -1,0 +1,8 @@
+Mantra Framing preview: image credits
+No stock photos. All photos are the shop's own, from https://www.mantraframing.com/ (home and projects.html), fetched Dec 27 2026, cropped and resized:
+- cornerwall.jpg: left part of 20140503_123955.jpg; wall.jpg and mirror.jpg: parts of 2012-05-05_13.38.12.jpg; mats.jpg: left part of 20140503_132837.jpg (home page; costumed visitors cropped out)
+- jersey.jpg: curry1.jpg; stars.jpg: ca1.jpg (one mat corner only); office.jpg: pinto1.jpg; poster.jpg: acdc1.jpeg (projects page)
+- logo.webp: their saw blade logo, white background removed
+- og.jpg: built from cornerwall.jpg and the logo
+The corner-sample strip and the frame in the "Try it" section are drawn in code.
+Fonts: Big Shoulders Display, Barlow (Google Fonts, OFL).

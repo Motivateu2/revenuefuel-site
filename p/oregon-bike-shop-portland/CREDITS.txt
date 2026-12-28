@@ -1,0 +1,7 @@
+All photos, jersey pictures and the logo are Oregon Bike Shop's own, from http://www.oregonbikeshop.com/ :
+logo.jpg <- 2020photos/2020_logo.jpg (cropped)
+dusk.jpg <- 2020photos/litebike.jpg (lower part cropped off: a passer-by stood in the dark there) ; inside.jpg <- 2020photos/warm_interior_shop.jpg (enlarged under 2x)
+bike-q, bike-w, bike-y, bike-u .jpg <- used-bike photos 11_24_26_q / _w / _y / _u
+j2011 to j2017 <- sponsors/ ; j2018 to j2020 <- 2020photos/
+og.jpg: made from the logo, dusk and inside photos. The bicycle and repair stand are drawn in code. No stock photos.
+Fonts: Big Shoulders Display, Work Sans (Google Fonts).

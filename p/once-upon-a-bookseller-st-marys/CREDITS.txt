@@ -1,0 +1,7 @@
+All photos and the logo are Once Upon A Bookseller's own, from https://www.onceuponabookseller.com/ :
+owner.jpg <- images/Louise1.jpg (home page; their own label: "Owner inside Once Upon a Booskeller"), enlarged under 2x
+front.jpg <- images/300_169.jpg (about page), cropped below the sign because the sign shows the street address, enlarged 2x
+logo.png  <- images/store_logo_small.gif
+og.jpg: made from the logo and owner photo. The coast chart and the pile of books are drawn in code. No stock photos.
+Not used: the waterfront photos (credited to H. Danielle Gibson, 2004), book covers, and the photo labelled as a customer.
+Fonts: Overlock, Cabin (Google Fonts).

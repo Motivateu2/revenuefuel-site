@@ -1,0 +1,5 @@
+All photos are from Bill Eisenberg's own site (http://www.eisenbergupholstery.com/, home and portfolio pages). No stock.
+red, navy, yellow, green, check, damask, stripe, grey, before, springs, stuffing, window, inhome (.jpg): cropped and resized only.
+red.jpg: a faint camera date stamp on the carpet was blended out; the settee is untouched.
+Swatches are crops of those same photos made in CSS. og.jpg: made from red.jpg.
+Fonts: Alegreya Sans, Mulish (Google Fonts).

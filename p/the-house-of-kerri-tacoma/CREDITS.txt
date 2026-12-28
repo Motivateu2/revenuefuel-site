@@ -1,0 +1,12 @@
+All photos are The House of Kerri's own, from http://www.thehouseofkerri.com/ (home, id1.html, id3.html). No stock images.
+hero-rabbit-wrap.jpg, og.jpg: OffWhiteRabbit3frontwcechcrystalbeadingtassels3-15-2015.jpg
+kerri-sewing.jpg: me_0386.JPG
+mink-wrap.jpg: BrownMinkCollar2front3-15-2015.jpg
+mouton-jacket.jpg: AlaskanMoutonCroppedJacket3-15-2015.jpg
+lining-paisley.jpg: AlaskanMoutonCroppedJacketlining3-15-2015.jpg
+fox-collar.jpg: red-goldfoxk-13-a.jpg
+coyote-coverlet.jpg: tan-browntipcoyotek-15-a.jpg (cropped above the camera's 2009 date stamp)
+lining-champagne, lining-rose, lining-goldflower: crops of fabric.jpg
+fringe-*: crops of beadedfringe.jpg
+brooch-*: crops of brooches.jpg
+Hanging bead fringe under the hero: drawn in CSS. Fonts: Federo, Alegreya Sans (Google Fonts).

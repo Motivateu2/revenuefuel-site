@@ -1,0 +1,3 @@
+No photos are used. The green hanging sign in the hero and in og.jpg is a drawing (CSS), based on the sign in the header picture of the firm's own site.
+The 2012 photo of the office sign was removed in review because it may show an earlier office.
+No stock images are used. Fonts: EB Garamond, Public Sans (Google Fonts).

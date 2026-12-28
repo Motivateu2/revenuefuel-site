@@ -1,0 +1,4 @@
+logo.png: the firm's own logo, http://www.zipserinc.com/s/img/emotionheader.png, resized.
+og.jpg: the logo with text.
+No photos are used. The family portrait was removed in review because their site does not say who is in it.
+No stock images are used. Checklist PDFs are neither linked nor copied. Fonts: Archivo, Source Sans 3 (Google Fonts).

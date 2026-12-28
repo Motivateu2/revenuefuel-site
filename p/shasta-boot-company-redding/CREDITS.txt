@@ -1,0 +1,6 @@
+assets/logo.png: their logo, https://www.shastaboots.com/images/header.jpg (bevelled frame cropped, flat background evened out)
+assets/store.jpg: their store photo, https://www.shastaboots.com/images/DVC00021.jpg
+assets/og.jpg: made from their logo
+Pine trees and repair tag: drawn in code for this page
+Fonts: Archivo, Karla (Google Fonts)
+No stock photos. No boot makers' catalogue photos used.

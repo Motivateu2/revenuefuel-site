@@ -1,0 +1,11 @@
+All photos are from their own site, http://www.beachcitiesglass.com/images/
+assets/shower-granite.jpg: photo3.jpg
+assets/shower-teal.jpg: photo4.jpg
+assets/shower-tile.jpg: photo5.jpg
+assets/mirror.jpg: photo6.jpg (white edge cropped)
+assets/ocean.jpg: photo2.jpg
+assets/shop.jpg: bcg.jpg
+assets/og.jpg: made from the three shower photos
+House drawing: drawn in code for this page
+Fonts: Red Hat Display, Red Hat Text (Google Fonts)
+No stock photos used.

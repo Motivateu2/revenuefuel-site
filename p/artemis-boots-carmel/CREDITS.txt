@@ -1,0 +1,6 @@
+Artemis Boots preview: image credits
+All photos are the shop's own, from https://artemisboots.com/ (fetched Dec 28 2026). No stock images.
+- assets/shelves.jpg, shop.jpg: cropped from the home page picture (splash.jpg)
+- the 12 boot pictures (.webp): "larger version" pictures on products.html and products_leather.html, resized, named as captioned there
+- assets/og.jpg: made from the Cowboy Multicolor Velvet picture
+Fonts: Bricolage Grotesque, Hanken Grotesk (Google Fonts, OFL).

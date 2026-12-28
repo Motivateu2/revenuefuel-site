@@ -1,0 +1,9 @@
+Ryders Tuxedo Shop preview: image credits
+All photos are the shop's own, from its home page http://www.ryderstuxedo.com/ . No stock and no tuxedo-maker catalogue images.
+- assets/shop.jpg: IMG_4793.JPG (inside of the shop), left part only, cropped in review so nobody is visible
+- assets/racks.jpg: IMG_20160312_093503309_HDR.jpg (racks and mirror), right part only, cropped in review to leave out two small posters
+- assets/forms.jpg: taxedosample2.jpg (dressed forms), cropped and brightened
+- assets/window.jpg: Taxedoswindow.jpg (forms by the window), cropped to leave out a maker's poster, brightened
+- assets/og.jpg: built from shop.jpg
+The jacket in "Pick a look", the bow tie mark and the tape measure are drawn in code for this preview.
+Fonts: Sofia Sans Extra Condensed, Figtree (Google Fonts, OFL).

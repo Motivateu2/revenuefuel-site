@@ -1,0 +1,10 @@
+John's Butcher Shoppee preview: image credits
+All photos are the shop's own, from http://www.johnsbutchershoppee.com/. No stock images.
+- roof.jpg, og.jpg: IM000081.jpg (STOREPICS.html, under the Overland heading), cropped above the windows because old prices are painted there; enlarged 2x.
+- overland.jpg: STORE.jpg (STOREPICS.html, under the Overland heading); green colour cast corrected.
+- festus.jpg: sore_pic_6.JPG (STOREPICS.html, under the Festus heading); brightened slightly.
+- old.jpg: OLDSTOREPIC.jpg (STOREPICS.html, labelled 1974). grand.jpg: grand74.jpg (grandopen.html).
+- filet2, ribeye1, strips, steaks .jpg: steak box photos (steak.html).
+- shirt.jpg: shirt.JPG (t-shirts.html), cropped to the logo.
+Not used: store_pic2.JPG (removed in review: beef trade-group branding on the trays); meat photos on ad.html that look like stock; photos with price tags; billboard (gives directions); Cabela's photos (customers and children).
+Fonts: Passion One, Hind (Google Fonts, OFL).

@@ -1,0 +1,15 @@
+All photos are from Beck's own website, becksflooringaz.com (resized or cropped only, except the photo of Dave and Misty, where another store's signs are softened). No stock images. No manufacturer catalogue pictures or brand logos used.
+hero-hardwood, hardwood: wood.html album
+laminate: laminate.html album
+carpet: carpet.html album
+tile, setting-tile: porcelain.html album
+sheet-vinyl: full-sheet-vinyl.html album
+backsplash: back-splashes.html album
+shower: showers-countertops.html album
+patio: outdoor-patios.html album
+stone-wall, setting-stone: fireplaces-walls.html album
+tile-border: tile-borders.html album
+laying-planks: our-services.html
+dave-and-misty: home.html ; dave-truck: about_us.html
+og.jpg: hero-hardwood with text
+Fonts: Gabarito, Atkinson Hyperlegible (Google Fonts, OFL)

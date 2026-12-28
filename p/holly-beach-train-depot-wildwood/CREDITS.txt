@@ -1,0 +1,7 @@
+The Holly Beach Train Depot preview: image credits
+All photos are the shop's own, from http://www.hollybeachtraindepot.com/. No stock images, no makers' catalogue pictures.
+- store.jpg, og.jpg: hollybeachstore2.jpg (home page), cropped, enlarged 2x, door numbers blurred.
+- Removed in review: both photos of the owner (msww.php, about 2008, tank top).
+- shelf-a, c, d, m, n .jpg: 475a/c/d/m/n.jpg (photos.php, the shop's store photos).
+- Boxcars: drawn in SVG for this page, no railroad names or logos.
+Fonts: Jost, Public Sans (Google Fonts, OFL).

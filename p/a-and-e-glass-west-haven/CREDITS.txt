@@ -1,0 +1,9 @@
+All photos are from A & E Glass's own website, aeglass.com (resized or cropped only). No stock images.
+corner-shower: gallery-2.html (IMG_5075)
+crew-stairs: gallery.html (hatstairs; the cap reads A&E Glass)
+sliding-shower, glass-entry, glass-stairs: home page
+gym-mirrors: gallery.html (p1010160)
+shop: services.html (their building)
+og.jpg: corner-shower with text
+Shower door drawing: original SVG made for this page
+Font: Archivo (Google Fonts, OFL)

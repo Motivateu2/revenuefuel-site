@@ -1,0 +1,10 @@
+Books and Crannies preview: image credits
+All photos are the shop's own, from http://bookscrannies.com/ (fetched Dec 28 2026). No stock images.
+- assets/neon.jpg, theatre.jpg (border cropped off): iris-movie-theatre.html
+- assets/iris-building.jpg: index.html (full-size original, cropped to the building)
+- assets/mollie.jpg, stormy.jpg: meet-our-booksellers.html
+- assets/vagabond-players.jpg: the-vagabond-players-troupe.html
+- assets/og.jpg: made from neon.jpg
+The marquee board and the 34 seats are drawn in code.
+Not used: the photo of Gayle with Maddie (the cat has died), the "smell of tons of old books" banner (looks like a stock picture with a slogan), the autumn road banners, the play poster, the troupe logo.
+Fonts: Josefin Sans, Literata, Antonio (Google Fonts, OFL).

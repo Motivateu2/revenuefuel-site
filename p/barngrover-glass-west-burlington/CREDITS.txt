@@ -1,0 +1,4 @@
+All photos in assets/: from the company's own site, barngroverglass.com (Gallery and Cabinetry pages). The before and after kitchen pictures were cut from the company's own before/after image.
+logo.png: the company's own logo from its site.
+Lumber drawing, paper ticket and the layout of og.jpg: drawn for this page. No stock photos.
+Fonts: Sofia Sans, Sofia Sans Extra Condensed (Google Fonts, OFL)

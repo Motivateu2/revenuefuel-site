@@ -1,0 +1,3 @@
+All photos in assets/: the company's own completed projects, from mvcabinetry.com (Gallery, home and About pages; the Gallery page calls them "actual projects we have completed").
+Cabinet door drawings, the map and the layout of og.jpg: drawn for this page. No stock photos.
+Fonts: Epilogue, Figtree (Google Fonts, OFL)

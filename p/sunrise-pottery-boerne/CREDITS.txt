@@ -1,0 +1,3 @@
+All photos in assets/: the shop's own, from sunrisepottery.com (shop interior, studio wheels and cup pictures). The originals are small (100 to 350 px), so they were enlarged 2x and are shown small.
+Cup drawing, glaze edge and the layout of og.jpg: drawn for this page. No stock photos.
+Fonts: Gabarito, Nunito Sans (Google Fonts, OFL)

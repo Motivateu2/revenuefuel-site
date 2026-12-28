@@ -1,0 +1,10 @@
+All photos are from the shop's own site, http://www.easternbaytrading.com/ . No stock images.
+red-barn.webp, og.jpg: ebay640x480.jpg (directions page)
+front-door.webp: front-shop312.jpg (home)
+workshop-barn.webp: barn2.JPG (home / back barn page)
+door-closed.webp, door-open.webp: 600-wide sliding-doors-86 and -85 (barn doors page)
+red-doors.webp: sliding-barn-doors-74-600.jpg (barn doors page)
+farm-table.webp, turned-legs.webp, plank-top.webp, chairs.webp: farm tables page
+bar-table.webp, porch.webp: bar tables page
+cook-station.webp: big-green-egg-table-44-350.jpg (cook station page)
+linda.webp: shop2-300.jpg (workshop page), cropped to remove the camera's date stamp

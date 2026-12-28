@@ -1,0 +1,7 @@
+All photos are from the firm's own website, cuttonemastrocpa.com (fetched Dec 27 2026). No stock images.
+mastro-portrait.webp  home page, cuttonemastro.png (captioned there: Joseph P. Mastro left), cropped to him alone
+joseph-mastro.jpg    aboutus.html, mastro.png
+at-work.jpg          services.html, services.png (unnamed on their site, so not captioned with a name)
+og.jpg               composed from mastro-portrait.webp
+Not used on the page: partners.webp, michael-cuttone.jpg (Michael Cuttone not confirmed by any recent source)
+The nine-key pad and small header mark are redrawn in SVG/CSS from the idea of their logo. Fonts: Lexend, Public Sans (Google Fonts).

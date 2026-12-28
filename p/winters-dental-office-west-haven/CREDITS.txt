@@ -1,0 +1,8 @@
+Winters Dental Office preview: image credits
+All images are the practice's own, from https://wintersdentaloffice.com/ . No stock used.
+- assets/dr-jason-winters.jpg: jason.jpg (Meet Dr. Winters page), enlarged 2x
+- assets/office.jpg: office.jpg (home page), enlarged 2x
+- assets/logo.png: cut from logo1.jpg, black background removed
+- assets/og.jpg: crop of this preview
+Not used: the smiling patient banner and the small treatment pictures (stock or teaching images).
+Fonts: Lexend, Source Sans 3 (Google Fonts, OFL).

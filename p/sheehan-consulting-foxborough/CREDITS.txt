@@ -1,0 +1,8 @@
+All photos are from the firm's own website, sheehanconsulting.com (fetched Dec 27 2026). No stock images.
+joe-portrait.jpg  home page (282_123113_Sheehan_0288.jpg)
+joe-desk.jpg      about.html (295_123113_Sheehan_0128.jpg)
+nameplate.jpg     contactus.html (324_123113_Sheehan_0301.jpg)
+reception.jpg     services.html (286_IMG_0704.JPG)
+meeting-room.jpg  services.html (277_IMG_4246c.jpg)
+og.jpg            composed from joe-portrait.jpg
+Wall panels, brass strip and folder are drawn in CSS. Fonts: Red Hat Display, Red Hat Text (Google Fonts).

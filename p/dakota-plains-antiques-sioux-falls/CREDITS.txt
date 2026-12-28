@@ -1,0 +1,7 @@
+All photos and the logo are from the mall's own site, http://www.dakplains.com/ . No stock images.
+logo.webp: images/dakota_plains_banner1.jpg
+building.webp: pictures/front.JPG (home)
+hunting, farm-toys, glass, postcards, western, tools, linens, action (.webp): pictures/97, 15, 29, 26, 42, 19, 77, 90 (tour.htm)
+find-book, find-jar, find-wrench, find-holster (.webp): pictures/gf1 to gf4 (finds.htm)
+og.jpg: pictures/97.JPG and the logo banner, with the sign redrawn
+Yellow ANTIQUES sign on the page: drawn from images/sign2.jpg

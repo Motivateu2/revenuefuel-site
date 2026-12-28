@@ -1,0 +1,5 @@
+All photos are from the firm's own website, biermancpa.com (fetched Dec 27 2026). No stock images are used.
+logo.png  header logo (wp-content/uploads/2023/02/bierman-cpa-logo.png)
+john, luis, ashlie, josh, casey, calvin, christina, sinta, desiree, jocelyn (.jpg)  "Our Staff" page portraits, cropped square; each is matched to the name printed beside it there
+og.jpg  composed from the same portraits
+The striped arch is drawn in SVG. Their home page slider photos are stock and were left out. Fonts: Gabarito, Karla (Google Fonts).

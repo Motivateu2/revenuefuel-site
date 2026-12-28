@@ -1,0 +1,6 @@
+All photos are the shop's own. No stock images.
+storefront.jpg, cubbies.jpg, aisle.jpg, wall.jpg, hats.jpg, cable.jpg: still frames from the shop's own video, https://www.kathys-kreations.com/video/yarnshop.mov (home page says it was taped by a Ligonier Valley Chamber of Commerce intern). Brightness raised slightly.
+dill-scarf.jpg: http://www.kathys-kreations.com/newsletter.pdf, credited there to Kathy Zimmerman.
+logo.jpg: cropped from the logo on http://www.kathys-kreations.com/ (img20.gif).
+og.jpg: made from storefront.jpg and cubbies.jpg.
+Knitted swatch: drawn in code. Fonts: Signika, Atkinson Hyperlegible (Google Fonts).

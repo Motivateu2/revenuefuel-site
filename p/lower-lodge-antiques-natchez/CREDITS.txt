@@ -1,0 +1,5 @@
+All photos are Lower Lodge Antiques' own, from http://www.lowerlodgeantiques.com/ (sitebuilderpictures folder). No stock images.
+shop, og = shop1.JPG; floor = shopnew2.jpg; sofa = furn2.jpg; dining = diningtable3.jpg; desk = stockfurnabdo1.jpg; table-before = 1st_pres_communion_table_b4.jpg; table-after = tableaftercomsm.jpg; crew = thecrew.jpg; sign = 008shopsign.jpg
+masons = Masons5.jpg; spode = b2.jpg; ploughhorse = Meissen5sm.jpg; urns = a5.jpg; worcester = worcester9sm.jpg; bow = bow8445sm.jpg; derby = derbyfiguressm.jpg; snuffers = staffordshire12sm.jpg
+The porcelain photos were squared by extending their plain backdrops; the pieces are unchanged.
+Fonts: Alegreya Sans, Alegreya Sans SC (Google Fonts)

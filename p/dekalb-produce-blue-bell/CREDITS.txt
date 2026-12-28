@@ -1,0 +1,6 @@
+All photos: Dekalb Produce Market's own website, http://www.dekalbproduce.com/, cropped and compressed. No stock images.
+storefront.webp, og.jpg = storefront.jpg (home page)
+cooler.webp = case2.jpg | table.webp = store33.jpg | basket.webp = frbasket.jpg | veg.webp = greens.jpg | herbs.webp = Herbs.jpg | fruit.webp = honeyopt.jpg (Market.html)
+garden.webp = DSC01353 | plants.webp = DSC01345 (captioned Geraniums) | soil.webp = DSC01328 (Garden-Center.html)
+flowers.webp = cutfl.jpg (captioned Cut Flowers, Holidays.html) | syrup.webp = DSC01350 (captioned PA Maple Syrup, Local-Goods.html)
+Table, sign lettering and list: drawn in CSS for this preview. Fonts: Archivo, Hind (Google Fonts).

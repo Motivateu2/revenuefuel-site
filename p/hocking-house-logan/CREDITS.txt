@@ -1,0 +1,5 @@
+All photos are Hocking House's own, from http://www.hockinghouse.com/ (images folder). No stock images.
+lily-lady = Foliage_Lady.JPG; snail = Snail.JPG; emerging-man = emergingman.jpg; clay-chair = seat1.jpg; trio = trio.jpg; masks = 600_masks.jpg; fish-pond = fishpond.jpg
+watering-can = 600_Watering_Can_.jpg; blossom-bowls = 600_Group_1.jpg; plate = 600_plate1.jpg; switch-fish = switchfish.jpg; cabin = 440_Hocking_House.JPG; jean = 189_JeanColor.jpg
+stones = twelve stones cropped from 600_stones3, 4, 5, 6, 8 and 9.jpg; og.jpg = Foliage_Lady.JPG plus three of those stones
+Fonts: Overlock, Cabin (Google Fonts)

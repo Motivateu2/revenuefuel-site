@@ -1,0 +1,4 @@
+All photos: Attenson's own website, http://www.attensonsantiques.com/, compressed. No stock images.
+storefront.webp = left part of images/header.jpg (top of every page)
+collectibles.webp, jewelry.webp (home) | shelves.webp = treasures-310x465, carvings.webp = treasures-310x207 (About) | bookcase.webp, asian.webp (Antiques & Books) | furniture.webp (Estate Sales) | stairs.webp = art-vintage-clothes, clothes.webp (Contact)
+og.jpg = four of the same photos with the shop's name. Price tag: drawn in CSS for this preview. Fonts: Vollkorn, Commissioner (Google Fonts).

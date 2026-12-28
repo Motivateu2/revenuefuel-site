@@ -1,0 +1,6 @@
+The Kreisman Group preview: image credits
+- assets/steven-kreisman.jpg: their own portrait from http://www.kreismancpas.com/our-staff/ (144x200, enlarged 2x)
+- assets/logo.jpg: their logo from the site header
+- The arch is drawn in code, after their keystone logo
+- assets/og.jpg: made from the above
+No stock images. Fonts: Alegreya, Alegreya Sans (Google Fonts, OFL).

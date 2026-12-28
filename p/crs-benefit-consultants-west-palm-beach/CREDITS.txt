@@ -1,0 +1,7 @@
+CRS Benefit Consultants preview: image credits
+All from their own site, http://www.crsbenefits.com/
+- assets/charlie-smith.jpg: portrait from the About page (enlarged 2x)
+- assets/uhc-2026.jpg, marketplace-2026.jpg, aetna-broker.jpg: recognition images from the home page
+- assets/wave.jpg: the wave from their logo
+- assets/og.jpg: made from the above
+No stock images. Fonts: Bricolage Grotesque, Figtree (Google Fonts, OFL).

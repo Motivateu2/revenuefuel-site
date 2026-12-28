@@ -1,0 +1,6 @@
+All photos are the shop's own, from http://www.dickinsonwoodworking.com/ gallery pages (Gallery/main/). No stock. Printed captions and white margins were cropped off; their watermark was left as it is.
+- island (countertop.gif), cooktop (kit1), butcher (kw1), dining (tab1), bed (bedsets5), vanity (bathroomunit.gif), stairs (st3), media (ec1), bench (benches1), rocker (benches2), boards (kw24)
+- assets/og.jpg: built from island.jpg
+- House and room drawings: drawn in code for this page.
+Fonts: Bricolage Grotesque, Figtree (Google Fonts, OFL).
+- indiana (kw34), mugs (kw5), heart (kw18), handles (kw49): same kitchenware gallery, printed captions cropped off

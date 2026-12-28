@@ -1,0 +1,3 @@
+porch.jpg and og.jpg: Magnolia Dental Care's own building photo, from the home page slider (slider1.gif), cropped to leave out its text overlay and the street number, enlarged 2x. https://www.magnoliadentalcares.com/
+logo.png: their logo, same site.
+Magnolia flower: drawn for this page. No stock photos. Fonts: Rosario, Mulish (Google Fonts, OFL).

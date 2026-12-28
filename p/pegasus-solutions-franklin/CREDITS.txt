@@ -1,0 +1,5 @@
+Pegasus Solutions preview: image credits
+- assets/pegasus-logo.jpg: their logo from https://pegasussolutionsinc.com/ (enlarged 2x)
+- Desk icons are drawn in code
+- assets/og.jpg: made from the logo
+No photos and no stock images used. Fonts: Barlow Condensed, Barlow (Google Fonts, OFL).

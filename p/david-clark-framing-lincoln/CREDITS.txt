@@ -1,0 +1,5 @@
+All photos are the shop's own, from http://davidclarkframing.com/ (home, services and information pages). No stock.
+- assets/david.jpg (DavidClarkImage2.jpg), david-working.jpg (DavidWorking.jpg, right edge cropped), shop.jpg (frameshop.jpg)
+- assets/og.jpg: built from david.jpg
+- Frame, mat and artwork sketches: drawn in code for this page.
+Fonts: Red Hat Display, Red Hat Text (Google Fonts, OFL).

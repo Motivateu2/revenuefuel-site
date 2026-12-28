@@ -1,0 +1,8 @@
+Weinstein Associates preview: image credits
+All from their own site, http://www.weinsteinassoc.com/
+- assets/marlena-gala.jpg: Marlena_at_gala.jpg (About page)
+- assets/gala-guests.jpg: Gala_overhead.jpg (Give-back Gala page)
+- assets/caricature.jpg: Marlena_Gabby-with_sig.jpg (home page), caricature by Phil Frank, credited on the page
+- assets/wordmark.png: WeinsteinAssociates.jpg (home page), background removed
+- assets/og.jpg: made from the above
+No stock images. Fonts: Baloo 2, Karla (Google Fonts, OFL).

@@ -1,0 +1,6 @@
+All photos are the store's own, from https://www.oldlivery.com/ (home page and the store's item pages). No stock.
+- assets/storefront.jpg (Storefront_DC2.jpg)
+- turquoise, coral, gaspeite, dream: jewelry item pages. horsebox, azbox, saguaro: ironwood pages. basket, horse, donkey, bear: art gallery pages. blankets: blankets page. gold, amethyst: gems pages.
+- assets/og.jpg: built from storefront.jpg
+- Livery barn picture: drawn in code for this page.
+Fonts: Big Shoulders Display, Cabin (Google Fonts, OFL).

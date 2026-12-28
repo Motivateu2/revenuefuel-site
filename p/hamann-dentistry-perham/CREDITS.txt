@@ -1,0 +1,8 @@
+All photos are Hamann Dentistry's own, from hamanndentistry.com (fetched Dec 27 2026):
+group.jpg and og.jpg: images on /meet.htm (Group2025.jpg)
+drs-hamann.jpg: /serviceslanding.htm (Hamaans2025.jpg)
+dr-brooke.jpg: /biobrooke.htm; dr-mike.jpg: /biomike.htm
+team.jpg: home page (DrBrookeAndOthers2025a.jpg)
+sign.jpg: home page (Drs2019aSmall.jpg)
+logo.png: cropped from their page header (Header.jpg)
+Cattails and shoreline: drawn for this page. No stock photos. Fonts: Alegreya Sans, Karla (Google Fonts, OFL).

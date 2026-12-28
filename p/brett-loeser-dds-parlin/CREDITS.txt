@@ -1,0 +1,5 @@
+All photos are the practice's own, from http://www.brettloeserdds.com/ (no stock used).
+office.jpg: virtualTour.html (image1.jpg, cropped so the street number on the sign does not show)
+dr-loeser.jpg: about.html
+tour-sign.jpg (image2, cropped), tour-desk.jpg (image3), tour-waiting.jpg (image4), tour-chair.jpg (image15), tour-room.jpg (image7), tour-mill.jpg (image12): virtualTour.html
+og.jpg: made from office.jpg. Fonts: Barlow, Barlow Condensed (Google Fonts, OFL).

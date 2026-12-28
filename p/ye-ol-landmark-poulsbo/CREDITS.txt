@@ -1,0 +1,6 @@
+All images are from the shop's own website (yelandmark.com), resized, cropped and placed on white.
+Tea page: p_yorkshire_gold_40s, p_pg_tips_40, p_ahmad_english_breakfast_tin. Frozen page: p_haggis, p_lbb_bangors, f_kippers, f_pastie, f_steak_kidney_pie. Teapots page: t_*. Sandicast page: d_welsh_corgi_pembroke_red. Home page: bread, fenton, kittens. Note from the owners page: front.
+bread, f_pastie and f_steak_kidney_pie may be supplier or serving-suggestion photos; their site uses them for these products.
+og.jpg is made from the product photos above. Fonts: Gabarito, Nunito Sans, Caveat (Google Fonts).
+
+Review Dec 27: loaf.jpg is Bread-1.jpg from the Arcangeli breads page (caption cropped off); d_pug.jpg is from the Sandicast pug page; shopfront.jpg is front.jpg cropped to the shop itself. front.jpg and d_welsh_corgi_pembroke_red.jpg are no longer used on the page.

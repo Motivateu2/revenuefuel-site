@@ -1,0 +1,4 @@
+All images are from the shop's own website, resized and cropped.
+assets/parade.jpg and og.jpg: https://toysoldiershop.com/images/rhodesfiguresA.JPG (home page)
+assets/gun.jpg (P1500852.JPG), knight.jpg (P1350657.JPG), officer.jpg (P1420112.JPG), dragoon.jpg (P1470371.JPG), redcoats.jpg (P1390800.JPG), counter.jpg (_DSC6759.jpeg), posters.jpg (P1060182.JPG): https://toysoldiershop.com/gallery.html
+No stock images. Fonts: Sofia Sans Extra Condensed and Libre Franklin (Google Fonts).

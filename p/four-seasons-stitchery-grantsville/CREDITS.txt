@@ -1,0 +1,3 @@
+All images are from the shop's own website (4seasonsstitchery.com), resized and cropped.
+Home page: quilts.jpg, stars.jpg, geese.jpg. About page: shop.jpg, og.jpg, bolts.jpg, shimmer.jpg. Newsletter page (page.html): owners.jpg, rings.jpg. Needlework page: threads.jpg.
+No stock images. The colorable star block and the small quilt-square mark are drawn in code. Fonts: Bricolage Grotesque and Figtree (Google Fonts).

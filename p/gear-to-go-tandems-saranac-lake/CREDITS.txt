@@ -1,0 +1,7 @@
+All images are Gear-To-Go Tandems' own, downloaded from gtgtandems.com. No stock images.
+logo.png        their logo (images/index/gtglogo3.gif), grey background removed
+moody-pond.jpg  index_images/moody.jpg, their alt text "Us at Moody Pond" (enlarged 2x, lightly sharpened)
+fort-henry.jpg  forthenry.JPG on tours2012.html, their caption "Fort Henry" (camera data: Canon SD800, 2011)
+bear-tandem.jpg images/bear.jpg on gtgdir.html (camera data: Canon SD800, 2009)
+og.jpg          made from moody-pond.jpg
+The tandem drawing is original SVG. Fonts: National Park, Figtree (Google Fonts).

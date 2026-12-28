@@ -1,0 +1,9 @@
+All images are Midwest Meat's own, from midwestmeatmn.com. No stock images. (Their site background, a forest path, looks like stock and is not used.)
+logo.png         their logo from the home page, cropped
+truck.jpg        home page
+yard.jpg         home page
+crew.jpg         About page, under "Meet Our Team"; no caption there, so nobody is named in the photo (cropped below the chest and a small clothing brand mark softened)
+build-frame.jpg  "Follow us as we Build" page
+build-sign.jpg   "Follow us as we Build" page
+og.jpg           made from truck.jpg
+Fonts: Big Shoulders, Public Sans (Google Fonts).

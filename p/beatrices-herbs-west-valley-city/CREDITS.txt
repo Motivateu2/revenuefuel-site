@@ -1,0 +1,5 @@
+All images are from beatricesherbs.com (the shop's own site). No stock.
+goji-branches.jpg: cropped from images/products/gogi-berry-powder.jpg (berries only, bottles cropped out)
+shelves.jpg, bee-pollen.jpg, bulk-seeds.jpg, capsules.jpg, first-store.jpg, logo.png: home page and herbs.htm (small originals, enlarged 2x at most)
+og.jpg: made from goji-branches.jpg and logo.png
+Fonts: Bricolage Grotesque, Figtree, Gochi Hand (Google Fonts)

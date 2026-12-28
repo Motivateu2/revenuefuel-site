@@ -1,0 +1,5 @@
+All images come from the shop's own website, http://chocolatbydaniel.com/ (saved Dec 27 2026). No stock photos.
+p-*.jpg: the photo shown beside each truffle or chocolate on that page (pas, attentive, champ, AZT2, 01cafeaulait, 0silkfire, pave, orange, lemon, torteaux, cafe, menage, 01mozart, 01relig, 01tuscan, RICH2, CAS2), cropped
+box.jpg, og.jpg: 12setting.jpg; milk.jpg: 01cafeaulait.jpg; lune.jpg: 01dome3.jpg; cheesecake.jpg: cheese.jpg; shoe.jpg: 01shoe.jpg; chest.jpg: chocbox.jpg; rose.jpg: flower2.jpg
+logo.png: ChocolatbyDaniel-logo-small.gif
+Fonts: Josefin Sans, Albert Sans (Google Fonts)

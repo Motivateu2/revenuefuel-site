@@ -1,0 +1,11 @@
+All photos are from DeMane Design's own website, http://demanedesign.com/ (resized, some cropped, saved as WebP). No stock images. No photographer credit seen on the site or in the photo files.
+maple-kitchen, brick-chimney, pull-outs: GALLERY.html / Gallery1.html
+backsplash, board-kitchen, board-bath-spa: services.html
+copper-tile, pendants: GALLERY0.html
+marble-vanity, shower-niche, glass-mosaic, cherry-cabinet: Gallery2.html
+oak-kitchen, garden-after, window: home page
+drawer-recycling, drawer-knife-bread, drawer-divided: Gallery6c.html
+nancy-finneson: about.html
+samples.webp: small square crops of the project photos above (natural maple from the pull-out pantry photo, brick from a second photo of the same kitchen on GALLERY.html)
+og.jpg: maple kitchen photo with the business name set beside it
+Fonts: Jost, Source Sans 3, Architects Daughter (Google Fonts)

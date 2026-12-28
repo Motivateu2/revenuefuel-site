@@ -1,0 +1,7 @@
+All photos are Isaacs Handyman Services LLC's own, from https://www.facebook.com/Isaacs.Handyman.Services.LLC/ . No stock images.
+isaac-lexi.jpg, half-bath.jpg, stair-railing.jpg: uncropped files
+isaac-truck.jpg, plank-floor.jpg, hall-floor.jpg: light crops
+shower.jpg: cropped (unpatched wall spot); dishwasher.jpg: cropped (dishes); siding.jpg: cropped (house number and door sign)
+og.jpg: made from isaac-lexi.jpg
+Crossed hammers: drawn for this page, after the logo on their shirts
+Fonts: Rokkitt, Work Sans, Kalam (Google Fonts, OFL)

@@ -1,0 +1,10 @@
+All photos are Tactical Detailing's own, from its Facebook Page (profile.php?id=61572931226204). Cropped only. No stock images.
+shirts.jpg: father-son-shirts.jpg
+grille-before.jpg: grille-before.jpg
+grille-after.jpg: grille-after.jpg, cropped and scaled evenly to line up with the before photo
+mat-before.jpg: mats-before.jpg (driver's mat)
+mat-after.jpg: mats-after.jpg (driver's mat)
+truck.jpg: truck-front-side.jpg
+cab.jpg: cab-interior.jpg
+engine.jpg: engine-bay.jpg
+og.jpg: father-son-shirts.jpg with their name set in type

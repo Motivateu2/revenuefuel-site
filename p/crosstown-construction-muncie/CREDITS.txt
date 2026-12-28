@@ -1,0 +1,6 @@
+All photos are Crosstown Construction's own, from https://www.facebook.com/hennessey01/ . No stock images.
+before-wide.jpg, after-wide.jpg: cropped to line up and to remove the fridge photos, pet bowls and a person's legs
+before-sink.jpg, after-sink.jpg, patio-cover.jpg: uncropped files
+deck.jpg: cropped (bag and lumber); front-steps.jpg: cropped (house number)
+og.jpg: made from after-sink.jpg
+Font: Overpass (Google Fonts, OFL)

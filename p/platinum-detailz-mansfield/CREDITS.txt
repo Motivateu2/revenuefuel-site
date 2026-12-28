@@ -1,0 +1,11 @@
+All photos are Platinum Detailz's own, from its Facebook Page (profile.php?id=61566518993683). Cropped only. No stock images.
+z-hero.jpg, z-outside.jpg: white-z-shop.jpg
+z-inside.jpg: blue-interior.jpg
+gn-outside.jpg: grand-national.jpg
+gn-inside.jpg: gn-interior.jpg
+pontiac-front.jpg: trans-am-front.jpg
+pontiac-rear.jpg: trans-am-rear.jpg
+navigator.jpg: navigator.jpg
+silverado.jpg: silverado-shop.jpg
+og.jpg: white-z-shop.jpg with their name set in type
+Roofline mark: redrawn as SVG from their building sign.

@@ -1,0 +1,14 @@
+Bay Area Antique Marketplace preview: image credits
+
+All photos are from the shop's own site, https://theantiquemarketplace.com/. No stock images used.
+- assets/bike.jpg: mall11.jpg
+- assets/booth.jpg: mall6.jpg, cropped
+- assets/clocks.jpg: mall5.jpg, cropped (a Christmas tree on the left is cropped out)
+- assets/dishes.jpg: mall4.jpg
+- assets/cobalt.jpg: mall12.jpg
+- assets/front.jpg: mallfront.jpg
+- assets/og.jpg: built from bike.jpg
+Not used: the vase photo (may be stock), the auction house logo, the facial studio card.
+Fonts: Bricolage Grotesque, Figtree (Google Fonts, OFL).
+
+Review 159: bike.jpg and og.jpg retouched to remove a drinks brand name from the bicycle frame.

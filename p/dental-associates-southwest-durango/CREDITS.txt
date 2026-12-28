@@ -1,0 +1,8 @@
+All photos are the practice's own, from https://dentalassociatessw.com/ . No stock images.
+- mountains.jpg: home page header photo (images/header.jpg)
+- window.jpg: home page "treatment room window" photo (images/sign.jpg)
+- heinicke.jpg, holland.jpg, cofman.jpg: dentist photos on about.htm (grey border trimmed)
+- durango.jpg: contact.htm, cropped to leave out the shared roadside sign (another business and the street number)
+- bayfield.jpg: contact.htm, with the building number softened so no street address shows
+- og.jpg: made from mountains.jpg
+Fonts: Overpass, Source Sans 3 (Google Fonts, OFL)

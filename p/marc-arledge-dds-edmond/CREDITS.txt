@@ -1,0 +1,5 @@
+All photos are the practice's own, from http://www.marcarledgedds.com/ (cropped to leave out the page titles printed on them):
+building.jpg = images/homeHeader.jpg; lobby.jpg = images/staffHeader.jpg; lamp.jpg = images/proHeader.jpg; sign.jpg = images/historyHeader.jpg; marc-arledge.jpg = images/marc.jpg
+og.jpg: composed from building.jpg
+Pond and dental chair pictures in the walk section: drawn for this page (SVG)
+Font: Alegreya Sans (Google Fonts, OFL). No stock images.

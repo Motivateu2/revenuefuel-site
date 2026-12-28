@@ -1,0 +1,6 @@
+Stock mood photos, Unsplash licence. Neither is shown or described as the agency's office, clients or work:
+- assets/house.jpg  https://images.unsplash.com/photo-1570129477492-45c003edd2be
+- assets/workshop.jpg  https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122
+assets/og.jpg: typeset for this preview, no photo.
+Header wordmark: set in type after the agency's own logo (https://kenjarchoagency.com/images/logo.png).
+Fonts: Barlow Semi Condensed, Source Sans 3 (Google Fonts, OFL).

@@ -1,0 +1,4 @@
+logo.png: https://www.wbscpas.com/ (wbslogo.png)
+NOT USED on the page (removed Dec 27, shows a former CPA) partners-2020.jpg: https://www.wbscpas.com/ (siteAssets/site7450/files/DSC_0256_002-2020_Partners.JPG), cropped
+og.jpg: composed from the logo and text
+Fonts: Marcellus, Marcellus SC, Public Sans (Google Fonts, OFL). No stock images; the site's stock banners were not used.

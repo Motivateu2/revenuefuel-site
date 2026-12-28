@@ -1,0 +1,8 @@
+All photos are the practice's own, from https://www.carbondalefamilydental.com/ (no stock used).
+logo.png: site header
+window.jpg: contact.html (HomePagePhoto.jpg). operatory.jpg: resources.html (ResourcesPagePhoto.jpg)
+andy.jpg, rebekah.jpg: doctors.html
+jen, karen, karla, jashine, lindsy, vero, steph, monse, denisse, jackie, tati, katy, tesia, lupita .jpg: team.html
+rafting.jpg: team.html (Rafting 2023.jpg, cropped)
+og.jpg: made from window.jpg and logo.png
+Mountain ridge line: drawn for this page. Fonts: Bricolage Grotesque, Figtree (Google Fonts, OFL).

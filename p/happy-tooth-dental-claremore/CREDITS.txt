@@ -1,0 +1,4 @@
+logo.png: practice logo cut out of images/HappyToothHeader.gif, http://www.happytoothok.com/ (background removed, enlarged 2x)
+claremore.jpg, skiatook.jpg: images/HT_Claremore_OFFICE.gif and HT_Skiatook_OFFICE.gif, http://www.happytoothok.com/locations.php (enlarged 2x)
+og.jpg: composed from the two above
+Fonts: Baloo 2, Mukta (Google Fonts, OFL). No stock images. Their stock woman and family pictures were not used.

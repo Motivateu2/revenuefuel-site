@@ -1,0 +1,8 @@
+All photos are the practice's own, from http://www.drtorre.com/ (no stock used).
+dr-torre.jpg: about.html
+waiting-room-1.jpg, waiting-room-2.jpg: home page
+letter-2024.jpg, letter-2023.jpg: testimonials_.html (second one cropped to leave out the writer's surname)
+smile-before.jpg, smile-after.jpg: Photos.html (100_0132.JPG, office_photos_and_newport_087.JPG)
+jennifer.jpg, michelle.jpg, johanna.jpg, cecilia.jpg: contact.html
+Sign and brick wall: drawn in code for this page, after his real office sign. og.jpg: made from the drawn sign and dr-torre.jpg.
+Fonts: Averia Serif Libre, Cabin (Google Fonts, OFL).

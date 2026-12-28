@@ -1,0 +1,5 @@
+All photos are the practice's own, from https://www.ohanasmiles.com (no stock images used).
+drreed.jpg, kris.jpg : about_us page | office1-5.jpg : our_office page gallery (Ohana_Smiles_1 to _5)
+honu.png : the turtle from their logo. Waves and path drawn for this page. og.jpg made from the turtle.
+Left out: the child's portrait on the procedures page.
+Fonts: Urbanist, Nunito Sans (Google Fonts, OFL).

@@ -1,0 +1,6 @@
+All photos are the practice's own, from https://www.laurilladmd.com/ . No stock images.
+- sean.jpg, renee.jpg, dana.jpg: team.html portraits (each sits beside that person's name and bio there)
+- room.jpg: home page slider photo 3, cropped below its caption; desk.jpg: home page slider photo 2, cropped beside its caption
+- og.jpg: made from the three portraits
+Not used: the stock faces on their service banners and the ClearCorrect banner; patient before and after photos.
+Fonts: Alegreya Sans (Google Fonts, OFL)

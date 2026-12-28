@@ -1,0 +1,6 @@
+All images are from Hobo Guitars' own website, http://hoboguitarsukiah.com/ . No stock, no guitar makers' pictures.
+jazzcaster.webp, og.jpg: gallery page, the "Jazzcaster" Mike built (background towel removed; towel-colored fringe along the neck toned down; guitar otherwise unchanged)
+winder.jpg: gallery page, "my pickup winder" (cropped to leave out the 2011 camera date)
+neck.jpg: gallery page, "Headstock/ neck repair on les paul jr"
+hobo.png: the figure from their oval logo, home page
+Fonts: League Gothic, Karla (Google Fonts, OFL).

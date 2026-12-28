@@ -1,0 +1,4 @@
+All photos and the crest: Flythe's Bike Shop's own website (http://www.flythebikeshop.com/), home page slideshow and header. No stock images.
+shopfront.jpg = shopfront; cruiser-blue.jpg = bluepink; cruiser-lime.jpg = greenbike; facing.jpg = img_1623; logo.png = spreadflythe; og.jpg made from shopfront
+Bicycle drawings: original SVG made for this page.
+Fonts: Unbounded, Albert Sans (Google Fonts)

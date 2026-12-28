@@ -1,0 +1,4 @@
+All photos: Hyde Park Consignments' own website (http://www.hydeparkconsignments.com/, pages index, how-it-works, acceptable-items), resized. No stock images.
+shop.jpg, og.jpg = 2317592_orig; racks = 3642513; frames = 2236152_orig; glass = 6327341 (index)
+kitchen = 8149685_orig (how-it-works); discs = 8000289_orig, books = 8938901, bracelets = 4082707, games = 9229496, furniture = 1369396 (acceptable-items)
+Fonts: Bowlby One, Instrument Sans (Google Fonts). Icons and hang tag: CSS.

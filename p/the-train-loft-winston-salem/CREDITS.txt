@@ -1,0 +1,6 @@
+All photos are from The Train Loft's own website, https://www.trainloft.com/ (home page). No stock, no manufacturers' catalogue pictures.
+dixie-flyer.jpg, og.jpg: pict251.jpg. scheme-acl.jpg: pict248.jpg. (under "Below are some nice photos", Atlantic Coast Line Dixie Flyer)
+scheme-co.jpg: pict307.jpg, cropped to leave out the Lionel box lettering (under "REAL STORE PHOTOS BELOW", C&O 490 Hudson)
+scheme-nw.jpg: pict277.jpg, j-611.jpg: pict272.jpg (under "The following are In-Store Photos", N&W 611)
+scheme-drgw.jpg: pict246.jpg (Rio Grande heritage "Big L-131" 2-8-8-2; same display table as the in-store photos)
+Livery curves, stripes and swatches are drawn in code. Fonts: Righteous, Instrument Sans (Google Fonts, OFL).

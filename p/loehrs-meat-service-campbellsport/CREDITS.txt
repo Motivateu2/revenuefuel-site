@@ -1,0 +1,6 @@
+All photos are from the shop's own site, http://www.loehrsmeat.com/pics/ . No stock images.
+ham.webp (ham.png, white specks cleaned off the cut-out edge), bacon.webp (bacon.png): their pork page
+brats.jpg: their page header. storefront.jpg: home page. logo.webp: loehrs2.png
+case-beef, case-bacon, case-sausage, case-hotstix (bottom cropped), case-cheese: home page photo strip. Small price tags softened in case-beef and case-hotstix; a 2010 fair ribbon cropped off case-beef; a soda machine cropped off storefront
+og.jpg: made from brats.jpg and the logo
+Fonts: Londrina Solid, Public Sans, Tinos (Google Fonts)

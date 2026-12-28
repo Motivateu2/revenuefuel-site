@@ -1,0 +1,9 @@
+Black Cat Books preview: image credits
+All photos are the shop's own, from https://blackcatbooks.com/ ("About Black Cat Books" post). No stock images.
+- assets/house.jpg: P1090102.jpg, shop and sign (file dated May 2011)
+- assets/shelves.jpg: P1090122.jpg, cropped to the shelves (2011)
+- assets/case.jpg: P1090867.jpg, cropped to a stack of leatherbound books and the shelf behind (2011)
+- assets/cat.png: the shop's cat drawing (bcb_siteLogo.gif), background removed
+- assets/og.jpg: built from house.jpg and cat.png
+Book spines and mouse: drawn in code for this preview.
+Fonts: Alegreya Sans, Literata (Google Fonts, OFL).

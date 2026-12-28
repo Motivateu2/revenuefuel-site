@@ -1,0 +1,6 @@
+All photos are MD Electric's own, from its Facebook Page (https://www.facebook.com/profile.php?id=61567921680437). No stock.
+dock, brick-house, stone-house, blue-step, shop-lights, walk-lamps, crew-flag: uncropped.
+porch-lamps: cropped. kitchen-above, kitchen-below: two crops of one kitchen photo.
+og.jpg: made from dock.jpg.
+The light-off effect is a CSS dimming filter on the same photo.
+Fonts: Big Shoulders Display, Figtree (Google Fonts).

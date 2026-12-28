@@ -1,0 +1,5 @@
+All photos: Personal Pizazz's own website, http://www.personalpizazz.biz/ (images folder), cropped and compressed.
+shop.jpg = _storeint-2 (home page) | scarves.jpg = _storedetail-4, ties.jpg = _storedetail-5, jewels.jpg = _storedetail-12 (accessories page)
+shirts.jpg = _storedetail-7 (clothing lines page) | sign.jpg = _storeext-7 (home page), cropped to the shop's sign
+wordmark.webp = personal pizazz.png (site header), recoloured dark purple | og.jpg = shop.jpg + wordmark
+Hanger drawings: made for this preview. No stock images. Fonts: Josefin Sans, Figtree (Google Fonts).

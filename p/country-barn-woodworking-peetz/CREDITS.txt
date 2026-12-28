@@ -1,0 +1,5 @@
+All photos are the shop's own, from https://www.countrybarnwoodworking.com/ gallery pages. No stock. The originals are small GIFs, enlarged and lightly smoothed.
+- homebar (counter5), bar2 (darkmaplebar), felt (pokergreentop), wood (pokertopwood), drawing (hangingwinerack2), rack (cherry6), tv (center3), books (bookcase1), vanity (vanity1), lockers (locker4), kitchen (stand3), chest (hopechestleftsd), guncab (17gunempty)
+- assets/og.jpg: built from homebar.jpg and the drawn barn
+- Barn drawing: drawn in code for this page.
+Fonts: Familjen Grotesk, Karla (Google Fonts, OFL).

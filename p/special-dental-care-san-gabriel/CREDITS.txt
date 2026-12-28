@@ -1,0 +1,5 @@
+All photos are the practice's own, from the gallery on http://www.specialdentalcare.com/. No stock.
+- desk.jpg (IMG_2036), waiting.jpg (IMG_2041), orchids.jpg (IMG_2272), building.jpg (front_view.jpg, cropped so the building number is out), dr-wong.jpg (files/Drpic-1.jpg, titled "Dr. Amy Wong, D.D.S.")
+- assets/og.jpg: built from desk.jpg and dr-wong.jpg
+- Sky drawing: drawn in code for this page.
+Fonts: Lexend, Nunito Sans (Google Fonts, OFL).

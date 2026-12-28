@@ -1,0 +1,4 @@
+- office.jpg: their own office photo from http://www.hinkleinsurance.net/ (original is only 244x202, shown small)
+- The license plate artwork is drawn in code, after their Quik Tags logo. No stock images; the stock photos on their site were left out.
+- og.jpg: drawn plate with the agency name
+Fonts: Barlow, Barlow Condensed (Google Fonts, OFL)

@@ -1,0 +1,7 @@
+All photos are the practice's own, from https://rammerdds.com/ . No stock images used.
+- assets/dr-laura.jpg: portrait, team.html (img/p_drlaura.jpg, resized 2x)
+- assets/holstein.jpg: news.html (img/p-cow-dr-max.jpg, labelled there as Dr. Rammer's cow Deidre), cropped to the cow only
+- assets/logo.png: practice logo (img/logo.png)
+- assets/og.jpg: made from dr-laura.jpg and drawn quilt blocks
+Quilt blocks: drawn for this page (SVG).
+Fonts: Gabarito, Atkinson Hyperlegible (Google Fonts, OFL).

@@ -1,0 +1,7 @@
+All photos are the practice's own, cropped from the banner pictures on drerkmen.com and enlarged no more than 2x:
+assets/dr-erkmen.jpg and assets/og.jpg: http://www.drerkmen.com/ (header_main_img1a.jpg)
+assets/dr-erkmen-desk.jpg: http://www.drerkmen.com/ (header_main_img1a.jpg + header_main_img2.jpg, one portrait split over two files)
+assets/front-desk.jpg: http://www.drerkmen.com/location.html (header_main_img1d.jpg)
+Logo swirl: redrawn as vector from the practice's own logo in the same banner.
+Not used: header_main_img1b.jpg (shows a patient's face), header_main_img1c.jpg (looks like a stock model).
+No stock images. Fonts: Rosario and Mulish (Google Fonts).

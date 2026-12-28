@@ -1,0 +1,7 @@
+GKG Dentistry preview: image credits
+All photos are the practice's own, from http://www.gkgdentistry.com/ . No stock images used.
+- assets/dr-garner.jpg: images/biopix/bio-pic-garner-2.jpg (About page, "Meet Dr. Garner"), enlarged.
+- assets/treatment.jpg, consult.jpg: images/pic_5.jpg and pic_4.jpg (home page, "Our State-of-the-Art Office Awaits"), enlarged 2x and shown small.
+- River stones: drawn for this preview. assets/og.jpg: crop of this preview.
+Not used: team photos (site dated 2007-2010, not confirmed current), the couple, phone and hugging photos (stock).
+Fonts: Marcellus, Karla (Google Fonts, OFL).

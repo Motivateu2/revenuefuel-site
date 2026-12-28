@@ -1,0 +1,6 @@
+Garden Dental of Glastonbury preview: image credits
+All photos are the practice's own, from http://gardendentalofglastonbury.com/ . No stock images used.
+- assets/path.jpg, path-s.jpg, sign.jpg, sitting-room.jpg, front-desk.jpg, treatment-room.jpg, dr-tang.jpg: home page slideshow (uploads/3/4/5/8/34587387/9089683, 5032982, 7048992, 6134005, 3485192, 355800).
+- assets/crowns-before/after.jpg, fillings-before/after.jpg: Gallery page (Cosmetic Crowns; Composite Restorations).
+- assets/og.jpg: crop of this preview. Leaf mark and plant icons: drawn for this preview.
+Fonts: Alegreya, Alegreya Sans (Google Fonts, OFL).

@@ -1,0 +1,7 @@
+Encino Smile Center preview: image credits
+All photos are the practice's own, from http://www.smile-la.com/ . No stock images used.
+- assets/dr-asaf.jpg: templates/images dr-asaf.jpg (home page "Ask Dr. Asaf"), cropped to the portrait and enlarged.
+- assets/spaces, gum, ortho, implant, inlays, zoom -before/-after.jpg: Smile Gallery page (closing_multiple_spaces, gum_lift_plus_veneers, instant_orthodontics, implant_plus_porcelain, inlays_and_onlays, zoom_teeth_whitening_case_1), each split into its before and after halves.
+- assets/og.jpg: crop of this preview.
+Not used: slider and banner models (stock), the case of a 14-year-old patient, photo of Dr. Asaf with his daughter, Dr. Karz and Dr. Hazani portraits (not confirmed current), ADA 2012 badges.
+Fonts: Red Hat Display, Red Hat Text (Google Fonts, OFL).

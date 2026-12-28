@@ -1,0 +1,7 @@
+Rose Creek Dental preview: image credits
+All photos are the practice's own, from https://www.rosecreekdental.com/ (home page slideshow and Dr. Dowdle's portrait). No stock photos.
+- assets/lobby.jpg = RoseCreekDental-Lobby-2-960x500.jpg; room.jpg = RoseCreekDental-Opperatory-960x500.jpg; building.jpg = RoseCreekDental-Building-960x500.jpg; dowdle.jpg = DanProfile.jpg
+- assets/logo.png = their logo, cropped. assets/og.jpg = built from lobby.jpg and dowdle.jpg.
+- The ceiling TV scene is a drawing made for this page.
+Not used: team group photos (nobody is named, so current staff cannot be confirmed), the family photo (shows children), the treatment photo (shows a patient), the door photo (other firms' names).
+Fonts: Alegreya Sans, Hanken Grotesk (Google Fonts, OFL).

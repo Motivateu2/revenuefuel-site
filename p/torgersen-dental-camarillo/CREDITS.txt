@@ -1,0 +1,6 @@
+dr-gina.jpg, dr-trent.jpg: https://torgersendental.com/torgersen-dental-doctors.html (cropped)
+outside.jpg, cam-1.jpg, cam-2.jpg, cam-3.jpg: https://torgersendental.com/torgersen-dental-camarillo-office.html
+simi-1.jpg, simi-2.jpg, simi-3.jpg (not used on the page): https://torgersendental.com/torgersen-dental-simi-valley-office.html (simi-3 cropped to leave out a framed portrait)
+og.jpg: made from the two doctors' photos
+Flowers and branch: drawn for this page. No stock photos.
+Fonts: Gabarito, Nunito Sans (Google Fonts, OFL)

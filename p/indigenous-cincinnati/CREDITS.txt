@@ -1,0 +1,6 @@
+gallery.jpg: interior of the gallery, https://www.indigenouscraft.com/newsletters__the_indigenous_leaflet (indigenous_2018_march_5)
+storefront.jpg and window.jpg: no longer used on the page (review 161: the storefront file name credits the photo to someone called Bethany, and two passers-by are in it)
+window-wide.jpg: front window lettering, https://www.indigenouscraft.com/newsletters__the_indigenous_leaflet (indigenous_sign_; cropped)
+og.jpg: made from gallery.jpg
+Material swatches: drawn for this page. Kaleidoscope: drawn live from gallery.jpg. No stock photos.
+Fonts: Bricolage Grotesque, Instrument Sans (Google Fonts, OFL)

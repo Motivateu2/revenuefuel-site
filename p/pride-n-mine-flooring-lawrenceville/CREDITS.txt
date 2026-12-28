@@ -1,0 +1,9 @@
+All photos are from the business's own site, pridenmine.com. No stock.
+road-door, road-hall, road-turn, og: /custom-vct-installation-myles-trucking/ (road-hall and road-turn cropped)
+carpet-room, carpet-hall, carpet-stairs: /carpet-installations-lawrenceville/
+wood-steps, wood-room, wood-rug: /hardwoods-laminate-installations-lawrenceville-ga/
+vinyl-kitchen, vinyl-bay, vinyl-close: /vinyl-flooring-installations-lawrenceville-ga/
+tile-kitchen, tile-slate, tile-bath: /tile-installations-lawrenceville-ga/
+logo: site header
+Not used because they look like catalogue or stock pictures: carpet gallery 8 (red lobby) and 9 (office with yellow chairs), hardwood gallery 10, and the blog pictures living-room and hardwood_flooring.
+Fonts: Overpass, Figtree (Google Fonts, OFL).

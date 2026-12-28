@@ -1,0 +1,8 @@
+All images are the business's own, from https://dianesdesignsjewelryandwatchrepairwestalliswisconsn.com/ (no stock used)
+logo.jpg: /images/Logo.jpg
+diane.jpg, og.jpg: /images/70 resize image.jpg (About page; alt text names Diane Latinovich)
+case.jpg: /images/3-18-09 019crop.jpg (lower half)
+watches.jpg: /images/4-10-09 019.jpg
+bridal.jpg: /images/9.23.2010 Diane's Designs 013.JPG
+angel-01 to angel-13: photos on /angelsontheavenue.aspx
+Fonts: Philosopher, Figtree, Kalam (Google Fonts). Envelope, tag and chain drawn in CSS/SVG.

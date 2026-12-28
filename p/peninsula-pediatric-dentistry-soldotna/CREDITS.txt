@@ -1,0 +1,6 @@
+assets/dr-rob.jpg  https://www.kidztoof.com/img/drrob.jpg (their photo, enlarged 2x)
+assets/office.jpg  https://www.kidztoof.com/img/foot-photo.jpg (their building photo, enlarged 2x)
+assets/teddy.jpg   https://www.kidztoof.com/img/trips2.jpg (their photo of stuffed toys, cropped, enlarged 2x)
+assets/logo.png, assets/turtle.png  https://www.kidztoof.com/img/logo-circle.png (their logo)
+assets/og.jpg      made from dr-rob.jpg
+Rainbow, waves and baby turtle: drawn for this page. No stock images. No photos of children.

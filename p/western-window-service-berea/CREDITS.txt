@@ -1,0 +1,8 @@
+assets/parts.jpg   https://www.westernwindow.com/images/sminset_parts@2x.jpg (their photo, enlarged)
+assets/hand.jpg    https://www.westernwindow.com/images/intro_parts.jpg (their site, enlarged 2x)
+assets/van.jpg     https://www.westernwindow.com/images/intro_repair.jpg (their site, enlarged 2x)
+assets/vans.jpg    https://www.westernwindow.com/images/intro_about.jpg (their history page, enlarged)
+assets/storms.jpg  https://www.westernwindow.com/images/main-windows.jpg (their site, product picture, cropped)
+assets/logo.png    https://www.westernwindow.com/images/wwslogo.png (their logo)
+assets/og.jpg      made from parts.jpg
+Window drawings: drawn for this page. No outside stock images.

@@ -1,0 +1,4 @@
+Paintings: all by Gijsbert van Frankenhuyzen, from https://hazelridgefarm.com/ and https://hazelridgefarm.com/gallery.html (barn-sheep, golden-sheep, snow-sheep, snow-horse, chestnut-horse, storks, meadow-sheep). The dark frames are drawn by the page.
+Photos from the same site: at-the-gate, at-the-easel, robbyn-porch (about.html); great-lakes-mural (murals.html); lupines, springpond, prairieflowers, sumhome, falllane, fallstudio, winbarns, winprairie (season pages).
+flock.png: the sheep from the site's own header. og.jpg: crop of the barn painting. No stock.
+Fonts: Alegreya, Alegreya Sans (Google Fonts, OFL).

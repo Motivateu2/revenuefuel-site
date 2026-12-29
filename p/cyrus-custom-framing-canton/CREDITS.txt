@@ -1,0 +1,4 @@
+All photos are the shop's own, from http://www.cyruscustom.com/. No stock.
+counter.webp and og.jpg (the shop photo on frame_choices.html); christian.webp (about.html); corners.webp, corners-gold.webp (frame_choices.html); gallery-room.webp, gallery-wall.webp (art.html); jersey, document, mask (frame_samples.html); ham-sack, flag (frame_conservation.html); map.webp: crop of a framed antique railroad map (frame_samples.html).
+logo.png: cropped from the site header. Frame, mat and glass colors in the try-on are drawn by the page.
+Fonts: Barlow, Barlow Condensed (Google Fonts, OFL).

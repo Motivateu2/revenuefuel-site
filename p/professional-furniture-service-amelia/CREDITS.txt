@@ -1,0 +1,5 @@
+All photos: Professional Furniture Service's own site, cropped so no face shows, and recompressed.
+sander IMG_1907, hands IMG_1911, wipe DSF8043: https://profurniture.com/about-us/
+chair-before PFS-photobefore, chair-after PFS-photo-after, desk-before restore-01-before, desk-after restore-01-after: https://profurniture.com/services/furniture-repair/
+logo.png: site header. og.jpg: made from sander and chair-after. Tabletop: drawn in code. No stock images.
+Fonts: Vollkorn, Cabin (Google Fonts, OFL).

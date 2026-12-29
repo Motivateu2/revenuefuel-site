@@ -1,0 +1,13 @@
+Garmon Glasscrafters preview: image credits
+All photographs and the logo are from the business's own website, https://garmonglasscrafters.com/ (read Dec 29 2026). No stock images are used.
+
+assets/logo.jpg        wp-content/uploads/2016/07/gg-logo..jpg (site header)
+assets/frameless.jpg, og.jpg   Frameless-SD.jpg (home page slider)
+assets/framed.jpg      framed-inline-1.jpg (home page slider)
+assets/panel.jpg       Panel.jpg (home page slider)
+assets/storefront.jpg  Commercial-1025-x-590.jpg (home page slider)
+assets/entrance.jpg    Culvers-Canton-IMG_1901-HDR.jpg (home page slider; the client is not named on the preview)
+assets/mirror.jpg      Residential page gallery, image 1
+assets/closet.jpg      Residential page gallery, image 2
+Not used: slider photos showing other companies' signs (restaurant and swim school exteriors), the home page "commercial" tile with shoppers in it, the "products" mirror graphic (looks like stock), the porch photo (no text on the site explains it).
+Fonts: Barlow and Barlow Condensed (Google Fonts, Open Font License).

@@ -1,0 +1,17 @@
+The Beveled Edge preview: image credits
+All photographs are from the business's own website, http://www.bevelededge.com/ (read Dec 29 2026). No stock images are used.
+
+assets/hero.jpg, og.jpg      images/custom_stained_glass.jpg (home page slider)
+assets/door1-before/after    images/front_door_remodel.jpg (home page slider; their own before/after pair, split in two, burned-in labels cropped off)
+assets/door2-before/after    images/entry_door_remodel.jpg (home page slider; same treatment)
+assets/beveled.jpg           images/beveled_glass_windows_leaded_glass/9.JPG (Beveled and Leaded Glass gallery; white margins cropped)
+assets/stained.jpg           images/stained_glass_windows_orange_county.jpg (home page gallery tile)
+assets/etched.jpg            images/etched_glass_carved_glass_windows/2.JPG (Etched Glass gallery; white margins cropped)
+assets/iron.jpg              images/wrought_iron_doors.jpg (home page gallery tile)
+assets/bath.jpg              images/bathroom_glass_shower_doors_etched_glass.jpg (home page gallery tile)
+assets/textured.jpg          images/textured_architectural_glass.jpg (home page gallery tile)
+assets/cabinet.jpg           images/custom_cabinet_glass_kitchen_cabinets.jpg (home page gallery tile)
+assets/owners.jpg            images/page2-img1.jpg (About Us page)
+assets/showroom.jpg          images/art_glass_studio_showroom.JPG (home page slider; their "visit our showroom" caption cropped off)
+Header diamond mark: drawn for this preview (their logo is not reused).
+Fonts: Jost and Newsreader (Google Fonts, Open Font License).

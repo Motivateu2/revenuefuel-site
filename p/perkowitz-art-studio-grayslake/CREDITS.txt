@@ -1,0 +1,6 @@
+All photos are from perkowitzartstudio.com. No stock images. No customer photos.
+storefront.jpg, og.jpg: /contact-us.html (img_6597.jpg)
+logo.jpg: site header on every page
+moldings.jpg, wedding-sign.jpg, mirror.jpg, frames.jpg: /picture-framing.html
+owl-tom-perkowitz.jpg: /oil-painting-class.html (owl 2.jpg). Signed "Perkowitz"; the same owl hangs in the photo beside "Oil Paintings by Tom Perkowitz" on /art-gallery.html
+Drawings in the framing tool are made in code. Font: Jost (Google Fonts, OFL).

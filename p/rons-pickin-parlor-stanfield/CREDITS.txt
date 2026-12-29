@@ -1,0 +1,4 @@
+All photos and the logo are from http://www.ronspickinparlor.com/. No stock, no people.
+h-*.jpg, og.jpg (headstocks): P1030482, P1130340, P1030342, P1020985, P1110704, P1130869, P1120866, P1110986, P1110751, P1140826, Kentucky_KM_150_P1050327 (guitar, banjo and mandolin pages)
+w-*.jpg (shop walls): banjos2, guitar1, mando1, guitar3, guitar4 (home page) | logo.png: RonsBanjo-Web.jpg
+Fingerboard drawn in code; string sounds are made in the browser, not recordings. Fonts: League Gothic, Work Sans (Google Fonts).

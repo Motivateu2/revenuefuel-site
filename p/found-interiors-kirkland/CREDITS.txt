@@ -1,0 +1,4 @@
+All photos are from http://www.foundconsignment.com/. No stock.
+doors.jpg, og.jpg: images/website__Storefront_1__bgEditor_1616701502732.png (the header picture on every page; cropped above its text band)
+shopfront.jpg: 602_storefront2.JPG (cropped at both sides, which removes the neighbor's sign) | window-table.jpg: 230_gardentable.JPG | bulldog.jpg: 230_Dog.JPG | awning.jpg: 223_Found_Interiors_outside_smaller_file.jpg
+Wordmark set in type after the one on their door and agreement. Awning, window frame and tag drawn in code. Font: Jost (Google Fonts).

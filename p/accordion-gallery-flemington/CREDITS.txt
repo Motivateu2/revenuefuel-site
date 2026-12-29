@@ -1,0 +1,7 @@
+All photos are from accordiongallery.com (Accordion Gallery's own instrument and workbench photos). No stock images.
+walnut-super-cobra.jpg, og.jpg: /siwa-super-cobra-noce.htm (siwa-super-cobra-noce-05.jpg)
+super-vi-*.jpg: pictures inside /Scandalli-Super-VI-Restoration.pdf (their own watermark kept)
+morino-reeds-on-bench.jpg: picture inside /Hohner-Morino-1950s-Restoration.pdf (their own watermark kept)
+red-bellows.jpg: /New-Siwa-Accordions-stock.htm (siwa-CG-Eagle-02-730.jpg)
+white-pearl.jpg: /New-Siwa-Accordions-stock.htm (Siwa-Stroller-White-03-730.jpg)
+Fonts: Big Shoulders Display, Libre Franklin (Google Fonts, OFL). Red bellows and switch symbols are drawn in code.

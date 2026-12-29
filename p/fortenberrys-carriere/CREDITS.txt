@@ -1,0 +1,5 @@
+All photos and the logo are from http://www.fortenberrymm.com/. No stock.
+sign.jpg, og.jpg: Copy_of_Leah_s_Camera_060_1000x400.jpg (Contact, Location, About pages)
+porch.jpg: daddy3_resized_271x_.jpg (Contact page). NOT USED since review 183: the site does not say who the two men are
+logo.png: publishImages/About_Us~~element12.png (About page)
+Sausage links, rail and menu board: drawn in code for this page. Fonts: Londrina Solid, Cabin (Google Fonts).

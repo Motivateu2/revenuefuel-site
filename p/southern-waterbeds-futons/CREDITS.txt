@@ -1,0 +1,12 @@
+Southern Waterbeds & Futons preview: image credits
+
+All photos are the store's own, from southernwaterbeds.com. No stock images, no manufacturers' pictures (Bally's, Doral, Riviera, Paradise, Furniture Traditions and futon-frame product shots were left out).
+- assets/then.jpg, now.jpg, og.jpg: cropped from the store's "Celebrating 50 Years" poster (come-see-50-years, home page).
+- assets/room.jpg: waterbed-room1 (Woodframe Waterbed Packages page), lettering cropped off.
+- assets/mission.jpg, simple.jpg, fiveboard.jpg: mission-bookcase-sm, simple-bookcase, 5boardstarter-sm (same page, "These are actual in store photos!").
+- assets/lynn-softside.jpg: test-rest (home page), lettering cropped off.
+- assets/oak.jpg: IMG_5289_sm (Softside Waterbed Systems page, oak platform beds).
+- assets/bulldog.jpg: NOT USED on the page since review 169 (large University of Georgia logos); do not publish.
+- assets/storefront.jpg: storefront(1) (Find Us page).
+The waterbed, bear and box drawings are original SVG.
+Fonts: Bagel Fat One, Figtree (Google Fonts, OFL).

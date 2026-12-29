@@ -1,0 +1,17 @@
+All photos are the shop's own, from http://www.idealglassandmirror.com/ (Dec 28 2026). No stock photos.
+glass-rack.jpg: /Home/just stuff 097.jpg (cropped)
+handle-board.jpg: /Home/just stuff 138.jpg (cropped)
+storefront.jpg: /Home/just stuff 003.jpg
+showroom-showers.jpg: /Home/just stuff 108.jpg
+parts-wall.jpg: /Home/showers 050.jpg
+shower-corner.jpg: /ShowerDoors/just stuff 018.jpg
+shower-stone.jpg: /ShowerDoors/just stuff 048.jpg
+shower-tub.jpg: /ShowerDoors/just stuff 056.jpg
+shower-steam.jpg: /ShowerDoors/shop pictures 018.jpg
+shower-entry.jpg: /ShowerDoors/just stuff 041.jpg
+mirror-corner.jpg: /Mirrors/3.jpg (blue border trimmed)
+mirror-vanity.jpg: /Mirrors/4.jpg (blue border trimmed)
+commercial-doors.jpg: /Commercial_files/just stuff 118.jpg (cropped, building number out)
+logo.jpg: /Home/header.jpg
+og.jpg: made from logo.jpg and glass-rack.jpg
+Fonts: Jost and Source Sans 3 (Google Fonts)

@@ -1,0 +1,6 @@
+All photos are crops of Saliba's own showroom photos from salibas.com (uploaded 2017, former Bangor store). No stock photos.
+arearug.jpg, greenrug.jpg: images2/machine-made-showroom.jpg
+navyrug.jpg: images2/machine-made-showroom2.jpg
+carpet.jpg: images2/residential-showroom.jpg
+og.jpg, the rug on the opening screen, the borders, the room drawing and the blue carpet tiles are our own drawings.
+Fonts: Sansita, Cabin (Google Fonts, open licence).

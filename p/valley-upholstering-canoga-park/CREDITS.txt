@@ -1,0 +1,8 @@
+All photos are from valleyupholstering.com. No stock photos.
+taper.jpg: photo_gallery/photo02_zoom.jpg (Mark Taper Forum lounge)
+chair-before.jpg, chair-after.jpg: be-aft_photo1.gif
+j02a photo40_zoom.jpg, j02b be-aft_photo2.gif | j03a, j03b be-aft_photo3.gif | j06a photo37_zoom.jpg, j06b be-aft_photo6.gif
+j10a, j10b be-aft_photo10.gif | j11b be-aft_photo11.gif
+g14 photo14, g15 photo15, g31 photo31, g39 photo39 (photo gallery)
+og.jpg: made from taper.jpg
+The seat drawing is our own. Fonts: Red Hat Display, Red Hat Text (Google Fonts, open licence).

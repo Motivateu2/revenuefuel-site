@@ -1,0 +1,7 @@
+All photos are the shop's own, from http://www.mtmeatco.com/ (cropped and resized). No stock.
+counter.webp, og.jpg: images/Masters/MTMeats_interiorFull-A.png (home page background)
+logo.webp: logo_Master-1.png (Contact.htm)
+building.webp: images/Masters/headerLrg2a.png (page header, building part only)
+case-beef: beefCase_Steaks.png; case-pork: Pork_case-4a_Master.png; case-sausage: Pork_sausage-ham2a.png; case-smoked: Pork_bacon-ham-sausage2a.png; case-poultry: poultryCase_Master.png; case-seafood: seafoodCase_Master.png
+Cuts: the photo part of the shop's own "...Lrg.png" cards on Beef.htm, PorkNew.htm, Poultry.htm and seafood.htm (beef cards cropped so the Certified Angus Beef badge is not shown)
+Font: Archivo (Google Fonts, OFL). Icons drawn in code.

@@ -1,0 +1,4 @@
+All photos are the store's own, from http://www.dallasruggedwear.com/ (cropped and resized). No stock, no manufacturer pictures.
+storefront.webp, carving.webp, og.jpg: images/store.jpg (home page), color converted for the web, street number retouched out of the wall
+boots: store_files/mab_4341.jpg; jeans: mab_4332; socks: mab_4333; safety: mab_4263; counter: mab_4367; floor: mab_4228; jackets: mab_4314; shelves: mab_4363; romeos: mab_4317 (Georgia group); hickory: hickory.jpg (all listed in /store.xml, the Flash gallery on products.html)
+Hickory stripe, tags and gable shape: drawn in code. Fonts: Big Shoulders Display, Big Shoulders Stencil Display, Barlow (Google Fonts, OFL).

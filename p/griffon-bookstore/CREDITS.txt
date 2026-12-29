@@ -1,0 +1,17 @@
+All photos are the store's own, from http://www.griffon-bookstore.com/ (cropped, resized, lightly sharpened). No stock.
+storefront.webp, window.webp: images/MVC-002S.JPG (home page)
+dice.webp: images/163.JPG (Dice.html)
+used-books.webp: images/168.JPG (Used-Books.html)
+new-books.webp: images/164.JPG (New-Books.html)
+board-games.webp: images/157.JPG (New-Board-Games.html)
+used-games.webp: images/MVC-011S.JPG (Used-Games.html)
+rpg.webp: images/158.JPG (Role-playing-games-RPG's.html)
+miniatures.webp: images/IMG_2189.JPG (Miniatures.html)
+cards.webp: images/IMG_0582.JPG (Card-Games.html)
+xiangqi.webp: images/MVC-115S.JPG (Traditional-Strategy-Games.html)
+models.webp: images/304.JPG (Plastic-models.html)
+records.webp: images/301.JPG (Records.html)
+game-table.webp: images/IMG_0543.JPG, cropped to the table (Game-Rooms.html)
+room-green.webp, room-tables.webp: images/MVC-3007S.JPG, images/MVC-3004S.JPG (Game-Rooms.html)
+og.jpg: 163.JPG and MVC-002S.JPG combined
+Twelve-sided die: drawn in code. Fonts: Grenze, Alegreya Sans (Google Fonts, OFL).

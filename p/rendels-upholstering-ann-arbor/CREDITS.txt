@@ -1,0 +1,5 @@
+All photos are Rendel's own work photos from https://www.rendels.com/photo-gallery.html (images/gallery/), recompressed, some cropped:
+suite-chairs = blue-wood-arms | suite-sofa = blue-wood-arms-couch | floral-before/after = green-ch-before/after | leather-before/after = leather1-before/after | sofa-before/after = slip-befor/slip-after | green-settee = gree-sofa-1 | booth = brown-booth | blue-chair = blue-ch1 | red-chair = red-ch-1 | slipcover-room = slip-cover-sofa
+floral-before and booth are cropped to leave out people.
+og.jpg: made from suite-chairs and suite-sofa. Tag, string and stitches drawn in code. No stock images.
+Fonts: Alegreya Sans, Kalam (Google Fonts, OFL).

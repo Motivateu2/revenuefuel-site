@@ -1,0 +1,6 @@
+All photos are the shop's own, from http://www.sidetracksouth.com/page2.php (attachments/Image/), white edges trimmed and recompressed:
+front-aisle = sizeddown1.png | lionel-aisle = sizeddown4.png | train-wall = sizedown2.png | counter = sizedown3.jpg
+lionel-aisle and counter are cropped to leave out a film-brand box and a poster.
+sign.jpg = the shop's sign, from the site's header picture (images/header.jpg), cropped and brightened.
+og.jpg: made from the sign, front-aisle, counter and train-wall. Track plan, train and oval drawn in code. No stock images.
+Font: Overpass (Google Fonts, OFL).

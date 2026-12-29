@@ -1,0 +1,5 @@
+All pictures are Bob Baker Shoes' own, from https://www.bobbakershoes.com/ (fetched Dec 29 2026). No stock.
+assets/<number>.jpg and hero.jpg (1022): https://www.bobbakershoes.com/new_arrivals/<number>_lg.jpg, the shop's own photos on the same white shelf. Resized and lightened evenly; no retouching.
+assets/logo.png: cropped from https://www.bobbakershoes.com/images/top.png (the phone number beside the logo was cut away)
+assets/og.jpg: photo 1022 and the logo
+Palm drawing: made for this page, after the palm in their logo. Font: Jost (Google Fonts).

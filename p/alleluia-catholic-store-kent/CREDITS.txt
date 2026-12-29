@@ -1,0 +1,6 @@
+All photos are the store's own. No stock images.
+storefront.jpg: the store's own picture from its online shop (Ecwid image 9478460/3018937135.jpg); the door number was blurred because it is part of the street address
+statues.jpg, cards.jpg, communion.jpg, candles.jpg, clergy.jpg: Statues, HolyCards, FirstCommunion, CandlesCirios, ClergyItems from the slideshow on alleluiacatholicstore.com
+logo.png: logo3_2x.png from alleluiacatholicstore.com, made smaller
+og.jpg: made from storefront.jpg
+Awning and arches: drawn in CSS.

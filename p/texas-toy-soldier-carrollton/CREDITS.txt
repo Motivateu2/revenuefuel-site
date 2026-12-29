@@ -1,0 +1,7 @@
+All photos are the store's own, from texastoysoldier.com (home page). No stock images.
+sign.jpg: NEW_STORE_front.251101911.jpg, cropped to the sign and tile band (the door below shows a "Closed" sign), color balanced
+pegs.jpg: NEW_STORE_058.251102420_std.JPG, color balanced
+wall.jpg: NEW_STORE_059.251102448_std.JPG, cropped, color balanced
+tables.jpg: NEW_STORE_054.251102550_std.JPG, color balanced
+og.jpg: made from sign.jpg
+Die, pegs, slatwall and tile pattern: drawn in CSS/SVG. No maker logos or catalogue pictures used.

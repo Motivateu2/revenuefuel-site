@@ -1,0 +1,14 @@
+All photos are the shop's own, from visualmagicshop.com. No stock.
+raspberry-counter.jpg  http://www.visualmagicshop.com/images/HPIM1972.jpg (home page), cropped to leave out a wall poster
+orange-shelves.jpg     http://www.visualmagicshop.com/images/HPIM1974.jpg (home page), cropped to leave out DVD covers
+demo-table.jpg         http://www.visualmagicshop.com/images/HPIM1975.jpg (home page), cropped to leave out a poster and DVD covers
+closeup-case.jpg       http://www.visualmagicshop.com/images/HPIM1977.jpg (home page)
+stage-case.jpg         http://www.visualmagicshop.com/images/HPIM1979.jpg (home page)
+instant-rose.jpg       http://www.visualmagicshop.com/images/InstantRoseCreation-White.jpg (New Items page)
+radiant-rose.jpg       http://www.visualmagicshop.com/images/Radiant_Rose.jpg (Rose Magic page)
+fire-wand.jpg          http://www.visualmagicshop.com/Visual%20Magic/Catalog/Product_Categories/wpe31275.jpg (Fire Magic page), edges trimmed
+david.jpg              http://www.visualmagicshop.com/images/DSC00031.jpg (Our Staff page, above his name), cropped
+cheri.jpg              http://www.visualmagicshop.com/images/Cheri2.png (Our Staff page, above her name), cropped
+og.jpg                 made from the three shop photos above
+Card icons and wall texture: drawn in code for this preview.
+Fonts: Lilita One, Albert Sans (Google Fonts, OFL).

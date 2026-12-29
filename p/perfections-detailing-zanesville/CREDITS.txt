@@ -1,0 +1,7 @@
+All photos are the business's own, from https://www.facebook.com/PerfectionsAutoDetailing/. No stock images.
+thunderbird.jpg, hood-clouds.jpg (cropped), f150.jpg (cropped), honda.jpg (cropped)
+silverado.jpg (licence plate blurred), tanker.jpg (cropped, background plate blurred)
+harley.jpg (cropped to leave out the rider and frame label; frame label blurred)
+seat-before.jpg, seat-after.jpg, rear-before.jpg, rear-after.jpg
+og.jpg: made from thunderbird.jpg with the business name added
+Nameplate is drawn in CSS after the shop sign. Fonts: Sofia Sans, Sofia Sans Extra Condensed, Pirata One (Google Fonts).

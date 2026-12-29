@@ -1,0 +1,7 @@
+All photos are the business's own, from its Facebook Page (https://www.facebook.com/washnshineautodetailing/), saved Dec 28 2026. No stock images.
+jeep-before.jpg, jeep-after.jpg: same black Jeep; both cropped, after scaled so the two line up. No retouching.
+door-before.jpg, door-after.jpg: same white Ford truck; both cropped to line up.
+truck-floor-before.jpg, truck-floor-after.jpg: same truck floor mat.
+explorer-shine.jpg (right edge cropped), explorer-front.jpg, jeep-front.jpg, jeep-side.jpg, sedan.jpg.
+og.jpg: made from jeep-before.jpg and jeep-after.jpg.
+Font: Archivo (Google Fonts, OFL).

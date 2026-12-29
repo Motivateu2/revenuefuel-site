@@ -1,0 +1,6 @@
+storefront.jpg  their site, about_us.htm, images/store_front.jpg (enlarged; the small number over the door softened)
+inside.jpg      their site, about_us.htm, images/store_comics_collectibles.jpg (enlarged)
+backissues.jpg  not used on the page since review 181 (too blurry)
+buddy.jpg       their site, about_us.htm, images/buddy.jpg, captioned "Owner Buddy Davenport" (enlarged)
+og.jpg          made from storefront.jpg and drawn type
+Sign, metal wall, block wall, pull box and dividers are drawn in CSS. No stock images.

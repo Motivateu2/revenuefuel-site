@@ -1,0 +1,11 @@
+suitcase-chair.jpg  their site, portfolio_large.html, images_mm/suitcasechair1.jpg
+four-chairs.jpg     their site, portfolio_large.html, images_mm/cozyroom1.jpg
+nailhead-bed.jpg    their site, portfolio_large.html, images_mm/bedroom1.jpg
+sofa.jpg            their site, portfolio_large.html, images_mm/couch1.jpg
+map-room.jpg        their site, portfolio_large.html, images_mm/sailorroom1.jpg
+kitchen.jpg         their site, portfolio_large.html, images_mm/kitchen1.jpg
+fabric-wall.jpg, cutting-table.jpg  their site header, images_mm/mm_build_banner.jpg (two of its four pictures, cropped, enlarged)
+storefront.jpg      their site, contact.html, images_mm/mm_interiors.jpg
+logo.png            their site header, images_mm/mm_logo_wht.png
+og.jpg              made from suitcase-chair.jpg and the logo
+No stock images. Tag, strap, clasps and belt are drawn in CSS.

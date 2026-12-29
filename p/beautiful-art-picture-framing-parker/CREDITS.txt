@@ -1,0 +1,15 @@
+All photos come from the shop's own site or its album. No stock images.
+corner-wall.jpg: http://www.beautifulartpictureframing.com/photoFiles/Gallery20225.png
+sign.jpg: http://www.beautifulartpictureframing.com/photoFiles/Md_1009151011-1A.jpg
+kelly.jpg: http://www.beautifulartpictureframing.com/photoFiles/Sm_Kellyheadshot2024April1.jpg
+logo.png: cut from http://www.beautifulartpictureframing.com/photoFiles/Beautiful-Art-Picture-Framing2.png
+dress.jpg: http://www.w3now.com/admin/Clients/598/Site/AlbumPagePhotos/2140.jpg (cropped to the frame; the person beside it is not named there)
+ax.jpg: http://www.w3now.com/admin/Clients/598/Site/AlbumPagePhotos/2146.jpg
+monopoly.jpg: http://www.w3now.com/admin/Clients/598/Site/AlbumPagePhotos/2148.jpg
+jersey.jpg: http://www.w3now.com/admin/Clients/598/Site/AlbumPagePhotos/5605.JPG
+flag.jpg: http://www.w3now.com/admin/Clients/598/Site/AlbumPagePhotos/5609.JPG
+spurs.jpg: http://www.w3now.com/admin/Clients/598/Site/AlbumPagePhotos/2053.jpg
+fan.jpg: http://www.w3now.com/admin/Clients/598/Site/AlbumPagePhotos/7110.JPG
+og.jpg: made from corner-wall.jpg and logo.png
+Corner strips and the frame picker are drawings made for this page.
+Fonts: Syne and Figtree (Google Fonts)

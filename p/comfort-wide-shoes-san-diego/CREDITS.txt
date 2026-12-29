@@ -1,0 +1,6 @@
+All photos come from the store's own site. No stock images.
+storefront.jpg: https://www.comfortwideshoes.com/images/CWS%20Store%20Front.JPG (cropped to the sign, which also removes the street number on the door)
+shop-0770, 0772, 0774, 0775, 0777.jpg: https://www.comfortwideshoes.com/images/IMG_0770.jpg and the same names
+og.jpg: made from storefront.jpg
+The soles are a drawing made for this page.
+Fonts: Archivo and Atkinson Hyperlegible (Google Fonts)

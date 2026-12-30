@@ -1,0 +1,12 @@
+All photos are from the shop's own live home page http://www.customupholsteryca.net/ (read Dec 30 2026). Shown at or below their true size, not retouched.
+assets/straight.jpg   http://www.customupholsteryca.net/publishImages/index~~element32.JPG
+assets/corner.jpg     http://www.customupholsteryca.net/publishImages/index~~element19.JPG (cropped top and bottom only)
+assets/sectional.jpg  http://www.customupholsteryca.net/publishImages/index~~element22.JPG
+assets/row.jpg        http://www.customupholsteryca.net/publishImages/index~~element33.JPG
+assets/red.jpg        http://www.customupholsteryca.net/publishImages/index~~element18.jpeg
+assets/gold.jpg       http://www.customupholsteryca.net/publishImages/index~~element16.JPG
+assets/og.jpg         the page's own seat drawing with plain text
+Seat drawings: original code on the page, sketches only. No stock images.
+Taken off in review: index~~element23.jpeg (round booth, patterned back), a saved screenshot whose maker cannot be confirmed.
+Not used (stock-style names): 970801_*, 000802_* and services_chair/swatch pictures.
+Fonts: Jost, Public Sans (Google Fonts, OFL).

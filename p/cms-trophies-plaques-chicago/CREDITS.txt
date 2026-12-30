@@ -1,0 +1,8 @@
+All photos are the shop's own, from its live Gallery page (http://www.cmstrophies.com/Gallery.html). Cropped and resized only.
+assets/logo.jpg           http://www.cmstrophies.com/CMS_Blue_Logo.JPG
+assets/color-columns.jpg  http://www.cmstrophies.com/Trophies.JPG (whole picture)
+assets/apple-globe.jpg    http://www.cmstrophies.com/DSCF0975.jpg (cropped to the apple and globe, resized)
+assets/star-winged.jpg    http://www.cmstrophies.com/DSCF1004.jpg (cropped to two trophies, true size)
+assets/og.jpg             made from logo.jpg and apple-globe.jpg
+Drawn trophies, plaque, acrylic award and medal: original inline SVG, sketches only. No stock images.
+Fonts: Big Shoulders Display, Public Sans (Google Fonts, OFL).

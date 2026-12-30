@@ -1,0 +1,5 @@
+No photos: the 2011 store-tour pictures were taken off in review (dim, price stickers and makers' marks). No stock photos.
+assets/logo.jpg             http://www.mainstreetaudiovideo.com/images/logofoot.jpg (the store's own logo)
+assets/og.jpg               the page's own drawing plus text
+Room, car, tape, receiver, party and record-bin drawings: drawn for this page (SVG). Tones: made in the browser, off until switched on.
+Fonts: STIX Two Text, Instrument Sans (Google Fonts, open licence).

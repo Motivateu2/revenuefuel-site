@@ -1,0 +1,10 @@
+All photos: Burlingame Radio & TV's own, from http://burlingame-radio.com/photo3.html. Cropped and resized only; no retouching. No stock photos.
+assets/hero.jpg      /images/dsc05257.jpg (RCA model 9T), cropped to the dial
+assets/travler.jpg   /images/trav-ler_mantle_radio_model_unknown_front_071712_(3).jpg
+assets/stewart.jpg   /images/dsc04965.jpg (Stewart Warner R-1272A)
+assets/sparton.jpg   /images/sparton_517_bought_at_nwvrs_sale_09-27-14_right_front_2.jpg
+assets/coronado.jpg  /images/coronado_633_top_front.jpg
+assets/fada.jpg      /images/fada_790_am_fm_front_01.jpg
+assets/og.jpg        hero.jpg plus text
+Radio drawings (front and back): drawn for this page (SVG), no real model or maker copied. Static: made in the browser, off until tapped.
+Fonts: Federo, Cabin (Google Fonts, open licence).

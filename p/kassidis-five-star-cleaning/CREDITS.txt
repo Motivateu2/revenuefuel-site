@@ -1,0 +1,19 @@
+Image credits: Kassidi's Five Star Cleaning Service preview
+
+All photos are the business's own, saved from its Facebook Page
+(https://www.facebook.com/profile.php?id=100057527316390) on 2026-12-29. No stock images are used.
+
+assets/vanity-after.jpg       Double vanity after a construction clean-up (hero, gallery). Black lightbox bars cropped off.
+assets/vanity-before.jpg      The same double vanity before cleaning (gallery). Black lightbox bars cropped off.
+assets/oven-before.jpg        Oven before deep clean (before/after slider)
+assets/oven-after.jpg         Same oven, same angle, after deep clean (before/after slider)
+assets/stovetop-before.jpg    Glass cooktop before; "Before" label is part of her photo (gallery)
+assets/stovetop-after.jpg     Glass cooktop after; "AFTER" label is part of her photo (gallery)
+assets/ceiling-fan-after.jpg  Ceiling fan after cleaning (gallery)
+assets/windowsill-after.jpg   Window sill and track after cleaning (gallery)
+assets/job-house-exterior.jpg A client's house, cropped to remove a parked car (gallery)
+assets/kassidi-portrait.jpg   Kassidi, the owner: her Page profile photo (Meet Kassidi)
+assets/og.jpg                 1200x630 share image made from vanity-after.jpg with the business name set on it
+
+Icons and the five-star mark are inline SVG drawn for this page.
+Fonts: Schibsted Grotesk, Instrument Sans, Instrument Serif (Google Fonts, SIL Open Font License).

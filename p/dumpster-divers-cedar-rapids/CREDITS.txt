@@ -1,0 +1,17 @@
+Dumpster Divers LLC preview: image credits
+
+All photos are the business's own, saved from the Dumpster Divers LLC Facebook Page
+(https://www.facebook.com/profile.php?id=61575731182657) on 2026-12-29.
+
+assets/dumpster-trailer.jpg     Their green roll-off dumpster on its trailer (hero). Cropped to remove Facebook carousel arrows.
+assets/loaded-dumpster.jpg      Their loaded dumpster in a driveway, rental trailer behind (winter section).
+assets/truck-and-dumpsters.jpg  Their pickup with stacked dumpsters on a gooseneck trailer (gallery).
+assets/dumpster-side.jpg        Side of their lettered dumpster (gallery).
+assets/yard-sign.jpg            Their yard sign (gallery).
+assets/rental-trailer.jpg       Their red "Rent me!" car trailer (gallery).
+assets/owners-selfie.jpg        Zachary Griffin, owner, with a woman who is not named on the Page (owner section).
+assets/og.jpg                   Share image, 1200x630, made from dumpster-trailer.jpg with the business name set on it.
+
+Stock photos: none.
+Drawn in code (not photos): nav dumpster mark, the dumpster size drawing, reflective-tape stripes, snow dots.
+Fonts: Big Shoulders Display, Barlow, Playfair Display (Google Fonts, Open Font License).

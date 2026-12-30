@@ -1,0 +1,10 @@
+All photos are the shop's own, from lostweekendrecords.com (originals 250x188, enlarged to twice size with light sharpening, shown at 200px wide or less):
+assets/shop-front-to-back.jpg  https://www.lostweekendrecords.com/images/mainArea.jpg (tour.html)
+assets/pop-rock-posters.jpg    https://www.lostweekendrecords.com/images/rockRoom.jpg (tour.html)
+assets/main-room.jpg           https://www.lostweekendrecords.com/images/mainRoom.jpg (index.html)
+assets/pop-rock-room.jpg       https://www.lostweekendrecords.com/images/popRoom.jpg (index.html)
+assets/green-room.jpg          https://www.lostweekendrecords.com/images/greenRoom.jpg (tour.html; same picture as backRoom.jpg)
+assets/og.jpg                  drawn for this preview
+Turntable, records, box of sleeves and the first-shop scale drawing: drawn for this preview; no real label, sleeve or title.
+Needle crackle: generated in the page, off until tapped; no music.
+No stock photos. Fonts: Dela Gothic One, Hanken Grotesk, Special Elite (Google Fonts; Special Elite is the face the shop's current site asks for).

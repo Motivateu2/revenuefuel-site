@@ -1,0 +1,11 @@
+All photos are from https://opalglassstudio.com/ (Images folder). Whole, uncropped, not recolored, shown at or below their own size. Five were saved again as smaller JPEG files.
+archedmission.jpg  mission.html, "Arched Mission Window"
+merman.jpg         home page, "Merman Window"
+greenwindow.jpg    home page, "Green Window"
+animals.jpg        home page, "Zoo Window"
+cabinet.jpg        residential.html, "Cabinet Windows"
+design_example.jpg designprocess.html, "Design Process"
+bamboo.jpg         fabrication.html, "Bamboo Fabrication"
+og.jpg             made here from archedmission.jpg and text
+Drawn window and three joining sketches: made for this page, own simple geometry.
+Fonts: Voltaire, Karla (Google Fonts). No stock images.

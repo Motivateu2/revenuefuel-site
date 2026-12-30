@@ -1,0 +1,11 @@
+All photos are the shop's own, from its live site. Cropped and resized only.
+Gallery: http://cajuncolornola.com/gallery/ (files under /wp-content/uploads/photo-gallery/)
+assets/seat-floor.jpg  photo_(2).JPG (cropped below the car's badge)
+assets/red-black.jpg   photo_(1).JPG (cropped below the car's badge)
+assets/red-inside.jpg  photo_(3).JPG (cropped)
+assets/tan.jpg         photo_(5).JPG (cropped above the car's name on the sill)
+assets/van-panel.jpg   vanPhoto - Copy.jpg (cropped to the lettered panel)
+assets/before.jpg, assets/after.jpg  http://cajuncolornola.com/wp-content/uploads/2015/05/beforeAfterslide1A-1600x657.jpg (home page slide, labelled before and after by the shop; a worker cropped out)
+assets/og.jpg          made from seat-floor.jpg and plain text
+Drawn seat, wear marks and yellow circles: original inline SVG, a sketch. No stock images.
+Fonts: Kanit, Work Sans (Google Fonts, OFL).

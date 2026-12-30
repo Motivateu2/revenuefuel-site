@@ -1,0 +1,14 @@
+All photos are the business's own, saved from the BJ's Flooring & Repair, LLC Facebook Page
+(https://www.facebook.com/profile.php?id=61578125455004) on 2026-12-29. No stock images are used.
+
+assets/kitchen-tile-before.jpg      their photo: kitchen, old tile during tear out
+assets/kitchen-lvp-after.jpg        their photo: same kitchen, new luxury vinyl plank
+assets/closet-before.jpg            their photo: closet, old parquet
+assets/closet-after.jpg             their photo: same closet, new laminate
+assets/stair-landing-laminate.jpg   their photo: laminate on a stair landing (hero)
+assets/bedroom-laminate.jpg         their photo: laminate in a bedroom
+assets/closet-laminate-two.jpg      their photo: laminate in a closet
+assets/carpet-stairs.jpg            their photo: new carpet on stairs
+assets/og.jpg                       share image made from stair-landing-laminate.jpg with their name and phone set on it
+
+Fonts: Archivo and Figtree (Google Fonts, Open Font License). Icons and the plank mark are drawn in CSS/SVG.

@@ -1,0 +1,4 @@
+assets/door.jpg: https://soplainfielddentalarts.com/images/office-door.jpg (their About page). Cropped to the practice name only, shown under true size, not retouched. All personal names, stickers and signs on the door are cropped out.
+assets/og.jpg: made from the drawing on this page.
+Tooth and gum drawing, X-ray sketches: drawn for this page. No stock photos.
+Fonts: Wix Madefor Display, Wix Madefor Text (Google Fonts, OFL).

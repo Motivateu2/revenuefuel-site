@@ -1,0 +1,9 @@
+Photos are the shop's own, from http://www.actionsignandneon.com (read Dec 30 2026). Used whole at 360x360, never enlarged or retouched. No stock photos.
+
+ice-cream-cone.jpg  images/ice-cream-cone.jpg (their caption: "Old Ice Cream sign with new neon")
+nubbin-ridge.jpg    images/nubbin-ridge.jpg (their caption: "Nubbin Ridge Nature Trail", monument signs)
+logo.png            images/action logo.png
+og.jpg              picture of this page's own drawing, with their logo
+
+Neon bench and the seven letter A drawings: drawn in code for this page.
+Fonts: Kanit, Sarabun (Google Fonts, open licences).

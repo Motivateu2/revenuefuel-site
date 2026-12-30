@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Cell Fix | Phone repair in Hermiston and La Grande, Oregon</title>
+<meta name="description" content="The Cell Fix repairs phones, tablets and laptops in Hermiston and La Grande, Oregon.">
+<meta property="og:title" content="The Cell Fix · Phone repair · Hermiston, OR">
+<meta property="og:description" content="Phone, tablet and laptop repair in Hermiston and La Grande, Oregon.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/the-cell-fix-hermiston/">
+<meta property="og:image" content="https://revenuefuel.ai/p/the-cell-fix-hermiston/assets/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Rubik:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--lime:#72d22f;--lime2:#8be24a;--ink:#12161d;--wall:#171a20;--blue:#1a43c6;--navy:#1f1a57;--red:#d3222c;--paper:#fff;--mist:#eef2f0;--mut:#4b5563;--h:"Rubik",system-ui,sans-serif;--b:"Onest",system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font:400 17px/1.55 var(--b);color:var(--ink);background:var(--paper);overflow-x:hidden}
+h1,h2,h3{font-family:var(--h);line-height:1.04;margin:0;letter-spacing:-.025em;text-wrap:balance}
+p{margin:0}
+a{color:inherit}
+a[x-apple-data-detectors]{color:inherit!important;text-decoration:none!important}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:8px}
+.dark :focus-visible{outline-color:#fff}
+[hidden]{display:none!important}
+.wrap{width:min(1200px,100% - 32px);margin-inline:auto}
+.ribbon{background:var(--ink);color:#fff;text-align:center;font:500 13px/1.45 var(--b);padding:9px 14px;text-wrap:balance}
+.nb{white-space:nowrap}
+.top{background:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0}
+.top img{display:block;width:92px;height:auto}
+.top nav{display:flex;gap:26px;font-weight:600;font-size:16px}
+.top nav a{text-decoration:none;padding:8px 0}
+.top nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.top .two{font:600 14.5px/1.35 var(--b);text-align:right;text-decoration:none;padding:6px 0}
+
+/* the green wall */
+.hero{background:var(--lime);position:relative}
+.hero .wrap{padding:26px 0 34px;display:grid;gap:22px}
+h1{font-size:clamp(46px,13.4vw,60px);font-weight:800}
+.lead{margin-top:12px;font-size:18px;font-weight:500;max-width:30em;text-wrap:pretty}
+.plates{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.plate{border-radius:16px;padding:12px 12px 13px;text-align:left;text-decoration:none;display:block;border:0;line-height:1.25}
+.plate b{display:block;font:700 clamp(17px,4.8vw,21px)/1.2 var(--h);letter-spacing:-.01em;white-space:nowrap}
+.plate span{font-size:14.5px;font-weight:600}
+.plate.a{background:var(--blue);color:#fff}.plate.a:hover{background:#12349f}
+.plate.b{background:#fff;color:var(--ink)}
+
+/* the drawn phone */
+.stagebox{min-width:0}
+.stage{scroll-margin-top:6px;position:relative;width:min(100%,370px);margin-inline:auto;aspect-ratio:350/500;perspective:1400px}
+.card{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .65s cubic-bezier(.5,.05,.2,1)}
+.card.flip{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.face.bk{transform:rotateY(180deg)}
+.face[inert]{pointer-events:none}
+.face svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.face [data-z]{cursor:pointer}
+.call{position:absolute;border:0;background:#fff;border-radius:12px;padding:8px 10px;min-height:44px;font:700 14.5px/1.12 var(--b);box-shadow:0 3px 0 rgba(18,22,29,.22);text-align:center}
+.call:hover{background:#f3f7ff}
+.call.on{background:var(--ink);color:#fff}
+.call.hit{background:var(--red);color:#fff}
+.flipb{right:0;top:1%;background:var(--ink);color:#fff}.flipb:hover{background:#333b48}
+.lead-l{stroke:var(--ink);stroke-width:2;fill:none}
+.dot circle{fill:#fff;stroke:var(--ink);stroke-width:2.5}
+.dot .ring{fill:none;stroke:#fff;stroke-width:3;opacity:0;transform-box:fill-box;transform-origin:center;animation:ping 2.6s ease-out infinite}
+.dot text{font:800 13px/1 var(--h);fill:#fff;text-anchor:middle;display:none}
+.dot.hit circle:not(.ring){fill:var(--red);stroke:#fff}
+.dot.hit text{display:block}.dot.hit .ring{animation:none}
+@keyframes ping{0%{transform:scale(.8);opacity:.9}70%,100%{transform:scale(1.9);opacity:0}}
+.fx{opacity:0;transition:opacity .3s}
+.fx.show{opacity:1}
+.buzz.show path{animation:buzz .5s linear infinite alternate}
+@keyframes buzz{from{opacity:.25}to{opacity:1}}
+.under{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;}
+.pill{border:2px solid var(--ink);background:transparent;border-radius:999px;padding:9px 16px;min-height:44px;font-weight:700;font-size:15.5px}
+.pill:hover{background:rgba(255,255,255,.35)}
+.pill.hit{background:var(--red);border-color:var(--red);color:#fff}
+.tiny{text-wrap:balance;font-size:14px;font-weight:500;text-align:center;margin-top:10px}
+
+.panel{background:#fff;border-radius:22px;padding:20px 18px 20px;scroll-margin:12px 0 90px}
+.panel h2{font-size:27px;font-weight:700}
+.panel .ask{margin:4px 0 13px;color:var(--mut)}
+.picks{display:grid;gap:8px}
+.pick{border:2px solid #c9d1d8;background:#fff;border-radius:13px;padding:10px 14px;text-align:left;font-weight:600;min-height:46px;display:flex;align-items:center;gap:11px}
+.pick::before{content:"";flex:none;width:17px;height:17px;border-radius:50%;border:2.5px solid #79838f}
+.pick:hover{border-color:var(--ink)}
+.pick[aria-pressed=true]{border-color:var(--red);background:#fff4f4}
+.pick[aria-pressed=true]::before{background:var(--red);border-color:var(--red)}
+.res{margin-top:15px;display:grid;gap:9px;font-size:16.5px;line-height:1.45}
+.res .list{font-weight:600;font-size:15px;color:var(--mut)}
+.res .q{font:700 19px/1.25 var(--h);letter-spacing:-.01em}
+.panel>.stop{margin:10px 0 12px}
+.stop{background:var(--red);color:#fff;border-radius:14px;padding:13px 15px;font-weight:600;line-height:1.4}
+.txtbtn{background:none;border:0;padding:8px 0;font-weight:600;text-decoration:underline;text-underline-offset:4px;justify-self:start;font-size:15.5px;min-height:40px}
+
+/* the counter: ticket */
+.counter{background:var(--wall);color:#fff;padding:52px 0 60px;scroll-margin-top:0}
+.counter h2{font-size:clamp(34px,9.4vw,52px);font-weight:800}
+.counter .grid{display:grid;gap:30px}
+.counter .say{margin-top:12px;color:#d5dae1;max-width:32em}
+fieldset{border:0;margin:22px 0 0;padding:0;min-width:0}
+legend,.lab{font-weight:600;padding:0;margin:0 0 8px;display:block}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:6px}
+.seg label{position:relative;display:block}
+.seg input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.seg span{display:grid;place-items:center;text-align:center;min-height:48px;padding:6px 6px;border-radius:12px;background:#2a2f38;font-weight:600;font-size:15.5px;line-height:1.2}
+.seg input:checked+span{background:var(--lime);color:var(--ink)}
+.seg input:focus-visible+span{outline:3px solid #fff;outline-offset:2px}
+.field{margin-top:22px}
+input[type=text],input[type=tel],textarea{width:100%;font:500 17px/1.3 var(--b);padding:13px 14px;border-radius:12px;border:2px solid #aab3bd;background:#fff;color:var(--ink)}
+.hint{font-size:15px;color:#c3cad3;margin-top:7px}
+.tag{background:#fff;color:var(--ink);border-radius:26px 26px 14px 14px;padding:58px 20px 22px;position:relative;box-shadow:0 26px 50px -22px #000}
+.tag::before{content:"";position:absolute;left:50%;top:18px;width:26px;height:26px;margin-left:-13px;border-radius:50%;background:var(--wall);box-shadow:0 0 0 7px var(--lime)}
+.tag h3{font-size:24px;font-weight:700;text-align:center}
+.tag .for{text-align:center;color:var(--mut);margin-top:4px;overflow-wrap:anywhere}
+.tag ol{list-style:none;margin:16px 0 0;padding:0;border-top:2px solid var(--ink)}
+.tag li{display:grid;grid-template-columns:30px 1fr;gap:10px;padding:11px 0;border-bottom:1.5px solid #d4dadf;line-height:1.4}
+.tag li i{font:800 14px/26px var(--h);width:26px;height:26px;border-radius:50%;background:var(--red);color:#fff;text-align:center}
+.tag li b{display:block}
+.tag .empty{padding:20px 0;border-bottom:1.5px solid #d4dadf;text-align:center;color:var(--mut)}
+.tag h4{font:700 17px/1.2 var(--h);margin:18px 0 6px}
+.tag ul{margin:0;padding:0 0 0 20px;line-height:1.45}.tag ul li{display:list-item;border:0;padding:3px 0}
+.tag .stop{margin-top:16px}
+.acts{display:grid;gap:9px;margin-top:18px}
+.btn{display:block;width:100%;text-align:center;text-decoration:none;border:0;border-radius:14px;padding:14px 16px;font:700 17px/1.25 var(--h);background:var(--blue);color:#fff}
+.btn:hover{background:#12349f}
+.btn.line{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}.btn.line:hover{background:var(--mist)}
+.lg{text-align:center;background:var(--mist);border-radius:14px;padding:11px;font-weight:600}.lg b{display:block;font:700 22px/1.25 var(--h)}
+.status{min-height:22px;text-align:center;font-weight:600;font-size:15px;margin-top:8px}
+
+/* services as big type */
+.does{padding:62px 0 56px}
+.does h2{font-size:clamp(34px,9.4vw,52px);font-weight:800}
+.does .intro{margin-top:14px;max-width:34em;font-size:18px}
+.rows{list-style:none;margin:26px 0 0;padding:0;display:grid;column-gap:56px}
+.rows li{border-top:2px solid var(--ink)}
+.rows button,.rows div{width:100%;display:flex;justify-content:space-between;align-items:center;gap:14px;background:none;border:0;text-align:left;padding:14px 0;min-height:60px;font:700 clamp(21px,5.8vw,27px)/1.15 var(--h);letter-spacing:-.015em}
+.rows small{font:600 14.5px/1.2 var(--b);letter-spacing:0;color:var(--blue);white-space:nowrap;text-decoration:underline;text-underline-offset:4px}
+.rows button:hover{color:var(--blue)}
+
+/* slatwall */
+.slat{color:#fff;background:repeating-linear-gradient(180deg,#1d2128 0 50px,#0b0d10 50px 54px,#2b3039 54px 56px);padding:58px 0 64px;border-top:26px solid var(--lime)}
+.slat .wrap{display:grid;gap:30px}
+.slat .head2,.also>div,.slat figcaption{background:#1d2128;box-shadow:0 0 0 10px #1d2128;border-radius:2px;justify-self:start}
+.slat figcaption{width:max-content;margin-top:16px;box-shadow:0 0 0 5px #1d2128}
+.slat h2{font-size:clamp(34px,9.4vw,52px);font-weight:800}
+.slat p.t{margin-top:12px;font-size:18px;max-width:30em}
+.slat figure{margin:0}
+.slat img{display:block;width:100%;height:auto;border-radius:10px;border:7px solid #fff}
+figcaption{font-size:15px;margin-top:9px}
+.hang{list-style:none;margin:0;padding:18px 0 0;display:grid;grid-template-columns:repeat(2,1fr);gap:38px 14px}
+.hang li{position:relative;background:#fff;color:var(--ink);border-radius:10px;padding:38px 12px 16px;text-align:center;font:700 18.5px/1.15 var(--h);box-shadow:0 14px 20px -10px #000;display:grid;align-content:center;min-height:104px}
+.hang li::before{content:"";position:absolute;top:12px;left:50%;width:40px;height:11px;margin-left:-20px;border-radius:9px;background:#0b0d10}
+.hang li::after{content:"";position:absolute;top:-16px;left:50%;width:8px;height:34px;margin-left:-4px;border-radius:5px;background:linear-gradient(90deg,#8d96a1,#f3f5f7 45%,#79828d)}
+.hang li:nth-child(3n+1){border-bottom:9px solid var(--red)}.hang li:nth-child(3n+2){border-bottom:9px solid var(--lime)}.hang li:nth-child(3n){border-bottom:9px solid #4e78ff}
+.also{display:grid;gap:34px;padding-top:6px}
+.also h3{font-size:22px;font-weight:700;margin-bottom:5px}
+
+/* printer */
+.print{background:var(--mist);padding:58px 0}
+.print .wrap{display:grid;gap:28px;align-items:center}
+.print h2{font-size:clamp(32px,8.8vw,48px);font-weight:800}
+.print p{margin-top:13px;max-width:33em}
+.print svg{display:block;width:min(100%,400px);height:auto;margin-inline:auto}
+.lay rect{fill:var(--blue)}
+.go .lay rect{animation:lay .01s linear both;animation-delay:calc(var(--i)*.16s)}
+@keyframes lay{from{opacity:0}to{opacity:1}}
+.go .head{animation:side .32s ease-in-out 13 alternate,rise 4.16s linear both}
+@keyframes side{from{translate:-34px 0}to{translate:34px 0}}
+@keyframes rise{from{transform:translateY(130px)}to{transform:none}}
+
+/* two shops */
+.shops{padding:62px 0 70px}
+.shops h2{font-size:clamp(34px,9.4vw,52px);font-weight:800}
+.shops .in{display:grid;gap:14px;margin-top:26px}
+.shop{scroll-margin-top:16px;border-radius:24px;padding:24px 20px 22px}
+.shop.h{background:var(--lime)}.shop.l{background:var(--navy);color:#fff}
+.shop h3{font-size:30px;font-weight:800}
+.shop .num{font:800 clamp(33px,9.6vw,42px)/1.1 var(--h);letter-spacing:-.03em;margin:14px 0 6px;white-space:nowrap}
+.shop .em{overflow-wrap:anywhere;font-weight:500}
+.shop p.w{margin-top:6px;font-weight:500}
+.shop .btn{margin-top:18px}
+.shop.l .btn{background:#fff;color:var(--ink)}.shop.l :focus-visible{outline-color:#fff}
+.signrow{display:grid;gap:20px;margin-top:26px;align-items:center}
+.signrow figure{margin:0}
+.signrow img{display:block;width:274px;max-width:100%;height:auto;border-radius:10px}
+.signrow .btn{max-width:360px}
+footer{background:var(--ink);color:#fff;padding:30px 0 34px;font-size:15.5px}
+footer .wrap{display:grid;gap:8px}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:1.25fr 1fr;gap:8px;padding:9px 12px calc(9px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.18)}
+.bar a{display:grid;place-items:center;min-height:48px;border-radius:12px;font:700 16px/1.15 var(--h);text-decoration:none;text-align:center}
+.bar a:first-child{background:var(--blue);color:#fff}.bar a:last-child{box-shadow:inset 0 0 0 2px var(--ink)}
+dialog{border:0;border-radius:22px;padding:24px 20px;width:min(480px,calc(100vw - 24px));color:var(--ink)}
+dialog::backdrop{background:rgba(10,13,18,.7)}
+dialog h2{font-size:28px;font-weight:700;margin-bottom:6px}
+dialog label{display:block;font-weight:600;margin-top:13px}
+dialog textarea{min-height:120px;resize:vertical}
+dialog .btn{margin-top:16px}
+@media (max-width:759px){.stage{width:min(100%,322px)}.hero .wrap{gap:16px}.picks{grid-template-columns:1fr 1fr}.pick{padding:8px 10px;justify-content:center;text-align:center;line-height:1.2;font-size:16px;min-height:50px}.pick::before{display:none}.pick[aria-pressed=true]{background:var(--red);color:#fff}.panel{padding:16px 15px 18px}.panel .ask{margin:1px 0 10px}.top nav{display:none}footer{padding-bottom:104px}}
+@media (min-width:760px){
+ .bar,.top .two{display:none}
+ .hero .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px 34px;padding:44px 0 50px}
+ .intro{grid-column:1/-1}.plates{max-width:460px}
+ .panel{align-self:center}.extra{grid-column:1}
+ .counter .grid{grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+ .rows{grid-template-columns:1fr 1fr}
+ .slat .wrap{grid-template-columns:1fr 1fr;gap:44px 52px;align-items:center}
+ .slat .head2{grid-column:1/-1}
+ .also{grid-column:1/-1;grid-template-columns:1fr 1fr;gap:44px}
+ .print .wrap{grid-template-columns:1fr 1.1fr;gap:56px}
+ .shops .in{grid-template-columns:1fr 1fr;gap:20px}.shop{padding:32px 30px}
+ .signrow{grid-template-columns:auto 1fr;gap:34px}
+ footer .wrap{grid-template-columns:1fr auto}
+ .counter,.does,.slat,.print,.shops{padding-block:84px}
+}
+@media (min-width:1120px){
+ .hero .wrap{grid-template-columns:minmax(0,1.08fr) 420px minmax(0,.92fr);align-items:center;gap:34px;padding:34px 0 40px}
+ .intro{grid-column:1;grid-row:1/3}.stagebox{grid-column:2;grid-row:1}.extra{grid-column:2;grid-row:2;margin-top:-22px}.panel{grid-column:3;grid-row:1/3}
+ h1{font-size:84px}.lead{font-size:20px}
+ .stage{width:420px}
+ .plates{grid-template-columns:1fr;max-width:290px}.plate{padding:14px 18px}.plate b{font-size:25px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<script src="/rf-track.js" defer></script>
+<script src="/rf-interest.js" defer></script>
+</head>
+<body>
+<div class="ribbon">Free preview built for The&nbsp;Cell&nbsp;Fix by Revenue&nbsp;Fuel · Not&nbsp;live&nbsp;yet</div>
+<header class="top"><div class="wrap">
+ <img src="assets/logo.jpg" width="187" height="139" alt="The Cell Fix">
+ <nav aria-label="Page"><a href="#does">Repairs</a><a href="#wall">Accessories</a><a href="#print">3D printing</a><a href="#shops">The two shops</a></nav>
+ <a class="two" href="#shops">Hermiston<br>La Grande</a>
+</div></header>
+
+<main>
+<section class="hero" aria-labelledby="h1"><div class="wrap">
+ <div class="intro">
+  <h1 id="h1">Tap where it hurts.</h1>
+  <p class="lead">The Cell Fix repairs phones, tablets and laptops in Hermiston and La&nbsp;Grande, Oregon.</p>
+  <div class="plates">
+   <a class="plate a" href="tel:+15413031542"><span>Call Hermiston</span><b>541-303-1542</b></a>
+   <div class="plate b"><span>La Grande</span><b>541-786-9655</b></div>
+  </div>
+ </div>
+
+ <div class="stagebox">
+  <div class="stage"><div class="card" id="card">
+   <div class="face" id="fr">
+    <svg viewBox="0 0 350 500" aria-hidden="true">
+     <defs>
+      <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a4f57"/><stop offset=".4" stop-color="#1c1f24"/><stop offset=".7" stop-color="#2c3037"/><stop offset="1" stop-color="#5a5f66"/></linearGradient>
+      <clipPath id="sc"><rect x="89" y="68" width="172" height="334" rx="7"/></clipPath>
+     </defs>
+     <ellipse cx="175" cy="446" rx="92" ry="9" fill="#12161d" opacity=".16"/>
+     <g id="sideR"><rect x="266" y="128" width="6" height="52" rx="3" fill="#2a2e34"/></g>
+     <rect x="78" y="196" width="6" height="66" rx="3" fill="#2a2e34"/>
+     <rect x="81" y="33" width="188" height="403" rx="20" fill="url(#g1)" stroke="#07080a"/><rect x="150" y="49" width="50" height="5" rx="2.500" fill="#07080a"/><circle cx="222" cy="51.500" r="4" fill="#07080a"/>
+     <g clip-path="url(#sc)" data-z="screen">
+      <rect x="87" y="39" width="176" height="391" fill="#1a43c6"/>
+      <circle cx="175" cy="330" r="150" fill="#2b5bea"/>
+      <g fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round">
+       <g id="eyes"><path d="M146 200v14M204 200v14"/></g><g id="ouch" class="fx"><path d="M138 200l14 8-14 8M212 200l-14 8 14 8"/></g>
+       <path id="mouth" d="M145 246q30 28 60 0"/>
+      </g>
+      <text x="98" y="86" fill="#fff" style="font:600 11px var(--b)">10:08</text>
+      <rect x="232" y="77" width="19" height="9" rx="2.5" fill="none" stroke="#fff" stroke-width="1.4"/><rect x="234.500" y="79.500" width="11" height="4" rx="1" fill="#fff"/>
+      <g class="fx" data-fx="odd"><rect x="108" y="276" width="104" height="46" rx="9" fill="#fff"/><path d="M120 292h60M120 305h40" stroke="#79838f" stroke-width="5" stroke-linecap="round"/><path d="M196 286l8 8m0-8l-8 8" stroke="#d3222c" stroke-width="3" stroke-linecap="round"/><rect x="138" y="334" width="104" height="46" rx="9" fill="#fff"/><path d="M150 350h52M150 363h66" stroke="#79838f" stroke-width="5" stroke-linecap="round"/><path d="M226 344l8 8m0-8l-8 8" stroke="#d3222c" stroke-width="3" stroke-linecap="round"/></g>
+      <g class="fx" data-fx="screen:dead"><rect x="87" y="270" width="176" height="84" fill="#12161d" opacity=".55"/><g stroke="#fff" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round"><path d="M96 286h160M96 304h160M96 322h160M96 340h160"/></g></g>
+      <g class="fx" data-fx="screen:black"><rect x="87" y="39" width="176" height="391" fill="#07090c"/><path d="M87 250L200 39h40L87 340z" fill="#fff" opacity=".06"/></g>
+      <g class="fx" data-fx="screen:crack" fill="none" stroke="#fff" stroke-linejoin="bevel"><path stroke-width="2.4" d="M222 118l-22 30-34 8-30 34-49 14M222 118l-6 48 14 40-10 58 18 60M222 118l24 22 17 40M222 118l-14-32-40-20-20-27M222 118l20-34 21-14"/><path stroke-width="1.300" d="M200 148l16 18 30-26M166 156l10 38 40 12 14 0M208 86l34-2M176 194l-20 40-69 30M220 264l-50 30-30 60M136 190l20 44M230 206l33 14"/></g>
+     </g>
+     <g class="fx" data-fx="screen:lift"><path d="M261 70q28 125 0 330q-14 6-14 0V70q0-6 14 0z" fill="#d3222c"/><path d="M247 68q36 135 0 334" fill="none" stroke="#fff" stroke-width="3"/><path d="M286 210h22m-8-8l8 8-8 8" fill="none" stroke="#d3222c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+     <g class="fx buzz" data-fx="screen:black" fill="none" stroke="#12161d" stroke-width="4" stroke-linecap="round"><path d="M68 210q-9 24 0 48M282 210q9 24 0 48"/><path d="M56 200q-14 34 0 68M294 200q14 34 0 68"/></g>
+     <g data-z="buttons"><rect x="254" y="110" width="44" height="86" fill="transparent"/>
+      <g class="fx" data-fx="buttons:stuck"><rect x="262" y="128" width="7" height="52" rx="2" fill="#d3222c"/><path d="M294 143l-16 11 16 11" fill="none" stroke="#d3222c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+      <g class="fx" data-fx="buttons:dead"><rect x="265" y="127" width="9" height="54" rx="4" fill="#fff" stroke="#d3222c" stroke-width="3"/></g></g>
+     <g data-z="speaker"><rect x="92" y="418" width="58" height="50" fill="transparent"/><g fill="#8b939d"><circle cx="118" cy="433" r="1.800"/><circle cx="125" cy="433" r="1.800"/><circle cx="132" cy="433" r="1.800"/><circle cx="139" cy="433" r="1.800"/></g>
+      <g class="fx" data-fx="speaker:muffled"><path d="M106 453h7l9-7v24l-9-7h-7z" fill="#fff" stroke="#12161d" stroke-width="2" stroke-linejoin="round"/><path d="M130 454q4 4 0 8" fill="none" stroke="#d3222c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g><g class="fx" data-fx="speaker:crackle"><path d="M106 453h7l9-7v24l-9-7h-7z" fill="#fff" stroke="#12161d" stroke-width="2" stroke-linejoin="round"/><path d="M129 458l5-9 6 17 6-17 5 9" fill="none" stroke="#d3222c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g><g class="fx" data-fx="speaker:none"><path d="M106 453h7l9-7v24l-9-7h-7z" fill="#fff" stroke="#12161d" stroke-width="2" stroke-linejoin="round"/><path d="M131 452l12 12m0-12l-12 12" fill="none" stroke="#d3222c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+     <g data-z="port"><rect x="154" y="418" width="60" height="70" fill="transparent"/><rect x="164" y="431" width="22" height="4" rx="2" fill="#0a0b0d" stroke="#8b939d"/>
+      <g class="fx" data-fx="port:loose"><g transform="rotate(24 190 470)"><rect x="180" y="458" width="20" height="26" rx="4" fill="#fff" stroke="#12161d" stroke-width="2"/><rect x="184" y="450" width="12" height="9" rx="2" fill="#8b939d"/></g><path d="M184 484q-6 14-30 14" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M175 452v-10m-5 5l5-6 5 6" stroke="#d3222c" stroke-width="0" fill="none"/></g>
+      <g class="fx" data-fx="port:nothing"><rect x="165" y="440" width="20" height="26" rx="4" fill="#fff" stroke="#12161d" stroke-width="2"/><rect x="169" y="434" width="12" height="7" fill="#8b939d"/><path d="M175 466v32" stroke="#fff" stroke-width="6"/><g transform="translate(150 292)"><rect width="46" height="24" rx="6" fill="none" stroke="#fff" stroke-width="4"/><rect x="48" y="8" width="5" height="8" rx="2" fill="#fff"/><rect x="5" y="5" width="6" height="14" rx="2" fill="#ff8a8f"/></g></g></g>
+     <g class="fx" data-fx="wet" fill="#bfe6ff" stroke="#12161d" stroke-width="2"><path id="dr" d="M112 104q12 16 0 24q-12-8 0-24z"/><path d="M232 268q16 21 0 32q-16-11 0-32z"/><path d="M124 352q14 19 0 28q-14-9 0-28z"/><path d="M214 92q9 12 0 18q-9-6 0-18z"/><path d="M175 150q8 11 0 16q-8-5 0-16z"/></g>
+     <path class="lead-l" d="M62 118L108 146M300 116L271 146M64 466L112 430"/><path class="lead-l" d="M286 462L200 430"/>
+     <g class="dot" data-z="screen" data-d="screen"><circle class="ring" cx="112" cy="148" r="11"/><circle cx="112" cy="148" r="11"/><text x="112" y="152.700"></text></g>
+     <g class="dot" data-z="buttons" data-d="buttons"><circle class="ring" cx="269" cy="150" r="11"/><circle cx="269" cy="150" r="11"/><text x="269" y="154.700"></text></g>
+     <g class="dot" data-z="speaker" data-d="speaker"><circle class="ring" cx="112" cy="430" r="11"/><circle cx="112" cy="430" r="11"/><text x="112" y="434.700"></text></g>
+     <g class="dot" data-z="port" data-d="port"><circle class="ring" cx="200" cy="430" r="11"/><circle cx="200" cy="430" r="11"/><text x="200" y="434.700"></text></g>
+    </svg>
+    <button class="call" type="button" data-z="screen" style="left:0;top:18%">Screen</button>
+    <button class="call" type="button" data-z="buttons" style="right:0;top:17%">Buttons</button>
+    <button class="call" type="button" data-z="speaker" style="left:0;bottom:1%">Speaker</button>
+    <button class="call" type="button" data-z="port" style="right:0;bottom:1%">Charging<br>port</button>
+   </div>
+   <div class="face bk" id="bk" inert>
+    <svg viewBox="0 0 350 500" aria-hidden="true">
+     <defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#39415a"/><stop offset=".55" stop-color="#1f1a57"/><stop offset="1" stop-color="#151138"/></linearGradient>
+     <clipPath id="bc"><rect x="85" y="37" width="180" height="395" rx="17"/></clipPath></defs>
+     <ellipse cx="175" cy="446" rx="92" ry="9" fill="#12161d" opacity=".16"/>
+     <g data-z="glass">
+      <g class="fx" data-fx="battery:swell"><path d="M111 33h128q30 0 30 30q30 170 0 343q0 30-30 30H111q-30 0-30-30q-30-173 0-343q0-30 30-30z" fill="#d3222c"/></g>
+      <rect x="78" y="128" width="6" height="52" rx="3" fill="#2a2e34"/><rect x="266" y="196" width="6" height="66" rx="3" fill="#2a2e34"/>
+      <rect x="81" y="33" width="188" height="403" rx="20" fill="#4a4f57" stroke="#07080a"/><rect x="85" y="37" width="180" height="395" rx="17" fill="url(#g2)"/>
+      <g clip-path="url(#bc)"><path d="M85 300L265 60v70L85 380z" fill="#fff" opacity=".06"/>
+      <g class="fx" data-fx="glass:crack" fill="none" stroke="#fff" stroke-linejoin="bevel"><path stroke-width="2.400" d="M240 400l-34-30-40 10-40-28-41 6M240 400l-10-52 14-40-20-46M240 400l25-20M240 400l-24 14-50-6-30 24M240 400l6 32"/><path stroke-width="1.300" d="M206 370l24-22 35 6M166 380l4 30M126 352l10-40 40-14 54 10M230 348l-54-50M126 352l-10 60"/></g></g>
+      <g class="fx" data-fx="glass:lift"><path d="M265 210v190q0 32-32 32h-60q70-40 92-222z" fill="#d3222c"/><path d="M265 210q-22 182-92 222" fill="none" stroke="#fff" stroke-width="3"/></g>
+     </g>
+     <g data-z="battery"><rect x="136" y="180" width="78" height="150" rx="12" fill="rgba(255,255,255,.07)" stroke="#fff" stroke-width="2.500" stroke-dasharray="7 6"/><rect x="160" y="172" width="30" height="8" rx="3" fill="#fff" opacity=".7"/>
+      <rect id="lvl" x="143" y="222" width="64" height="101" rx="7" fill="#72d22f"/>
+      <g class="fx" data-fx="battery:drain"><rect x="143" y="187" width="64" height="136" rx="7" fill="#2a2560"/><rect x="143" y="301" width="64" height="22" rx="7" fill="#d3222c"/><path d="M175 206v66m-15-15l15 16 15-16" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+      <g class="fx" data-fx="battery:off"><rect x="143" y="187" width="64" height="136" rx="7" fill="#2a2560"/><rect x="143" y="264" width="64" height="59" rx="7" fill="#7a8390"/><path d="M160 232a20 20 0 1 0 30 0M175 220v24" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/></g>
+      <g class="fx" data-fx="battery:swell"><path d="M136 190q39-22 78 0q30 65 0 130q-39 22-78 0q-30-65 0-130z" fill="#d3222c" stroke="#fff" stroke-width="3"/><path d="M175 218v44" stroke="#fff" stroke-width="9" stroke-linecap="round"/><circle cx="175" cy="284" r="6" fill="#fff"/></g></g>
+     <g data-z="camera"><rect x="96" y="54" width="68" height="92" fill="transparent"/><circle cx="130" cy="134" r="5" fill="#fff4c7"/>
+      <g transform="translate(130 92) scale(1.55) translate(-125 -78)"><circle cx="125" cy="78" r="17" fill="#05070a" stroke="#8b939d" stroke-width="3"/><circle cx="125" cy="78" r="7" fill="#24408f"/><circle cx="121" cy="73" r="3" fill="#fff" opacity=".8"/>
+      <g class="fx" data-fx="camera:blur"><circle cx="125" cy="78" r="17" fill="#dfe6ee" opacity=".82"/><path d="M114 84q9-14 22-12" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none"/></g>
+      <g class="fx" data-fx="camera:crack" stroke="#fff" stroke-width="2" fill="none"><path d="M128 74l-17 8M128 74l12-9M128 74l4 20M128 74l-6-13M120 78l-4 12M130 84l10 0"/></g>
+      <g class="fx" data-fx="camera:black"><circle cx="125" cy="78" r="17" fill="#000"/><path d="M116 69l18 18m0-18l-18 18" stroke="#ff6b73" stroke-width="4.500" stroke-linecap="round"/></g></g></g>
+     <g class="fx" data-fx="wet" fill="#bfe6ff" stroke="#12161d" stroke-width="2"><path d="M232 104q12 16 0 24q-12-8 0-24z"/><path d="M112 268q16 21 0 32q-16-11 0-32z"/><path d="M226 352q14 19 0 28q-14-9 0-28z"/><path d="M190 372q9 12 0 18q-9-6 0-18z"/></g>
+     <path class="lead-l" d="M60 86L104 100M296 250L226 250M50 408L112 382"/>
+     <g class="dot" data-z="camera" data-d="camera"><circle class="ring" cx="104" cy="104" r="11"/><circle cx="104" cy="104" r="11"/><text x="104" y="108.700"></text></g>
+     <g class="dot" data-z="battery" data-d="battery"><circle class="ring" cx="214" cy="250" r="11"/><circle cx="214" cy="250" r="11"/><text x="214" y="254.700"></text></g>
+     <g class="dot" data-z="glass" data-d="glass"><circle class="ring" cx="112" cy="382" r="11"/><circle cx="112" cy="382" r="11"/><text x="112" y="386.700"></text></g>
+    </svg>
+    <button class="call" type="button" data-z="camera" style="left:0;top:12.500%">Camera</button>
+    <button class="call" type="button" data-z="battery" style="right:0;top:46%">Battery</button>
+    <button class="call" type="button" data-z="glass" style="left:0;top:78%">Back<br>glass</button>
+   </div>
+  </div>
+  <button class="call flipb" type="button" id="flip">Turn it<br>over</button></div>
+ </div>
+ <div class="panel" id="panel" aria-live="polite"></div>
+ <div class="extra"><div class="under">
+   <button class="pill" type="button" data-z="wet">It got wet</button>
+   <button class="pill" type="button" data-z="odd">It acts strange</button>
+  </div>
+  <p class="tiny">A sketch, not your phone. Mark as many spots as you need.</p>
+ </div>
+</div></section>
+
+<section class="counter dark" id="note" aria-labelledby="h-note"><div class="wrap grid">
+ <div>
+  <h2 id="h-note">Then tell us like this.</h2>
+  <p class="say">The spots you mark turn into a short note. Read it out on the phone or show it at the counter. This page doesn&rsquo;t send it anywhere.</p>
+  <fieldset><legend>Does it still turn on?</legend><div class="seg" id="on">
+   <label><input type="radio" name="on" value="yes"><span>Yes</span></label><label><input type="radio" name="on" value="no"><span>No</span></label><label><input type="radio" name="on" value="some"><span>Comes and goes</span></label></div></fieldset>
+  <div class="field"><label class="lab" for="model">Make and model</label><input type="text" id="model" maxlength="60" autocomplete="off"><p class="hint">Not sure? It&rsquo;s usually in Settings, under About.</p></div>
+  <fieldset><legend>Which shop?</legend><div class="seg" id="shop">
+   <label><input type="radio" name="shop" value="h" checked><span>Hermiston</span></label><label><input type="radio" name="shop" value="l"><span>La Grande</span></label></div></fieldset>
+ </div>
+ <div class="tag">
+  <h3>Note for the counter</h3><p class="for" id="t-for"></p>
+  <div id="t-body"></div>
+  <div class="acts">
+   <a class="btn" id="t-call" href="tel:+15413031542">Call Hermiston 541-303-1542</a>
+   <div class="lg" id="t-lg" hidden>Call La Grande<b>541-786-9655</b></div>
+   <button class="btn line" type="button" id="copy">Copy the note</button>
+   <button class="txtbtn" style="justify-self:center" type="button" id="reset">Start over</button>
+  </div>
+  <p class="status" id="t-st" role="status"></p>
+ </div>
+</div></section>
+
+<section class="does" id="does" aria-labelledby="h-does"><div class="wrap">
+ <h2 id="h-does">What we work on</h2>
+ <p class="intro">Mostly cell phones, and tablets and laptops too. We repair all major brands, including Apple and Samsung.</p>
+ <ul class="rows">
+  <li><button type="button" data-go="screen">Screen repair <small>Mark it</small></button></li>
+  <li><button type="button" data-go="glass">Back glass repair <small>Mark it</small></button></li>
+  <li><button type="button" data-go="port">Charge port cleaning <small>Mark it</small></button></li>
+  <li><button type="button" data-go="battery">Batteries <small>Mark it</small></button></li>
+  <li><button type="button" data-go="wet">Water damage treatment <small>Mark it</small></button></li>
+  <li><button type="button" data-go="odd">Malware and virus scan <small>Mark it</small></button></li>
+  <li><div>Software updates</div></li>
+  <li><div>Data transfer</div></li>
+ </ul>
+</div></section>
+
+<section class="slat dark" id="wall" aria-labelledby="h-wall"><div class="wrap">
+ <div class="head2"><h2 id="h-wall">Off the wall</h2><p class="t">Cases, cords and the rest hang on the wall. Come in and take a look, or call and ask about your model.</p></div>
+ <figure><img src="assets/cases.jpg" width="750" height="797" loading="lazy" alt="Cases, screen protectors and cords hanging on a black display wall in the bright green shop"><figcaption>Inside The Cell Fix</figcaption></figure>
+ <ul class="hang"><li>Cases</li><li>Screen protectors</li><li>Charge cords</li><li>Battery packs</li><li>Bluetooth speakers</li><li>microSD cards</li></ul>
+ <div class="also">
+  <div><h3>Refurbished phones and tablets</h3><p>Ask either shop what they have.</p></div>
+  <div><h3>Prepaid cell service</h3><p>For Gen Mobile and Selectel Wireless.</p></div>
+ </div>
+</div></section>
+
+<section class="print" id="print" aria-labelledby="h-print"><div class="wrap">
+ <svg id="prn" viewBox="0 0 400 300" role="img" aria-label="Drawing of a 3D printer building a small phone stand in layers">
+  <rect x="42" y="22" width="16" height="250" rx="4" fill="#12161d"/><rect x="342" y="22" width="16" height="250" rx="4" fill="#12161d"/><rect x="42" y="14" width="316" height="16" rx="6" fill="#12161d"/><rect x="24" y="264" width="352" height="22" rx="8" fill="#12161d"/><rect x="96" y="252" width="208" height="12" rx="3" fill="#8b939d"/>
+  <g class="lay" id="lay"></g>
+  <g class="head"><rect x="58" y="78" width="284" height="9" fill="#5a5f66" opacity="0"/><rect x="172" y="66" width="48" height="34" rx="6" fill="#d3222c"/><path d="M186 100h20l-7 14h-6z" fill="#8b939d"/></g>
+ </svg>
+ <div><h2 id="h-print">3D printers, filament and custom prints</h2>
+ <p>Custom 3D printing is provided by Uncle Monkey&rsquo;s Manufacturing. See the store for details.</p>
+ <p>We also have filament, Flashforge printer parts and supplies, and Flashforge printer repair.</p></div>
+</div></section>
+
+<section class="shops" id="shops" aria-labelledby="h-shops"><div class="wrap">
+ <h2 id="h-shops">Two shops, both locally owned</h2>
+ <div class="in">
+  <div class="shop h"><h3>Hermiston</h3><p class="w">In the Safeway Plaza</p><p class="num">541-303-1542</p><p class="em"><a href="mailto:cellfixhermiston@gmail.com">cellfixhermiston@gmail.com</a></p><a class="btn" href="tel:+15413031542">Call Hermiston</a></div>
+  <div class="shop l" id="lagrande"><h3>La Grande</h3><p class="w">Call for directions</p><p class="num">541-786-9655</p><p class="em"><a href="mailto:cellfixlagrande@gmail.com">cellfixlagrande@gmail.com</a></p><button class="btn" type="button" id="cplg">Copy the La Grande number</button></div>
+ </div>
+ <div class="signrow">
+  <figure><img src="assets/sign.jpg" width="274" height="112" loading="lazy" alt="The Cell Fix sign in blue and green letters above a shop front"><figcaption>The sign over the door</figcaption></figure>
+  <div><p>There&rsquo;s a waiting room inside. Call for today&rsquo;s hours before you drive over.</p><button class="btn line" type="button" id="ask" style="margin-top:14px">Write a question instead</button></div>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><p>The Cell Fix · Hermiston and La Grande, Oregon</p><p><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></p></div></footer>
+<div class="bar"><a href="tel:+15413031542">Call Hermiston</a><a href="#lagrande">La Grande</a></div>
+
+<dialog id="dlg" aria-labelledby="h-dlg">
+ <form id="qf" novalidate><h2 id="h-dlg">Your question</h2><p>If you marked the phone, your note is already in here.</p>
+  <label>Your name<input type="text" name="n" autocomplete="name"></label><label>Phone<input type="tel" name="p" autocomplete="tel"></label><label>What&rsquo;s going on?<textarea name="q"></textarea></label>
+  <button class="btn" type="submit">Send question</button><button class="txtbtn" type="button" data-x>Close</button></form>
+ <div id="qd" hidden><h2 tabindex="-1" id="qdh">This is a preview</h2><p>Nothing was sent. On the finished site, your question would go to the shop. For now, call Hermiston at 541-303-1542 or La Grande at 541-786-9655.</p><button class="btn" type="button" data-x>Close</button></div>
+</dialog>
+
+<script>
+(function(){
+"use strict";
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+var BACK={t:"If it still works, back it up now.",on:1},
+STOP="Stop charging it and stop using it. Keep it away from heat. Don’t press on it or open it. Call the shop and ask what to do.",
+WET="Turn it off and don’t charge it. Call the shop and tell them what it fell in, and when.",
+ASKF="Not named on our list of services, so call and ask first.";
+var Z={
+screen:{n:"Screen",side:0,list:"On our list: screen repair",o:[
+ ["crack","Cracked","The screen is cracked.","Often only the glass, sometimes the display under it too.",[BACK]],
+ ["dead","Some spots don’t answer","Parts of the screen don’t answer my touch.","Often a damaged display, sometimes a screen protector that has lifted.",[BACK,{t:"Notice which part of the screen is dead."}]],
+ ["black","Black, but it still buzzes","The screen is black, but the phone still buzzes or rings.","Often the display has failed while the rest still runs.",[{t:"Call it from another phone and see if it rings."}]],
+ ["lift","Lifting at one edge","The screen is lifting at one edge.","Often old glue, or a battery that is swelling underneath.",0]]},
+port:{n:"Charging port",side:0,list:"On our list: charge port cleaning",o:[
+ ["loose","The cable falls out","The charging cable won’t stay in.","Often packed pocket lint, sometimes a worn port.",[{t:"Try a second cable. Don’t dig around in the port."},BACK]],
+ ["nothing","Nothing happens","Nothing happens when I plug it in.","Often the cable or the charger, sometimes the port.",[{t:"Try a second cable and charger."},BACK]]]},
+buttons:{n:"Buttons",side:0,list:ASKF,o:[
+ ["stuck","Stuck in","A side button is stuck in.","Often a tight case, or dirt around the button.",[{t:"Take the case off and see if the button moves."}]],
+ ["dead","Does nothing","A side button does nothing.","Often wear, or a knock on that side.",[{t:"Take the case off, try again, and note which button it is."}]]]},
+speaker:{n:"Speaker",side:0,list:ASKF,o:[
+ ["muffled","Quiet or muffled","The speaker is quiet or muffled.","Often a blocked speaker opening.",[{t:"Turn the volume up and try it without the case.",on:1}]],
+ ["crackle","Crackles","The speaker crackles.","Often a damaged speaker.",[{t:"Notice if calls crackle too, or only music.",on:1}]],
+ ["none","No sound at all","There is no sound at all.","Often a setting, such as silent mode or a wireless speaker still connected.",[{t:"Check silent mode and Bluetooth.",on:1}]]]},
+camera:{n:"Camera",side:1,list:ASKF,o:[
+ ["blur","Blurry pictures","The camera takes blurry pictures.","Often a smudge, or a scratched lens cover.",[{t:"Take the case off and wipe the lens with a soft cloth."}]],
+ ["crack","Cracked lens","The camera lens is cracked.","Often the small cover glass, sometimes the camera behind it.",[{t:"Take a test photo so you can say what it shows.",on:1}]],
+ ["black","Black picture","The camera shows a black picture.","Often one camera has failed, sometimes it’s the app.",[{t:"Try the other camera and note which one is black.",on:1}]]]},
+battery:{n:"Battery",side:1,list:"We can get batteries for most electronic devices.",o:[
+ ["drain","Runs down fast","The battery runs down fast.","Often a worn battery, sometimes an app that never stops.",[{t:"Open the battery page in Settings and note which app is at the top.",on:1}]],
+ ["off","Shuts off by itself","It shuts off by itself.","Often a worn battery.",[{t:"Note what charge it showed when it shut off."},BACK]],
+ ["swell","The back is bulging","The back is bulging.","Often a swollen battery.",0]]},
+glass:{n:"Back glass",side:1,list:"On our list: back glass repair",o:[
+ ["crack","Cracked","The back glass is cracked.","Often a drop on one corner.",[{t:"Keep it in a case or pouch so the edges don’t cut you."}]],
+ ["lift","Coming away at one edge","The back is coming away at one edge.","Often old glue, or a battery that is swelling underneath.",0]]},
+wet:{n:"It got wet",list:"On our list: water damage treatment",one:1,o:[["wet","","It got wet.","",[{t:WET}]]]},
+odd:{n:"It acts strange",list:"On our list: malware and virus scan, software updates",one:1,o:[["odd","","It acts strange: pop-ups, freezing or restarting.","Often an app, or an update that never finished.",[{t:"Write down what any message says. Don’t type a password into a pop-up."}]]]}
+};
+var marks=[],cur=null,side=0,still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+var get=function(z){return marks.filter(function(m){return m.z===z})[0]};
+var opt=function(m){return Z[m.z].o.filter(function(o){return o[0]===m.s})[0]};
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function turn(s){side=s;$("#card").classList.toggle("flip",!!s);$("#fr").inert=!!s;$("#bk").inert=!s;$("#flip").innerHTML=s?"See the<br>front":"Turn it<br>over"}
+function set(z,s){var m=get(z);if(m&&m.s===s||s===null)marks=marks.filter(function(x){return x.z!==z});else if(m)m.s=s;else marks.push({z:z,s:s})}
+function draw(){
+ $$(".fx[data-fx]").forEach(function(f){var a=f.getAttribute("data-fx").split(":"),m=get(a[0]);f.classList.toggle("show",!!m&&(!a[1]||m.s===a[1]))});
+ $$(".dot").forEach(function(d){var i=marks.indexOf(get(d.dataset.d));d.classList.toggle("hit",i>=0);$("text",d).textContent=i>=0?i+1:""});
+ $$("button[data-z]").forEach(function(b){var z=b.dataset.z,h=!!get(z);b.classList.toggle("hit",h);b.classList.toggle("on",!h&&cur===z);b.setAttribute("aria-pressed",h);});
+ var hurt=marks.length;$("#mouth").setAttribute("d",hurt?"M148 262q27-26 54 0":"M145 246q30 28 60 0");
+ var bad=hurt>0;$("#ouch").classList.toggle("show",bad);$("#eyes").style.opacity=bad?0:1;
+}
+function panel(focusPick){
+ var p=$("#panel");p.textContent="";
+ if(!cur){p.append(el("h2","",marks.length?"Anywhere else?":"Nothing marked yet"),el("p","ask",marks.length?"Tap another spot, or go down to your note.":"Tap a spot on the phone, then say what it’s doing. The battery and camera are on the back."));return}
+ var z=Z[cur],m=get(cur);p.append(el("h2","",z.n));
+ if(!z.one){p.append(el("p","ask","What’s it doing?"));var g=el("div","picks");g.setAttribute("role","group");g.setAttribute("aria-label",z.n);
+  z.o.forEach(function(o){var b=el("button","pick",o[1]);b.type="button";b.dataset.s=o[0];b.setAttribute("aria-pressed",!!m&&m.s===o[0]);b.onclick=function(){set(cur,o[0]);all(o[0])};g.append(b)});p.append(g)}
+ var r=el("div","res");
+ if(m){var o=opt(m);if(o[3])r.append(el("p","",o[3]));
+  var sp=steps().stop;if(sp)p.insertBefore(el("p","stop",sp),p.children[1]||null);
+  else o[4].forEach(function(f){r.append(el("p","",f.t))});
+  if(o[4])r.append(el("p","list",z.list));
+  var see=el("button","txtbtn","See my note");see.type="button";see.onclick=function(){go("#note")};r.append(see);
+  if(z.one){var x=el("button","txtbtn","Take this mark off");x.type="button";x.onclick=function(){set(cur,null);cur=null;all();$("#flip").focus({preventScroll:true})};r.append(x)}
+ }else r.append(el("p","list",z.list));
+ p.append(r);
+ if(focusPick){var f=$('[data-s="'+focusPick+'"]',p);if(f)f.focus({preventScroll:true})}
+}
+function shopName(){return $("#shop input:checked").value==="l"?["La Grande","541-786-9655"]:["Hermiston","541-303-1542"]}
+function steps(){ // a swollen battery overrides everything else, then a wet phone
+ if(marks.some(function(m){return !opt(m)[4]}))return{stop:STOP,l:[]};
+ if(get("wet"))return{stop:WET,l:[]};
+ var on=$("#on input:checked"),off=on&&on.value==="no",l=[];
+ marks.forEach(function(m){opt(m)[4].forEach(function(f){if(!(off&&f.on)&&l.indexOf(f.t)<0)l.push(f.t)})});
+ return{stop:"",l:l};
+}
+var ON={yes:"It still turns on.",no:"It doesn’t turn on.",some:"It turns on, then goes off again."};
+function ticket(){
+ var b=$("#t-body"),s=shopName(),md=$("#model").value.trim(),on=$("#on input:checked");b.textContent="";
+ $("#t-for").textContent=(md?md+", for ":"For ")+"The Cell Fix, "+s[0];
+ if(!marks.length)b.append(el("ol")),b.lastChild.append(el("p","empty","Tap a spot on the phone and it lands here."));
+ else{var ol=el("ol");marks.forEach(function(m,i){var li=el("li"),d=el("div");li.append(el("i","",i+1));if(!Z[m.z].one)d.append(el("b","",Z[m.z].n));d.append(document.createTextNode(opt(m)[2]));li.append(d);ol.append(li)});b.append(ol)}
+ if(on)b.append(el("h4","",ON[on.value]));
+ var st=steps();
+ if(st.stop)b.append(el("p","stop",st.stop));
+ else if(st.l.length){b.append(el("h4","","Before you come in"));var u=el("ul");st.l.forEach(function(t){u.append(el("li","",t))});b.append(u)}
+ var lg=s[0]!=="Hermiston";$("#t-call").hidden=lg;$("#t-lg").hidden=!lg;$("#t-st").textContent="";
+}
+function text(){
+ var s=shopName(),md=$("#model").value.trim(),on=$("#on input:checked"),o=["For The Cell Fix, "+s[0]+", "+s[1]];
+ if(md)o.push("Make and model: "+md);if(on)o.push(ON[on.value]);
+ marks.forEach(function(m,i){o.push((i+1)+". "+(Z[m.z].one?"":Z[m.z].n+": ")+opt(m)[2])});
+ var st=steps();if(st.stop)o.push("First: "+st.stop);else if(st.l.length)o.push("Before coming in: "+st.l.join(" "));
+ return o.join("\n");
+}
+function all(fp){draw();panel(fp);ticket()}
+function go(sel,block){$(sel).scrollIntoView({behavior:still?"auto":"smooth",block:block||"start"})}
+function pick(z,scroll){
+ if(Z[z].side!=null&&Z[z].side!==side)turn(Z[z].side);
+ cur=z;if(Z[z].one&&!get(z))set(z,Z[z].o[0][0]);all();
+ if(scroll&&innerWidth<760)go(".stage");
+}
+document.addEventListener("click",function(e){
+ var g=e.target.closest("[data-go]");
+ if(g){pick(g.dataset.go);go(".stage");var b=$$('button[data-z="'+g.dataset.go+'"]')[0];b.focus({preventScroll:true});return}
+ var t=e.target.closest("[data-z]");if(t)pick(t.dataset.z,true);
+});
+$("#flip").onclick=function(){turn(side?0:1)};
+function copy(t,done){var f=function(){var a=el("textarea");a.value=t;a.style.cssText="position:fixed;opacity:0";document.body.append(a);a.select();var ok=false;try{ok=document.execCommand("copy")}catch(e){}a.remove();done(ok)};
+ if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(function(){done(true)},f);else f()}
+$("#copy").onclick=function(){var b=this;if(!marks.length){$("#t-st").textContent="Mark a spot on the phone first.";return}copy(text(),function(ok){$("#t-st").textContent=ok?"Copied. Nothing was sent.":"Copying didn’t work here. Take a screenshot instead.";b.focus({preventScroll:true})})};
+$("#cplg").onclick=function(){var b=this;copy("541-786-9655",function(ok){b.textContent=ok?"Copied 541-786-9655":"541-786-9655";b.focus({preventScroll:true})})};
+$("#reset").onclick=function(){marks=[];cur=null;$("#model").value="";$$("#on input").forEach(function(i){i.checked=false});turn(0);all();$("#t-st").textContent="Cleared."};
+$("#model").oninput=ticket;$("#on").onchange=ticket;$("#shop").onchange=ticket;
+var D=$("#dlg");
+$("#ask").onclick=function(){$("#qf").hidden=false;$("#qd").hidden=true;$("#qf").q.value=marks.length?text():"";D.showModal()};
+$("#qf").onsubmit=function(e){e.preventDefault();this.hidden=true;$("#qd").hidden=false;$("#qdh").focus()};
+$$("[data-x]",D).forEach(function(b){b.onclick=function(){D.close()}});
+D.onclick=function(e){if(e.target===D)D.close()};
+// drawn phone stand, one layer at a time
+var L=$("#lay"),h=10;for(var i=0;i<13;i++){var r=document.createElementNS("http://www.w3.org/2000/svg","rect"),w=i<3?150:i<5&&i>2?30:26,x=i<3?125:148+(i-3)*5;r.setAttribute("x",x);r.setAttribute("y",242-i*h);r.setAttribute("width",w);r.setAttribute("height",h-1.2);r.setAttribute("rx",3);r.style.setProperty("--i",i);L.append(r);if(i===3||i===4){r=r.cloneNode();r.setAttribute("x",247);r.setAttribute("width",28);r.style.setProperty("--i",i);L.append(r)}}
+if(!still&&"IntersectionObserver" in window){var io=new IntersectionObserver(function(n){if(n[0].isIntersecting){$("#prn").classList.add("go");io.disconnect()}},{threshold:.5});io.observe($("#prn"))}
+all();
+})();
+</script>
+</body>
+</html>

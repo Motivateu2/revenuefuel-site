@@ -1,0 +1,11 @@
+All photos: the business's own, from today's live site (read Dec 30 2026). Cropped and made smaller only, never enlarged or retouched. No stock images.
+assets/fireplace-arch.jpg       http://www.bennettbrosstone.com/BB_Office_fireplace.jpg (Fireplaces page; place not stated on our page)
+assets/fireplace-squared.jpg    http://www.bennettbrosstone.com/files/aud_fireplace.jpg
+assets/fireplace-fitted.jpg     http://www.bennettbrosstone.com/files/hudd_fireplace.jpg
+assets/fireplace-flagstone.jpg  http://www.bennettbrosstone.com/yellow_dog_fireplace__web__2__op_800x722.jpg
+assets/stuller-sample.jpg       http://www.bennettbrosstone.com/files/stuller_sample_wall.jpg (Tumbled Stone page)
+assets/office-chimney.jpg       http://www.bennettbrosstone.com/DSCN6735.JPG (Bryant page)
+assets/office-corner.jpg        http://www.bennettbrosstone.com/DSCN6772.JPG (Bryant page)
+assets/yard-pallets.jpg         http://www.bennettbrosstone.com/DSCN6730.JPG (Bryant page)
+assets/og.jpg                   picture of this preview's own page
+Fireplace and wall sketches: drawn in code for this preview. Fonts: Overlock and Hind (Google Fonts, open licence).

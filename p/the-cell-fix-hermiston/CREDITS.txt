@@ -1,0 +1,7 @@
+All photos and the logo: The Cell Fix's own site, http://www.thecellfix.com/ . Cropped and saved again only, never enlarged or retouched.
+cases.jpg = 20220224_144910.jpg on the about page (2268x4032; cropped to the case wall so the sale signs, price signs, wall certificates and security camera are out)
+sign.jpg = publishImages/index~~element10.jpg on the home page (386x213; cropped above the door so the suite number, window posters, a parked truck and the neighbour's logo are out; shown at its true size)
+logo.jpg = publishImages/index~~element27.jpg on the home page
+og.jpg = their logo plus the phone drawn in code.
+Phone, cable, 3D printer, hang tags and wall grooves: drawn in code. No stock images.
+Fonts: Rubik, Onest (Google Fonts, OFL).

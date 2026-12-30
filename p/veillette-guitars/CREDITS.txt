@@ -1,0 +1,11 @@
+All photos and the logo are from veilletteguitars.com. No stock images. File data checked on every picture: no outside photographer or agency credit found.
+hero-electric, hero-acoustic, hero-bass: home page boxes (images/home-page/home-page-boxes-*.jpg)
+merlin 933-blumerlin-on-white, gryphon ac-gry-fernburst-487, terz terz-1016, parlor parlor-805, minotaur minotaur-996, bass17 acoustic-bass-942 (each from its model page, /guitars/)
+concert studio12-963, grand grand16-964, baritone blk-b12-901, nylon nylon-1006, lyric lyric-1135-2, shark shark-1215-angle, paris paris-960, singlecut 1095-plascencia-front, archtop archtop-957, flyer flyer-983, dbl-acoustic ciro-dbl-905, dbl-electric red-brst-dbl-603 (/guitars/)
+swift, aero-electric, aero-thinline: summary_electric.shtml pictures, turned level
+wood-*, color-*: options.shtml samples
+joe, jimmy: about.shtml
+logo: images/home-page/logo-home.png
+og.jpg: made from the three home page instrument photos and the logo
+Near-white studio backgrounds were lifted to pure white so the photos sit on the page. Nothing else was retouched.
+Font: Archivo (Google Fonts, open licence)

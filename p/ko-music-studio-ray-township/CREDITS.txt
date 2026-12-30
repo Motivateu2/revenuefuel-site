@@ -1,0 +1,7 @@
+All photos are the shop's own, from http://www.komusicstudio.com (cropped, resized, converted). No stock.
+doors.webp: photos_071816/noname_1.jpg (aboutus.htm); the opening doors are the same photo cut along the door edges
+acoustics.webp: photos010715/IMG_0015.jpg; wall.webp: photos010715/IMG_0014.jpg (home page)
+electric.webp: photos041315/noname_6.jpg; hollow.webp, bass.webp, drums.webp: photos_071816/noname_4.jpg, noname_5.jpg, noname_7.jpg (home page)
+cymbals.webp: photos_012116/003.jpg (home page); sign.webp: photos_071816/noname.jpg (home page)
+logo.webp: images/kologo.gif; og.jpg: made from doors.webp
+Fonts: Dela Gothic One, Instrument Sans (Google Fonts).

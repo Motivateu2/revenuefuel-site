@@ -1,0 +1,13 @@
+All photos are the shop's own, from https://www.lampdoctor32.com (cropped, resized, converted). No stock.
+hero.webp: images/04-02.jpg (Contractors.php, restored chandeliers)
+crystal.webp: images/02-03.jpg; tiers.webp: images/05-04.jpg (Contractors.php)
+chandelier-before/after: Pics/3.JPG, Pics/4.JPG (Polishing.php, "before and after photos")
+base-before/after: Pics/30.JPG, Pics/6.JPG (Polishing.php)
+samovar-before/after: Pics/7.JPG, Pics/8.JPG (Polishing.php)
+copper-before/after: Pics/1.JPG, Pics/2.JPG (Polishing.php)
+hardware.webp: Pics/14.JPG (Polishing.php)
+shade.webp: images/DSCF4284.JPG (Contractors.php, recovered shade)
+fringe.webp: images/DSCF0730.JPG (index.php)
+cherub.webp: images/DSCF8079.jpg; panther.webp: images/DSCF0856.JPG (CustomLighting.php)
+og.jpg: made from hero.webp
+Fonts: Federo, Hanken Grotesk (Google Fonts). Pull chain: drawn in CSS.

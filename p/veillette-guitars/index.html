@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veillette Guitars · Woodstock, New York</title>
+<meta name="description" content="Acoustic, electric and bass guitars built by Joe Veillette, Jimmy Eppard and Rowan Dedolph in Woodstock, New York.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Veillette Guitars · Guitar maker · Woodstock, NY">
+<meta property="og:description" content="Acoustic, electric and bass guitars built by hand in Woodstock, New York.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/veillette-guitars/">
+<meta property="og:image" content="https://revenuefuel.ai/p/veillette-guitars/assets/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#000;--text:#1d2123;--soft:#535b5e;--wall:#e4e9e8;--page:#f6f8f7;--line:#c3cbca;--burst:#c2410c;--hot:#ff8a3d;--pad:clamp(20px,5vw,64px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--text);font:400 17px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif}
+img{display:block;max-width:100%}
+h1,h2,h3,p,ul{margin:0}
+h1,h2{font-weight:720;line-height:1.02;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(34px,5.4vw,60px)}
+button{font:inherit;color:inherit;cursor:pointer}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--burst);outline-offset:3px}
+.dark a:focus-visible,.dark button:focus-visible{outline-color:#fff}
+.wrap{max-width:1240px;margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+.dark{background:var(--ink);color:#fff}
+.ribbon{background:#23292b;color:#dfe5e4;font-size:12.5px;line-height:1.4;text-align:center;padding:8px 14px;text-wrap:balance}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 24px;border-radius:4px;border:0;background:var(--burst);color:#fff;font-weight:680;font-size:18px;text-decoration:none;white-space:nowrap}
+.btn:hover{background:#a5360a}
+.btn.ghost{background:none;box-shadow:inset 0 0 0 2px rgba(255,255,255,.55)}
+.btn.ghost:hover{background:#fff;color:var(--ink)}
+.lk{background:none;border:0;padding:8px 0;min-height:44px;font-weight:650;color:var(--burst);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px}
+
+/* top */
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:18px;padding-bottom:18px;position:relative;z-index:3}
+header img{width:244px;height:auto}
+nav{display:none;gap:30px;align-items:center}
+nav a{color:#fff;text-decoration:none;font-weight:560;font-size:16px}
+nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.hero{position:relative;overflow:hidden}
+.pics{position:absolute;top:0;right:-14px;height:470px}
+.pics img{height:100%;width:auto;max-width:none}
+.pics img+img,.pics img:first-child{display:none}
+.pics img.lead{display:block}
+.pics:after{content:"";position:absolute;inset:auto 0 0 -200px;height:60%;background:linear-gradient(transparent,var(--ink) 92%)}
+.hero .wrap{position:relative;z-index:2;padding-top:252px;padding-bottom:44px}
+h1{font-size:clamp(52px,15.4vw,72px);font-stretch:88%;line-height:.94}
+.hero p{margin-top:20px;font-size:18px;line-height:1.5;color:#dde2e1;max-width:34ch}
+.acts{display:flex;flex-direction:column;gap:12px;margin-top:26px}
+
+/* scale finder */
+.find{padding:72px 0 64px}
+.find .intro{max-width:60ch;margin-top:18px;color:var(--soft)}
+.tool{max-width:1100px;margin:34px auto 0}
+.read{display:grid;gap:8px;padding:0 var(--pad)}
+.read b{font-size:clamp(32px,8vw,64px);line-height:1;font-weight:760;letter-spacing:-.02em;white-space:nowrap;transition:font-stretch .5s cubic-bezier(.2,.8,.2,1)}
+.read span{font-weight:680;font-size:clamp(22px,4vw,34px);line-height:1;color:var(--burst);white-space:nowrap;font-variant-numeric:tabular-nums}
+.stage{position:relative;aspect-ratio:48.5/20.4;margin-top:14px}
+.stage img{position:absolute;top:50%;height:auto;max-width:none;transform:translateY(-50%);opacity:0;transition:opacity .3s;mix-blend-mode:multiply}
+.stage img[data-g="5"]{opacity:.11;filter:grayscale(1)}
+.stage img.on,.stage img[data-g="5"].on{opacity:1;filter:none}
+.rule{position:relative;height:52px}
+.rule svg{position:absolute;top:9px;left:0;width:100%;height:14px;overflow:visible}
+.rule path{stroke:#77807f;stroke-width:1.2;vector-effect:non-scaling-stroke;fill:none}
+.rule span{position:absolute;top:27px;transform:translateX(-50%);font-size:12.5px;color:var(--soft)}
+.string{position:absolute;top:0;left:17.32%;height:4px;background:var(--burst);transition:width .5s cubic-bezier(.2,.8,.2,1);border-radius:2px}
+.string:before,.string:after{content:"";position:absolute;top:-7px;width:3px;height:18px;background:var(--burst);left:0;border-radius:2px}
+.string:after{left:auto;right:0}
+.under{padding:10px var(--pad) 0;display:grid;gap:26px}
+.bars{display:grid}
+.bar{position:relative;display:grid;grid-template-columns:1fr auto auto;gap:4px 14px;align-items:baseline;text-align:left;background:none;border:0;padding:11px 0 14px;min-height:50px}
+.bar .bt{font-weight:620}
+.bar .bn{color:var(--soft);font-size:15px}
+.bar .bs{font-size:15px;color:var(--soft);min-width:44px;text-align:right;font-variant-numeric:tabular-nums}
+.bar i{position:absolute;left:0;bottom:4px;height:2px;background:#a5afae;transition:height .2s,background .2s}
+.bar:hover i{background:var(--text)}
+.bar[aria-pressed=true] i{background:var(--burst);height:5px;bottom:3px}
+.bar[aria-pressed=true] .bt{color:var(--burst)}
+.about p{font-size:19px;line-height:1.5}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px;padding:0;list-style:none}
+.chips li{border:1.5px solid var(--text);border-radius:4px;padding:5px 11px;font-size:15px;font-weight:600}
+.about .btn{width:100%}
+.low{margin-top:18px!important;font-size:16px!important;color:var(--soft)}
+.fine{font-size:14px;color:var(--soft);margin-top:26px;padding:0 var(--pad);max-width:92ch}
+
+/* wall */
+.wall{background:var(--wall);padding:68px 0 56px;overflow:hidden}
+.wall .top{display:flex;flex-wrap:wrap;gap:22px 40px;align-items:end;justify-content:space-between}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tabs button{min-height:44px;padding:0 14px;background:none;border:1.5px solid #8d9796;border-radius:4px;font-weight:600;font-size:16px}
+.tabs button[aria-pressed=true]{background:var(--text);border-color:var(--text);color:#fff}
+.rack{display:flex;gap:26px;list-style:none;margin:34px 0 0;padding:0 var(--pad) 18px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-left:var(--pad);border-top:9px solid #3b2a20}
+.rack li{flex:0 0 172px;scroll-snap-align:start}
+.rack li[hidden]{display:none}
+.hang{position:relative;height:430px;width:172px;margin-top:10px}
+.hang:before{content:"";position:absolute;top:-10px;left:50%;width:6px;height:20px;margin-left:-3px;background:#3b2a20}
+.hang img{position:absolute;top:129px;left:-129px;width:430px;height:172px;max-width:none;transform:rotate(-90deg);mix-blend-mode:multiply}
+.rack h3{margin-top:18px;font-size:21px;line-height:1.15;font-weight:700;text-wrap:balance}
+.rack p{font-size:15.5px;line-height:1.4;margin-top:6px}
+.rack .st{color:var(--soft)}
+.move{display:flex;gap:8px;margin-top:14px;align-items:center;justify-content:space-between}
+.move div{display:flex;gap:8px}
+.move button{width:52px;height:48px;border:1.5px solid #8d9796;background:none;border-radius:4px;display:grid;place-items:center}
+.move button:hover{background:#fff}
+.move p{font-size:14px;color:var(--soft);max-width:46ch}
+
+/* wood */
+.make{padding:76px 0 70px}
+.make h3{font-size:19px;font-weight:680;margin:34px 0 14px}
+.make .intro{margin-top:16px;color:var(--soft);max-width:58ch}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px 10px}
+.grid{align-items:start}
+.sw{background:none;border:0;padding:0;text-align:left;display:block}
+.sw img{width:100%;aspect-ratio:3/4;object-fit:cover;background:#000;border-radius:3px;transition:box-shadow .15s}
+.sw span{display:block;font-size:13.5px;line-height:1.25;margin-top:8px;font-weight:560}
+.sw:hover img{box-shadow:0 0 0 2px var(--text)}
+.sw[aria-pressed=true] img{box-shadow:0 0 0 3px var(--page),0 0 0 6px var(--burst)}
+.sw[aria-pressed=true] span{color:var(--burst);font-weight:700}
+.pick{margin-top:32px;border-top:2px solid var(--text);padding-top:20px;display:grid;gap:18px}
+.pick p{font-size:21px;line-height:1.3;font-weight:640}
+.more{margin-top:30px;color:var(--soft);max-width:66ch}
+
+/* people */
+.team{background:#1f3f52;color:#fff;padding:76px 0 74px}
+.team blockquote{margin:0;font-size:clamp(29px,4.6vw,52px);line-height:1.1;font-weight:680;letter-spacing:-.015em;text-wrap:balance;max-width:22ch}
+.team .by{margin-top:18px;color:#cfe0e8;max-width:52ch}
+.who{display:grid;gap:26px;margin-top:46px}
+.who article{display:grid;grid-template-columns:122px 1fr;gap:18px;align-items:start}
+.who img{width:100%;aspect-ratio:300/328;object-fit:cover;object-position:50% 20%;border-radius:3px}
+.who h3{font-size:22px;line-height:1.15;font-weight:700}
+.who .np{display:block;border-top:2px solid #6f8d9d;padding-top:18px}
+.who p{margin-top:7px;font-size:16px;line-height:1.48;color:#dfeaef}
+
+/* visit */
+.visit{padding:78px 0 84px}
+.visit .tel{display:inline-block;margin-top:22px;color:#fff;text-decoration:none;font-weight:760;font-stretch:80%;font-size:clamp(50px,15vw,132px);line-height:1;letter-spacing:-.02em;white-space:nowrap}
+.visit .tel:hover{color:var(--hot)}
+.visit dl{margin:34px 0 0;display:grid;gap:22px}
+.visit dt{font-weight:680}
+.visit dd{margin:3px 0 0;color:#ccd3d2;max-width:38ch}
+.visit dd a{color:#fff;text-underline-offset:4px;overflow-wrap:anywhere}
+.visit .btn{margin-top:32px}
+footer{border-top:1px solid #2b3032;padding:24px 0 104px;color:#aeb7b6;font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+footer a{color:#dfe5e4;text-underline-offset:3px}
+
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;gap:8px;padding:9px 12px calc(9px + env(safe-area-inset-bottom));background:#000;border-top:1px solid #33393b}
+.callbar .btn{flex:1;min-height:48px;font-size:16px;padding:0 8px}
+
+dialog{border:0;border-radius:6px;padding:0;width:min(480px,calc(100vw - 24px));max-height:calc(100dvh - 24px);background:#fff;color:var(--text)}
+dialog::backdrop{background:rgba(6,8,9,.72)}
+dialog form,.done{padding:26px 24px 24px;display:grid;gap:14px}
+dialog h2{font-size:29px;padding-right:44px}
+dialog label{display:grid;gap:5px;font-weight:620;font-size:15px}
+dialog input,dialog select,dialog textarea{font:400 17px/1.4 Archivo,Arial,sans-serif;color:inherit;border:1.5px solid #8d9796;border-radius:4px;padding:11px 12px;width:100%;background:#fff}
+dialog .x{position:absolute;top:14px;right:14px;width:44px;height:44px;border:0;background:none;display:grid;place-items:center}
+.done[hidden],form[hidden]{display:none}
+
+@media(min-width:760px){
+ .read{display:flex;align-items:baseline;justify-content:space-between}
+ .who{grid-template-columns:repeat(3,1fr);gap:34px}
+ .who article{display:block}
+ .who img{max-width:300px}
+ .who h3{margin-top:18px}.who .np h3{margin-top:0}
+ .grid{grid-template-columns:repeat(8,1fr);gap:14px}
+ .pick{grid-template-columns:1fr auto;align-items:center}
+ .visit dl{grid-template-columns:repeat(3,1fr);gap:34px}
+ .about .btn{width:auto}
+}
+@media(min-width:960px){
+ nav{display:flex}
+ .callbar{display:none}
+ footer{padding-bottom:40px}
+ header img{width:300px}
+ .hero{min-height:650px}
+ .pics{height:650px;right:0;display:flex}
+ .pics img+img{border-left:6px solid #8b9190;box-sizing:content-box}
+ .pics img,.pics img+img,.pics img:first-child{display:block}
+ .pics:after{display:none}
+ .hero header,.hero .wrap{max-width:none;margin:0}
+ .hero .wrap.say{padding-top:96px;padding-bottom:60px;width:max(calc(100% - 1000px),440px);padding-right:0}
+ h1{font-size:clamp(56px,4.9vw,92px);font-stretch:72%}
+ .acts{align-items:flex-start}
+ .under{grid-template-columns:1.1fr 1fr;gap:64px;padding-top:22px}
+ .find{padding:104px 0 96px}.wall{padding:96px 0 72px}.make,.team{padding:104px 0}
+ .rack{gap:44px}
+ .rack li{flex-basis:200px}
+ .hang{width:200px;height:500px}
+ .hang img{width:500px;height:200px;top:150px;left:-150px}
+}
+@media(min-width:960px) and (max-width:1420px){.pics .c{display:none!important}.hero .wrap.say{width:calc(100% - 676px)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script src="/rf-track.js" defer></script>
+<script src="/rf-interest.js" defer></script>
+</head>
+<body>
+<div class="ribbon">Free preview built for Veillette Guitars by Revenue Fuel · Not live yet</div>
+
+<div class="hero dark">
+ <div class="pics" aria-hidden="true"><img class="c" src="assets/hero-electric.webp" alt=""><img class="lead" src="assets/hero-acoustic.webp" alt=""><img src="assets/hero-bass.webp" alt=""></div>
+ <header><div class="wrap" style="padding-top:18px;padding-bottom:0"><img src="assets/logo.webp" width="509" height="65" alt="Veillette, Woodstock, New York"></div></header>
+ <div class="wrap say">
+  <h1>We make tools for musicians.</h1>
+  <p>Acoustic, electric and bass guitars, built by Joe Veillette, Jimmy Eppard and Rowan Dedolph in Woodstock, New York.</p>
+  <div class="acts"><a class="btn" href="tel:+18456796154">Call 845-679-6154</a><a class="btn ghost" href="#find">Find your tuning</a></div>
+ </div>
+</div>
+
+<main>
+<section class="find" id="find">
+ <div class="wrap"><h2>Pick a tuning. See a Veillette built for it.</h2>
+ <p class="intro">We build different scale lengths for different tunings. Tap one to see a model we make for it, drawn to scale, with our 34″ acoustic bass behind it for size.</p></div>
+ <div class="tool">
+  <div class="read"><b id="mn" style="font-stretch:68.4%">Gryphon</b><span id="ms">18.1″ scale</span></div>
+  <div class="stage"><img src="assets/merlin.webp" width="800" height="320" alt="Blue Merlin 12-string acoustic guitar" data-g="0" style="width:59.88%;left:4.97%"><img src="assets/gryphon.webp" width="800" height="320" alt="Sunburst Gryphon 12-string acoustic guitar" data-g="1" style="width:66.20%;left:3.09%" class=on><img src="assets/terz.webp" width="800" height="320" alt="Terz 12-string acoustic guitar with a natural top" data-g="2" style="width:76.72%;left:-0.04%"><img src="assets/parlor.webp" width="800" height="320" alt="Red Parlor 14 inch acoustic guitar" data-g="3" style="width:78.85%;left:2.24%"><img src="assets/minotaur.webp" width="800" height="320" alt="Minotaur short-scale bass with a natural top" data-g="4" style="width:80.07%;left:11.71%"><img src="assets/bass17.webp" width="800" height="320" alt="Acoustic Bass 17 inch with a natural top" data-g="5" style="width:97.70%;left:2.30%"></div>
+  <div class="rule"><div class="string" id="str" style="width:37.32%"></div><svg viewBox="0 0 970 14" preserveAspectRatio="none" aria-hidden="true"><path d="M168.0 0V14M188.0 0V5M208.0 0V5M228.0 0V5M248.0 0V5M268.0 0V5M288.0 0V9M308.0 0V5M328.0 0V5M348.0 0V5M368.0 0V5M388.0 0V5M408.0 0V14M428.0 0V5M448.0 0V5M468.0 0V5M488.0 0V5M508.0 0V5M528.0 0V9M548.0 0V5M568.0 0V5M588.0 0V5M608.0 0V5M628.0 0V5M648.0 0V14M668.0 0V5M688.0 0V5M708.0 0V5M728.0 0V5M748.0 0V5M768.0 0V9M788.0 0V5M808.0 0V5M828.0 0V5M848.0 0V14"/></svg><span style="left:17.32%">0″</span><span style="left:42.06%">12″</span><span style="left:66.80%">24″</span><span style="left:87.42%">34″</span></div>
+  <div class="under">
+   <div class="bars" role="group" aria-label="Choose a tuning"><button type="button" class="bar" data-m="0" aria-pressed="false"><span class="bt">Octave up, E to E</span><span class="bn">Merlin</span><span class="bs">16.3″</span><i style="width:47.94%"></i></button><button type="button" class="bar" data-m="1" aria-pressed="true"><span class="bt">High D</span><span class="bn">Gryphon</span><span class="bs">18.1″</span><i style="width:53.24%"></i></button><button type="button" class="bar" data-m="2" aria-pressed="false"><span class="bt">High G or A</span><span class="bn">Terz</span><span class="bs">22″</span><i style="width:64.71%"></i></button><button type="button" class="bar" data-m="3" aria-pressed="false"><span class="bt">Standard</span><span class="bn">Parlor 14″</span><span class="bs">25″</span><i style="width:73.53%"></i></button><button type="button" class="bar" data-m="4" aria-pressed="false"><span class="bt">Short-scale bass</span><span class="bn">Minotaur</span><span class="bs">30″</span><i style="width:88.24%"></i></button><button type="button" class="bar" data-m="5" aria-pressed="false"><span class="bt">Full-scale bass</span><span class="bn">Acoustic Bass 17″</span><span class="bs">34″</span><i style="width:100.00%"></i></button></div>
+   <div class="about" aria-live="polite"><p id="mx">Tuned to D, the same as the 10th fret of a standard guitar. Our most popular acoustic, with sparkling highs and a punchy middle.</p><ul class="chips" id="mc"><li>6-string</li><li>12-string</li></ul>
+    <button type="button" class="btn" id="mask" data-ask="Gryphon">Ask about a Gryphon</button>
+    <p class="low">Want to go lower than standard? Baritones come as 6, 7 and 12-strings on the Grand 16″ body. <button type="button" class="lk" data-ask="Grand 16″ Baritone" style="padding:0;min-height:0">Ask about a baritone</button></p></div>
+  </div>
+  <p class="fine">Scale lengths are the ones published for each model, and the photos are drawn to one scale from bridge to nut. Each photo shows one example, and other scale lengths and tunings can be built to order.</p>
+ </div>
+</section>
+
+<section class="wall" id="wall">
+ <div class="wrap top"><h2>What’s on the wall</h2>
+  <div class="tabs" role="group" aria-label="Filter instruments"><button type="button" data-w="all" aria-pressed="true">All</button><button type="button" data-w="a" aria-pressed="false">Acoustic</button><button type="button" data-w="e" aria-pressed="false">Electric</button><button type="button" data-w="b" aria-pressed="false">Bass</button><button type="button" data-w="d" aria-pressed="false">Doubleneck</button></div></div>
+ <ul class="rack" id="rack" tabindex="0" aria-label="Instruments"><li data-f="a"><div class="hang"><img src="assets/merlin.webp" alt="Merlin" loading="lazy"></div><h3>Merlin</h3><p>E to E, an octave up</p><p class="st">Unison 12-string</p><button type="button" class="lk" data-ask="Merlin">Ask about it</button></li><li data-f="a"><div class="hang"><img src="assets/gryphon.webp" alt="Gryphon" loading="lazy"></div><h3>Gryphon</h3><p>High D</p><p class="st">6 and 12-string</p><button type="button" class="lk" data-ask="Gryphon">Ask about it</button></li><li data-f="a"><div class="hang"><img src="assets/terz.webp" alt="Terz" loading="lazy"></div><h3>Terz</h3><p>High G or A</p><p class="st">6 and unison 12-string</p><button type="button" class="lk" data-ask="Terz">Ask about it</button></li><li data-f="a"><div class="hang"><img src="assets/parlor.webp" alt="Parlor 14″" loading="lazy"></div><h3>Parlor 14″</h3><p>Standard tuning</p><p class="st">6 and 12-string</p><button type="button" class="lk" data-ask="Parlor 14″">Ask about it</button></li><li data-f="a"><div class="hang"><img src="assets/concert.webp" alt="Concert 15″" loading="lazy"></div><h3>Concert 15″</h3><p>A big yet balanced tone, for fingers or a pick</p><p class="st">6 and 12-string</p><button type="button" class="lk" data-ask="Concert 15″">Ask about it</button></li><li data-f="a"><div class="hang"><img src="assets/grand.webp" alt="Grand 16″" loading="lazy"></div><h3>Grand 16″</h3><p>Full-throated bass and a clean, punchy top end</p><p class="st">6, 7 and 12-string</p><button type="button" class="lk" data-ask="Grand 16″">Ask about it</button></li><li data-f="a"><div class="hang"><img src="assets/baritone.webp" alt="Grand 16″ Baritone" loading="lazy"></div><h3>Grand 16″ Baritone</h3><p>A deep body that lets low notes speak clearly</p><p class="st">6, 7 and 12-string</p><button type="button" class="lk" data-ask="Grand 16″ Baritone">Ask about it</button></li><li data-f="a"><div class="hang"><img src="assets/nylon.webp" alt="Nylon-string" loading="lazy"></div><h3>Nylon-string</h3><p>Fan-braced and warm, for bossa nova and jazz</p><p class="st">6, 7 and baritone</p><button type="button" class="lk" data-ask="Nylon-string">Ask about it</button></li><li data-f="e"><div class="hang"><img src="assets/swift.webp" alt="Swift" loading="lazy"></div><h3>Swift</h3><p>Solid body with a curved top that follows your arm</p><p class="st">6 and 12-string</p><button type="button" class="lk" data-ask="Swift">Ask about it</button></li><li data-f="e"><div class="hang"><img src="assets/shark.webp" alt="Shark" loading="lazy"></div><h3>Shark</h3><p>Standard or baritone. Small feet let it lean on an amp</p><p class="st">6, 7 and 12-string</p><button type="button" class="lk" data-ask="Shark">Ask about it</button></li><li data-f="e"><div class="hang"><img src="assets/lyric.webp" alt="Lyric" loading="lazy"></div><h3>Lyric</h3><p>Compact hollow body for jazz, blues and R&amp;B</p><p class="st">25″ scale</p><button type="button" class="lk" data-ask="Lyric">Ask about it</button></li><li data-f="e"><div class="hang"><img src="assets/aero-electric.webp" alt="Aero Electric" loading="lazy"></div><h3>Aero Electric</h3><p>Semi-hollow body with magnetic pickups</p><p class="st">Steel or nylon strings</p><button type="button" class="lk" data-ask="Aero Electric">Ask about it</button></li><li data-f="e"><div class="hang"><img src="assets/aero-thinline.webp" alt="Aero Thinline" loading="lazy"></div><h3>Aero Thinline</h3><p>Looks acoustic, plugs in with a piezo pickup</p><p class="st">Steel or nylon strings</p><button type="button" class="lk" data-ask="Aero Thinline">Ask about it</button></li><li data-f="b"><div class="hang"><img src="assets/paris.webp" alt="Paris" loading="lazy"></div><h3>Paris</h3><p>Chambered body, between electric bass and upright</p><p class="st">4, 5, 6 and 7-string</p><button type="button" class="lk" data-ask="Paris">Ask about it</button></li><li data-f="b"><div class="hang"><img src="assets/singlecut.webp" alt="Singlecut" loading="lazy"></div><h3>Singlecut</h3><p>Bolt-on neck held by three large hex bolts</p><p class="st">Active or passive</p><button type="button" class="lk" data-ask="Singlecut">Ask about it</button></li><li data-f="b"><div class="hang"><img src="assets/minotaur.webp" alt="Minotaur" loading="lazy"></div><h3>Minotaur</h3><p>Short 30″ scale and nylon strings</p><p class="st">4-string or High-5</p><button type="button" class="lk" data-ask="Minotaur">Ask about it</button></li><li data-f="b"><div class="hang"><img src="assets/archtop.webp" alt="Archtop Bass" loading="lazy"></div><h3>Archtop Bass</h3><p>Carved solid spruce top over a large chamber</p><p class="st">4, 5 and 6-string</p><button type="button" class="lk" data-ask="Archtop Bass">Ask about it</button></li><li data-f="b"><div class="hang"><img src="assets/flyer.webp" alt="Flyer Bass" loading="lazy"></div><h3>Flyer Bass</h3><p>Bent sides, a floating top, and just under 5 lb</p><p class="st">34″ scale</p><button type="button" class="lk" data-ask="Flyer Bass">Ask about it</button></li><li data-f="b"><div class="hang"><img src="assets/bass17.webp" alt="Acoustic Bass 17″" loading="lazy"></div><h3>Acoustic Bass 17″</h3><p>A deep body with real low end</p><p class="st">4 and 5-string</p><button type="button" class="lk" data-ask="Acoustic Bass 17″">Ask about it</button></li><li data-f="d"><div class="hang"><img src="assets/dbl-acoustic.webp" alt="Acoustic Doubleneck" loading="lazy"></div><h3>Acoustic Doubleneck</h3><p>Almost any pair of necks and tunings</p><p class="st">One shared soundboard</p><button type="button" class="lk" data-ask="Acoustic Doubleneck">Ask about it</button></li><li data-f="d"><div class="hang"><img src="assets/dbl-electric.webp" alt="Electric Doubleneck" loading="lazy"></div><h3>Electric Doubleneck</h3><p>Balanced and slim, at under 10 lb</p><p class="st">Built to order</p><button type="button" class="lk" data-ask="Electric Doubleneck">Ask about it</button></li></ul>
+ <div class="wrap move"><p>Photos here are not to one scale. Avante, our import series, is separate and not shown.</p><div><button type="button" data-d="-1" aria-label="Scroll left"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M13.5 4.5 7 11l6.5 6.5"/></svg></button><button type="button" data-d="1" aria-label="Scroll right"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M8.5 4.5 15 11l-6.5 6.5"/></svg></button></div></div>
+</section>
+
+<section class="make" id="make"><div class="wrap">
+ <h2>Choose the wood. Choose the color.</h2>
+ <p class="intro">Most Veillettes are built to order. Tap what you like and send it to the shop as a starting point.</p>
+ <h3>Acoustic back and sides</h3><div class="grid"><button type="button" class="sw" data-wood="Mahogany" aria-pressed="false"><img src="assets/wood-mahogany.webp" alt="" loading="lazy"><span>Mahogany</span></button><button type="button" class="sw" data-wood="Flame Maple" aria-pressed="false"><img src="assets/wood-flamemaple.webp" alt="" loading="lazy"><span>Flame Maple</span></button><button type="button" class="sw" data-wood="Pommele Sapele" aria-pressed="false"><img src="assets/wood-pommelesapele.webp" alt="" loading="lazy"><span>Pommele Sapele</span></button><button type="button" class="sw" data-wood="Macassar Ebony" aria-pressed="false"><img src="assets/wood-ebony.webp" alt="" loading="lazy"><span>Macassar Ebony</span></button><button type="button" class="sw" data-wood="Indian Rosewood" aria-pressed="false"><img src="assets/wood-rosewood.webp" alt="" loading="lazy"><span>Indian Rosewood</span></button><button type="button" class="sw" data-wood="Flame Koa" aria-pressed="false"><img src="assets/wood-flamekoa.webp" alt="" loading="lazy"><span>Flame Koa</span></button><button type="button" class="sw" data-wood="Cocobolo" aria-pressed="false"><img src="assets/wood-cocobolo.webp" alt="" loading="lazy"><span>Cocobolo</span></button><button type="button" class="sw" data-wood="Myrtle" aria-pressed="false"><img src="assets/wood-myrtle.webp" alt="" loading="lazy"><span>Myrtle</span></button></div>
+ <h3>Color</h3><div class="grid"><button type="button" class="sw" data-color="Natural" aria-pressed="false"><img src="assets/color-natural.webp" alt="" loading="lazy"><span>Natural</span></button><button type="button" class="sw" data-color="Light Amber" aria-pressed="false"><img src="assets/color-liteamber.webp" alt="" loading="lazy"><span>Light Amber</span></button><button type="button" class="sw" data-color="Tobacco Burst" aria-pressed="false"><img src="assets/color-tobaccoburst.webp" alt="" loading="lazy"><span>Tobacco Burst</span></button><button type="button" class="sw" data-color="Honey Walnut" aria-pressed="false"><img src="assets/color-honeywalnut.webp" alt="" loading="lazy"><span>Honey Walnut</span></button><button type="button" class="sw" data-color="Deep Red" aria-pressed="false"><img src="assets/color-deepred.webp" alt="" loading="lazy"><span>Deep Red</span></button><button type="button" class="sw" data-color="Blue" aria-pressed="false"><img src="assets/color-blue.webp" alt="" loading="lazy"><span>Blue</span></button><button type="button" class="sw" data-color="Smoke" aria-pressed="false"><img src="assets/color-smoke.webp" alt="" loading="lazy"><span>Smoke</span></button><button type="button" class="sw" data-color="Black" aria-pressed="false"><img src="assets/color-black.webp" alt="" loading="lazy"><span>Black</span></button></div>
+ <div class="pick"><p id="sum" aria-live="polite">Nothing picked yet.</p><button type="button" class="btn" id="send">Send my idea</button></div>
+ <p class="more">You can also ask for left-handed builds, fretless basses, other scale lengths and tunings, custom nut widths and bridge spacing, solid colors and sunbursts, or your own pickups, controls and wiring. Other back and side woods are available by request.</p>
+</div></section>
+
+<section class="team" id="team"><div class="wrap">
+ <blockquote>“I figured that if I could learn to make one, I could probably fix mine.”</blockquote>
+ <p class="by">Joe Veillette (say “Vay-ett”), on how a broken headstock got him started.</p>
+ <div class="who">
+  <article><img src="assets/joe.webp" alt="Joe Veillette in the workshop" loading="lazy"><div><h3>Joe Veillette</h3><p>Trained in architecture. When three experts couldn’t fix the broken headstock on his first guitar, he learned guitar building from Michael Gurian.</p></div></article>
+  <article><img src="assets/jimmy.webp" alt="Jimmy Eppard holding a blue doubleneck guitar" loading="lazy"><div><h3>Jimmy Eppard</h3><p>Worked as a guitar tech at studios in the Woodstock area, and learned repair by fixing the ones he broke.</p></div></article>
+  <article class="np"><div><h3>Rowan Dedolph</h3><p>Grew up playing music in nearby Palenville, then studied at the Roberto-Venn School of Luthiery in Arizona.</p></div></article>
+ </div>
+</div></section>
+
+<section class="visit dark" id="visit"><div class="wrap">
+ <h2>Call Joe.</h2>
+ <a class="tel" href="tel:+18456796154">845-679-6154</a>
+ <dl>
+  <div><dt>Visit the shop</dt><dd>Woodstock, New York, by appointment between 10 am and 4 pm.</dd></div>
+  <div><dt>Write to us</dt><dd><a href="mailto:info@veilletteguitars.com">info@veilletteguitars.com</a></dd></div>
+  <div><dt>Try one near you</dt><dd>Selected dealers carry our instruments. Ask us who is closest.</dd></div>
+ </dl>
+ <button type="button" class="btn" data-ask="">Send a message</button>
+</div></section>
+</main>
+<footer class="dark"><div class="wrap"><span>Veillette Guitars, Woodstock, New York</span><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></div></footer>
+
+<div class="callbar dark"><a class="btn" href="tel:+18456796154">Call the shop</a><button type="button" class="btn ghost" data-ask="">Send a message</button></div>
+
+<dialog id="dlg" aria-labelledby="dt">
+ <button type="button" class="x" aria-label="Close"><svg width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2.2"><path d="m4 4 12 12M16 4 4 16"/></svg></button>
+ <form id="frm" novalidate><h2 id="dt">Tell us what you’re after</h2>
+  <label>Your name<input name="name" autocomplete="name"></label>
+  <label>Phone or email<input name="reach" autocomplete="email"></label>
+  <label>Instrument<select name="model"><option value="">Not sure yet</option><option>Merlin</option><option>Gryphon</option><option>Terz</option><option>Parlor 14″</option><option>Concert 15″</option><option>Grand 16″</option><option>Grand 16″ Baritone</option><option>Nylon-string</option><option>Swift</option><option>Shark</option><option>Lyric</option><option>Aero Electric</option><option>Aero Thinline</option><option>Paris</option><option>Singlecut</option><option>Minotaur</option><option>Archtop Bass</option><option>Flyer Bass</option><option>Acoustic Bass 17″</option><option>Acoustic Doubleneck</option><option>Electric Doubleneck</option></select></label>
+  <label>What should it do?<textarea name="msg" rows="4"></textarea></label>
+  <button class="btn" type="submit">Send to the shop</button></form>
+ <div class="done" id="done" hidden><h2>This is a preview</h2><p>Nothing was sent. On the live site, this message would go straight to the shop.</p><button type="button" class="btn" data-close>Close</button></div>
+</dialog>
+
+<script>
+(function(){
+var M=[{"n": "Merlin", "t": "Octave up, E to E", "s": 16.3, "x": "Chord shapes stay exactly where you know them, a full octave higher. The body is just 10¾″ across, with a voice that has shades of mandolin and charango.", "c": ["Unison 12-string"], "w": 62.0}, {"n": "Gryphon", "t": "High D", "s": 18.1, "x": "Tuned to D, the same as the 10th fret of a standard guitar. Our most popular acoustic, with sparkling highs and a punchy middle.", "c": ["6-string", "12-string"], "w": 68.4}, {"n": "Terz", "t": "High G or A", "s": 22, "x": "Nicknamed “Terzilla” in the shop, and shockingly loud for its size. The 12-string has unison pairs, for a thick natural chorus.", "c": ["6-string", "Unison 12-string"], "w": 82.3}, {"n": "Parlor 14″", "t": "Standard", "s": 25, "x": "The smallest standard-tuned Veillette. Quick, focused and comfortable to hold, and a natural for fingerstyle. For a bigger voice, look at the Concert 15″ and Grand 16″.", "c": ["6-string", "12-string"], "w": 93.0}, {"n": "Minotaur", "t": "Short-scale bass", "s": 30, "x": "Drawn from scratch as a short-scale bass, with nylon strings, light weight and low tension. Unusually easy to play, with a rich, deep sound.", "c": ["4-string", "High-5 (EADGC)"], "w": 110.8}, {"n": "Acoustic Bass 17″", "t": "Full-scale bass", "s": 34, "x": "A 17″ wide, 5½″ deep body gives the low notes the air they need, and the scale feels familiar to electric players. Other scales on request.", "c": ["4-string", "5-string", "Fretted or fretless"], "w": 125.0}],$=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+function press(list,b){list.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')})}
+var bars=$$('.bar');
+bars.forEach(function(b){b.addEventListener('click',function(){
+ var k=+b.dataset.m,m=M[k];press(bars,b);
+ $$('.stage img').forEach(function(i){i.classList.toggle('on',+i.dataset.g===k)});
+ $('#mn').textContent=m.n;$('#mn').style.fontStretch=m.w+'%';$('#ms').textContent=m.s+'″ scale';
+ $('#str').style.width=(m.s/48.5*100)+'%';$('#mx').textContent=m.x;
+ $('#mc').innerHTML='';m.c.forEach(function(c){var l=document.createElement('li');l.textContent=c;$('#mc').appendChild(l)});
+ $('#mask').textContent='Ask about '+(/^A/.test(m.n)?'an ':'a ')+m.n;$('#mask').dataset.ask=m.n;
+})});
+var rack=$('#rack'),tabs=$$('.tabs button');
+tabs.forEach(function(t){t.addEventListener('click',function(){press(tabs,t);$$('li',rack).forEach(function(l){l.hidden=t.dataset.w!=='all'&&l.dataset.f!==t.dataset.w});rack.scrollLeft=0})});
+$$('.move button').forEach(function(b){b.addEventListener('click',function(){rack.scrollBy({left:+b.dataset.d*Math.max(200,rack.clientWidth*.7),behavior:'smooth'})})});
+var wood='',color='';
+function sum(){var p=[];if(wood)p.push(wood+' back and sides');if(color)p.push(color.toLowerCase()+' finish');return p.join(', ')}
+function show(){var s=sum();$('#sum').textContent=s?s.charAt(0).toUpperCase()+s.slice(1)+'.':'Nothing picked yet.'}
+[['wood',function(v){wood=v}],['color',function(v){color=v}]].forEach(function(g){var L=$$('[data-'+g[0]+']');L.forEach(function(b){b.addEventListener('click',function(){
+ var off=b.getAttribute('aria-pressed')==='true';press(L,off?null:b);g[1](off?'':b.dataset[g[0]]);show()})})});
+var d=$('#dlg'),f=$('#frm'),done=$('#done');
+function open(model){f.hidden=false;done.hidden=true;f.elements.model.value=model||'';var s=sum();f.elements.msg.value=s?'I like: '+s+'.':'';d.showModal();f.elements.namedItem('name').focus()}
+
+$$('[data-ask]').forEach(function(b){b.addEventListener('click',function(){open(b.dataset.ask)})});
+$('#send').addEventListener('click',function(){open('')});
+f.addEventListener('submit',function(e){e.preventDefault();f.hidden=true;done.hidden=false;$('[data-close]').focus()});
+$('.x').addEventListener('click',function(){d.close()});$('[data-close]').addEventListener('click',function(){d.close()});
+d.addEventListener('click',function(e){if(e.target===d)d.close()});
+})();
+</script>
+</body>
+</html>

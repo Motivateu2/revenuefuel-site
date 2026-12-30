@@ -1,0 +1,8 @@
+All pictures come from the shop's own website, will-print-it.com, read Dec 30 2026. Cropped only: no retouching, no recolouring, never shown larger than the original.
+assets/logo.png            the shop's logo, https://will-print-it.com/wp-content/themes/willprintit/img/logo.png (empty edge trimmed)
+assets/checking-sheet.jpg  crop of https://will-print-it.com/wp-content/uploads/2013/12/slide1.jpg (face and maker's name cropped out)
+assets/press.jpg           crop of the same slide1.jpg (maker's name cropped out)
+assets/cutter.jpg          crop of https://will-print-it.com/wp-content/uploads/2014/03/slide3.jpg (maker's name cropped out)
+assets/og.jpg              drawn for this preview
+All other artwork (proof sheet, service drawings) is drawn in code for this preview. No stock photos.
+Fonts: Anybody, Libre Franklin, Kalam (Google Fonts, open licence).

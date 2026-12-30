@@ -1,0 +1,11 @@
+Brown Mountain Art & Antique Restoration preview: image credits
+
+Every photo is the studio's own, from https://www.brownmountainrestoration.com/ (saved Dec 30 2026). No stock images.
+half-cleaned.jpg: painting.html (halfClean.jpg, "Half cleaned fire damaged painting"), cropped to the canvas.
+icon-before.jpg, icon-after.jpg: guilded.html (porcelainBefore.jpg, porcelainAfter.jpg, "Filling and gilding loss on Russian Icon"). Both cropped; the after picture was also scaled and straightened so the two line up. No retouching, sharpening or color change.
+portrait-before/after.jpg: painting.html. mirror-before/after.jpg: guilded.html (mirrorBefore.jpg, mirrorAfter.jpg). spaniel-before/after.jpg: porcelain.html. goblet-before/after.jpg: GlassCrystal.html. Shown whole, re-saved only.
+hands-mirror.jpg: guilded.html ("Cleaning a large ornate gold leaf mirror"). hands-panel.jpg: about.html. hands-mask.jpg: other.html ("African Mask"). Cropped so no face shows.
+studio.jpg: home page (hm_pic.jpg).
+og.jpg: made from half-cleaned.jpg.
+The mountain mark is redrawn from the hill shape in the studio's logo.
+Fonts: Ysabeau, Hanken Grotesk (Google Fonts, OFL).

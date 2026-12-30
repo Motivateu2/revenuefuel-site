@@ -1,0 +1,7 @@
+All photos come from the shop's own home page, deepthoughtsjp.com (pictures kept on i.imgur.com). No stock images.
+crates.jpg   https://i.imgur.com/LYgXBS3.jpg (cropped at the bottom, top and left, the left to take out a band T-shirt; enlarged about 2.1x)
+shelves.jpg  https://i.imgur.com/zlTD7Ix.jpg (cropped at the top, enlarged 1.8x)
+disc.jpg     https://i.imgur.com/Q1j8sYK.jpg (the page's own background picture, shown as a picture disc)
+og.jpg       rendered from the pictures above
+Name lettering, crate, sleeves and spines are drawn for this page. No album art.
+Fonts: Bagel Fat One, Hanken Grotesk, Permanent Marker (Google Fonts, open licences)

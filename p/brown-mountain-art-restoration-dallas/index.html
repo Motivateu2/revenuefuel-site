@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brown Mountain Art &amp; Antique Restoration · Dallas, TX</title>
+<meta name="description" content="Brown Mountain restores paintings, porcelain, gilded frames, glass and other art objects in Dallas, Texas.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Brown Mountain Art &amp; Antique Restoration · Art restoration · Dallas, TX">
+<meta property="og:description" content="Brown Mountain restores paintings, porcelain, gilded frames, glass and other art objects in Dallas, Texas.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/brown-mountain-art-restoration-dallas/">
+<meta property="og:image" content="https://revenuefuel.ai/p/brown-mountain-art-restoration-dallas/assets/og.jpg">
+<meta name="theme-color" content="#20221E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Ysabeau:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--wall:#E9EAE5;--smoke:#BBB6A5;--ink:#20221E;--soft:#4C4F47;--ox:#6F2B1F;--ox2:#592117;--room:#25362F;--pale:#D9E0D8;--card:#FBFBF8;--gilt:#C79A4B;--edge:#C9CBC3;
+--disp:Ysabeau,"Gill Sans",Optima,sans-serif;--body:"Hanken Grotesk",system-ui,-apple-system,sans-serif;--hang:0 1px 1px rgba(20,22,18,.35),0 14px 26px -10px rgba(20,22,18,.45)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-bottom:96px;-webkit-text-size-adjust:100%}
+body{font:400 17px/1.6 var(--body);color:var(--ink);background:var(--wall);padding-bottom:74px}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--disp);font-weight:600;line-height:1.08;text-wrap:balance;letter-spacing:-.005em}
+h2{font-size:clamp(34px,8.6vw,50px)}
+h3{font-size:27px}
+p{text-wrap:pretty}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 20px}
+:focus-visible{outline:3px solid var(--gilt);outline-offset:3px}
+.ribbon{background:var(--ink);color:#E5E6E0;font-size:12.5px;line-height:1.5;text-align:center;padding:8px 14px;text-wrap:balance}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:13px 26px;font:600 17px/1.2 var(--body);text-decoration:none;border:1.5px solid var(--ox);border-radius:3px;background:var(--ox);color:#fff;cursor:pointer;text-align:center}
+.btn:hover{background:var(--ox2);border-color:var(--ox2)}
+.btn.line{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.line:hover{background:var(--ink);color:#fff}
+
+/* the wall, half cleaned like the picture on it */
+.hero{position:relative;isolation:isolate;overflow:hidden;padding-bottom:56px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:18px;padding-bottom:18px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font:700 21px/1.05 var(--disp)}
+.brand svg{width:44px;height:30px;flex:none}
+.brand span span{display:block;font-weight:600;font-size:16px;margin-top:3px}
+.top nav{display:none}
+.hero h1{font-size:clamp(39px,10.6vw,66px);max-width:11.5em}
+.hgrid{display:grid;gap:22px;padding-top:12px}
+.canvas{position:relative}
+.canvas::before{content:"";position:absolute;z-index:-1;right:52%;width:200vw;top:-1400px;bottom:-1400px;background:linear-gradient(90deg,var(--smoke) calc(100% - 26px),rgba(187,182,165,0))}
+.canvas img{width:100%;box-shadow:var(--hang)}
+.halves{display:grid;grid-template-columns:48% 52%;font-size:15px;font-weight:600;padding-top:14px}
+.halves span+span{padding-left:14px}
+.canvas small{display:block;font-size:15px;line-height:1.5;margin-top:4px}
+.lead{font-size:19px;line-height:1.5;max-width:27em}
+.cta{display:grid;gap:12px;margin-top:20px}
+
+/* the slide */
+.room{background:radial-gradient(90% 70% at 50% 0,#3A5046 0,var(--room) 70%);color:#F0F2ED;padding:68px 0 72px}
+.rgrid{display:grid;gap:34px;justify-items:center}
+.rtext p{color:var(--pale);margin-top:14px;max-width:32em}
+.hung{width:264px}
+.slide{position:relative;width:264px;height:288px;box-shadow:0 0 0 9px #17201C,0 30px 40px -12px rgba(0,0,0,.6);background:#17201C;cursor:ew-resize;touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.slide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.slide .b{clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.bar{position:absolute;top:0;bottom:0;left:var(--p);width:2px;margin-left:-1px;background:#fff;pointer-events:none}
+.bar i{position:absolute;top:84%;left:50%;width:40px;height:40px;margin:-20px;border-radius:50%;background:#fff;color:var(--room);display:grid;place-items:center;box-shadow:0 2px 8px rgba(0,0,0,.45)}
+.slide input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;pointer-events:none}
+.slide:focus-within{outline:3px solid var(--gilt);outline-offset:13px}
+.ends{display:flex;justify-content:space-between;gap:12px;margin-top:24px}
+.ends button{font:600 15px/1 var(--body);color:#F0F2ED;background:transparent;border:1px solid #7F9187;border-radius:3px;min-height:44px;padding:0 18px;cursor:pointer}
+.ends button:hover{background:#F0F2ED;color:var(--room)}
+.label{background:var(--card);color:var(--ink);padding:16px 18px;font-size:15px;line-height:1.5;box-shadow:0 1px 2px rgba(20,22,18,.35)}
+.label b{display:block;font:700 20px/1.2 var(--disp);margin-bottom:4px}
+.room .label{max-width:330px;margin-top:24px}
+
+/* the hang */
+.hang{padding:72px 0 28px}
+.hang .intro{max-width:36em;margin-top:14px}
+.works{display:grid;gap:58px;margin-top:46px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:end;max-width:448px}
+.pair figure{margin:0}
+.pair img{width:100%;box-shadow:var(--hang)}
+.pair figcaption{font-size:14px;font-weight:600;color:var(--soft);margin-top:12px}
+.work h3{margin:16px 0 8px}
+.work p,.work li{max-width:33em}
+.work ul{list-style:none;margin-top:10px;display:grid;gap:8px}
+.work li b{font-weight:700}
+
+.hands{padding:44px 0 72px}
+.trio{display:grid;gap:34px;margin:34px 0 34px}
+.trio img{width:100%;box-shadow:var(--hang)}
+.trio figcaption{font-size:15px;color:var(--soft);margin-top:14px}
+.hands p{max-width:38em}
+.hands p+p{margin-top:12px}
+
+/* write the label */
+.write{background:var(--smoke);padding:68px 0 72px}
+.write .intro{max-width:34em;margin-top:12px}
+.wgrid{display:grid;gap:32px;margin-top:30px}
+fieldset{border:0;min-width:0}
+legend{font-weight:700;margin-bottom:12px;padding:0}
+fieldset+fieldset,.detail{margin-top:26px}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chips label{position:relative;cursor:pointer}
+.chips input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.chips span{display:flex;align-items:center;min-height:46px;padding:9px 16px;border:1.5px solid #6A6758;border-radius:3px;font-size:16px;line-height:1.25;font-weight:500}
+.chips input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff}
+.chips input:focus-visible+span{outline:3px solid var(--ox);outline-offset:2px}
+.detail label{display:block;font-weight:700;margin-bottom:10px}
+input.t,textarea.t{width:100%;font:400 17px/1.4 var(--body);color:var(--ink);background:var(--card);border:1.5px solid #6A6758;border-radius:3px;padding:12px 14px}
+.placard{align-self:start;background:var(--card);padding:28px 24px 24px;box-shadow:var(--hang)}
+.placard h3{font-size:30px;overflow-wrap:anywhere}
+.placard output{display:block;font-size:19px;line-height:1.5;margin:14px 0 22px;overflow-wrap:anywhere}
+.placard small{display:block;font-size:14.5px;line-height:1.5;color:var(--soft);margin-top:14px}
+.placard .cta{margin-top:0}
+
+.plain{padding:72px 0}
+.plain dl{display:grid;gap:28px;margin-top:34px}
+.plain dt{font:600 24px/1.2 var(--disp);margin-bottom:6px;text-wrap:balance}
+.plain dd{max-width:32em}
+
+.visit{background:var(--card);padding:68px 0 72px}
+.vgrid{display:grid;gap:34px}
+.visit figure img{width:100%;box-shadow:var(--hang)}
+.visit p{margin-top:14px;max-width:33em}
+.facts{margin:26px 0 26px;display:grid;gap:16px}
+.facts dt{font-size:15px;font-weight:600;color:var(--soft)}
+.facts dd{font-size:18px;overflow-wrap:anywhere}
+.facts .big{font:600 34px/1.15 var(--disp);font-variant-numeric:lining-nums}
+.facts a{text-underline-offset:4px;text-decoration-thickness:1px}
+.facts .big a{text-decoration:none}
+
+footer{background:var(--ink);color:#D5D7D0;padding:30px 0;font-size:15px}
+footer .wrap{display:grid;gap:8px}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1.5fr 1fr;gap:10px;background:var(--card);border-top:1px solid var(--edge);padding:9px 14px calc(9px + env(safe-area-inset-bottom))}
+.dock .btn{min-height:48px;padding:8px 10px;font-size:16px}
+
+dialog.ask{margin:auto;border:0;padding:0;width:min(480px,calc(100vw - 24px));max-height:calc(100vh - 24px);overflow:auto;background:var(--card);color:var(--ink);box-shadow:0 30px 70px rgba(0,0,0,.45)}
+dialog.ask::backdrop{background:rgba(32,34,30,.72)}
+.ask form,.sent{padding:28px 22px 24px}
+.ask h2{font-size:32px;margin:0 44px 8px 0}
+.ask .f{display:block;margin-top:16px;font-weight:600;font-size:16px}
+.ask .f .t{margin-top:6px}
+.ask textarea{min-height:104px;resize:vertical}
+.ask .btn{width:100%;margin-top:18px}
+.ask .x{position:absolute;top:12px;right:12px;width:44px;height:44px;border:0;background:none;font-size:28px;line-height:1;cursor:pointer;color:var(--ink)}
+[hidden]{display:none!important}
+
+@media(min-width:620px){
+ .cta{display:flex;flex-wrap:wrap}
+ .trio{grid-template-columns:repeat(3,1fr);gap:28px;align-items:center}
+}
+@media(min-width:900px){
+ body{padding-bottom:0}
+ .dock{display:none}
+ .wrap{padding:0 32px}
+ .top{padding-top:26px;padding-bottom:26px}
+ .top nav{display:flex;align-items:center;gap:28px;font-weight:600;font-size:16px}
+ .top nav a{text-decoration:none}
+ .top nav a:hover{text-decoration:underline;text-underline-offset:6px}
+ .brand{font-size:24px}.brand span span{font-size:18px}
+ .hero{padding-bottom:96px}
+ .hgrid{grid-template-columns:1fr 520px;grid-template-rows:auto 1fr;column-gap:64px;row-gap:22px;padding-top:34px}
+ .canvas{grid-column:2;grid-row:1/3}
+ .hgrid h1{align-self:end;padding-top:40px}
+ .room{padding:96px 0}
+ .rgrid{grid-template-columns:1fr 300px 1fr;gap:64px;align-items:center;justify-items:start}
+ .room .label{margin:0;align-self:end;max-width:270px}
+ .hang{padding:104px 0 44px}
+ .works{grid-template-columns:1fr 1fr;gap:76px 88px;margin-top:60px}
+ .pair{min-height:290px;gap:20px}
+ .hands{padding:56px 0 100px}
+ .trio{gap:44px;margin:44px 0 40px}
+ .write,.plain,.visit{padding:96px 0}
+ .wgrid{grid-template-columns:1fr 420px;gap:72px}
+ .plain dl{grid-template-columns:1fr 1fr;gap:40px 88px}
+ .vgrid{grid-template-columns:549px 1fr;gap:72px;align-items:center}
+ footer .wrap{display:flex;justify-content:space-between}
+}
+@media(min-width:900px) and (max-width:1100px){.hgrid{grid-template-columns:1fr 440px;column-gap:44px}.vgrid{grid-template-columns:1fr 1fr}.wgrid{grid-template-columns:1fr 360px;gap:44px}.rgrid{gap:36px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<script src="/rf-track.js" defer></script>
+<script src="/rf-interest.js" defer></script>
+</head>
+<body>
+<div class="ribbon">Free preview built for Brown Mountain Art &amp; Antique Restoration by Revenue Fuel · Not live yet</div>
+
+<div class="hero">
+ <header class="wrap top">
+  <a class="brand" href="#top" id="top"><svg viewBox="0 0 88 60" aria-hidden="true"><path d="M0 60 10 45l12-6 14-18 8-4 6 1 14-14 6-4 6 6 6 26 6 28z" fill="#A9743F"/></svg><span>Brown Mountain<span>Art &amp; Antique Restoration</span></span></a>
+  <nav aria-label="Main"><a href="#restores">What we restore</a><a href="#label">Describe your piece</a><a href="#studio">The studio</a><a href="tel:+12148243205">214-824-3205</a></nav>
+ </header>
+ <main class="wrap hgrid">
+  <h1>Half of this painting has been cleaned.</h1>
+  <figure class="canvas">
+   <img src="assets/half-cleaned.jpg" width="486" height="406" alt="A painting of a white farmhouse and windmill. The left half is dark and dull; the right half has been cleaned and the sky and grass are bright.">
+   <figcaption><div class="halves"><span>Not yet cleaned</span><span>Cleaned</span></div><small>A fire-damaged painting, photographed partway through.</small></figcaption>
+  </figure>
+  <div>
+   <p class="lead">Brown Mountain restores paintings, porcelain, gilded frames, glass and other art objects in Dallas.</p>
+   <div class="cta"><a class="btn" href="tel:+12148243205">Call 214-824-3205</a><button class="btn line" type="button" data-ask>Ask about a piece</button></div>
+  </div>
+ </main>
+</div>
+
+<section class="room" aria-labelledby="h-room">
+ <div class="wrap rgrid">
+  <div class="rtext"><h2 id="h-room">Slide from before to after</h2><p>Drag across the icon, or use the two buttons, to move between the photographs.</p></div>
+  <div class="hung">
+   <div class="slide" id="slide" style="--p:62%">
+    <img src="assets/icon-after.jpg" width="208" height="227" alt="After: the same part of the icon with the missing areas filled and painted.">
+    <img class="b" src="assets/icon-before.jpg" width="208" height="227" alt="Before: a painted icon with bare white patches where paint is missing from the palm tree and the hillside.">
+    <div class="bar"><i><svg width="22" height="14" viewBox="0 0 22 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 1 1 7l6 6M15 1l6 6-6 6"/></svg></i></div>
+    <input type="range" id="range" min="0" max="100" value="62" aria-label="How much of the before photograph is showing">
+   </div>
+   <div class="ends"><button type="button" data-to="100">Before</button><button type="button" data-to="0">After</button></div>
+  </div>
+  <p class="label"><b>Russian icon</b>Filling and gilding loss. Both photographs are the studio’s own. They were cropped and straightened to line up; the color is untouched.</p>
+ </div>
+</section>
+
+<section class="hang" id="restores" aria-labelledby="h-hang">
+ <div class="wrap">
+  <h2 id="h-hang">What the studio restores</h2>
+  <p class="intro">Each pair shows one piece, before and after its time at Brown Mountain.</p>
+  <div class="works">
+   <article class="work">
+    <div class="pair"><figure><img src="assets/portrait-before.jpg" width="175" height="234" loading="lazy" alt="An old portrait of a woman in a lace cap, with a long tear across the face and down one side."><figcaption>Before</figcaption></figure><figure><img src="assets/portrait-after.jpg" width="175" height="206" loading="lazy" alt="The same portrait repaired and back in its gilded frame."><figcaption>After</figcaption></figure></div>
+    <h3>Paintings</h3>
+    <p>Tears and holes are repaired, and loose or flaking paint is secured. Varnish, nicotine, soot and surface grime can be removed. Canvases can be lined or relined with linen on a hot vacuum table.</p>
+   </article>
+   <article class="work">
+    <div class="pair"><figure><img src="assets/mirror-before.jpg" width="162" height="216" loading="lazy" alt="A large gilded mirror frame lying on its side, with its leaf garlands broken loose."><figcaption>Before</figcaption></figure><figure><img src="assets/mirror-after.jpg" width="162" height="216" loading="lazy" alt="The same gilded mirror standing upright, with its garlands and carved top in place."><figcaption>After</figcaption></figure></div>
+    <h3>Gilded frames, mirrors and furniture</h3>
+    <p>Loose and broken areas are secured and missing pieces are made. Then the work is filled, sanded and oil gilded to match the existing finish. Complete and partial repairs are both available.</p>
+   </article>
+   <article class="work">
+    <div class="pair"><figure><img src="assets/spaniel-before.jpg" width="216" height="141" loading="lazy" alt="A white ceramic spaniel broken into large pieces and small chips."><figcaption>Before</figcaption></figure><figure><img src="assets/spaniel-after.jpg" width="216" height="141" loading="lazy" alt="The white ceramic spaniel back in one piece."><figcaption>After</figcaption></figure></div>
+    <h3>Porcelain, ceramics and pottery</h3>
+    <p>Including Pre-Columbian and Native American pottery. You can choose how far the repair goes:</p>
+    <ul><li><b>Complete.</b> Missing pieces made, cracks filled and leveled, then airbrushed and glazed to match.</li><li><b>Partial.</b> The same filling, painted by hand. The repair is slightly visible.</li><li><b>Glue only.</b> The piece is joined, and any missing parts and cracks are left as they are.</li></ul>
+   </article>
+   <article class="work">
+    <div class="pair"><figure><img src="assets/goblet-before.jpg" width="216" height="244" loading="lazy" alt="A blue and gold glass goblet in pieces, with its handles, stem and foot broken off."><figcaption>Before</figcaption></figure><figure><img src="assets/goblet-after.jpg" width="216" height="244" loading="lazy" alt="The blue and gold glass goblet reassembled, with two bird-shaped handles."><figcaption>After</figcaption></figure></div>
+    <h3>Glass and crystal</h3>
+    <p>Broken pieces are reconstructed and missing ones are made. The studio doesn’t grind or cut down the edges of cups and glasses, and repairs to glass stay visible.</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="hands" aria-labelledby="h-hands">
+ <div class="wrap">
+  <h2 id="h-hands">The work is done by hand</h2>
+  <div class="trio">
+   <figure><img src="assets/hands-mirror.jpg" width="470" height="208" loading="lazy" alt="A hand holding a cotton swab beside a large, ornate gilded mirror."><figcaption>Cleaning a large gold leaf mirror</figcaption></figure>
+   <figure><img src="assets/hands-panel.jpg" width="375" height="178" loading="lazy" alt="Hands with fine brushes working on a dark decorated panel."><figcaption>Fine brushwork on a decorated panel</figcaption></figure>
+   <figure><img src="assets/hands-mask.jpg" width="420" height="334" loading="lazy" alt="Hands brushing a dark mask trimmed with shells and feathers."><figcaption>Brushing an African mask</figcaption></figure>
+  </div>
+  <p>The studio also works on painted furniture and other wood objects, papier-mâché, stone, and large-scale art and public works.</p>
+  <p>If you don’t see your piece here, ask. It may be something they can conserve as well.</p>
+ </div>
+</section>
+
+<section class="write" id="label" aria-labelledby="h-write">
+ <div class="wrap">
+  <h2 id="h-write">Write a label for your piece</h2>
+  <p class="intro">A few taps give you a clear note to read out when you call.</p>
+  <div class="wgrid">
+   <form id="maker" onsubmit="return false">
+    <fieldset><legend>What is it?</legend><div class="chips" id="kinds"></div></fieldset>
+    <fieldset><legend>What has happened to it?</legend><div class="chips" id="harms"></div></fieldset>
+    <div class="detail"><label for="extra">Anything to add? (optional)</label><input class="t" id="extra" maxlength="120" autocomplete="off"></div>
+   </form>
+   <div class="placard">
+    <h3 id="pk">Painting</h3>
+    <output id="note" for="maker"></output>
+    <div class="cta"><a class="btn" href="tel:+12148243205">Call 214-824-3205</a><button class="btn line" type="button" data-ask="note">Use this in a message</button></div>
+    <small>This label stays on your screen. Nothing is sent, and it isn’t an estimate.</small>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="plain" aria-labelledby="h-plain">
+ <div class="wrap">
+  <h2 id="h-plain">Good to know first</h2>
+  <dl>
+   <div><dt>Repaired porcelain is for display</dt><dd>Repairs are strictly decorative. A mended piece shouldn’t hold water, food or potpourri.</dd></div>
+   <div><dt>Gold on porcelain may vary slightly</dt><dd>Restored porcelain isn’t fired again, so the gold may not be an exact match.</dd></div>
+   <div><dt>Shipping has limits</dt><dd>The studio prefers not to ship very large or valuable pieces. It will work with other shipping or delivery companies.</dd></div>
+   <div><dt>Who brings work here</dt><dd>The studio works for the general public as well as collectors, antique dealers, designers and galleries.</dd></div>
+  </dl>
+ </div>
+</section>
+
+<section class="visit" id="studio" aria-labelledby="h-visit">
+ <div class="wrap vgrid">
+  <figure><img src="assets/studio.jpg" width="549" height="426" loading="lazy" alt="The studio: a bright room with a wood floor, gilded frames and paintings leaning on the walls, and long worktables."></figure>
+  <div>
+   <h2 id="h-visit">The studio</h2>
+   <p>Brown Mountain is in East Dallas, in the Knox-Henderson corridor. Call before you come, so they know to expect you and your piece.</p>
+   <dl class="facts">
+    <div><dt>Phone</dt><dd class="big"><a href="tel:+12148243205">214-824-3205</a></dd></div>
+    <div><dt>Email</dt><dd><a href="mailto:brownmountain@swbell.net">brownmountain@swbell.net</a></dd></div>
+    <div><dt>Hours</dt><dd>Please call for current hours.</dd></div>
+   </dl>
+   <div class="cta"><button class="btn" type="button" data-ask>Ask about a piece</button></div>
+  </div>
+ </div>
+</section>
+
+<footer><div class="wrap"><span>Brown Mountain Art &amp; Antique Restoration, Dallas, Texas</span><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></div></footer>
+<div class="dock"><a class="btn" href="tel:+12148243205">Call the studio</a><button class="btn line" type="button" data-ask>Ask</button></div>
+
+<dialog class="ask" id="ask" aria-labelledby="h-ask">
+ <button class="x" type="button" data-close aria-label="Close">×</button>
+ <form id="askform" novalidate>
+  <h2 id="h-ask">Ask about a piece</h2>
+  <label class="f">Your name<input class="t" name="n" autocomplete="name"></label>
+  <label class="f">Phone or email<input class="t" name="c" autocomplete="off"></label>
+  <label class="f">About the piece<textarea class="t" name="m" id="msg"></textarea></label>
+  <button class="btn" type="submit">Send</button>
+ </form>
+ <div class="sent" id="sent" hidden tabindex="-1">
+  <h2>This is a preview</h2>
+  <p>Nothing was sent. On the finished site, this note would go to the studio. For now, please call 214-824-3205.</p>
+  <button class="btn" type="button" data-close>Close</button>
+ </div>
+</dialog>
+
+<script>
+(function(){
+ var $=function(i){return document.getElementById(i)};
+ // slide
+ var s=$('slide'),r=$('range');
+ function show(){s.style.setProperty('--p',r.value+'%');r.setAttribute('aria-valuetext',r.value+' percent before, '+(100-r.value)+' percent after')}
+ r.addEventListener('input',show);show();
+ var drag=false;
+ function at(e){var q=s.getBoundingClientRect();r.value=Math.round((e.clientX-q.left)/q.width*100);show()}
+ s.addEventListener('pointerdown',function(e){if(e.button)return;drag=true;s.setPointerCapture(e.pointerId);if(e.pointerType==='mouse')at(e)});
+ s.addEventListener('pointermove',function(e){if(drag)at(e)});
+ ['pointerup','pointercancel'].forEach(function(n){s.addEventListener(n,function(){drag=false})});
+ s.addEventListener('click',function(e){if(e.target!==r)at(e)});
+ s.addEventListener('dragstart',function(e){e.preventDefault()});
+ document.querySelectorAll('[data-to]').forEach(function(b){b.addEventListener('click',function(){r.value=b.dataset.to;show()})});
+ // label
+ var K=[
+  ['Painting','a painting',[['A tear or hole','a tear or hole'],['Loose or flaking paint','loose or flaking paint'],['Old varnish','old varnish'],['Smoke or soot','smoke or soot'],['Nicotine','nicotine'],['Surface grime','surface grime']]],
+  ['Porcelain or pottery','a piece of porcelain or pottery',[['Cracks','cracks'],['Broken apart','breaks'],['Missing pieces','missing pieces']]],
+  ['Gilded frame or mirror','a gilded frame or mirror',[['Loose areas','loose areas'],['Broken areas','broken areas'],['Missing pieces','missing pieces']]],
+  ['Glass or crystal','a piece of glass or crystal',[['Broken apart','breaks'],['Missing pieces','missing pieces']]],
+  ['Something else','an art object',[['Broken areas','broken areas'],['Missing pieces','missing pieces'],['Surface dirt','surface dirt']]]];
+ function chip(type,name,val,text,on){var l=document.createElement('label'),i=document.createElement('input'),t=document.createElement('span');i.type=type;i.name=name;i.value=val;i.checked=!!on;t.textContent=text;l.append(i,t);return l}
+ K.forEach(function(k,i){$('kinds').append(chip('radio','kind',i,k[0],i===0))});
+ function harms(){var k=K[+$('maker').elements.kind.value];$('harms').replaceChildren.apply($('harms'),k[2].map(function(h,i){return chip('checkbox','harm',i,h[0],false)}))}
+ function note(){
+  var k=K[+$('maker').elements.kind.value],h=[].slice.call(document.querySelectorAll('[name=harm]:checked')).map(function(c){return k[2][+c.value][1]}),x=$('extra').value.trim();
+  var list=h.length<2?h.join(''):h.length===2?h.join(' and '):h.slice(0,-1).join(', ')+' and '+h[h.length-1];
+  if(x&&!/[.!?]$/.test(x))x+='.';
+  $('pk').textContent=k[0];
+  $('note').textContent='I have '+k[1]+(list?' with '+list:'')+'. '+(x?x+' ':'')+'Is this something you could look at?';
+ }
+ $('maker').addEventListener('change',function(e){if(e.target.name==='kind')harms();note()});
+ $('extra').addEventListener('input',note);harms();note();
+ // dialog
+ var d=$('ask'),f=$('askform'),done=$('sent');
+ document.querySelectorAll('[data-ask]').forEach(function(b){b.addEventListener('click',function(){f.hidden=false;done.hidden=true;if(b.dataset.ask==='note')$('msg').value=$('note').textContent;d.setAttribute('aria-labelledby','h-ask');d.showModal()})});
+ d.querySelectorAll('[data-close]').forEach(function(b){b.addEventListener('click',function(){d.close()})});
+ d.addEventListener('click',function(e){if(e.target===d)d.close()});
+ f.addEventListener('submit',function(e){e.preventDefault();f.hidden=true;done.hidden=false;done.focus()});
+})();
+</script>
+</body>
+</html>

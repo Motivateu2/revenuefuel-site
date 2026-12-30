@@ -1,0 +1,6 @@
+All photos and the logo are from https://www.fredstrainshop.com/ (their own custom cars and shop front). No stock.
+car-7626.jpg = custom76box.jpg; car-2025.jpg = 2025xmas.jpg; car-2024.jpg = 2024xmas1aa.jpg; car-2023.jpg = xmascar2023AAA.jpg
+car-2022.jpg = customchristmascar3.jpg; car-2021.jpg = customchristmascar2.jpg (top cropped); logo.png = logo.jpg
+og.jpg = made from car-7626.jpg. Magnifier and waybill are drawn in code.
+Fonts: Saira Stencil One, Archivo, Courier Prime (Google Fonts, open licence).
+shop.jpg = storenew2026AAA.jpg

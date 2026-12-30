@@ -1,0 +1,9 @@
+All photos are from http://www.juliascustomwindows.com (cropped or made smaller only, no retouching). No stock photos.
+dining-room.jpg     /wp-content/uploads/2020/05/IMG_4858.jpg
+bedroom-panels.jpg  /wp-content/gallery/bedroom-photos/IMG_7515.JPG, sides cropped (removes a door edge and a ceiling light)
+breakfast-room.jpg  /wp-content/gallery/kitchen-photos/IMG_7211-4.JPG, edges cropped
+sitting-room.jpg    /wp-content/gallery/living-room-photos/IMG_5409.jpg, right side cropped (removes a framed photo)
+kitchen.jpg         /wp-content/gallery/kitchen-photos/IMG_4494.JPG, left side cropped (removes a branded refrigerator)
+bathroom.jpg        /wp-content/uploads/2022/10/image0.jpeg, bottom cropped
+og.jpg              dining-room.jpg beside the business name
+Window sketch and mouldings drawn for this preview. Fonts: Quattrocento, Commissioner (Google Fonts, OFL).

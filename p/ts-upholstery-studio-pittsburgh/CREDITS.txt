@@ -1,0 +1,10 @@
+All photos: T's Upholstery Studio's own site, http://tsupholsterystudio.com/ (read Dec 30 2026). Cropped only, shown at or below their true size.
+assets/storefront.jpg  images/storefront.jpg (About page), 12 px cut off the left edge
+assets/chair.jpg       images/furniture-sidebar2.jpg (Upholstery page)
+assets/pillows.jpg     images/custom-sidebar1.jpg (Custom Sewing page)
+assets/swag.jpg        images/windows-sidebar2.jpg (Window Treatments page), top 42 px cut
+assets/fabrics.jpg     images/fabric-sidebar3.jpg (Services page)
+assets/tassels.jpg     images/windows-sidebar.jpg (Privacy page sidebar)
+assets/og.jpg          picture of this preview's own first screen
+Fabric bolts, patterns, chair, sofa and bench: drawn for this page. They are ideas, not the shop's stock.
+No stock photos. Fonts: Overlock, Instrument Sans (Google Fonts).

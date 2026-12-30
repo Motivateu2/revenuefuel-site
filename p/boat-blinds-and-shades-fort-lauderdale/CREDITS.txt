@@ -1,0 +1,17 @@
+All photos and the logo are from the business's own website. No stock photos.
+The cabin window sketch and window shapes are drawn in code.
+Fonts: Archivo, Hanken Grotesk (Google Fonts).
+
+hero.jpg, og.jpg: https://myboatblindsandshades.com/wp-content/uploads/2013/09/Roman-Shades-up-Trinity.png
+honeycomb.jpg: https://myboatblindsandshades.com/wp-content/uploads/2015/01/Ocean-Alexander-Honeycomb-large-trap-TAZ.jpg
+roman.jpg: https://myboatblindsandshades.com/wp-content/uploads/2011/06/IMG_11141.jpg
+roller.jpg: https://myboatblindsandshades.com/wp-content/uploads/2018/02/Roller-Shade-Translucent-Main-Salon-ALBULA.jpeg
+sheer-open.jpg: https://myboatblindsandshades.com/wp-content/uploads/2018/10/Sheer-Horizontal-Down-Open-LOON-Capt-Cabin.jpg
+sheer-closed.jpg: https://myboatblindsandshades.com/wp-content/uploads/2018/10/Sheer-Horizontal-Down-Closed-LOON-Capt.-Cabin.jpg
+wood.jpg: https://myboatblindsandshades.com/wp-content/uploads/2011/09/IMG_0759.jpg (people at the right edge cropped out)
+windshield.jpg: https://myboatblindsandshades.com/wp-content/uploads/2012/10/Endurance-68-Windshield.png (flag at the right edge cropped out)
+porthole.jpg: https://myboatblindsandshades.com/wp-content/uploads/2015/04/Port-Hole-Cover-Shower-opaque.jpg
+hatch.jpg: https://myboatblindsandshades.com/wp-content/uploads/2014/01/Hatch-shade-blackout-cellular.png
+door.jpg: https://myboatblindsandshades.com/wp-content/uploads/2011/05/IMG_0584.jpg
+custom.jpg: https://myboatblindsandshades.com/wp-content/uploads/2018/05/Honeycomb-Translucent-closed-Custom-Radius-BELLA-NAVE.jpg
+logo.png: https://myboatblindsandshades.com/wp-content/uploads/2014/02/cropped-Header-Website.jpg (logo half only)

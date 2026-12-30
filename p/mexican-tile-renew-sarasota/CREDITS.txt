@@ -1,0 +1,8 @@
+All photos are Mexican Tile Renew's own, from https://www.mexicantilerenew.com/ (Dec 30 2026). Each one carries their own "before / after Mexican (Mex) Tile Renew" stamp. Cropped and resized only.
+kitchen-before.jpg, kitchen-after.jpg: the two halves of assets/images/Mexican_Tile_Renew_2018_..._12.18854224.png, cropped clear of the stamp and the card logos
+patio-before.jpg, patio-after.jpg: the two halves of assets/images/MEXICAN_TILE_RENEW_SARASOTA_FL_7.182180530.jpg, cropped clear of the stamp and the card logos
+galley-before.jpg, galley-after.jpg: the two halves of assets/images/1A.31284157.jpg, cropped above the stamp
+vinegar.jpg: assets/images/mex_tile.31284513.jpg, whole, stamp kept (a sliver of another picture at the right edge cropped off)
+og.jpg: made from kitchen-before.jpg and kitchen-after.jpg
+Clay floor sketches: drawn in code for this page and labelled as a sketch. No stock photos.
+Fonts: Gabarito, Instrument Sans (Google Fonts, OFL)

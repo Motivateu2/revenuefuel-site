@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amano Prints · Screen printing and embroidery in Honolulu</title>
+<meta name="description" content="Amano Prints does custom screen printing and embroidery in Honolulu, Hawaii.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Amano Prints · Screen printing and embroidery · Honolulu, HI">
+<meta property="og:description" content="Custom screen printing and embroidery in Honolulu, with in-house design for both.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/amano-prints-honolulu/">
+<meta property="og:image" content="https://revenuefuel.ai/p/amano-prints-honolulu/assets/og.jpg">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@600;800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--peri:#aebaf3;--amber:#ffb940;--blue:#17324a;--red:#d8492b;--tint:#eef0fc;--white:#fff;--soft:#41586c;--line:#c9d0ea}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--white);color:var(--blue);font:400 17px/1.55 "Instrument Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:Gabarito,system-ui,sans-serif;font-weight:800;line-height:1.02;letter-spacing:-.015em;margin:0;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+a{color:inherit}
+img,canvas,svg{display:block}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;box-shadow:0 0 0 3px #fff}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.ribbon{background:var(--blue);color:#fff;text-align:center;font-size:13px;line-height:1.4;padding:8px 14px;text-wrap:balance}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 22px;border:2px solid var(--blue);background:var(--blue);color:#fff;font:700 17px/1.2 "Instrument Sans",sans-serif;text-decoration:none;cursor:pointer;border-radius:6px}
+.btn:hover{background:#0d2234}
+.btn.alt{background:transparent;color:var(--blue)}
+.btn.alt:hover{background:#fff}
+
+header .wrap{display:flex;align-items:center;gap:14px;padding-block:10px}
+header img{width:60px;height:auto}
+header .who{font:600 17px/1.2 Gabarito,sans-serif;margin-right:auto}
+header .who span{display:block;font:500 13.5px/1.3 "Instrument Sans",sans-serif;color:var(--soft)}
+header nav{display:flex;gap:26px;font-weight:600;font-size:16px}
+header nav a{text-decoration:none;padding:10px 0}
+header nav a:hover{text-decoration:underline;text-underline-offset:5px}
+header .tel{margin-left:14px;font-weight:700;text-decoration:none;white-space:nowrap;padding:12px 0}
+
+/* hero: one cloth, cut down the middle */
+.hero{--seam:50%;background:linear-gradient(90deg,var(--peri) var(--seam),var(--amber) var(--seam));position:relative;overflow:hidden}
+.hero h1{display:grid;grid-template-columns:1fr 1fr;max-width:1180px;margin:0 auto;font-size:clamp(39px,7.2vw,100px);padding-top:clamp(26px,4vw,48px);align-items:end}
+.hero h1 span{padding-inline:24px;white-space:nowrap}
+.hero h1 .t{color:var(--blue);background:repeating-linear-gradient(97deg,#17324a 0 .034em,#44688c .034em .05em);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 -.012em 0 #7d92c4) drop-shadow(.01em .035em .03em rgba(16,30,48,.6))}
+.hero canvas{width:100%;height:auto;margin:clamp(8px,1vw,14px) auto 0;max-width:780px}
+.lead{display:grid;grid-template-columns:1fr 1fr;max-width:1180px;margin:0 auto;align-items:center;padding:22px 0 44px}
+.lead>*{padding-inline:24px}
+.lead p{font-size:21px;line-height:1.4;font-weight:500;max-width:27em}
+.lead div{display:flex;flex-wrap:wrap;gap:12px}
+
+/* the bench */
+.bench{padding-top:72px}
+.bench .intro{display:grid;grid-template-columns:1fr 1fr;gap:12px 48px;align-items:end;margin-bottom:30px}
+.bench h2,.files h2,.color h2,.end h2{font-size:clamp(34px,4.6vw,60px)}
+.items{border:0;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);min-width:0;border-top:2px solid var(--blue)}
+.items label{position:relative;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;min-height:62px;font:600 19px/1.1 Gabarito,sans-serif;border-right:2px solid var(--blue)}
+.items label:last-child{border-right:0}
+.items input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.items label:has(:checked){background:var(--blue);color:#fff}
+.items label:has(:focus-visible){outline:3px solid var(--red);outline-offset:-5px}
+.items svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+.split{display:grid;grid-template-columns:1fr 1fr}
+.half{display:grid;grid-template-columns:1fr 1fr;align-items:end;position:relative;overflow:hidden}
+.half.th{background:var(--peri)}.half.ik{background:var(--amber)}
+.half h3{position:absolute;top:18px;left:24px;font-size:30px;z-index:2}
+.half.ik h3{left:auto;right:24px}
+.half.ik .item{order:2}
+.item{position:relative;aspect-ratio:1/1;align-self:end;margin-top:54px}
+.item svg{width:100%;height:100%}
+.item canvas{position:absolute}
+.swatch{align-self:stretch;position:relative;min-height:300px;background:#fff}
+.swatch canvas{position:absolute;inset:0;width:100%;height:100%}
+.swatch span{position:absolute;left:0;bottom:0;background:var(--blue);color:#fff;font-size:13px;font-weight:600;padding:4px 10px}
+.half.ik .swatch span{left:auto;right:0}
+.dials{display:grid;grid-template-columns:1fr 1fr;border-block:2px solid var(--blue)}
+.dials>div{padding:18px 24px 16px}
+.dials>div+div{border-left:2px solid var(--blue)}
+.dials label{display:flex;justify-content:space-between;gap:10px;font-weight:700;align-items:baseline}
+.dials output{font:600 18px/1.2 Gabarito,sans-serif;text-align:right}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;margin:0;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:10px;background:linear-gradient(var(--blue),var(--blue)) 0 100%/100% 2px no-repeat,repeating-linear-gradient(90deg,var(--blue) 0 2px,transparent 2px 10%)}
+input[type=range]::-moz-range-track{height:3px;background:var(--blue)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:34px;margin-top:-16px;background:var(--red);border:3px solid #fff;outline:2px solid var(--blue);border-radius:4px}
+.dials .fine::-webkit-slider-runnable-track{height:14px;background:linear-gradient(to bottom left,transparent 49%,var(--blue) 50%) 0 0/100% 7px no-repeat,linear-gradient(to top left,transparent 49%,var(--blue) 50%) 0 7px/100% 7px no-repeat}
+.dials .fine::-webkit-slider-thumb{margin-top:-10px}
+input[type=range]::-moz-range-thumb{width:22px;height:30px;background:var(--red);border:3px solid #fff;outline:2px solid var(--blue);border-radius:4px}
+.dials small{display:flex;justify-content:space-between;font-size:14px;color:var(--soft)}
+.say{display:grid;grid-template-columns:1fr 1fr}
+.say>div{padding:24px 24px 26px}
+.say>div+div{border-left:2px solid var(--blue)}
+.say b{display:block;font:800 25px/1.1 Gabarito,sans-serif;margin-bottom:8px}
+.say p{max-width:32em}
+.also{border-top:2px solid var(--blue);padding:20px 24px;display:grid;grid-template-columns:1fr auto;gap:10px 40px;align-items:center}
+.also p:first-child{font-weight:600;font-size:18px;max-width:40em}
+.also p+p{font-size:14.5px;color:var(--soft);max-width:26em}
+
+/* the note */
+.note{background:var(--tint);padding:64px 0 72px;border-top:2px solid var(--blue)}
+.note .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.note h2{font-size:clamp(30px,3.6vw,46px);margin-bottom:22px}
+.pick{border:0;padding:0;margin:0 0 20px;min-width:0}
+.pick legend,.f span{font-weight:700;padding:0;margin-bottom:8px;display:block}
+.pick div{display:grid;grid-template-columns:repeat(3,1fr);border:2px solid var(--blue);border-radius:6px;overflow:hidden;background:#fff}
+.pick label{position:relative;text-align:center;font-weight:600;padding:13px 6px;cursor:pointer;line-height:1.2}
+.pick label+label{border-left:2px solid var(--blue)}
+.pick input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.pick label:has(:checked){background:var(--blue);color:#fff}
+.pick label:has(:focus-visible){outline:3px solid var(--red);outline-offset:-5px}
+.f{display:block;margin-bottom:18px}
+.f input{width:100%;font:500 17px/1.3 "Instrument Sans",sans-serif;color:var(--blue);padding:13px 14px;border:2px solid var(--blue);border-radius:6px;background:#fff}
+.f i{font-style:normal;font-weight:400;color:var(--soft)}
+.slip{background:#fff;padding:28px 28px 26px;border:2px solid var(--blue);border-top:14px solid;border-image:linear-gradient(90deg,var(--peri) 50%,var(--amber) 50%) 1}
+.slip pre{font:500 17px/1.6 "Instrument Sans",sans-serif;white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 22px}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.slip .acts .btn{padding-inline:16px}
+.slip .fine-p{font-size:14.5px;color:var(--soft);margin-top:14px}
+
+/* the shop */
+.shop{display:grid;grid-template-columns:1fr 1fr}
+.shop article{padding:72px 24px 76px}
+.shop article>div{max-width:542px}
+.shop .th{background:var(--peri)}.shop .th>div{margin-left:auto;padding-right:40px}
+.shop .ik{background:var(--amber)}.shop .ik>div{padding-left:40px}
+.shop h2{font-size:clamp(32px,4vw,52px);margin-bottom:16px}
+.shop figure{margin:0 0 28px}
+.shop img{max-width:100%;height:223px;width:auto;object-fit:cover}
+figcaption{font-size:14.5px;margin-top:8px;font-weight:500}
+.shop ul{list-style:none;margin:20px 0 0;padding:0;font:600 24px/1.3 Gabarito,sans-serif;display:flex;flex-wrap:wrap;gap:4px 22px}
+.shop p{font-size:18px}
+
+.color{padding:80px 0}
+.color .wrap{display:grid;grid-template-columns:330px 1fr;gap:64px;align-items:center}
+.color figure{margin:0}.color img{width:100%;max-width:330px;height:auto}
+.color p{font-size:19px;margin-top:16px;max-width:34em}
+
+.files{background:var(--blue);color:#fff;padding:80px 0}
+.files h2{max-width:14em}
+.exts{list-style:none;margin:34px 0 44px;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.exts li{background:#fff;color:var(--blue);font:800 clamp(20px,3vw,38px)/1 Gabarito,sans-serif;padding:52px 14px 16px;clip-path:polygon(0 0,calc(100% - 26px) 0,100% 26px,100% 100%,0 100%)}
+.exts li:nth-child(2n){background:var(--amber)}.exts li:nth-child(3n){background:var(--peri)}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+.three h3{font-size:25px;margin-bottom:8px}
+.three p{color:#dbe3f2}
+
+.end{padding:84px 0 92px}
+.end .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:28px 64px;align-items:end}
+.end .big{font:800 clamp(43px,7.4vw,96px)/1 Gabarito,sans-serif;letter-spacing:-.03em;text-decoration:none;display:inline-block;margin-top:18px;white-space:nowrap}
+.end .big:hover{color:#a8321a}
+.end dl{margin:0;display:grid;gap:14px}
+.end dt{font-weight:700}.end dd{margin:0;overflow-wrap:anywhere}
+footer{border-top:2px solid var(--blue);padding:22px 0 26px;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+.bar{display:none}
+
+@media (max-width:820px){
+ .wrap{padding-inline:18px}
+ header nav,header .tel{display:none}
+ header img{width:54px}
+ .hero h1 span{padding-inline:18px 6px;white-space:normal}
+ .hero h1 span+span{padding-inline:12px}
+ .hero h1{padding-top:36px;font-size:clamp(34px,10.4vw,80px)}
+ .hero canvas{width:112%;margin-left:-6%}
+ .lead{display:block;background:#fff;padding:24px 18px 0}
+ .lead>*{padding:0}
+ .lead p{font-size:19px;margin-bottom:18px}
+ .lead .btn{width:100%}
+ .bench{padding-top:56px}
+ .bench .intro{grid-template-columns:1fr}
+ .items label{flex-direction:column;gap:5px;font-size:16px;min-height:76px}
+ .half{display:block}
+ .half h3{font-size:23px;left:14px;top:12px}
+ .half.ik h3{right:auto;left:14px}
+ .item{margin-top:34px}
+ .swatch{min-height:0;aspect-ratio:1/.8}
+ .swatch span,.half.ik .swatch span{font-size:12.5px;left:0;right:auto;padding:3px 8px}
+ .dials{grid-template-columns:1fr}
+ .dials>div{padding:12px 18px 10px}
+ .dials>div+div{border-left:0;border-top:2px solid var(--blue)}
+ .say>div{padding:18px 13px 20px 18px}.say>div+div{padding-left:13px}
+ .say b{font-size:21px}.say p{font-size:16px;line-height:1.45}
+ .also{grid-template-columns:1fr;padding:18px}
+ .note{padding:52px 0 56px}.note .wrap{grid-template-columns:1fr;gap:30px}
+ .slip{padding:22px 18px}.acts .btn{width:100%}
+ .shop{grid-template-columns:1fr}
+ .shop article{padding:52px 18px 54px}.shop .th>div,.shop .ik>div{margin:0;padding:0}
+ .shop img{height:auto}
+ .color{padding:56px 0}.color .wrap{grid-template-columns:1fr;gap:28px}
+ .files{padding:56px 0}.exts{grid-template-columns:repeat(6,1fr);gap:10px}
+ .exts li{grid-column:span 2;font-size:24px;padding:38px 10px 12px}.exts li:nth-child(n+4){grid-column:span 3}
+ .three{grid-template-columns:1fr;gap:26px}
+ .end{padding:60px 0 64px}.end .wrap{grid-template-columns:1fr}
+ body{padding-bottom:72px}
+ .bar{display:flex;position:fixed;inset:auto 0 0 0;z-index:50;background:var(--blue);color:#fff;height:62px;align-items:center;justify-content:center;font:700 18px/1 "Instrument Sans",sans-serif;text-decoration:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<script src="/rf-track.js" defer></script>
+<script src="/rf-interest.js" defer></script>
+</head>
+<body>
+<div class="ribbon">Free preview built for Amano Prints by Revenue Fuel · Not live yet</div>
+<header><div class="wrap">
+ <img src="assets/logo.png" width="200" height="201" alt="Amano Prints logo">
+ <p class="who">Amano Prints<span>Honolulu, Hawaii</span></p>
+ <nav aria-label="Page"><a href="#bench">Try it on</a><a href="#shop">What we do</a><a href="#files">Artwork</a></nav>
+ <a class="tel" href="tel:+18083875874">(808) 387-5874</a>
+</div></header>
+
+<main>
+<section class="hero" id="hero">
+ <h1><span class="t">Stitched</span> <span>or printed?</span></h1>
+ <canvas id="big" role="img" aria-label="Sketch of a made-up snail mark. The left half is drawn as thread, the right half as flat ink."></canvas>
+ <div class="lead">
+  <p>We do both. Amano Prints is a custom screen printing and embroidery shop in Honolulu.</p>
+  <div><a class="btn" href="tel:+18083875874">Call (808) 387-5874</a><a class="btn alt" href="#bench">Compare the two</a></div>
+ </div>
+</section>
+
+<section class="bench" id="bench" aria-labelledby="bh">
+ <div class="wrap intro">
+  <h2 id="bh">Same mark, two ways to wear it.</h2>
+  <p>Pick something to put it on. Then change how big the mark is and how thin its lines are, and watch where they get lost.</p>
+ </div>
+ <fieldset class="items"><legend class="vh">Put the mark on</legend>
+  <label><input type="radio" name="item" value="cap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 15c0-6 4-9 8.500-9S19 9 19 14M3 15c4-2 11-2.500 16-1 2 .6 3 1.800 2.500 3-5-2-12-2-18.500-2z"/></svg>Cap</label>
+  <label><input type="radio" name="item" value="apron"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.500 7V4a3.500 2.500 0 0 1 7 0v3M8 7h8c0 3 1.500 5 4 5.500V21H4v-8.500C6.500 12 8 10 8 7z"/></svg>Apron</label>
+  <label><input type="radio" name="item" value="bag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9h14l1 12H4zM8.500 12V6a3.500 3.500 0 0 1 7 0v6"/></svg>Bag</label>
+  <label><input type="radio" name="item" value="shirt" checked><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 7l2 5 2-1v10h10V11l2 1 2-5-6-3-3 3zM12 7v5"/></svg>Shirt</label>
+ </fieldset>
+ <div class="split">
+  <div class="half th"><h3>Stitched</h3><div class="item"></div><div class="swatch"><canvas></canvas><span>Close up</span></div></div>
+  <div class="half ik"><h3>Printed</h3><div class="item"></div><div class="swatch"><canvas></canvas><span>Close up</span></div></div>
+ </div>
+ <div class="dials">
+  <div><label for="size">Size of the mark <output id="sizeOut" for="size"></output></label><input type="range" id="size" min="2" max="4" step="0.25" value="3"><small><span>Smaller</span><span>Bigger</span></small></div>
+  <div><label for="thin">Its thinnest lines <output id="thinOut" for="thin"></output></label><input class="fine" type="range" id="thin" min="0" max="10" step="1" value="6"><small><span>Bold</span><span>Hairline</span></small></div>
+ </div>
+ <div class="say">
+  <div><b id="tHead"></b><p id="tSay"></p></div>
+  <div><b id="iHead"></b><p id="iSay"></p></div>
+ </div>
+ <p class="vh" role="status" id="live"></p>
+ <div class="also"><p id="also"></p><p>These are sketches of a mark we made up, and a general guide. Your fabric and artwork decide the real answer, so ask the shop.</p></div>
+</section>
+
+<section class="note" aria-labelledby="nh"><div class="wrap">
+ <div>
+  <h2 id="nh">Take a note to the shop.</h2>
+  <fieldset class="pick"><legend>Which way are you leaning?</legend><div>
+   <label><input type="radio" name="lean" value="Stitched">Stitched</label>
+   <label><input type="radio" name="lean" value="Printed">Printed</label>
+   <label><input type="radio" name="lean" value="Not sure yet" checked>Not sure</label></div></fieldset>
+  <label class="f"><span>What is it for? <i>(optional)</i></span><input id="forWhat" maxlength="60" autocomplete="off" placeholder="Work aprons, team shirts"></label>
+  <label class="f"><span>About how many? <i>(optional)</i></span><input id="many" maxlength="20" autocomplete="off"></label>
+ </div>
+ <div class="slip">
+  <pre id="slip"></pre>
+  <div class="acts"><a class="btn" href="tel:+18083875874">Call and read it out</a><a class="btn alt" id="mail" href="mailto:amanoprints@gmail.com">Put it in an email</a><button class="btn alt" id="copy" type="button">Copy</button></div>
+  <p class="fine-p" id="said" role="status">This page doesn’t send anything. The email button opens your own mail app, and you can add your artwork there.</p>
+ </div>
+</div></section>
+
+<section class="shop" id="shop" aria-label="What we do">
+ <article class="th"><div>
+  <figure><img src="assets/caps-embroidery.jpg" width="379" height="274" alt="A row of white caps being stitched on a multi-head embroidery machine"><figcaption>Caps on the embroidery machine</figcaption></figure>
+  <h2>In thread</h2>
+  <p>Your logo, business name or team name, embroidered on the material you choose.</p>
+  <ul><li>Hats</li><li>Bags</li><li>Shirts</li><li>Aprons</li></ul>
+ </div></article>
+ <article class="ik"><div>
+  <figure><img src="assets/press.jpg" width="336" height="223" alt="The blue printing press with black shirts loaded on it"><figcaption>Black shirts on the press</figcaption></figure>
+  <h2>In ink</h2>
+  <p>Custom screen printing, automated and manual, for business, cheer and team apparel.</p>
+  <ul><li>T-shirts</li><li>Jerseys</li><li>Aprons</li><li>Uniforms</li></ul>
+ </div></article>
+</section>
+
+<section class="color"><div class="wrap">
+ <figure><img src="assets/screens-ink.jpg" width="330" height="117" alt="Printing screens with red, blue and black ink around a press"><figcaption>Screens and ink at the shop</figcaption></figure>
+ <div><h2>Got an exact color?</h2><p>We keep a large selection of inks and use an ink matching system, so the color on the shirt can follow the color in your logo. Tell us which one you need.</p></div>
+</div></section>
+
+<section class="files" id="files"><div class="wrap">
+ <h2>Send the artwork you have.</h2>
+ <ul class="exts" aria-label="File types we work with"><li>CDR</li><li>TIF</li><li>PSD</li><li>AI</li><li>JPEG</li></ul>
+ <div class="three">
+  <div><h3>No artwork yet?</h3><p>We have in-house design for both printing and embroidery.</p></div>
+  <div><h3>Not sure where it goes?</h3><p>We can help with placement and suggest layouts you may not have thought of.</p></div>
+  <div><h3>Need labels?</h3><p>Labels can be screen printed, or sewn in or on. Stitched or printed, again.</p></div>
+ </div>
+</div></section>
+
+<section class="end" id="contact"><div class="wrap">
+ <div><h2>Tell us what it’s going on.</h2><a class="big" href="tel:+18083875874">808-387-5874</a></div>
+ <dl><div><dt>Email</dt><dd><a href="mailto:amanoprints@gmail.com">amanoprints@gmail.com</a></dd></div>
+ <div><dt>Coming by?</dt><dd>We’re in Honolulu. Please call first for hours and directions.</dd></div>
+ <div><dt lang="es">Hablamos español</dt><dd lang="es">Llámenos con sus preguntas.</dd></div></dl>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Amano Prints, Honolulu, Hawaii</span><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></div></footer>
+<a class="bar" href="tel:+18083875874">Call (808) 387-5874</a>
+
+<script>
+(function(){
+"use strict";
+var $=function(s,r){return (r||document).querySelector(s)}, BLUE=[23,50,74], RED=[216,73,43], PALE=[255,244,220];
+function rgb(c,k,a){return "rgba("+c.map(function(v){return Math.max(0,Math.min(255,Math.round(v*k+(k>1?(k-1)*70:0))))}).join(",")+","+(a==null?1:a)+")"}
+function rnd(seed){var s=seed||7;return function(){s=(s*16807)%2147483647;return s/2147483647}}
+
+/* The made-up mark: a snail in a hurry. Units: 100 wide, 62 high. */
+function line(a,b){var p=[],n=24,i;for(i=0;i<=n;i++)p.push([a[0]+(b[0]-a[0])*i/n,a[1]+(b[1]-a[1])*i/n]);return p}
+function curve(a,c,b){var p=[],n=30,i,t;for(i=0;i<=n;i++){t=i/n;p.push([(1-t)*(1-t)*a[0]+2*t*(1-t)*c[0]+t*t*b[0],(1-t)*(1-t)*a[1]+2*t*(1-t)*c[1]+t*t*b[1]])}return p}
+var SPIRAL=(function(){var p=[],i,a,r;for(i=0;i<=260;i++){a=i/260*Math.PI*5.1;r=1.6+17.6*i/260;p.push([49+r*Math.cos(a+.5),30+r*Math.sin(a+.5)])}return p})();
+var BODY="M20 59.500C27 51 40 53 60 52C73 51 74 40 75.500 31C77 21.500 91 20.500 94.500 29C97.500 37 93.500 44 91.500 50C89.500 57 85 59.500 77 59.500Z";
+var LINES=[[line([4,24],[20,24]),BLUE,1],[line([0,35],[17,35]),BLUE,1],[line([6,46],[19,46]),BLUE,1],
+ [curve([81,24],[80,14],[75,7]),BLUE,1],[curve([89,23.500],[91,14],[96,8]),BLUE,1],[SPIRAL,PALE,1],[curve([86,39],[90,40.500],[93,36.500]),PALE,1]];
+function shapes(){var b=new Path2D(BODY),s=new Path2D(),d=new Path2D(),e=new Path2D();s.arc(49,30,24,0,7);d.arc(75,7,2.100,0,7);d.moveTo(98.100,8);d.arc(96,8,2.100,0,7);e.arc(87.500,30.500,1.700,0,7);
+ return [[b,BLUE,[18,19,80,42],.25],[s,RED,[24,5,50,50],-.5],[d,BLUE,[72,4,27,7],0],[e,PALE,[85,28,5,5],0]]}
+
+function stitchFill(x,sh,k,mm){ /* k px per unit, mm px per millimetre */
+ var t=Math.max(1.25,.42*mm),L=Math.max(7,3.400*mm),r=rnd(11),b=sh[2],cx=(b[0]+b[2]/2)*k,cy=(b[1]+b[3]/2)*k,R=Math.hypot(b[2],b[3])*k/2+4,p=new Path2D(),j=0,y,z;
+ p.addPath(sh[0],new DOMMatrix([k,0,0,k,0,0]));x.save();x.clip(p);x.fillStyle=rgb(sh[1],.72);x.fillRect(cx-R,cy-R,2*R,2*R);
+ x.translate(cx,cy);x.rotate(sh[3]);x.lineCap="round";
+ for(y=-R;y<=R;y+=t*.92,j++)for(z=-R-L*((j*.37)%1);z<R;z+=L){
+  x.lineWidth=t*.95;x.strokeStyle=rgb(sh[1],.9+r()*.26);x.beginPath();x.moveTo(z+t*.4,y);x.lineTo(z+L-t*.5,y);x.stroke();
+  if(t>2){x.lineWidth=t*.28;x.strokeStyle=rgb([255,255,255],1,.24);x.beginPath();x.moveTo(z+L*.2,y-t*.16);x.lineTo(z+L*.75,y-t*.16);x.stroke()}}
+ x.restore();
+}
+function walk(pts,k){var o=[],d=0,i,a,b,s;for(i=1;i<pts.length;i++){a=pts[i-1];b=pts[i];s=Math.hypot(b[0]-a[0],b[1]-a[1])*k;o.push([a[0]*k,a[1]*k,b[0]*k,b[1]*k,d,s]);d+=s}
+ return {len:d,at:function(q){for(var i=0;i<o.length-1&&q>o[i][4]+o[i][5];)i++;var e=o[i],f=e[5]?(q-e[4])/e[5]:0;return [e[0]+(e[2]-e[0])*f,e[1]+(e[3]-e[1])*f,Math.atan2(e[3]-e[1],e[2]-e[0])]}}}
+function stitchLine(x,l,k,mm,wmm){
+ var w=walk(l[0],k),t=Math.max(1.250,.42*mm),r=rnd(5),q,p,h,a,b,dash,n,keep;x.lineCap="round";
+ if(wmm>=1.25){h=wmm*mm/2;for(q=0;q<=w.len;q+=t*.8){p=w.at(q);a=p[2]+Math.PI/2+.12;var hh=h-t*.3+r()*t*.25;
+   x.lineWidth=t;x.strokeStyle=rgb(l[1],.84+.22*Math.abs(Math.cos(a-.6))+r()*.08);x.beginPath();x.moveTo(p[0]-Math.cos(a)*hh,p[1]-Math.sin(a)*hh);x.lineTo(p[0]+Math.cos(a)*hh,p[1]+Math.sin(a)*hh);x.stroke();}
+ }else{dash=Math.max(4,2.300*mm);n=0;keep=wmm>=.55?1:.52;for(q=0;q<w.len;q+=dash){if(r()>keep)continue;x.lineWidth=t*(wmm>=.55?1.15:.9);x.strokeStyle=rgb(l[1],.9+r()*.2);x.beginPath();
+   for(b=0;b<=4;b++){p=w.at(Math.min(w.len,q+dash*(.1+.62*b/4)));b?x.lineTo(p[0],p[1]):x.moveTo(p[0],p[1])}x.stroke();n++}}
+}
+function inkLine(x,l,k,mm,wmm){
+ var w=walk(l[0],k),r=rnd(9),q=0,s,p,b,W=Math.max(.7,wmm*mm);x.lineWidth=W;x.strokeStyle=rgb(l[1],1);x.lineCap="round";x.lineJoin="round";
+ if(wmm>=.35){x.beginPath();l[0].forEach(function(c,i){i?x.lineTo(c[0]*k,c[1]*k):x.moveTo(c[0]*k,c[1]*k)});x.stroke();return}
+ while(q<w.len){s=mm*(1+r()*4);if(r()>.34){x.globalAlpha=.55+r()*.45;x.beginPath();for(b=0;b<=6;b++){p=w.at(Math.min(w.len,q+s*b/6));b?x.lineTo(p[0],p[1]):x.moveTo(p[0],p[1])}x.stroke()}q+=s+mm*.7*r()}x.globalAlpha=1;
+}
+/* draws the mark on its own layer, width px wide, standing for "inches" wide */
+function mark(kind,px,inches,frac){
+ var c=document.createElement("canvas"),pad=Math.ceil(px*.04)+4,k=px/100,mm=px/(inches*25.4),x,wmm=frac/100*inches*25.4;
+ c.width=Math.ceil(px+pad*2);c.height=Math.ceil(px*.62+pad*2);x=c.getContext("2d");x.translate(pad,pad);
+ var S=shapes();
+ S.forEach(function(s){if(kind==="thread")stitchFill(x,s,k,mm);else{var p=new Path2D();p.addPath(s[0],new DOMMatrix([k,0,0,k,0,0]));x.fillStyle=rgb(s[1],1);x.fill(p)}});
+ LINES.forEach(function(l){(kind==="thread"?stitchLine:inkLine)(x,l,k,mm,wmm*l[2])});
+ c.pad=pad;c.mm=mm;return c;
+}
+function put(x,c,X,Y,kind){x.save();if(kind==="thread"){var s=Math.max(1,Math.min(7,c.mm*.4));x.shadowColor="rgba(16,30,48,.55)";x.shadowBlur=s*1.3;x.shadowOffsetY=s*.8;x.shadowOffsetX=s*.3}x.drawImage(c,X-c.pad,Y-c.pad);x.restore()}
+function frac(v){return 3.600*Math.pow(.5/3.600,v/10)}
+
+/* ---------- hero: one mark, half and half ---------- */
+var hero=$("#hero"),big=$("#big"),calm=matchMedia("(prefers-reduced-motion:reduce)").matches,layers,raf,played=calm;
+function heroDraw(s){var x=big.getContext("2d"),W=big.width,H=big.height,px=layers.px,X=(W-px)/2+px*.01,Y=layers.y,R=big.getBoundingClientRect(),h=hero.getBoundingClientRect(),cut=(h.width*s-(R.left-h.left))*(W/R.width);
+ hero.style.setProperty("--seam",(s*100)+"%");x.clearRect(0,0,W,H);
+ x.save();x.beginPath();x.rect(0,0,cut,H);x.clip();put(x,layers.t,X,Y,"thread");x.restore();
+ x.save();x.beginPath();x.rect(cut,0,W-cut,H);x.clip();put(x,layers.i,X,Y,"ink");x.restore()}
+function heroSet(){var w=big.clientWidth,d=Math.min(2,devicePixelRatio||1);big.width=w*d;big.height=w*d*.575;var px=big.width*.86;layers={px:px,y:big.height*.02,t:mark("thread",px,3.400,2.500),i:mark("ink",px,3.400,2.500)};
+ if(played){heroDraw(.5);return}played=true;var t0=null;(function f(t){if(t0===null)t0=t;var u=Math.min(1,((t||0)-(t0||0))/1300),e=1-Math.pow(1-u,3);heroDraw(1-.5*e);if(u<1)raf=requestAnimationFrame(f)})(0);setTimeout(function(){cancelAnimationFrame(raf);heroDraw(.5)},1700)}
+
+/* ---------- things to wear, drawn in inches ---------- */
+var W0="#fdfdfb",SH="#dde2ec",ST='fill="none" stroke="#17324a" stroke-width=".07" stroke-linecap="round" stroke-linejoin="round"',SE='fill="none" stroke="#8a98ab" stroke-width=".045" stroke-dasharray=".16 .1"';
+var ITEMS={
+ cap:{name:"cap",a:"a",v:8,min:1.500,max:3.500,def:2.500,cx:4,cy:3.950,weave:"twill",
+  svg:'<path d="M.95 5.700C.8 2.600 2.200 1.250 4 1.250S7.200 2.600 7.050 5.700C5 5.200 3 5.200 .95 5.700Z" fill="'+W0+'"/><path d="M.95 5.700C.82 3 1.900 1.650 3.100 1.350 2 2.600 1.850 4 1.900 5.450ZM7.050 5.700C7.180 3 6.100 1.650 4.900 1.350 6 2.600 6.150 4 6.100 5.450Z" fill="'+SH+'"/><path d="M.95 5.700C3 5.150 5 5.150 7.050 5.700 7.700 6.300 7.750 6.850 7.350 7.150 5.300 6.300 2.700 6.300 .65 7.150 .25 6.850 .3 6.300 .95 5.700Z" fill="'+W0+'"/><path d="M.65 7.150C2.700 6.300 5.300 6.300 7.350 7.150 5.200 6.600 2.800 6.600 .65 7.150Z" fill="#b9c3d3"/><g '+ST+'><path d="M.95 5.700C.8 2.600 2.200 1.250 4 1.250S7.200 2.600 7.050 5.700C5 5.150 3 5.150 .95 5.700C.3 6.300 .25 6.850 .65 7.150 2.700 6.300 5.300 6.300 7.350 7.150 7.750 6.850 7.700 6.300 7.050 5.700"/><path d="M3.700 1.250C3.700 1 4.300 1 4.300 1.250"/></g><path d="M4 1.300V5.250M.9 6.350C3 5.700 5 5.700 7.100 6.350M.8 6.650C3 5.950 5 5.950 7.200 6.650" '+SE+'/>',
+  note:"Many caps have a seam down the front, which often makes printing harder. Thread is often the pick."},
+ apron:{name:"apron",a:"an",v:15,min:2.500,max:9,def:6,cx:7.500,cy:6.500,weave:"twill",
+  svg:'<path d="M3.400 2.200C3.200 0 11.800 0 11.600 2.200" fill="none" stroke="#17324a" stroke-width=".62"/><path d="M3.400 2.200C3.200 0 11.800 0 11.600 2.200" fill="none" stroke="'+W0+'" stroke-width=".46"/><path d="M2.800 2H12.200C12.300 6.500 13 9.800 15.200 11.200V15.300H-.2V11.200C2 9.800 2.700 6.500 2.800 2Z" fill="'+W0+'"/><path d="M11 2H12.200C12.300 6.500 13 9.800 15.200 11.200V15.300H13C12 11 11.200 7 11 2Z" fill="'+SH+'"/><path d="M-.2 11.200C2 9.800 2.700 6.500 2.800 2H12.200C12.300 6.500 13 9.800 15.200 11.200M4 15.200V12.600H11V15.200" '+ST+' style="stroke-width:.12"/><path d="M3 2.700H12M4.200 12.950H10.800M3.150 2.300C3.050 7 2.200 10 .3 11.300" '+SE+' style="stroke-width:.07"/>',
+  note:"An apron has room for a big mark. Ink often suits large, flat artwork. Thread often suits a smaller logo."},
+ bag:{name:"bag",a:"a",v:17,min:3,max:10,def:7,cx:8.500,cy:10,weave:"canvas",
+  svg:'<path d="M5 6.500V2.600C5 .1 12 .1 12 2.600V6.500" fill="none" stroke="#17324a" stroke-width="1.150"/><path d="M5 6.500V2.600C5 .1 12 .1 12 2.600V6.500" fill="none" stroke="#cfd6e2" stroke-width=".9"/><path d="M1.700 4.700H15.300L15.900 17.300H1.100Z" fill="'+W0+'"/><path d="M13.700 4.700H15.300L15.900 17.300H13.500Z" fill="'+SH+'"/><path d="M4.500 4.700H5.500V6.600H4.500ZM11.500 4.700H12.500V6.600H11.500Z" fill="#cfd6e2" stroke="#17324a" stroke-width=".1"/><path d="M1.100 17.300 1.700 4.700H15.300L15.900 17.300" '+ST+' style="stroke-width:.13"/><path d="M1.700 5.300H15.300" '+SE+' style="stroke-width:.08"/>',
+  note:"Heavily textured bag cloth often keeps ink from covering evenly. A smoother cloth is often easier to print."},
+ shirt:{name:"shirt",a:"a",v:15,min:2,max:4,def:3,cx:10.350,cy:7.600,weave:"pique",
+  svg:'<path d="M4.900 2.100C3 2.800 1.200 3.500-.3 4.500V15.300H15.300V4.500C13.800 3.500 12 2.800 10.100 2.100Z" fill="'+W0+'"/><path d="M-.3 4.500V15.300H1.500C2 12 1.700 8 .9 3.900ZM15.300 4.500V15.300H13.900C13.300 12 13.500 8 14.100 3.900Z" fill="'+SH+'"/><path d="M5.200 1.900C6 3 9 3 9.800 1.900L9.300 1.200H5.700Z" fill="#b9c3d3"/><path d="M6.850 3.900H8.150V9.300H6.850Z" fill="'+W0+'"/><path d="M5.300 1.200 7.500 3.950 5.700 5.700C4.900 4.700 4.400 3.300 4.500 2.200ZM9.700 1.200 7.500 3.950 9.300 5.700C10.100 4.700 10.600 3.300 10.500 2.200Z" fill="'+W0+'"/><g '+ST+' style="stroke-width:.12"><path d="M-.3 4.500C1.200 3.500 3 2.800 4.550 2.300M15.300 4.500C13.800 3.500 12 2.800 10.450 2.300M.9 3.900C1.800 8 2 12 1.500 15.300M14.100 3.900C13.500 8 13.300 12 13.900 15.300M6.850 4.700V9.300H8.150V4.700"/><path d="M5.300 1.200 7.500 3.950 5.700 5.700C4.900 4.700 4.400 3.300 4.500 2.200ZM9.700 1.200 7.500 3.950 9.300 5.700C10.100 4.700 10.600 3.300 10.500 2.200ZM5.300 1.200C6.500 .8 8.500 .8 9.700 1.200"/></g><g fill="#8a98ab"><circle cx="7.500" cy="5.700" r=".17"/><circle cx="7.500" cy="7.100" r=".17"/><circle cx="7.500" cy="8.500" r=".17"/></g>',
+  note:"A small chest logo on a collared shirt is often stitched. Ink often prints more easily on smooth, flat cloth."}
+};
+var halves=[].slice.call(document.querySelectorAll(".half")),kinds=["thread","ink"],size=$("#size"),thin=$("#thin"),cur="shirt",keepSize={};
+function weave(x,W,H,mm,type,over){
+ if(!over){x.fillStyle="#fafaf7";x.fillRect(0,0,W,H)}var p=Math.max(4,(type==="pique"?1.300:type==="canvas"?.9:.8)*mm),i,j,r=rnd(3);
+ if(type==="twill"){x.strokeStyle="rgba(60,80,110,.17)";x.lineWidth=p*.32;for(i=-H;i<W;i+=p){x.beginPath();x.moveTo(i,H);x.lineTo(i+H*.62,0);x.stroke()}}
+ else if(type==="canvas"){for(j=0;j*p<H;j++)for(i=0;i*p<W;i++){x.fillStyle="rgba(60,80,110,"+((i+j)%2?.13+r()*.05:.03)+")";x.fillRect(i*p+.5,j*p+.5,p-1,p-1)}}
+ else{x.fillStyle="rgba(60,80,110,.15)";for(j=0;j*p*.6<H;j++)for(i=0;i*p<W+p;i++){x.beginPath();x.ellipse(i*p+(j%2?p/2:0),j*p*.6,p*.27,p*.19,0,0,7);x.fill()}}
+}
+function inch(v){var w=Math.floor(v),f={0:"",.25:"¼",.5:"½",.75:"¾"}[v-w];return (w||"")+f}
+function mmText(m){return m<.95?m.toFixed(1):(Math.round(m*2)/2).toString().replace(/\.0$/,"")}
+function state(){var inches=+size.value,wm=frac(+thin.value)/100*inches*25.4;return{it:ITEMS[cur],inches:inches,mm:wm}}
+function words(){
+ var s=state(),m=s.mm,big=s.inches>=7;
+ $("#sizeOut").textContent="About "+inch(s.inches)+" inches wide";
+ $("#thinOut").textContent="About "+mmText(m)+" mm";
+ size.setAttribute("aria-valuetext","About "+inch(s.inches)+" inches wide");
+ thin.setAttribute("aria-valuetext","About "+mmText(m)+" millimeters");
+ var t=m>=1.25?["Lines hold","Lines this wide can often be sewn as neat, raised columns."]:m>=.55?["Lines go thin","Lines this narrow are often sewn as a single row of stitches, so they look lighter."]:["Lines get lost","Lines like these often need thickening, or leaving out."];
+ if(big)t[1]+=" A solid stitched area this big can also feel heavy and stiff.";
+ var i=m>=.55?["Lines hold","Ink can often print lines like these crisp and flat."]:m>=.35?["Near the limit","Ink can often hold these, but they are close to the thinnest it prints well."]:["Lines break up","Even ink often struggles here. Lines may come out patchy or fill in."];
+ $("#tHead").textContent=t[0];$("#tSay").textContent=t[1];$("#iHead").textContent=i[0];$("#iSay").textContent=i[1];$("#also").textContent=s.it.note;
+ note();return "Stitched: "+t[0]+". Printed: "+i[0]+".";
+}
+function draw(){
+ var s=state(),d=Math.min(2,devicePixelRatio||1),f=frac(+thin.value);
+ halves.forEach(function(h,n){
+  var box=$(".item",h),w=box.clientWidth,c=$("canvas",box),kind=kinds[n],mw=w*s.inches/s.it.v,l=mark(kind,mw*d,s.inches,f),x;
+  c.width=l.width+8;c.height=l.height+8;x=c.getContext("2d");put(x,l,l.pad,l.pad,kind);
+  c.style.width=c.width/d+"px";c.style.height=c.height/d+"px";c.style.left=(s.it.cx/s.it.v*w-mw/2-l.pad/d)+"px";c.style.top=(s.it.cy/s.it.v*w-mw*.31-l.pad/d)+"px";
+  var z=$(".swatch",h),y=$("canvas",z),W=z.clientWidth*d,H=z.clientHeight*d,px=Math.min(W*.86,H*1.3);y.width=W;y.height=H;x=y.getContext("2d");weave(x,W,H,px/(s.inches*25.4),s.it.weave);
+  var big=mark(kind,px,s.inches,f),bx=(W-px)/2,by=(H-px*.62)/2-6*d;put(x,big,bx,by,kind);
+  if(kind==="ink"){var o=document.createElement("canvas"),q=o.getContext("2d");o.width=W;o.height=H;weave(q,W,H,px/(s.inches*25.4),s.it.weave,1);q.globalCompositeOperation="destination-in";q.drawImage(big,bx-big.pad,by-big.pad);x.drawImage(o,0,0)} /* cloth texture under the ink */
+ });
+}
+function dress(){var it=ITEMS[cur];halves.forEach(function(h){$(".item",h).innerHTML='<svg viewBox="0 0 '+it.v+" "+it.v+'" role="img" aria-label="Drawn '+it.name+'">'+it.svg+"</svg><canvas></canvas>"});
+ size.min=it.min;size.max=it.max;size.value=keepSize[cur]||it.def}
+var tick,talk;function go(){var m=words();if(!tick)tick=requestAnimationFrame(function(){tick=0;draw()});clearTimeout(talk);talk=setTimeout(function(){$("#live").textContent=m},700)}
+[].forEach.call(document.querySelectorAll("[name=item]"),function(r){r.addEventListener("change",function(){if(r.checked){cur=r.value;dress();go()}})});
+size.addEventListener("input",function(){keepSize[cur]=size.value;go()});thin.addEventListener("input",go);
+
+/* ---------- the note ---------- */
+function text(){var s=state(),w=$("#forWhat").value.trim(),n=$("#many").value.trim(),lean=$("[name=lean]:checked").value;
+ return ["Hello Amano Prints,","","I’d like to ask about putting my logo on "+s.it.a+" "+s.it.name+".","",
+  "Stitched or printed: "+lean,"Size: about "+inch(s.inches)+" inches wide","Thinnest lines: "+"about "+mmText(s.mm)+" mm"].concat(w?["For: "+w]:[],n?["How many: "+n]:[],["","What would you suggest?"]).join("\n")}
+function note(){var t=text();$("#slip").textContent=t;$("#mail").href="mailto:amanoprints@gmail.com?subject="+encodeURIComponent("Stitched or printed?")+"&body="+encodeURIComponent(t.replace(/\n/g,"\r\n"))}
+[].forEach.call(document.querySelectorAll("[name=lean]"),function(r){r.addEventListener("change",note)});$("#forWhat").addEventListener("input",note);$("#many").addEventListener("input",note);
+$("#copy").addEventListener("click",function(){var t=text(),say=function(m){$("#said").textContent=m},sel=function(){var r=document.createRange();r.selectNodeContents($("#slip"));var g=getSelection();g.removeAllRanges();g.addRange(r);var ok=false;try{ok=document.execCommand("copy")}catch(e){}say(ok?"Copied. Now paste it where you need it.":"The note is selected. Copy it from here.")};
+ if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(function(){say("Copied. Now paste it where you need it.")},sel);else sel()});
+
+document.querySelector('[name=item][value=shirt]').checked=true;
+dress();words();draw();heroSet();
+var lastW=innerWidth,rz;addEventListener("resize",function(){if(innerWidth===lastW)return;lastW=innerWidth;clearTimeout(rz);rz=setTimeout(function(){heroSet();draw()},120)});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+assets/logo.png              the shop's own logo, http://www.amanoprints.com/amanologo.png, resized only
+assets/caps-embroidery.jpg   the shop's own photo, http://www.amanoprints.com/Embroidery_1-500_435x275.jpg, cropped only (a person at the left edge left out)
+assets/press.jpg             the shop's own photo, http://www.amanoprints.com/e706.jpg, cropped only (worker and the press maker's panel left out)
+assets/screens-ink.jpg       the shop's own photo, http://www.amanoprints.com/Automatedprinter_330x179.jpg, cropped only (worker left out)
+assets/og.jpg                picture of this preview's own page
+Snail mark, thread, ink, cloth, cap, apron, bag and shirt: drawn in code for this preview. No stock images.
+Fonts: Gabarito and Instrument Sans (Google Fonts, open licence).

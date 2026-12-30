@@ -1,0 +1,11 @@
+All photos are from the store's own site, http://www.azaleaaquariums.com/our-store.html (fetched Dec 30 2026), 480x360 originals. Cropped only, no colour changes.
+blueface.jpg: images/blueface angelfish.jpg (caption there: Blueface Angelfish)
+turquoise-discus.jpg: images/turquoise discus.jpg (Turquoise Discus)
+leopard-discus.jpg: images/red leopard snakeskin discus.jpg (Red Leopard Snake Skin Discus)
+peacock-cichlid.jpg: images/yellow blaze peacock cichlid.jpg (Yellow Blaze Peacock Cichlid)
+plant-tank.jpg: images/plant tank.jpg (Plant Tank)
+coral-tank.jpg: images/display saltwater coral tank.jpg (Display Saltwater Coral Tank)
+reef-rock.jpg: images/real reef rock.jpg ("Real Reef Rock")
+og.jpg: blueface.jpg beside drawn text
+Tank sketch: original SVG made for this preview. No stock images.
+Fonts: Dela Gothic One, Instrument Sans (Google Fonts)

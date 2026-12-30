@@ -1,0 +1,11 @@
+All photographs come from the business's own live site, newretrodining.com. No stock images. All were cropped and resized.
+bar-tonsberg.jpg        images/Groovy_Diner_Tonsberg_S3_large.jpg (beer-tap badges softly blurred: another company's brand)
+booths-tonsberg.jpg     images/Groovy_Diner_Tonsberg_S7_large.jpg (cropped: film-star murals left out)
+room-tonsberg.jpg       images/Groovy_Diner_Tonsberg_S9_large.jpg (cropped: film-star mural left out)
+room-sandefjord.jpg     images/groovy_diner_sandefjord_S7_large.jpg (cropped: mural and signs left out)
+counter-sandefjord.jpg  images/groovy_diner_sandefjord_S4_large.jpg (cropped: drink-brand fridge and bar taps left out)
+malt-shop.jpg           data1/images/casino_3.jpg (cropped: car pictures left out). Designed and built by I-5 Design, Olympia, WA, as their site credits
+buds-road.jpg           data6/images/buds_road_classic_diner_booths.jpg (cropped: wall signs left out)
+og.jpg                  made from bar-tonsberg.jpg
+Booth drawing, booth-shape icons, laminate loops and metal edge: drawn in code for this preview.
+Fonts: Krona One, Yellowtail, Figtree (Google Fonts, open licence).

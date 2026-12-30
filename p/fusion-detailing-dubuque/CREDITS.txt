@@ -1,0 +1,17 @@
+Fusion Professional Detailing preview: image credits
+
+All photos are the business's own, saved from its Facebook Page
+(https://www.facebook.com/p/Fusion-Professional-Detailing-61571723816397/) on 2026-12-30.
+No stock photos are used.
+
+assets/red-gmc-in-shop.jpg    Their photo. Hero. Front licence plate blurred, small chest logo softened.
+assets/polishing-hood.jpg     Their photo. "In the shop". Small sleeve print softened.
+assets/black-escalade.jpg     Their photo. Services section. Unedited.
+assets/white-suv-detail.jpg   Their photo. "In the shop". Iowa plate blurred; other brand on worker's shirt blurred.
+assets/boat-on-trailer.jpg    Their photo. Boats. Hull registration numbers painted out.
+assets/boat-hull-stripe.jpg   Their photo. Boats. Unedited.
+assets/boat-interior.jpg      Their photo. Boats. Unedited.
+assets/og.jpg                 Share image, 1200x630, made from red-gmc-in-shop.jpg with name, town and phone set on it.
+
+Truck diagram in the salt removal section: drawn in SVG for this page (not a photo).
+Fonts: Saira Condensed and Manrope (Google Fonts, Open Font License).

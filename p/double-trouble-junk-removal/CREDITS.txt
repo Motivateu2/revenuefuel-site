@@ -1,0 +1,15 @@
+Image credits: Double Trouble Junk Removal preview
+
+All photographs are the business's own, saved from the Double Trouble Junk Removal Facebook Page
+(https://www.facebook.com/profile.php?id=61571628779846) on 2026-12-30.
+
+assets/trailer-loaded-crew.jpg   their photo: crew member strapping down a loaded dump trailer (hero, crew section)
+assets/crew-sign-install.jpg     their photo: crew member putting up an Estate Cleanouts sign (crew section)
+assets/garage-before.jpg         their photo: garage before the clean-out (before/after, gallery)
+assets/garage-after.jpg          their photo: the same garage after the clean-out (before/after)
+assets/demo-debris-pile.jpg      their photo: demolition debris pile (gallery)
+assets/yard-junk-pile.jpg        their photo: yard junk pile before pickup (quote band, gallery)
+assets/og.jpg                    share image composed from trailer-loaded-crew.jpg with the business name set in type
+
+No stock photography is used. Icons (phone, Facebook) are inline SVG drawn for this page.
+Fonts: Anton, Barlow, Barlow Condensed (Google Fonts, Open Font License).

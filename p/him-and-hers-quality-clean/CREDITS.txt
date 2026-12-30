@@ -1,0 +1,17 @@
+Him And Hers Quality Clean LLC preview: image credits
+
+All photos are the business's own, saved from its Facebook Page
+(https://www.facebook.com/p/Him-And-Hers-Quality-Clean-LLC-61574847279232/) on 2026-12-30.
+They show clients' homes right after a clean. No stock images are used anywhere on the page.
+
+assets/living-floor-shine.jpg   their photo (hero, gallery, og image); brightness +6%
+assets/bath-vanity-tub.jpg      their photo (hero inset on desktop, Deep cleans card, gallery); unchanged
+assets/bedroom-bright.jpg       their photo (Residential card, gallery); brightness +5%
+assets/dining-room.jpg          their photo (gallery); brightness +22%
+assets/double-vanity.jpg        their photo (gallery); brightness +8%
+assets/living-room-above.jpg    their photo (gallery); brightness +15%
+assets/bedroom-dark.jpg         their photo, brightness +35%; saved but NOT used on the page (too dark)
+assets/og.jpg                   1200x630 share image made from living-floor-shine.jpg with their name set in type
+
+Icons are inline SVG line drawings made for this page. Fonts: Bricolage Grotesque and DM Sans (Google Fonts).
+No logo file was available, so the name is set in type; their real logo was not redrawn.

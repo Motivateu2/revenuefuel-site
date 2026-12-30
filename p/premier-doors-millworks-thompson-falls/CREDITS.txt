@@ -1,0 +1,16 @@
+All photos are Premier Doors & Millworks' own, from premierdoorsmt.com. Cropped and saved smaller only, never retouched or enlarged. No stock photos.
+alder-entry.jpg     /gallery/Knotty-Alder-Distressed-600.jpg (photo gallery)
+double-doors.jpg    /gallery/double-doors-600.jpg (photo gallery)
+carved.jpg          /images/custom/06-12-20a.jpg (custom doors page)
+barn.jpg            /images/barn_door_custom-500.jpg (custom doors page)
+yard.jpg            /images/factory/factory_truck-800.jpg (operations gallery; sign and truck cropped off)
+shop.jpg            /images/factory/factory2-440.jpg (operations gallery)
+valley.jpg          /images/Gallery/flatiron_view.jpg (home page)
+leaf-3-pine.jpg     /images/3-panel-pine.jpg (home page)
+leaf-3-alder.jpg    /images/3-panel_shaker-306h.jpg (home page)
+leaf-modern.jpg     /images/RusticModern1-305h.jpg (home page)
+leaf-modern-2.jpg   /images/RusticModern2-305h.jpg (home page)
+leaf-2-shaker.jpg   /images/2-panel_shaker.jpg (home page)
+og.jpg              the page's own drawn hallway
+Hallway, door and swing drawings: drawn in code for this preview.
+Fonts: National Park and Public Sans (Google Fonts, open licence).

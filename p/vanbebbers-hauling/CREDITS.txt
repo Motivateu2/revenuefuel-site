@@ -1,0 +1,17 @@
+Vanbebber's Hauling preview: image credits
+
+All photos are the business's own, saved from the Vanbebber's Hauling Facebook Page
+(https://www.facebook.com/profile.php?id=100075791503873) on 2026-12-30. Resized only.
+
+assets/backyard-junk-pile.jpg   their photo (hero background; also the base of og.jpg)
+assets/deck-before.jpg          their photo (before/after slider, gallery)
+assets/deck-after.jpg           their photo (before/after slider, gallery)
+assets/brush-pile-before.jpg    their photo (before/after slider, gallery)
+assets/brush-pile-after.jpg     their photo (before/after slider)
+assets/trailer-sideboards.jpg   their photo ("The trailer")
+assets/room-cleared.jpg         their photo (gallery)
+assets/porch-carpet-pile.jpg    their photo (gallery)
+assets/fallen-limb-yard.jpg     their photo (gallery)
+assets/og.jpg                   made from backyard-junk-pile.jpg with the business name, town and phone set on it
+
+No stock photos. Header trailer icon is a drawn SVG. Fonts: Archivo, IBM Plex Mono (Google Fonts).

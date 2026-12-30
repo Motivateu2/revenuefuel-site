@@ -1,0 +1,10 @@
+All photos are the shop's own, from https://www.simmonsinknstitch.com/ (read Dec 30 2026). Cropped and resized only.
+assets/psalm.jpg       crop of resources/20190214_185505 (2).jpg (contact-us.php), shown in a round frame drawn in code
+assets/zone-flat.jpg, leaf-stitch.jpg   two small crops of resources/0122111406.jpg (gallery on come-see-us.php); the crest letter and ribbon are left out
+assets/shirts75.jpg    crop of resources/0715110933.jpg (gallery on come-see-us.php); the name on the shirt fronts is left out
+assets/banner.jpg      crop of resources/20200112_140103.jpg (corporate-ideas.php)
+assets/shamrock.jpg    resources/IMG_0617.JPG (gallery on come-see-us.php)
+assets/towels.jpg      crop of resources/1222110702.jpg (products.php); a towel with a full first name is left out
+assets/og.jpg          made for this preview from psalm.jpg
+Cloth, ink, thread, needle, garments, ruler and lattice pattern: drawn in code for this preview. No stock images.
+Fonts: Solway, Figtree, Roboto Slab, Oleo Script (Google Fonts, open licence).

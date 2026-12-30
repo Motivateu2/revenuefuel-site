@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eric Strader Pottery · Plainwell, Michigan</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Eric Strader throws stoneware and porcelain by hand in Plainwell, Michigan.">
+<meta property="og:title" content="Eric Strader Pottery · Studio pottery · Plainwell, MI">
+<meta property="og:description" content="Eric Strader throws stoneware and porcelain by hand in Plainwell, Michigan.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/eric-strader-pottery-plainwell/">
+<meta property="og:image" content="https://revenuefuel.ai/p/eric-strader-pottery-plainwell/assets/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700;800&family=Sofia+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#3d141d;--wine2:#54202b;--moss:#c9cd5e;--pale:#eef0d6;--white:#fff;--soft:#6a4a50;--blue:#3b3690;--line:#d3d6ab}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--white);color:var(--wine);font:400 1.09rem/1.55 "Sofia Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Sofia Sans Extra Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:.92;letter-spacing:-.005em;margin:0;text-wrap:balance}
+h1{font-size:clamp(4.1rem,17.5vw,8.6rem)}
+h2{font-size:clamp(3rem,12vw,5.2rem)}
+h3{font-size:1.9rem;line-height:1}
+p{margin:0;text-wrap:pretty}
+img{display:block;width:100%;height:auto}
+a{color:inherit}
+.w{width:min(1120px,100% - 40px);margin-inline:auto}
+.ribbon{background:var(--wine);color:#fff;text-align:center;font-size:.8rem;line-height:1.4;padding:8px 14px;text-wrap:balance}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 22px;border:2px solid var(--wine);background:var(--wine);color:#fff;font:700 1.09rem/1.2 "Sofia Sans",sans-serif;text-decoration:none;cursor:pointer;border-radius:3px}
+.btn.o{background:transparent;color:var(--wine)}
+.btn:disabled{opacity:.5;pointer-events:none}
+@media(hover:hover){.btn:hover{background:var(--blue);border-color:var(--blue);color:#fff}.pc button:hover{background:#6b2c39}}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+/* hero */
+.hero{background:var(--moss)}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:18px 0 0;font-weight:700}
+.top span:last-child{font-weight:400;font-size:1rem;text-align:right}
+.hero h1{padding:34px 0 22px}
+.stage figure{margin:0 -20px}
+.stage figcaption{padding:8px 20px 0;font-size:.95rem;color:var(--wine)}
+.hero .say{padding:22px 0 34px;font-size:1.2rem}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.acts .btn{flex:1 1 100%}
+/* loader */
+.load{background:var(--wine);color:#fff;padding:64px 0 60px}
+.load h2{color:var(--moss)}
+.load .in{margin:14px 0 24px;max-width:36em}
+.load :focus-visible{outline-color:var(--moss)}
+.kiln svg{display:block;width:100%;height:auto;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.pot{cursor:pointer;transition:transform .7s cubic-bezier(.5,0,.2,1);outline:none}
+.pot .hit{fill:transparent;stroke:transparent;stroke-width:2.5}
+.pot.sel .hit{stroke:var(--wine);fill:rgba(255,255,255,.14)}
+.pot:focus-visible .hit{stroke:var(--blue);stroke-width:4}
+.slab{transition:transform .7s cubic-bezier(.5,0,.2,1)}
+.bar{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:10px}
+.sb{min-height:46px;border:1.5px solid #a98a8f;background:transparent;color:#fff;font:600 1rem/1.15 "Sofia Sans",sans-serif;border-radius:3px;cursor:pointer;padding:6px 8px}
+.sb:hover:not(:disabled){border-color:var(--moss);color:var(--moss)}
+.sb:disabled{color:#a98a8f;border-color:#6d434b;cursor:default}
+.msg{min-height:2.7em;line-height:1.35;margin:10px 0 0;font-weight:600;color:var(--moss)}
+.lab{display:block;font-weight:700;margin:10px 0 6px}
+.lab b{font-weight:400}
+.gl{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;max-width:400px}
+.gl button{aspect-ratio:1;width:100%;min-width:0;border-radius:50%;border:2px solid #a98a8f;cursor:pointer;padding:0}
+.gl button[aria-pressed=true]{border-color:#fff;box-shadow:0 0 0 3px var(--wine),0 0 0 6px var(--moss)}
+.pc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.pc button{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:3px;text-align:center;min-height:70px;background:var(--wine2);border:0;color:#fff;font:600 .92rem/1.1 "Sofia Sans",sans-serif;border-radius:3px;padding:7px 2px;cursor:pointer}
+.pc svg{width:52px;height:42px;padding:3px;flex:none;background:#b0a491;border-radius:3px}
+.pc small{display:none;font-weight:400;font-size:.88rem;color:#e6d5d8;margin-top:2px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.sort{padding-inline:10px;background:var(--moss);border-color:var(--moss);color:var(--wine)}
+.note{background:var(--pale);color:var(--wine);padding:22px 20px;margin-top:28px;border-radius:3px}
+.note ul{margin:12px 0 0;padding:0;list-style:none}
+.note li{padding:7px 0;border-top:1px solid var(--line)}
+.note .acts{margin-top:16px}
+.fine{font-size:.92rem;margin-top:16px;color:#e6d5d8;max-width:44em}
+/* glazes */
+.sec{padding:68px 0}
+.mugs{display:grid;gap:24px}
+.mugs figure,.set figure:first-child,.story figure{max-width:640px}.set figure{max-width:560px}
+figure{margin:0}
+figcaption{font-size:.95rem;padding-top:8px;color:var(--soft)}
+.names{margin:20px 0 0;padding:0;list-style:none}
+.names li{display:flex;align-items:center;gap:12px;padding:8px 0;border-top:1px solid var(--line)}
+.names i{width:26px;height:26px;border-radius:50%;flex:none;border:1px solid #b9b592}
+.names span{color:var(--soft);margin-left:auto;text-align:right;font-size:.98rem}
+/* table */
+.table{background:var(--pale)}
+.forms{font:700 2.15rem/1.12 "Sofia Sans Extra Condensed",sans-serif;margin:18px 0 28px;text-wrap:pretty}
+.set{display:grid;gap:24px}
+.care{margin-top:34px;display:grid;gap:26px}
+.care p{margin-top:8px}
+/* built */
+.brick{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px}
+.brick figure:nth-child(2){margin-top:44px}
+.brick img{aspect-ratio:2/3;object-fit:cover}
+.sec .lead{margin-top:14px;max-width:36em}
+/* story */
+.story{background:var(--moss)}
+.story figcaption{color:var(--wine)}
+.story .g{display:grid;gap:28px}
+.story p+p{margin-top:14px}
+.end{background:var(--wine);color:#fff;padding:64px 0}
+.end h2{color:var(--moss)}
+.end .big{display:inline-block;font:800 clamp(3.2rem,14.5vw,6rem)/1 "Sofia Sans Extra Condensed",sans-serif;text-decoration:none;margin:22px 0 4px;color:#fff}
+.end .mail{display:inline-block;padding:10px 0;font-weight:600;overflow-wrap:anywhere}
+.end p{max-width:34em;margin-top:14px}
+footer{background:var(--wine);color:#e6d5d8;font-size:.95rem;padding:0 0 100px}
+footer .w{border-top:1px solid #6d434b;padding-top:20px;display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between}
+.call{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--blue);color:#fff;text-align:center;text-decoration:none;font-weight:700;font-size:1.15rem;padding:17px 16px calc(17px + env(safe-area-inset-bottom))}
+@media(min-width:860px){
+ .call{display:none}footer{padding-bottom:30px}
+ .hero h1 span{display:block}
+ .hero h1{padding:40px 0 0;position:relative;z-index:2;max-width:none}
+ .stage{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:48px;padding:30px 0 0;align-items:end}
+ .stage figure{margin:0;order:2}
+ .stage figcaption{padding:8px 0 14px}
+ .hero .say{padding:0 0 56px}
+ .acts .btn{flex:0 1 auto}
+ .load{padding:88px 0}
+ .rig{display:grid;grid-template-columns:minmax(0,520px) minmax(0,1fr);gap:20px 56px;align-items:start}
+ .note{margin-top:22px}
+ .pc{grid-template-columns:1fr 1fr;gap:8px}.pc button{flex-direction:row;justify-content:flex-start;text-align:left;gap:10px;min-height:58px;padding:6px 10px;font-weight:700;font-size:1.05rem}.pc small{display:block}
+ .sec{padding:96px 0}
+ .mugs{grid-template-columns:minmax(0,640px) minmax(0,1fr);gap:56px;align-items:center}
+ .set{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .care{grid-template-columns:1fr 1fr;gap:56px}
+ .built{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,600px);gap:56px;align-items:center}
+ .forms{font-size:3rem}
+ .story .g{grid-template-columns:minmax(0,1fr) minmax(0,560px);gap:64px;align-items:center}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pot,.slab{transition:none}}
+</style>
+<script src="/rf-track.js" defer></script>
+<script src="/rf-interest.js" defer></script>
+</head>
+<body>
+<div class="ribbon">Free preview built for Eric Strader Pottery by Revenue Fuel · Not live yet</div>
+
+<header class="hero"><div class="w">
+  <div class="top"><span>Eric Strader Pottery</span><span>Plainwell, Michigan</span></div>
+  <h1><span>He made the pots.</span> <span>He rebuilt the kiln, too.</span></h1>
+  <div class="stage">
+    <figure><img src="assets/eric-morrison.jpg" width="1000" height="667" alt="Eric Strader standing beside his brick kiln, its shelves full of mugs and tumblers"><figcaption>Eric Strader with the first load in Morrison, his kiln.</figcaption></figure>
+    <div class="say">
+      <p>Eric throws stoneware and porcelain on a potter’s wheel: pots to cook, pour and drink from, and one-of-a-kind pieces.</p>
+      <div class="acts"><a class="btn" href="tel:+12693301274">Call (269) 330-1274</a><a class="btn o" href="#load">Load the kiln</a></div>
+    </div>
+  </div>
+</div></header>
+
+<main>
+<section class="load" id="load"><div class="w">
+  <h2>Load Morrison</h2>
+  <p class="in">Pick a glaze and add the pots you like. In this sketch each shelf rests just above the tallest pot below it, so sort them by height and watch the shelves drop.</p>
+  <div class="rig">
+    <div>
+      <div class="kiln" id="kiln"></div>
+      <div class="bar" role="group" aria-label="Move the chosen pot"><button class="sb" id="up" disabled>Move up</button><button class="sb" id="down" disabled>Move down</button><button class="sb" id="out" disabled>Take out</button></div>
+      <div class="two"><button class="btn sort" id="sort">Sort by height</button><button class="sb" id="empty">Empty the kiln</button></div>
+      <p class="msg" id="msg" role="status">Tap a pot to move it or take it out.</p>
+    </div>
+    <div>
+      <span class="lab" id="gll">Glaze: <b id="gn"></b></span>
+      <div class="gl" id="gl" role="group" aria-labelledby="gll"></div>
+      <span class="lab" id="pcl">Add a pot</span>
+      <div class="pc" id="pc" role="group" aria-labelledby="pcl"></div>
+      <div class="note"><h3>Ask Eric about this load</h3><ul id="list"></ul>
+        <div class="acts"><button class="btn" id="copy">Copy this list</button><a class="btn o" id="mail" href="mailto:eric@ericstraderpottery.com">Put it in an e-mail</a></div></div>
+    </div>
+  </div>
+  <p class="fine">This is a drawn sketch, not Morrison’s real measurements, and it doesn’t show what’s on the shelf today. The tankard, teapot, cookie jar and large bowl follow the sizes in Eric’s gallery. The others are judged from his photos. Nothing is sent from this page.</p>
+</div></section>
+
+<section class="sec"><div class="w mugs">
+  <figure><img src="assets/mugs.jpg" width="640" height="480" loading="lazy" alt="Seven of Eric’s round-bellied mugs, each in a different glaze"><figcaption>Photo by Alan Davis</figcaption></figure>
+  <div><h2>Seven mugs, seven glazes</h2>
+  <ul class="names" id="names"></ul>
+  <p style="margin-top:16px">Other glazes include temoku with woodsman green, carbon trap and shino.</p></div>
+</div></section>
+
+<section class="sec table"><div class="w">
+  <h2>For the table and the oven</h2>
+  <p class="forms">Mugs, tankards, pitchers, teapots, cream and sugar sets, batter bowls, cookie jars, casseroles, pasta bowls, platters and lamps.</p>
+  <div class="set">
+    <figure><img src="assets/jar-casserole.jpg" width="640" height="480" loading="lazy" alt="A white lidded casserole, a blue batter bowl with a whisk, and a tall blue and tan cookie jar"><figcaption>Casserole in mc white, batter bowl in grover blue, cookie jar in grover blue and tan. Photo by Alan Davis</figcaption></figure>
+    <figure><img src="assets/bowls.jpg" width="560" height="420" loading="lazy" alt="A large blue and tan bowl on a stand beside a smaller dark blue bowl"><figcaption>Large bowl in grover blue and tan, small bowl in breakfast special blue. Photo by Alan Davis</figcaption></figure>
+  </div>
+  <div class="care">
+    <div><h3>Using them</h3><p>In Eric’s words: “All Eric Strader production pots are safe for use in the microwave, dishwasher, and conventional oven.”</p><p>Avoid sudden temperature changes. Let baking dishes heat up with the oven, and keep pots off a hot stove burner.</p></div>
+    <div><h3>Your logo on a mug</h3><p>Eric can have a company logo laser engraved on his mugs, for a restaurant, coffee shop, brew pub, business or special occasion. Call or e-mail him for the details.</p></div>
+  </div>
+</div></section>
+
+<section class="sec"><div class="w built">
+  <div><h2>Brick by brick</h2>
+  <p class="lead">Morrison is the kiln Eric rebuilt in his studio: block foundation, brick walls, a lid lifted into place, then a gas line and a chimney up through the roof.</p></div>
+  <div class="brick">
+    <figure><img src="assets/inside.jpg" width="420" height="631" loading="lazy" alt="Eric Strader leaning on the half-built brick walls from inside the kiln"><figcaption>Eric inside the kiln, walls half up.</figcaption></figure>
+    <figure><img src="assets/kiln-built.jpg" width="420" height="560" loading="lazy" alt="Eric Strader standing in front of the finished brick kiln"><figcaption>Eric with the kiln he rebuilt.</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec story"><div class="w g">
+  <div><h2>It started in his grandfather’s studio</h2>
+  <p style="margin-top:18px">Eric is the grandson of Petoskey, Michigan potter Stanley Kellogg.</p>
+  <p>He took a degree in clarinet performance at Western Michigan University first. Memories of his grandfather’s studio led him to a ceramics course at the Kalamazoo Institute of Art, and that is where he found his love for clay. He went on to apprentice with potter Dick Lehman.</p></div>
+  <figure><img src="assets/tumblers.jpg" width="660" height="493" loading="lazy" alt="Rows of green tumblers with dark, glossy insides"><figcaption>Stoneware by Eric, row after row.</figcaption></figure>
+</div></section>
+
+<section class="end" id="contact"><div class="w">
+  <h2>Visit the studio, or order from home</h2>
+  <p>Please contact Eric first if you’d like to visit the studio in Plainwell. You can also place an order by phone or e-mail, and UPS shipping is available.</p>
+  <a class="big" href="tel:+12693301274">(269) 330-1274</a><br>
+  <a class="mail" href="mailto:eric@ericstraderpottery.com">eric@ericstraderpottery.com</a>
+</div></section>
+</main>
+<footer><div class="w"><span>Eric Strader Pottery · Plainwell, Michigan</span><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></div></footer>
+<a class="call" href="tel:+12693301274">Call Eric (269) 330-1274</a>
+
+<script>
+(function(){
+const $=i=>document.getElementById(i),NS='http://www.w3.org/2000/svg';
+// top colour, lower colour, band where they meet
+const G=[
+ {n:'grover blue',t:'#3f3a99',b:'#3f3a99',m:'#3f3a99',w:'left'},
+ {n:'mc white',t:'#e9e7de',b:'#e9e7de',m:'#e9e7de',w:'lower left'},
+ {n:'popeye green & tan',t:'#d3af68',b:'#2f3b37',m:'#a9aaa0',w:'front'},
+ {n:'grover blue & tan',t:'#3f3a99',b:'#dab667',m:'#9d9fb4',w:'right'},
+ {n:'breakfast special blue',t:'#78717c',b:'#65677c',m:'#78717c',w:'top right'},
+ {n:'popeye green',t:'#2f3833',b:'#2f3833',m:'#2f3833',w:'top left'},
+ {n:'popeye green & white',t:'#dcd8cc',b:'#2b3431',m:'#a3a79f',w:'center'}];
+// w,h in tenths of an inch. body = thrown wall, x = parts behind, s = where glaze changes, rim = [cx,cy,rx,ry]
+const F=[
+ {n:'Mug',p:'mugs',z:'about 10 oz.',w:49,h:40,s:15,body:'M15 2C17 8 12 13 12 23C12 32 16 37 18 40H42C44 37 48 32 48 23C48 13 43 8 45 2Z',x:'M15 7C4 4 1 14 5 22C7 27 10 28 13 27',xw:4.2,rim:[30,2.4,15,2.2]},
+ {n:'Tankard',p:'tankards',z:'5½ in. high',w:57,h:55,s:20,body:'M23 2.5C21 4 18.5 5 18 8C17 18 16.5 28 17.5 36C18 44 18.8 50 20 55H53.5C54.7 50 55.5 44 56 36C57 28 56.5 18 55.5 8C55 5 52 4 50 2.5Z',x:'M18.5 9C6 6 1 15 3.5 24C5.5 32 11 36 18.5 38',xw:4.8,rim:[36.5,2.6,13.3,1.9]},
+ {n:'Teapot',p:'teapots',z:'8 in. tall',w:87,h:80,s:45,body:'M26 16C22 24 15.5 33 15.5 44C15.5 58 21 70 26 80H63C68 70 72.5 58 72.5 44C72.5 33 66 24 62 16Z',x:'M64 15C78 8 85.5 18 84 28C83 38 78 44 71 47',xw:4.4,spout:'M1 14L5 9.5L16 18.5C19 21 23 21 27 22L18 44C15 34 10 26 1 14Z',lid:'M25 17C23 15 21.5 13 21.5 11.5C30 9.5 36 9.6 40.8 9.5C41.3 7 41 5 38.5 4C36.5 1.5 39.5 .5 43.5 .5C47.5 .5 50.5 1.5 48.5 4C46 5 45.8 7 46.2 9.5C52 9.6 58 9.5 65.5 11.5C65.5 13 64 15 62 17Z',rim:null,line:[25,62,17]},
+ {n:'Casserole',p:'casseroles',z:'about 2 quarts',w:116,h:70,s:45,body:'M17 31C15 44 18 60 32 70H84C98 60 101 44 99 31Z',x:'M18 40C3 36 2 48 8 51C12 53 16 51 19 50M98 40C113 36 114 48 108 51C104 53 100 51 97 50',xw:4.6,lid:'M14 31C22 17 40 12 58 12C76 12 94 17 102 31Z',loop:'M46 14C48 2 68 2 70 14',rim:null,line:[14,102,31]},
+ {n:'Batter bowl',p:'batter bowls',z:'about 1.5 quarts',w:108,h:48,s:18,body:'M4 3C8 5 11 8 14 11C18 28 28 41 39 45L38 48H71L70 45C81 41 90 26 94 4Z',x:'M91 9C101 6 105 14 98 18C95 20 91 20 88 20',xw:4.4,rim:[49,4.2,45,3.6]},
+ {n:'Cookie jar',p:'cookie jars',z:'about 11 in. high',w:76,h:110,s:56,body:'M13 23C13 30 9 36 5 47C-1 66 6 94 16 110H60C70 94 77 66 71 47C67 36 63 30 63 23Z',lid:'M12 25C9 24 7 22 6 20C14 15 26 13 34 12.5C35 10 34 8.5 31 7.5C28 3 33 1 38 1C43 1 48 3 45 7.5C42 8.5 41 10 42 12.5C50 13 62 15 70 20C69 22 67 24 64 25Z',rim:null,line:[12,64,25]},
+ {n:'Large bowl',p:'large bowls',z:'12 in. by 4 in.',w:122,h:40,s:14,body:'M1 3C10 22 28 33 44 36L43 40H79L78 36C94 33 112 22 121 3Z',rim:[61,3.6,60,3.2]},
+ {n:'Small bowl',p:'small bowls',z:'about 1 quart',w:90,h:30,s:10,body:'M1 3C8 16 20 24 31 27L30 30H60L59 27C70 24 82 16 89 3Z',rim:[45,3.2,44,2.8]}];
+const el=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e};
+let uid=0;
+function draw(p,f,g){ // one pot into group p
+ const id='c'+(++uid),dk='rgba(20,8,10,.55)';
+ if(f.x){el('path',{d:f.x,fill:'none',stroke:'#1d0c10','stroke-width':f.xw+1.4,'stroke-linecap':'round'},p);el('path',{d:f.x,fill:'none',stroke:g.t,'stroke-width':f.xw,'stroke-linecap':'round'},p)}
+ if(f.spout)el('path',{d:f.spout,fill:g.t,stroke:dk,'stroke-width':.8},p);
+ if(f.loop){el('path',{d:f.loop,fill:'none',stroke:'#1d0c10','stroke-width':5.2},p);el('path',{d:f.loop,fill:'none',stroke:g.t,'stroke-width':3.8},p)}
+ const c=el('clipPath',{id:id},p);el('path',{d:f.body},c);
+ const b=el('g',{'clip-path':`url(#${id})`},p);
+ el('rect',{x:0,y:0,width:f.w,height:f.h,fill:g.b},b);el('rect',{x:0,y:0,width:f.w,height:f.s,fill:g.t},b);
+ if(g.t!==g.b)el('path',{d:`M0 ${f.s-2}Q${f.w/4} ${f.s+1} ${f.w/2} ${f.s-1}T${f.w} ${f.s-2}V${f.s+3}Q${f.w*.75} ${f.s+6} ${f.w/2} ${f.s+4}T0 ${f.s+3}Z`,fill:g.m},b);
+ for(let y=(f.line?f.line[2]:0)+7;y<f.h-2;y+=5.5)el('path',{d:`M0 ${y}Q${f.w/2} ${y+3.4} ${f.w} ${y}`,fill:'none',stroke:'#000','stroke-opacity':.13,'stroke-width':.8},b);
+ el('rect',{x:0,y:0,width:f.w,height:f.h,fill:'url(#sh)'},b);
+ el('path',{d:f.body,fill:'none',stroke:dk,'stroke-width':.8},p);
+ if(f.lid){el('path',{d:f.lid,fill:g.t,stroke:dk,'stroke-width':.8},p);el('path',{d:f.lid,fill:'url(#sh)'},p);el('path',{d:`M${f.line[0]} ${f.line[2]}H${f.line[1]}`,stroke:'#1d0c10','stroke-width':1.4},p)}
+ if(f.rim){const r=f.rim;el('ellipse',{cx:r[0],cy:r[1],rx:r[2],ry:r[3],fill:'#1f1214','fill-opacity':.55,stroke:g.t,'stroke-width':1.5},p)}
+}
+// ---- the kiln, 28 x 34 sketch inches inside
+const W=280,H=340,X=40,Y=34,SL=6,AIR=8,GAP=6;
+const svg=el('svg',{viewBox:'0 0 360 404',role:'group','aria-label':'Drawing of a brick kiln with pots on its shelves'});
+const df=el('defs',{},svg),lg=el('linearGradient',{id:'sh'},df);
+[[0,'#000',.34],[.2,'#000',.05],[.34,'#fff',.3],[.48,'#fff',0],[.75,'#000',.08],[1,'#000',.42]].forEach(s=>el('stop',{offset:s[0],'stop-color':s[1],'stop-opacity':s[2]},lg));
+el('rect',{width:360,height:404,fill:'#8d7f63'},svg);
+const BC=['#efe4c8','#eadcb9','#f3ead3','#e6d3a6','#ecdfc0','#dcc9a0'];
+for(let r=0;r<27;r++)for(let c=-1;c<10;c++){const s=(r*7+c*5+r*c)%6;el('rect',{x:c*40+(r%2?20:0)+.7,y:r*14+.7,width:38.6,height:12.6,fill:BC[(s+6)%6]},svg)}
+for(let c=0;c<6;c++)el('rect',{x:c*60+.7,y:375,width:58.6,height:28,fill:c%2?'#9b9b98':'#a5a5a1'},svg);
+// pale lining, as in his photo of the empty kiln, so the dark glazes show up
+el('rect',{x:X,y:Y,width:W,height:H,fill:'#b0a491'},svg);
+[[9,.16],[22,.1],[40,.07]].forEach(b=>el('rect',{x:X,y:Y,width:W,height:b[0],fill:'#2a1a12','fill-opacity':b[1]},svg));
+[[X,7],[X+W-7,7],[X,16],[X+W-16,16]].forEach(b=>el('rect',{x:b[0],y:Y,width:b[1],height:H,fill:'#2a1a12','fill-opacity':.12},svg));
+const JB=['#e3bd6c','#ecd08c','#d9a552','#efdba6'];
+for(let r=0;r<25;r++)[22,X+W].forEach((x,k)=>el('rect',{x:x+.4,y:24+r*14+.7,width:17.2,height:12.6,fill:JB[(r*3+k*2+(r>>2))%4]},svg));
+el('rect',{x:0,y:0,width:360,height:15,fill:'#dcd9d0'},svg);
+[[20,104],[125,110],[236,104]].forEach(b=>el('rect',{x:b[0],y:0,width:b[1],height:Y,fill:'#f4f1e7',stroke:'#bdb7a6','stroke-width':.8},svg));
+[8,346].forEach((x,k)=>{el('rect',{x:k?352:0,y:62,width:8,height:3,fill:'#4a4647'},svg);el('rect',{x:k?354:2,y:59,width:3,height:9,fill:'#4a4647'},svg);el('rect',{x:x,y:0,width:6,height:374,fill:'#2d2b2c'},svg);el('rect',{x:x+1,y:0,width:1.2,height:374,fill:'#5b5859'},svg)});
+const S=el('g',{},svg),P=el('g',{},svg);$('kiln').appendChild(svg);
+
+let shelves=[],sel=null,gi=0,nid=0;const E={};
+const mk=(f,g)=>({id:++nid,f:F[f],g:G[g]});
+const wide=s=>s.reduce((a,p)=>a+p.f.w,0)+GAP*Math.max(0,s.length-1)+20;
+const tall=s=>Math.max(...s.map(p=>p.f.h));
+const total=a=>a.reduce((t,s,i)=>t+SL+tall(s)+AIR,0);
+const fits=a=>a.every(s=>wide(s)<=W)&&total(a)<=H;
+const clean=a=>a.filter(s=>s.length);
+const say=t=>{$('msg').textContent=t};
+const low=f=>f.n.toLowerCase();
+const where=id=>{for(let i=0;i<shelves.length;i++){const j=shelves[i].findIndex(p=>p.id===id);if(j>-1)return[i,j]}return null};
+function render(){
+ const live=new Set();let y=Y+H;S.textContent='';
+ shelves.forEach((s,i)=>{
+  y-=SL;const h=tall(s)+AIR;
+  el('rect',{x:X,y:y,width:W,height:SL,fill:'#4b4a4d'},S);el('rect',{x:X,y:y,width:W,height:1.5,fill:'#8b8a8e'},S);
+  if(i<shelves.length-1)[X+1,X+W-7].forEach(x=>el('rect',{x:x,y:y-h,width:6,height:h,fill:'#d9b873','fill-opacity':.8},S));
+  const free=W-20-s.reduce((a,p)=>a+p.f.w,0),g=Math.max(GAP,Math.min(26,free/(s.length+1)));let x=X+10+(free-g*(s.length-1))/2;
+  s.forEach(p=>{let e=E[p.id];
+   if(!e){e=E[p.id]=el('g',{class:'pot',tabindex:0,role:'button'},P);draw(e,p.f,p.g);el('rect',{class:'hit',x:-2,y:-4,width:p.f.w+4,height:p.f.h+4,rx:3},e);const th=Math.max(44,p.f.h+4);el('rect',{x:-2,y:p.f.h-th,width:p.f.w+4,height:th,fill:'transparent'},e);
+    e.addEventListener('click',()=>pick(p.id));e.addEventListener('keydown',v=>{if(v.key==='Enter'||v.key===' '){v.preventDefault();pick(p.id)}})}
+   e.style.transform=`translate(${x.toFixed(1)}px,${(y-p.f.h).toFixed(1)}px)`;
+   e.classList.toggle('sel',p.id===sel);e.setAttribute('aria-pressed',p.id===sel);e.setAttribute('aria-label',`${p.f.n} in ${p.g.n}, shelf ${i+1} from the bottom`);
+   live.add(p.id);x+=p.f.w+g});
+  y-=h});
+ for(const k in E)if(!live.has(+k)){E[k].remove();delete E[k]}
+ const w=sel&&where(sel);
+ $('out').disabled=!w;$('up').disabled=!w||(w[0]===shelves.length-1&&shelves[w[0]].length===1);$('down').disabled=!w||w[0]===0;
+ $('sort').disabled=$('empty').disabled=!shelves.length;list();
+}
+function pick(id){sel=sel===id?null:id;const w=where(id),p=shelves[w[0]][w[1]];render();say(sel?`${p.f.n} in ${p.g.n}. Move it or take it out.`:'Tap a pot to move it or take it out.')}
+// top shelf first, then a gap lower down, then a new shelf
+function place(sh,p){const o=[];for(let i=sh.length-1;i>=0;i--)o.push(i);o.push(sh.length);
+ for(const i of o){const a=sh.map(s=>s.slice());i<a.length?a[i].push(p):a.push([p]);if(fits(a))return[a,i]}return null}
+function add(f){const p=mk(f,gi),d=place(shelves,p),nm=p.f.n+' ('+p.f.z+') in '+p.g.n;
+ if(d){shelves=d[0];sel=null;render();say(nm+' added.');return}
+ if(place(pack(shelves.flat()),p)&&total(pack(shelves.flat()))<total(shelves)){say('No room for the '+low(p.f)+' yet. Sort by height first, then add it.');return}
+ const t=pack(shelves.flat().concat(p));
+ if(fits(t)){shelves=t;sel=null;render();say(nm+' added. The shelves were shuffled to fit it.');return}
+ say('This load is full. Take something out to fit the '+low(p.f)+'.')}
+function pack(ps){const o=ps.slice().sort((a,b)=>b.f.h-a.f.h||b.f.w-a.f.w),r=[];o.forEach(p=>{const s=r.find(s=>wide(s.concat(p))<=W);s?s.push(p):r.push([p])});return r}
+function move(d){const w=where(sel);if(!w)return;const p=shelves[w[0]][w[1]];
+ for(let i=w[0]+d;i>=0&&i<=shelves.length;i+=d){const a=shelves.map(s=>s.slice());a[w[0]].splice(w[1],1);if(i===a.length)a.push([]);a[i].push(p);const c=clean(a);
+  if(fits(c)){shelves=c;render();say(p.f.n+' moved '+(d>0?'up.':'down.'));return}}
+ say('No room '+(d>0?'above':'below')+' for the '+low(p.f)+'. Sort by height, or take something out.')}
+// keep the keyboard's place when a button switches off
+const step=(b,d)=>{$(b).onclick=()=>{move(d);if($(b).disabled&&E[sel])E[sel].focus({preventScroll:true})}};step('up',1);step('down',-1);
+$('empty').onclick=()=>{shelves=[];sel=null;render();say('Empty and ready. Add a pot to start.');$('pc').firstChild.focus({preventScroll:true})};
+$('out').onclick=()=>{const w=where(sel);if(!w)return;const p=shelves[w[0]].splice(w[1],1)[0];shelves=clean(shelves);sel=null;render();say(`${p.f.n} taken out.`);const n=P.querySelector('.pot');n?n.focus({preventScroll:true}):$('pc').firstChild.focus({preventScroll:true})};
+$('sort').onclick=()=>{const t=pack(shelves.flat()),g=(total(shelves)-total(t))/10;sel=null;
+ if(g<0){render();say('These shelves are already packed close.');return}
+ shelves=t;render();say(g<.5?'These shelves are already packed close.':`Tall with tall, short with short. That frees about ${Math.round(g)} in. at the top of the sketch.`)};
+function rows(){const m=new Map();shelves.flat().forEach(p=>{const k=p.f.n+p.g.n;m.has(k)?m.get(k).c++:m.set(k,{f:p.f,g:p.g,c:1})});return[...m.values()].sort((a,b)=>F.indexOf(a.f)-F.indexOf(b.f)).map(r=>`${r.c} ${r.c>1?r.f.p:low(r.f)}, ${r.g.n}`)}
+const text=()=>'Hi Eric, I’d like to ask about these pots:\n'+rows().map(r=>'- '+r).join('\n')+'\nCould you tell me what you can make and what it would cost?';
+function list(){const r=rows(),u=$('list');u.textContent='';(r.length?r:['Nothing yet. Add a pot to start.']).forEach(t=>{const l=document.createElement('li');l.textContent=t;u.appendChild(l)});
+ $('copy').disabled=!r.length;$('mail').href='mailto:eric@ericstraderpottery.com'+(r.length?'?subject='+encodeURIComponent('A few pots')+'&body='+encodeURIComponent(text()):'')}
+$('copy').onclick=async()=>{const b=$('copy');let ok=false;try{await navigator.clipboard.writeText(text());ok=true}catch(e){const t=document.createElement('textarea');t.value=text();t.style.cssText='position:fixed;opacity:0';document.body.appendChild(t);t.select();try{ok=document.execCommand('copy')}catch(x){}t.remove();b.focus()}
+ b.textContent=ok?'Copied':'Press and hold the list to copy';setTimeout(()=>b.textContent='Copy this list',2200)};
+const sw=g=>g.t===g.b?g.t:`linear-gradient(${g.t} 0 44%,${g.m} 44% 54%,${g.b} 54%)`;
+G.forEach((g,i)=>{const b=document.createElement('button');b.type='button';b.style.background=sw(g);b.setAttribute('aria-label',g.n);b.onclick=()=>{gi=i;gs()};$('gl').appendChild(b);
+ const l=document.createElement('li'),d=document.createElement('i'),s=document.createElement('span');d.style.background=sw(g);l.append(d,g.n,s);s.textContent=g.w;$('names').appendChild(l)});
+const pic=[];
+function gs(){[...$('gl').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===gi));$('gn').textContent=G[gi].n;
+ pic.forEach((s,i)=>{s.textContent='';draw(s,F[i],G[gi])})}
+F.forEach((f,i)=>{const b=document.createElement('button');b.type='button';const s=el('svg',{viewBox:`-3 -3 ${f.w+6} ${f.h+6}`,'aria-hidden':'true'});pic.push(s);const t=document.createElement('span');t.textContent=f.n;const z=document.createElement('small');z.textContent=f.z;t.appendChild(z);b.append(s,t);b.onclick=()=>add(i);$('pc').appendChild(b)});
+gs();
+shelves=[[mk(5,3),mk(2,2)],[mk(1,2),mk(5,1),mk(4,0)],[mk(0,6),mk(6,3),mk(0,4)]];
+render();
+})();
+</script>
+</body>
+</html>

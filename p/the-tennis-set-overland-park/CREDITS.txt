@@ -1,0 +1,7 @@
+All photos are The Tennis Set's own, from its home page (http://www.tennissetkc.com/). Cropped only, no upscaling, recolouring or blending. No stock photos.
+assets/front-counter.jpg  = images/ts_1.jpg, lower band (wall poster of a player cropped out)
+assets/shop-floor.jpg     = images/ts_2.jpg, right part (wall poster cropped out)
+assets/logo.png           = images/logo.png (their logo, unchanged)
+Not used: images/ts_4.jpg (soft when cropped, mostly carpet); images/ts_3.jpg (large player poster, and the street number shows on the door)
+Racket, tag, net and court are drawn in code. assets/og.jpg is a rendering of the drawn racket with their logo.
+Fonts: Sofia Sans, Sofia Sans Extra Condensed (Google Fonts, OFL).

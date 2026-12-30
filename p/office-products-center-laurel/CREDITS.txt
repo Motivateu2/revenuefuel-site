@@ -1,0 +1,8 @@
+All photos are the shop's own, from its live site on Dec 30 2026. Cropped, resized and recompressed only. No stock.
+assets/storefront.jpg and assets/og.jpg (storefront at true size on a plain green card): https://www.officeproductscenter.com/sitebuilder/images/P1010138-863x595.jpg (home page; parked truck cropped out)
+assets/corner.jpg: https://www.officeproductscenter.com/sitebuilder/images/P1010139-447x333.jpg (home page)
+assets/shelves.jpg: https://www.officeproductscenter.com/sitebuilder/images/P1010200-600x450.jpg (home page; a "50% off" sign cropped out)
+assets/baskets.jpg: https://www.officeproductscenter.com/sitebuilder/images/P1010127-415x299.jpg (gifts page; top strip with a logo lamp cropped out)
+assets/stationery.jpg: https://www.officeproductscenter.com/sitebuilder/images/P1010136-912x749.jpg (gifts page)
+assets/flags.jpg: https://www.officeproductscenter.com/sitebuilder/images/P1010142-411x308.jpg (gifts page; sample house-number plaques cropped out)
+Typewriter and speaker: drawn in code. Fonts: Archivo, Hanken Grotesk, Courier Prime (Google Fonts).

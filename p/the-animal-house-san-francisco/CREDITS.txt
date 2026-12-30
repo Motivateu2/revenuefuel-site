@@ -1,0 +1,8 @@
+All photos are from The Animal House website (theanimalhousesf.com), cropped and resized only. No stock photos.
+cats-counter.jpg, white-dog.jpg: wp-content/uploads/2011/05/image1.jpg
+tabby.jpg, two-dogs.jpg: wp-content/uploads/2011/03/image2.jpg
+four-dogs.jpg: wp-content/uploads/2011/03/image3.jpg
+spiked-collar.jpg, two-smiles.jpg: wp-content/uploads/2011/03/image4.jpg
+brown-dog.jpg, lying-cat.jpg: wp-content/uploads/2011/03/image5.jpg
+og.jpg: cats-counter.jpg and two-dogs.jpg at their true size (edges cropped) on a plain gold card
+Shelf icons and the pet sketch: drawn for this page. Fonts: Merienda, Nunito Sans (Google Fonts).

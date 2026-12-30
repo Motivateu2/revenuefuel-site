@@ -1,0 +1,6 @@
+All photos are the shop's own, from waynemillercoins.com (fetched Dec 30 2026). Cropped and resized only. No stock images.
+assets/restrike-front.jpg   https://www.waynemillercoins.com/assets/images/1855restrike50-2.132135513.jpg (Services page)
+assets/restrike-back.jpg    https://www.waynemillercoins.com/assets/images/1855restrike50-3.132140044.jpg (Services page)
+assets/kennedy-rolls.jpg    https://www.waynemillercoins.com/assets/images/kennedy2000-2009pdset-1.88145542_std.jpg (home page), right end cropped
+assets/og.jpg               made from the two restrike photos
+The silver dollar is our own drawing. Font: Archivo (Google Fonts, open licence).

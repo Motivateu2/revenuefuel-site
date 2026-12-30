@@ -1,0 +1,8 @@
+All photos are Specialty Tool & Bolt's own, from https://www.sbbolts.com/. Cropped only: no retouching, recolouring, upscaling or blending. No stock photos.
+assets/warehouse-aisle.jpg = Fastener_Images/Stainless_warehouse.jpg, left part (right side with printed cartons cropped out)
+assets/truck-sign.jpg      = Banner_images/banner_truck.jpg, door and bed (licence plate and driver cropped out)
+assets/hose-clamps.jpg     = Banner_images/Banner_showroom.jpg, far right part (people and the knife display cropped out)
+assets/logo.png            = graphics/logo.gif (their logo, saved as PNG, unchanged)
+Not used: the building and parked cars (soft when cropped; other people's vehicles and tiny plates), both photos of the man in the named shirt, the counter with people, the screws close-up, black-and-white product shots, yellow bolts, the virtual tour thumbnails (made by someone else).
+Bolt, shelf, boxes, pegboard and stripes are drawn in code. assets/og.jpg is a layout of the logo and the warehouse photo.
+Fonts: Anybody, Hanken Grotesk, Architects Daughter (Google Fonts, OFL).

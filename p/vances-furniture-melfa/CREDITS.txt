@@ -1,0 +1,10 @@
+All photos are from the shop's own website, https://www.vancesfurniture.com (its Photos page and home page). No stock, no maker or supplier pictures.
+chairs: /i/Photo_NC_8.jpg   living1: /i/VanceNavyBeach1.jpg   living2: /i/VanceOtto1.jpg
+recl1: /i/pics/VanceRecliners1.jpg   recl3: /i/VanceFlutter1.jpg (cropped)
+bed1: /i/VanceBeds1.jpg   bed2: /i/VanceDressers1.jpg (cropped)
+din1: /i/VanceDining1_1.jpg   din2: /i/VanceSITable1_1.jpg   fab1: /i/StorePillows2.jpg
+melfa: /i/Photo_Melfa2.jpg   newchurch: /i/Photo_NC_1_1.jpg
+capecharles: cropped from /i/Vance_Citymax_8.jpg (home page), words left out
+logo: cut from the site's header picture, /f/design/t_header_left.jpg
+og.jpg: logo and chairs photo
+Fonts: Big Shoulders Display, Albert Sans (Google Fonts)

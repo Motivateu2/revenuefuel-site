@@ -1,0 +1,8 @@
+All photos are Hot Poop's own, from its website. No stock, no maker or band pictures.
+caps.jpg, og.jpg: http://www.hotpoop.com/shop/merch/hats2.jpg
+label.webp (record label in the hero): spiral cropped from http://www.hotpoop.com/shop/merch/tie.jpg; the record around it is drawn in CSS
+shirt-*.jpg: http://www.hotpoop.com/shop/merch/ blackbingbang, tie, snailrider, homegrown, FlyingEyeball, catapiller, bluesbird, centaur
+pin-*.webp: cropped from http://www.hotpoop.com/shop/merch/buttonsbig.jpg
+shop.jpg: http://hotpoop.com/pics/inside1.jpg (cropped to leave out a person at the right)
+storefront.jpg: http://hotpoop.com/pics/storefront.jpg (white edges cropped off)
+Fonts: Bagel Fat One, Figtree (Google Fonts)

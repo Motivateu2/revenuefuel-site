@@ -1,0 +1,18 @@
+Image credits: Bob The Handyman, LLC preview
+
+All photos are the business's own, saved from its Facebook Page
+(https://www.facebook.com/p/Bob-The-Handyman-LLC-61581565540518/) on 2026-12-29.
+No stock images are used anywhere on the page.
+
+assets/fireplace-shiplap.jpg   their photo: dark shiplap fireplace wall (hero + gallery)
+assets/fireplace-stone.jpg     their photo: stacked-stone fireplace (gallery)
+assets/kitchen-after-sink.jpg  their photo: finished kitchen, sink side (gallery)
+assets/kitchen-after-wide.jpg  their photo: finished kitchen, peninsula; black side bars of the Facebook viewer cropped off (gallery)
+assets/kitchen-masked.jpg      their photo: same kitchen masked for cabinet spraying (gallery)
+assets/porch-before.jpg        their photo: porch with bare joists (gallery)
+assets/porch-after.jpg         their photo: same porch with new decking (gallery)
+assets/truck-trailer.jpg       their photo: truck and lettered trailer (trailer band)
+assets/og.jpg                  made from truck-trailer.jpg, cropped to 1200x630 with the business name set on it
+
+Drawn in CSS (not photos): the five oak-coloured bars on the pantry card.
+Fonts: Zilla Slab and Archivo (Google Fonts, Open Font License).

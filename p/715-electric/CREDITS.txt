@@ -1,0 +1,17 @@
+715 Electric LLC preview: image credits
+
+All photos are the business's own, saved from the 715 Electric LLC Facebook Page
+(https://www.facebook.com/p/715-Electric-LLC-61576696665454/) on 2026-12-29.
+
+assets/kitchen-recessed.jpg  their job photo: dark-cabinet kitchen, recessed lights (mobile hero + gallery)
+assets/kitchen-white.jpg     their job photo: remodeled white kitchen, new fixture (desktop hero + gallery)
+assets/living-room.jpg       their job photo: remodeled room, hardwood floor (gallery)
+assets/meter-double.jpg      their job photo: two-meter service on white siding (gallery)
+assets/meter-single.jpg      their job photo: meter socket on brown metal building (gallery)
+assets/bedroom-light.jpg     their job photo: attic bedroom, new ceiling light (gallery)
+assets/porch-cedar-fan.jpg   their job photo: cedar porch with ceiling fan (gallery)
+assets/truck-715.jpg         their photo: black 715 truck at Foster Park (service area section)
+assets/og.jpg                share image, made from kitchen-white.jpg with their name set on it
+
+No stock photos. The lightning-bolt mark in the header is a simple drawn stand-in, not their logo
+(their round fist-and-bolts badge was not saved).

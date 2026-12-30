@@ -1,0 +1,17 @@
+Image credits: Nice N Tidy LLC preview (nice-n-tidy-columbia)
+
+All photos are the business's own, saved from the Nice N Tidy LLC Facebook Page
+(https://www.facebook.com/NNTLLC) on 2026-12-29. No stock images are used.
+
+assets/denali-rear.jpg          Their photo: black GMC Yukon Denali (hero, gallery). Viewer black bars cropped off.
+assets/silverado-black.jpg      Their photo: black Chevy Silverado on chrome wheels (gallery).
+assets/tahoe-gold.jpg           Their photo: gold Tahoe on a winter driveway (winter section).
+assets/escalade-white.jpg       Their photo: white Cadillac Escalade, doors open mid-detail (gallery).
+assets/escalade-dash.jpg        Their photo: Escalade dash and console (gallery). Bottom cropped to remove a paper floor mat.
+assets/escalade-rear-seats.jpg  Their photo: Escalade rear seats (gallery).
+assets/ram-dually.jpg           Their photo: grey Ram dually on polished wheels (gallery). Cropped top and bottom.
+assets/jtx-wheel.jpg            Their photo: polished wheel close-up (gallery).
+assets/og.jpg                   Share image, 1200x630, made from denali-rear.jpg with the business name set on it.
+
+No licence plate is readable in any photo. Icons are hand-drawn inline SVG.
+Fonts: Archivo, Manrope, Kaushan Script (Google Fonts).

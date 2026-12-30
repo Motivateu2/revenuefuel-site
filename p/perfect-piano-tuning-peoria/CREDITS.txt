@@ -1,0 +1,6 @@
+All photos are from the business's own pages (hosted on its Flickr account, benavidez_chris). Cropped only, never enlarged or retouched.
+assets/vacuum-brush.jpg  "cleaning1" on piano_tuning.php (whole picture)
+assets/bench-cushion.jpg "Cushion5" on PianoBenchCushion.php (top cropped)
+assets/og.jpg            drawn for this preview, no photo
+The strings, pin, wave and letter A are drawings. No stock photos.
+Fonts: Red Hat Display, Red Hat Text (Google Fonts, OFL).

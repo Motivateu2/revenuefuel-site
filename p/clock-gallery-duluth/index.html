@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Clock Gallery | Clock repair and house calls, Duluth, Georgia</title>
+<meta name="description" content="Clock Gallery repairs and sells clocks in Duluth, Georgia, and makes house calls for grandfather clocks across metro Atlanta.">
+<meta property="og:title" content="Clock Gallery · Clock shop · Duluth, GA">
+<meta property="og:description" content="Clock repair, house calls for grandfather clocks, and new and antique clocks on display in Duluth, Georgia.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/clock-gallery-duluth/">
+<meta property="og:image" content="https://revenuefuel.ai/p/clock-gallery-duluth/assets/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--siding:#f4f4f0;--line:#dcddd8;--ink:#1c1f26;--soft:#4b515d;--blue:#5a6f96;--deep:#2c3f63;--night:#1e2c47;--brass:#e0b45c;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-bottom:86px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--siding);color:var(--ink);font:400 17px/1.55 "Hanken Grotesk",system-ui,sans-serif}
+h1,h2,h3{font-family:Archivo,Arial,sans-serif;font-stretch:112%;font-weight:700;line-height:1.08;letter-spacing:-.012em;margin:0;text-wrap:balance}
+h1{font-size:clamp(35px,9.6vw,60px)}
+h1 span{display:block}
+h2{font-size:clamp(28px,7.4vw,44px)}
+h3{font-size:22px;line-height:1.2}
+p{margin:0;text-wrap:pretty}
+a{color:inherit}
+img{display:block;width:100%;height:auto}
+button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px;box-shadow:0 0 0 6px var(--night)}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.ribbon{background:var(--night);color:#fff;text-align:center;font-size:13px;line-height:1.45;padding:9px 16px;text-wrap:balance}
+.top{background:var(--siding);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:62px}
+.name{font:700 17px/1.15 Archivo,Arial,sans-serif;font-stretch:120%;letter-spacing:.09em;text-transform:uppercase}
+.top span{font-size:15px;color:var(--soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:12px 24px;border-radius:4px;border:2px solid var(--deep);background:var(--deep);color:#fff;font-weight:700;font-size:17px;text-decoration:none;cursor:pointer;text-align:center}
+.btn:hover{background:var(--night)}
+.btn.line{background:#fff;color:var(--deep)}
+.btn.line:hover{background:#e8ecf4}
+/* hero: the painted boards carry on below the gable */
+.boards{background:repeating-linear-gradient(180deg,#f7f7f4 0 45px,#e6e7e2 45px 46px,#f1f1ec 46px 48px)}
+.hero .txt{padding:30px 20px 44px;max-width:620px}
+.hero p{margin:16px 0 24px;font-size:18px}
+.acts{display:flex;flex-direction:column;gap:12px}
+/* clock */
+.open{background:#4d6188;color:#fff;padding:58px 0 0}
+.open .lead{margin:14px 0 22px;max-width:36em;font-size:18px}
+.sym{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;border:0;padding:0;margin:0}
+.sym button{min-height:62px;padding:8px 6px;border:2px solid #fff;border-radius:4px;background:transparent;font-weight:700;font-size:16px;line-height:1.2;cursor:pointer}
+.sym button[aria-pressed=true]{background:#fff;color:var(--night)}
+.bench{margin-top:20px}
+.stage{position:relative;aspect-ratio:360/500;width:100%;max-width:470px;margin-inline:auto;overflow:hidden}
+.stage svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.stage svg [data-p]{cursor:pointer}
+.pill{position:absolute;min-height:46px;min-width:88px;padding:6px 12px;border-radius:4px;border:0;background:#fff;color:var(--night);font-weight:700;font-size:15px;line-height:1.15;cursor:pointer;box-shadow:0 2px 0 rgba(20,30,50,.35)}
+.pill[aria-pressed=true]{background:var(--night);color:#fff}
+.pill.look::after{content:"";position:absolute;right:-5px;top:-5px;width:15px;height:15px;border-radius:50%;background:var(--brass);border:2px solid var(--night)}
+.l{left:12px}.r{right:12px}
+.back{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);min-height:44px;padding:6px 16px;border-radius:4px;border:0;background:var(--night);color:#fff;font-weight:600;font-size:15px;cursor:pointer;white-space:nowrap}
+.back[hidden]{display:none}
+.leads{transition:opacity .3s}.zoomed .leads{opacity:0}
+.door{transform-box:view-box;transform-origin:58px 0;transition:transform .8s cubic-bezier(.5,.1,.3,1)}
+.isopen .door{transform:scaleX(-.42) skewY(5deg)}
+.rod{stroke:#b9c2cf}.rod.hit{stroke:#fff3c9}
+.floor{background:var(--night)}
+.panel{background:var(--night);color:#fff;padding:26px 20px 34px}
+.panel h3{font-size:25px}
+.panel p{margin-top:10px}
+.panel .handy{color:#d5ddec}
+.panel fieldset{border:0;padding:0;margin:20px 0 0}
+.panel legend{padding:0;font-weight:700;margin-bottom:6px}
+.tick{display:grid;grid-template-columns:26px 1fr;gap:12px;align-items:center;min-height:48px;padding:8px 0;border-top:1px solid #465677;cursor:pointer}
+.tick input{width:24px;height:24px;margin:0;accent-color:var(--brass)}
+.chime{margin-top:16px;background:var(--brass);border-color:var(--brass);color:var(--night)}
+.chime:hover{background:#eec677}
+.gentle{margin-top:22px!important;padding-top:16px;border-top:3px solid var(--brass);font-weight:600}
+.small{font-size:15px;color:var(--soft)}
+.panel .small{color:#c4cee0}
+/* note */
+.notes{padding:62px 0 66px}
+.notes .grid{display:grid;gap:28px;margin-top:24px}
+.kind{border:0;margin:0 0 18px;padding:0}
+.kind legend,.fld label{font-weight:700;padding:0;margin-bottom:8px;display:block}
+.kind div{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.kind label{position:relative;display:flex;align-items:center;justify-content:center;min-height:50px;border:2px solid var(--deep);border-radius:4px;font-weight:600;cursor:pointer;background:#fff}
+.kind input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.kind label:has(:checked){background:var(--deep);color:#fff}
+.kind label:has(:focus-visible){outline:3px solid var(--brass);outline-offset:3px}
+.fld{margin-bottom:16px}
+.fld input,.fld textarea{width:100%;border:2px solid #8b93a3;border-radius:4px;background:#fff;padding:12px 14px;min-height:52px;font-size:17px}
+.fld textarea{min-height:92px;resize:vertical;display:block}
+.card{background:#fff;border:1px solid #cfd2d0;padding:24px 22px;align-self:start;box-shadow:0 10px 26px rgba(30,44,71,.10)}
+.card h3{padding-bottom:12px;border-bottom:3px solid var(--deep)}
+#note{white-space:pre-wrap;overflow-wrap:anywhere;margin:16px 0 20px;font-size:18px;line-height:1.6}
+.card .acts .btn{width:100%}
+.card .small{margin-top:14px}
+/* services */
+.two{background:var(--deep);color:#fff;padding:60px 0}
+.two .cols{display:grid;gap:40px;margin-top:30px}
+.two h3{font-size:26px;padding-bottom:14px;border-bottom:3px solid var(--brass)}
+.two ul{list-style:none;margin:0;padding:0}
+.two li{padding:14px 0;border-bottom:1px solid #4b5f86}
+.two b{display:block;font-size:18px}
+.two li span{color:#d5ddec}
+/* showroom */
+.show{padding-top:62px}
+.show .top2{display:grid;gap:16px;margin-bottom:26px}
+.show .pic{max-width:1100px;margin-inline:auto}
+.kinds{padding:30px 0 62px;display:grid;gap:30px}
+.kinds ul{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:20px}
+.kinds li{padding:9px 0;border-bottom:1px solid #cfd2d0;font-weight:600}
+.kinds p{margin-top:12px}
+/* visit */
+.visit{background:var(--night);color:#fff;padding:60px 0 56px}
+.visit .grid{display:grid;gap:34px}
+.hrs{margin:0;display:grid;grid-template-columns:1fr auto;font-size:18px}
+.hrs dt,.hrs dd{margin:0;padding:13px 0;border-bottom:1px solid #43547a}
+.hrs dd{text-align:right;font-weight:700}
+.tel{display:inline-block;font:700 clamp(33px,9.4vw,52px)/1.1 Archivo,Arial,sans-serif;font-stretch:108%;margin:16px 0 8px;text-decoration-color:var(--brass);text-decoration-thickness:3px;text-underline-offset:8px;white-space:nowrap}
+.visit p{margin-top:12px;color:#d5ddec}
+footer{background:var(--night);color:#c4cee0;border-top:1px solid #43547a;padding:22px 0 104px;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+.bar{position:fixed;inset:auto 0 0 0;z-index:20;background:var(--siding);border-top:1px solid #b9bdc4;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:9px 14px calc(9px + env(safe-area-inset-bottom))}
+.bar .btn{min-height:48px;padding:8px;font-size:16px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(min-width:900px){
+ .bar{display:none}footer{padding-bottom:26px}
+ .acts{flex-direction:row;flex-wrap:wrap}
+ .open{padding:80px 0 0}
+ .sym{max-width:620px}
+ .bench{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;margin-top:30px;overflow:hidden}
+ .stage{overflow:visible;align-self:end}.stage svg{overflow:visible}.panel{position:relative;z-index:1}
+ .panel{padding:44px 44px 48px}
+ .notes{padding:88px 0}.notes .grid{grid-template-columns:1fr 1fr;gap:60px;margin-top:34px}
+ .two{padding:84px 0}.two .cols{grid-template-columns:1fr 1fr;gap:70px}
+ .show{padding-top:88px}.show .top2{grid-template-columns:1fr 1fr;gap:50px;align-items:end}
+ .kinds{grid-template-columns:1fr 1fr;gap:60px;padding:44px 0 88px}
+ .visit{padding:84px 0 70px}.visit .grid{grid-template-columns:1fr 1fr;gap:80px}
+}
+/* side by side only where the photo stays at or under its true size */
+@media(min-width:1100px){
+ .hero{max-width:2388px;margin-inline:auto;display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
+ .hero .pic{order:2;overflow:hidden;background:#6a6266}
+ .hero .pic img{height:100%;object-fit:cover;object-position:50% 100%}
+ .hero .txt{padding:72px 48px 72px max(40px,calc(50vw - 560px));max-width:none;justify-self:end;width:100%}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.door,.leads{transition:none}}
+</style>
+<script src="/rf-track.js" defer></script>
+<script src="/rf-interest.js" defer></script>
+</head>
+<body>
+<div class="ribbon">Free preview built for Clock Gallery by Revenue Fuel · Not live yet</div>
+<header class="top"><div class="wrap"><div class="name">Clock Gallery</div><span>Duluth, Georgia</span></div></header>
+
+<main>
+<section class="hero boards">
+  <div class="pic"><img src="assets/front-phone.jpg" width="1194" height="605" alt="The white front gable of the shop, with Clock Gallery in black letters under a barn lamp"></div>
+  <div class="txt">
+    <h1>Stopped, slow or silent? <span>Tell us about it.</span></h1>
+    <p>We repair grandfather, wall, mantel and cuckoo clocks. Bring yours to the shop in Duluth. If it’s a grandfather clock, we make house calls across metro Atlanta.</p>
+    <div class="acts"><a class="btn" href="tel:+17708138140">Call 770-813-8140</a><a class="btn line" href="#open">What’s your clock doing?</a></div>
+  </div>
+</section>
+
+<section class="open" id="open">
+  <div class="wrap">
+    <h2>Open up the clock</h2>
+    <p class="lead">Pick what yours is doing, then tap a part to see what it’s for and what’s worth telling us.</p>
+    <div class="sym" role="group" aria-label="What is your clock doing?">
+      <button type="button" data-s="stop" aria-pressed="false">It stopped</button>
+      <button type="button" data-s="pace" aria-pressed="false">It’s slow or&nbsp;fast</button>
+      <button type="button" data-s="hush" aria-pressed="false">It won’t chime</button>
+    </div>
+  </div>
+  <div class="bench">
+    <div class="stage" id="stage">
+      <svg id="svg" viewBox="-117 0 475 660" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="wood" x1="0" x2="1"><stop offset="0" stop-color="#5b2419"/><stop offset=".3" stop-color="#8a3f28"/><stop offset=".7" stop-color="#7a3522"/><stop offset="1" stop-color="#4b1c13"/></linearGradient>
+          <linearGradient id="wood2" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#94472d"/><stop offset="1" stop-color="#5e2518"/></linearGradient>
+          <linearGradient id="br" x1="0" x2="1"><stop offset="0" stop-color="#9a6d22"/><stop offset=".35" stop-color="#f3d58c"/><stop offset=".6" stop-color="#d3a141"/><stop offset="1" stop-color="#855a18"/></linearGradient>
+          <radialGradient id="bob" cx=".4" cy=".35"><stop offset="0" stop-color="#fbe6ad"/><stop offset=".6" stop-color="#d6a545"/><stop offset="1" stop-color="#8f6420"/></radialGradient>
+          <radialGradient id="face" cx=".45" cy=".4"><stop offset="0" stop-color="#fffdf5"/><stop offset="1" stop-color="#ebe5d3"/></radialGradient>
+          <clipPath id="arch"><path d="M88 96a32 32 0 0 1 64 0z"/></clipPath>
+        </defs>
+        <rect x="-900" y="-700" width="2100" height="1318" fill="#4d6188"/>
+        <rect x="-900" y="596" width="2100" height="22" fill="#e9eaea"/><rect x="-900" y="596" width="2100" height="3" fill="#fff"/>
+        <rect x="-900" y="618" width="2100" height="700" fill="#c9a77c"/><path d="M-900 632H1200M-900 650H1200" stroke="#b08e63" stroke-width="1.5"/>
+        <ellipse cx="124" cy="640" rx="104" ry="8" fill="#1a2236" opacity=".28"/>
+        <!-- case -->
+        <g data-p="case">
+          <path d="M28 640V624H40V536H200V624H212V640H190Q184 630 174 630H66Q56 630 50 640Z" fill="url(#wood)"/>
+          <rect x="34" y="528" width="172" height="12" rx="2" fill="url(#wood2)"/>
+          <rect x="62" y="552" width="116" height="62" rx="2" fill="none" stroke="#b0603f" stroke-width="2.5"/><rect x="68" y="558" width="104" height="50" fill="#7b3421"/>
+          <rect x="48" y="214" width="144" height="316" fill="url(#wood)"/>
+        </g>
+        <!-- inside -->
+        <rect x="64" y="228" width="112" height="288" fill="#241312"/>
+        <rect x="64" y="228" width="112" height="10" fill="#120807"/>
+        <g data-p="rods" id="rods" stroke-width="2.6" stroke-linecap="round">
+          <rect x="72" y="246" width="96" height="9" rx="2" fill="#5d6470" stroke="none"/>
+          <path class="rod" d="M78 254V452"/><path class="rod" d="M90 254V440"/><path class="rod" d="M102 254V428"/><path class="rod" d="M114 254V416"/><path class="rod" d="M126 254V404"/><path class="rod" d="M138 254V392"/><path class="rod" d="M150 254V380"/><path class="rod" d="M162 254V368"/>
+        </g>
+        <g data-p="pend" id="pend">
+          <rect x="117.6" y="232" width="4.8" height="222" fill="url(#br)"/>
+          <circle cx="120" cy="466" r="24" fill="url(#bob)" stroke="#8a5f1d" stroke-width="1.5"/><circle cx="120" cy="466" r="17" fill="none" stroke="#a87a2c" stroke-width="1"/>
+          <path d="M118.5 490h3v9h-3z" fill="#d3a141"/>
+        </g>
+        <g data-p="weights">
+          <path d="M88 230V296M120 230V312M152 230V304" stroke="#d9b25e" stroke-width="1.8" stroke-dasharray="3 1.6"/>
+          <g fill="url(#br)" stroke="#7b5518" stroke-width=".8"><rect x="78" y="298" width="20" height="62" rx="2.5"/><rect x="110" y="314" width="20" height="62" rx="2.5"/><rect x="142" y="306" width="20" height="62" rx="2.5"/></g>
+          <path d="M78 304h20M78 354h20M110 320h20M110 370h20M142 312h20M142 362h20" stroke="#7b5518" stroke-width="1.2"/>
+          <rect x="72" y="292" width="96" height="92" fill="transparent"/>
+        </g>
+        <!-- door -->
+        <g class="door" data-p="case" id="door">
+          <path fill-rule="evenodd" d="M58 222H182V522H58ZM70 252Q120 222 170 252V508H70Z" fill="url(#wood2)"/>
+          <path d="M70 252Q120 222 170 252V508H70Z" fill="none" stroke="#c98a4a" stroke-width="1.5"/>
+          <path d="M82 262L112 246L74 420V300Z" fill="#fff" opacity=".10"/>
+          <circle cx="176" cy="372" r="3" fill="#f0cd7d"/>
+        </g>
+        <!-- hood -->
+        <g data-p="case">
+          <path d="M32 78C60 72 92 60 100 34A11 11 0 1 0 84 26C70 40 52 46 32 48Z" fill="url(#wood2)"/><path d="M208 78C180 72 148 60 140 34A11 11 0 1 1 156 26C170 40 188 46 208 48Z" fill="url(#wood2)"/>
+          <circle cx="91" cy="27" r="5" fill="url(#bob)"/><circle cx="149" cy="27" r="5" fill="url(#bob)"/>
+          <path d="M40 74H200L176 62Q120 28 64 62Z" fill="#6d2d1d"/>
+          <path d="M112 50h16l-3-10a8 8 0 0 0 1-12q-6-3-6-14q0 11-6 14a8 8 0 0 0 1 12z" fill="#4e1e14"/>
+          <rect x="38" y="70" width="164" height="142" fill="url(#wood)"/><rect x="28" y="66" width="184" height="9" rx="2" fill="url(#wood2)"/><rect x="28" y="208" width="184" height="11" rx="2" fill="url(#wood2)"/>
+          <g fill="#6b2b1b" stroke="#a85a3a" stroke-width="1"><rect x="42" y="78" width="11" height="128" rx="4"/><rect x="187" y="78" width="11" height="128" rx="4"/></g>
+        </g>
+        <g data-p="dial">
+          <path d="M66 204V96H84A36 36 0 0 1 156 96H174V204Z" fill="url(#br)"/>
+          <g clip-path="url(#arch)"><rect x="80" y="60" width="80" height="40" fill="#22345b"/><circle cx="120" cy="82" r="11" fill="#f6e6b6"/><g fill="#fff"><circle cx="102" cy="82" r="1.2"/><circle cx="138" cy="78" r="1.2"/><circle cx="133" cy="90" r="1"/><circle cx="109" cy="71" r="1"/></g><circle cx="94" cy="100" r="13" fill="#b98a34"/><circle cx="146" cy="100" r="13" fill="#b98a34"/></g>
+          <circle cx="120" cy="150" r="50" fill="url(#face)" stroke="#8a5f1d" stroke-width="2"/>
+          <g id="marks"></g>
+          <path id="hh" d="M118.2 154L117.8 130L120 121L122.2 130L121.8 154Z" fill="#1c1f26"/>
+          <path id="mh" d="M118.9 156L119 118L120 108L121 118L121.1 156Z" fill="#1c1f26"/>
+          <circle cx="120" cy="150" r="3" fill="#1c1f26"/>
+        </g>
+        <g class="leads" stroke="#fff" stroke-width="2" fill="#fff"><path id="leadpaths" fill="none" d="M-20 124H70M-20 340H76M-20 584H60M170 262H252M144 466H252"/><circle cx="70" cy="124" r="4"/><circle cx="80" cy="340" r="4"/><circle cx="62" cy="584" r="4"/><circle cx="166" cy="262" r="4"/><circle cx="142" cy="466" r="4"/></g>
+      </svg>
+      <button type="button" class="pill l" style="top:15.4%" data-part="dial" aria-pressed="false" aria-controls="panel">Dial</button>
+      <button type="button" class="pill r" style="top:36.4%" data-part="rods" aria-pressed="false" aria-controls="panel">Chime rods</button>
+      <button type="button" class="pill l" style="top:47%" data-part="weights" aria-pressed="false" aria-controls="panel">Weights</button>
+      <button type="button" class="pill r" style="top:66.4%" data-part="pend" aria-pressed="false" aria-controls="panel">Pendulum</button>
+      <button type="button" class="pill l" style="top:83.4%" data-part="case" aria-pressed="false" aria-controls="panel">Case</button>
+      <button type="button" class="back" id="back" hidden>See the whole clock</button>
+    </div>
+    <div class="panel" id="panel">
+      <div id="say" aria-live="polite"></div>
+      <div id="more"></div>
+      <p class="gentle">If a hand, chain, key or weight doesn’t want to move, please don’t force it. Leave it as it is and call us.</p>
+      <p class="small">This is a sketch of a typical tall clock, not one in the shop. Yours may differ.</p>
+    </div>
+  </div>
+</section>
+
+<section class="notes" id="notes">
+  <div class="wrap">
+    <h2>What to say when you call</h2>
+    <div class="grid">
+      <form id="form" autocomplete="off">
+        <fieldset class="kind"><legend>What kind of clock is it?</legend><div>
+          <label><input type="radio" name="kind" value="grandfather clock">Grandfather</label>
+          <label><input type="radio" name="kind" value="wall clock">Wall</label>
+          <label><input type="radio" name="kind" value="mantel clock">Mantel</label>
+          <label><input type="radio" name="kind" value="cuckoo clock">Cuckoo</label></div></fieldset>
+        <div class="fld"><label for="mk">Name on the dial, if there is one</label><input id="mk" maxlength="40"></div>
+        <div class="fld" style="margin-bottom:0"><label for="own">Anything else you’ve noticed</label><textarea id="own" maxlength="240"></textarea></div>
+      </form>
+      <div class="card">
+        <h3>Your note</h3>
+        <div id="note"></div>
+        <div class="acts"><a class="btn" href="tel:+17708138140">Call 770-813-8140</a><button type="button" class="btn line" id="copy">Copy the note</button></div>
+        <p class="small" id="msg" role="status">The note stays on this page. Nothing is sent.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="two">
+  <div class="wrap">
+    <h2>Bring it in, or we’ll come to the clock</h2>
+    <div class="cols">
+      <div><h3>At the shop</h3><ul>
+        <li><b>Clock repair</b><span>Grandfather, wall, mantel and cuckoo clocks, new and antique, any brand.</span></li>
+        <li><b>Repair estimates</b><span>Bring the clock by and we’ll take a look.</span></li>
+        <li><b>Watch batteries</b><span>We replace them here.</span></li>
+        <li><b>Appraisals</b><span>Call and tell us what you have.</span></li></ul></div>
+      <div><h3>At your home</h3><ul>
+        <li><b>House calls</b><span>For grandfather clocks and other clocks, across metro Atlanta.</span></li>
+        <li><b>Moving a grandfather clock</b><span>So it’s looked after when you relocate.</span></li>
+        <li><b>Storing a grandfather clock</b><span>For when it needs somewhere to wait.</span></li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="show">
+  <div class="wrap top2"><h2>New and antique clocks on display</h2><p>Come and see them side by side. We sell clocks and watches, and we buy used and antique clocks too.</p></div>
+  <div class="pic"><img src="assets/showroom.jpg" width="1100" height="907" loading="lazy" alt="The Clock Gallery showroom: tall wooden clocks with brass weights and pendulums, and wall clocks beneath a timber beam"></div>
+  <div class="wrap kinds">
+    <div><h3>What we carry</h3><ul><li>Floor clocks</li><li>Wall clocks</li><li>Mantel clocks</li><li>Tabletop clocks</li><li>Cuckoo clocks</li><li>Antique clocks</li><li>Indoor/outdoor</li><li>Watches</li></ul></div>
+    <div><h3>Names we repair</h3><p>Howard Miller, Bulova, Hermle, Ridgeway, Sligh, Seth Thomas, Ansonia, Ingraham, New Haven, Sessions, Atmos and Rhythm are some of them.</p><p>Don’t see yours, or can’t find a name on the dial? Call and describe it.</p></div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap grid">
+    <div><h2>Call or come by</h2><a class="tel" href="tel:+17708138140">770-813-8140</a><p>Or write to <a href="mailto:info@clockgalleryinc.com">info@clockgalleryinc.com</a></p><p>Clock Gallery, Duluth, Georgia. House calls across metro Atlanta.</p></div>
+    <div><h3 style="margin-bottom:8px">Shop hours</h3><dl class="hrs"><dt>Wednesday to Friday</dt><dd>10 am to 6 pm</dd><dt>Saturday</dt><dd>10 am to 3 pm</dd><dt>Sunday to Tuesday</dt><dd>Closed</dd></dl><p>Around a holiday, please call before you drive over.</p></div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>Clock Gallery · Duluth, Georgia</span><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></div></footer>
+<nav class="bar" aria-label="Quick actions"><a class="btn" href="tel:+17708138140">Call the shop</a><a class="btn line" href="#open">Open the clock</a></nav>
+
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+var S={stop:{say:'It stopped.',t:'It stopped',look:['pend','weights','case'],p:'Start with the pendulum, the weights and the case. What you see there is useful to us on the phone.'},
+ pace:{say:'It runs slow or fast.',t:'It’s slow or fast',look:['pend','dial'],p:'Start with the pendulum and the dial. How far out it is, and over how many days, is the useful part.'},
+ hush:{say:'It won’t chime.',t:'It won’t chime',look:['rods','weights'],p:'Start with the chime rods and the weights. Tell us whether it went quiet all at once or bit by bit.'}};
+var P={dial:{h:'The dial',v:[-17,54,274],w:'The hands show the time. On many tall clocks, the arch above the dial has a moon that follows the lunar month.',n:'Note how many minutes it’s out after a week, and whether it’s ahead or behind.',
+  k:['The hands have stopped but the pendulum still swings','It gains or loses time through the week','The hands touch each other']},
+ rods:{h:'The chime rods',v:[-10,212,260],w:'Small hammers tap these metal rods to sound the chime and count the hour. Some tall clocks have tubes instead.',n:'Many clocks have a lever that silences the chime. Tell us if yours has one and where it points.',
+  k:['There’s no sound at all','It strikes the wrong hour','It chimes some of the time']},
+ weights:{h:'The weights',v:[-10,212,260],w:'As the weights slowly drop, they drive the clock. Where there are three, usually one runs the timekeeping and the other two work the chime and the hour strike.',n:'They can look alike and still not be the same, so mention it if they’ve ever been taken off.',
+  k:['One weight isn’t dropping','All the weights are at the bottom','A weight, chain or cable has come off']},
+ pend:{h:'The pendulum',v:[-10,284,260],w:'Its steady swing sets the pace. A longer pendulum swings more slowly.',n:'Listen to the tick. Even or uneven, it’s worth describing.',
+  k:['It swings for a while, then stops','It doesn’t swing at all','The tick sounds uneven']},
+ 'case':{h:'The case',v:[-117,0,475],w:'It holds everything upright and steady. Tall clocks can be fussy about where they stand, so even a move across the room is worth mentioning.',n:'Planning to move house? We also move and store grandfather clocks.',
+  k:['The clock was moved recently','It stands on carpet or an uneven floor','I need the clock moved']}};
+var sym='',part='',ticks={},stopped=false,NS='http://www.w3.org/2000/svg';
+// dial marks
+['XII','I','II','III','IIII','V','VI','VII','VIII','IX','X','XI'].forEach(function(t,i){var e=document.createElementNS(NS,'text');e.textContent=t;e.setAttribute('x',120);e.setAttribute('y',113);e.setAttribute('text-anchor','middle');e.setAttribute('font-size',9.5);e.setAttribute('font-weight',700);e.setAttribute('font-family','Archivo,Arial,sans-serif');e.setAttribute('fill','#1c1f26');e.setAttribute('transform','rotate('+i*30+' 120 150)');$('marks').appendChild(e)});
+for(var i=0;i<60;i++){var l=document.createElementNS(NS,'path');l.setAttribute('d',i%5?'M120 102v2':'M120 102v3');l.setAttribute('stroke','#1c1f26');l.setAttribute('stroke-width',i%5?.6:1.4);l.setAttribute('transform','rotate('+i*6+' 120 150)');$('marks').appendChild(l)}
+// hands start at 10:09 and carry on from there; both come from the same number of minutes
+var mins=609,last=0,amp=calm?0:3.1,ph=0;
+function hands(){$('mh').setAttribute('transform','rotate('+(mins%60)*6+' 120 150)');$('hh').setAttribute('transform','rotate('+(mins%720)*.5+' 120 150)')}
+hands();
+var seen=false;function tick(t){if(!seen)return;var d=Math.min(.1,(t-last)/1000||0);last=t;ph+=d*Math.PI;var to=stopped?0:3.1;amp+=(to-amp)*Math.min(1,d*.9);if(!stopped){mins+=d/60;hands()}
+ $('pend').setAttribute('transform','rotate('+(amp*Math.sin(ph)).toFixed(3)+' 120 226)');requestAnimationFrame(tick)}
+if(!calm&&'IntersectionObserver'in window)new IntersectionObserver(function(e){var v=e[0].isIntersecting;if(v&&!seen){seen=true;last=performance.now();requestAnimationFrame(tick)}else if(!v)seen=false}).observe($('stage'));
+// camera
+var cam=[-117,0,475],R=660/475,anim=0;
+function put(v){cam=v;$('svg').setAttribute('viewBox',v[0]+' '+v[1]+' '+v[2]+' '+v[2]*R)}
+function go(v){var a=cam.slice(),t0=0,id=++anim;if(calm)return put(v.slice());(function f(t){if(id!==anim)return;t0=t0||t;var k=Math.min(1,(t-t0)/750),e=k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;if(t)put(a.map(function(x,i){return x+(v[i]-x)*e}));if(k<1)requestAnimationFrame(f)})(0)}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e}
+function pills(){document.querySelectorAll('.pill').forEach(function(b){var k=b.dataset.part;b.setAttribute('aria-pressed',String(k===part));b.classList.toggle('look',!!sym&&S[sym].look.indexOf(k)>-1)})}
+function draw(){hushNow();var say=$('say'),m=$('more');say.textContent='';m.textContent='';
+ if(!part){say.appendChild(el('h3','',sym?S[sym].t:'Tap any part'));say.appendChild(el('p','',sym?S[sym].p+' They’re marked with a brass dot.':'The door opens so you can see what’s inside. Anything you tick goes into a short note you can have beside you when you call.'));return}
+ var q=P[part];say.appendChild(el('h3','',q.h));say.appendChild(el('p','',q.w));say.appendChild(el('p','handy',q.n));
+ if(part==='rods'&&(window.AudioContext||window.webkitAudioContext)){var b=el('button','btn chime','Hear a quiet chime');b.type='button';b.id='chime';b.onclick=chime;m.appendChild(b);m.appendChild(el('p','small','Four soft notes made by this page. It stops by itself.'))}
+ var f=el('fieldset');f.appendChild(el('legend','','Is yours doing any of this?'));q.k.forEach(function(x){var l=el('label','tick'),c=el('input');c.type='checkbox';c.checked=!!ticks[x];c.onchange=function(){ticks[x]=c.checked;note()};l.appendChild(c);l.appendChild(el('span','',x));f.appendChild(l)});m.appendChild(f);
+ var a=el('a','btn','See your note');a.href='#notes';a.style.cssText='margin-top:18px;background:#fff;color:#1e2c47;border-color:#fff';m.appendChild(a)}
+function open(k){part=k;$('stage').classList.toggle('isopen',!!k&&k!=='dial');$('stage').classList.toggle('zoomed',!!k&&k!=='case');$('back').hidden=!k;go(k?P[k].v:[-117,0,475]);pills();draw()}
+document.querySelectorAll('.pill').forEach(function(b){b.onclick=function(){open(b.dataset.part)}});
+$('svg').addEventListener('click',function(e){var g=e.target.closest('[data-p]');if(g)open(g.dataset.p)});
+$('back').onclick=function(){var was=part;open('');var b=document.querySelector('.pill[data-part="'+was+'"]');if(b)b.focus({preventScroll:true})};
+document.querySelectorAll('.sym button').forEach(function(b){b.onclick=function(){sym=sym===b.dataset.s?'':b.dataset.s;stopped=sym==='stop';document.querySelectorAll('.sym button').forEach(function(x){x.setAttribute('aria-pressed',String(x.dataset.s===sym))});open('');note()}});
+// chime: silent until tapped, quiet, ends by itself
+var ac=null,timers=[],master=null;
+function hushNow(){timers.forEach(clearTimeout);timers=[];if(master){try{master.gain.cancelScheduledValues(0);master.gain.setTargetAtTime(0,ac.currentTime,.05)}catch(e){}master=null}document.querySelectorAll('.rod.hit').forEach(function(r){r.classList.remove('hit')});var b=$('chime');if(b)b.textContent='Hear a quiet chime'}
+function chime(){if(master)return hushNow();var C=window.AudioContext||window.webkitAudioContext;if(!C)return;ac=ac||new C();if(ac.resume)ac.resume();master=ac.createGain();master.gain.value=.07;master.connect(ac.destination);$('chime').textContent='Stop the chime';
+ var rods=document.querySelectorAll('.rod'),out=master;[[415.3,6],[370,5],[329.6,4],[246.9,1]].forEach(function(n,i){var at=ac.currentTime+.08+i*.85;[[1,1],[2.01,.35],[2.76,.18]].forEach(function(h){var o=ac.createOscillator(),g=ac.createGain();o.frequency.value=n[0]*h[0];g.gain.setValueAtTime(0,at);g.gain.linearRampToValueAtTime(h[1],at+.012);g.gain.exponentialRampToValueAtTime(.0008,at+(i===3?2.6:1.7)/h[0]);o.connect(g);g.connect(out);o.start(at);o.stop(at+2.8)});
+  timers.push(setTimeout(function(){rods[n[1]].classList.add('hit')},80+i*850));timers.push(setTimeout(function(){rods[n[1]].classList.remove('hit')},700+i*850))});timers.push(setTimeout(hushNow,5600))}
+document.addEventListener('visibilitychange',function(){if(document.hidden)hushNow()});
+// note
+function note(){var kd=document.querySelector('[name=kind]:checked'),k=kd?kd.value:'',L=['Hi, I’m calling about '+(k?'a '+k:'my clock')+'.'];if(sym)L.push(S[sym].say);
+ Object.keys(P).forEach(function(p){P[p].k.forEach(function(x){if(ticks[x])L.push(x+'.')})});
+ var mk=$('mk').value.trim(),ow=$('own').value.trim();if(mk)L.push('The name on the dial is '+mk+'.');if(ow)L.push(ow);
+ L.push(k==='grandfather clock'?'Could someone make a house call?':k?'Can I bring it to the shop?':'Should I bring it in, or could someone come out?');$('note').textContent=L.join('\n')}
+$('form').addEventListener('input',note);$('form').addEventListener('submit',function(e){e.preventDefault();$('msg').textContent='This is a preview, so nothing is sent. Your note is up to date.'});
+$('copy').onclick=function(){var t=$('note').textContent,ok=function(){$('msg').textContent='Copied. Nothing has been sent.'},no=function(){var r=document.createRange();r.selectNodeContents($('note'));var s=getSelection();s.removeAllRanges();s.addRange(r);$('msg').textContent='The note is selected. Copy it from here.'};navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText(t).then(ok,no):no()};
+pills();draw();note();
+})();
+</script>
+</body>
+</html>

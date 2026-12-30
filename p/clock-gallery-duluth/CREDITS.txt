@@ -1,0 +1,5 @@
+All photos are the business's own, from http://www.clockgalleryinc.com/ . No stock images.
+assets/front-phone.jpg, assets/og.jpg: cropped from 2010/20230531_191451.jpg (home and About pages). Crop leaves out the house number, a "Closed" window sign and the parking area.
+assets/showroom.jpg: cropped from 2010/20151001_185040.jpg (home page), taken 2015 by its own file date.
+Cropped and resized only. The tall clock is drawn in code. The four-note chime is made in code, not recorded.
+Fonts: Archivo, Hanken Grotesk (Google Fonts, OFL).

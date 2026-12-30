@@ -1,0 +1,7 @@
+All pictures come from the shop's own live site, http://www.federalsigns.net/, read Dec 30 2026. No stock pictures.
+assets/neon-at-night.jpg: /publishImages/Photo-Gallery~~element48.JPG (130x173, shown at true size)
+assets/green-awning.jpg: /publishImages/Products~~element84.jpg (105x129, shown at true size; upright here, sideways on their page)
+assets/hub-federal-sign.jpg: /HFSLOGO.jpg, the shop's own logo (800x543, resized)
+assets/og.jpg: capture of this preview's own drawing
+Shopfront, truck and note: drawn for this preview. Not the shop's work and not a real store.
+Fonts: Tilt Warp, Tilt Neon, Schibsted Grotesk (Google Fonts, open license)

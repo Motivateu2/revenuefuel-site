@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Pencare Total Office · Office furniture and supplies · North Wilkesboro, NC</title>
+<meta name="description" content="Pencare Total Office is a locally owned office furniture and office supply dealership in North Wilkesboro, North Carolina.">
+<meta property="og:title" content="Pencare Total Office · Office furniture and supplies · North Wilkesboro, NC">
+<meta property="og:description" content="A locally owned office furniture and office supply dealership in North Wilkesboro, North Carolina.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/pencare-total-office-north-wilkesboro/">
+<meta property="og:image" content="https://revenuefuel.ai/p/pencare-total-office-north-wilkesboro/assets/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0f2a1a;--green:#1d7a2f;--green-d:#155f23;--leaf:#62bb46;--sheet:#e9f0ea;--paper:#fff;--violet:#6a4794;--soft:#4a5f51;--line:#b9cbbd}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.55 Figtree,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:"Familjen Grotesk",Figtree,sans-serif;font-weight:700;letter-spacing:-.022em;line-height:1.04;margin:0;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+img{display:block;max-width:100%}
+a{color:var(--green-d)}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--violet);outline-offset:3px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.ribbon{background:var(--ink);color:#e6f1e8;font-size:13px;line-height:1.35;text-align:center;padding:8px 16px;text-wrap:balance}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border-radius:6px;border:2px solid var(--green);background:var(--green);color:#fff;font-weight:700;text-decoration:none;font-size:17px}
+.btn:hover{background:var(--green-d);border-color:var(--green-d)}
+.btn.line{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.line:hover{background:var(--ink);color:#fff}
+
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0}
+.name{font-family:"Familjen Grotesk",sans-serif;font-weight:700;font-size:22px;letter-spacing:-.02em;text-decoration:none;color:var(--ink);line-height:1}
+.name b{color:var(--green)}
+nav{display:none;gap:28px}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:16px}
+nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.hcall{font-weight:700;text-decoration:none;white-space:nowrap}
+
+/* hero */
+.hero .wrap{display:grid;gap:26px;padding-bottom:56px}
+.hero h1{font-size:clamp(46px,13.2vw,92px);letter-spacing:-.04em;line-height:.94}
+.hero p{font-size:19px;color:var(--soft);max-width:33ch}
+.hero .acts{display:flex;flex-wrap:wrap;gap:12px}
+.hero figure{margin:0 -20px;order:-1}
+.hero figure img{width:100%;height:min(74vw,460px);object-fit:cover;object-position:50% 78%}
+
+/* sketch */
+.sketch{background:var(--sheet);padding:60px 0 64px}
+.sketch h2,.rooms h2,.do h2,.who h2{font-size:clamp(34px,8.6vw,56px)}
+.sketch .intro{margin:14px 0 26px;max-width:52ch;color:var(--soft)}
+.board{background:var(--paper);border:3px solid var(--ink)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;padding:12px;border-bottom:1px solid var(--line)}
+.chip{min-height:44px;padding:8px 14px;border:1.5px solid var(--line);background:#fff;border-radius:6px;font-weight:600;font-size:15px}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.stage{position:relative}
+.stage svg{display:block;width:100%;height:auto;user-select:none;-webkit-user-select:none}
+.pc{cursor:grab;touch-action:none;outline:none}
+.pc:focus-visible .halo,.pc.on .halo{opacity:1}
+.halo{opacity:0;fill:rgba(106,71,148,.16);stroke:var(--violet);stroke-width:.16}
+.tag{position:absolute;left:10px;bottom:10px;background:var(--ink);color:#fff;font-size:13px;font-weight:600;padding:4px 9px;border-radius:4px;pointer-events:none}
+.move{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:10px 12px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.move button{min-width:44px;min-height:44px;border:1.5px solid var(--line);background:#fff;border-radius:6px;font-weight:600;font-size:15px;padding:0 10px}
+.move button:hover:not(:disabled){border-color:var(--ink)}
+.move button:disabled{color:#7d8d82;background:#f4f7f4;cursor:not-allowed}
+.brk{flex:1 0 100%;height:0}
+.sel{flex:1 0 100%;font-size:15px;color:var(--soft)}
+.sets{padding:16px 12px;display:grid;gap:18px}
+.sets .lab{font-weight:700;font-size:15px;margin-bottom:8px}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+.sw{display:inline-flex;align-items:center;gap:8px}
+.sw i{width:20px;height:20px;border-radius:3px;border:1px solid rgba(0,0,0,.25)}
+.out{padding:16px 12px 18px;border-top:1px solid var(--line)}
+.out p{margin-bottom:12px}
+.out .fine{font-size:14px;color:var(--soft);margin:12px 0 0}
+
+/* rooms: a floor plan */
+.rooms{padding:72px 0}
+.rooms .intro{margin:14px 0 28px;max-width:46ch;color:var(--soft)}
+.plan{background:var(--ink);padding:7px;display:grid;gap:7px}
+.room{background:var(--paper);padding:14px 14px 0;margin:0;position:relative;display:flex;flex-direction:column}
+.room img{width:100%;height:auto;flex:1;min-height:0;object-fit:cover;aspect-ratio:4/3}
+.room figcaption{font-family:"Familjen Grotesk",sans-serif;font-weight:600;font-size:21px;height:64px;display:flex;align-items:center;padding-right:70px;flex:none}
+.room svg{position:absolute;right:14px;bottom:-7px;width:52px;height:59px;overflow:visible}
+
+/* what we do */
+.do{padding:8px 0 76px}
+.do dl{margin:30px 0 0}
+.do dl>div{border-top:2px solid var(--ink);padding:20px 0 26px;display:grid;gap:8px}
+.do dt{font-family:"Familjen Grotesk",sans-serif;font-weight:700;font-size:26px;letter-spacing:-.02em;line-height:1.1}
+.do dd{margin:0;max-width:58ch}
+.do dd a{font-weight:600;display:inline-block;margin-top:8px}
+
+/* people */
+.who{background:var(--sheet);padding:68px 0}
+.who .wrap{display:grid;gap:24px}
+.say{display:grid;gap:14px;font-size:20px;max-width:40ch}
+.own{border-top:2px solid var(--ink);padding-top:16px;margin-top:8px;font-size:16px;color:var(--soft)}
+.own b{display:block;font-family:"Familjen Grotesk",sans-serif;font-size:26px;line-height:1.15;color:var(--ink)}
+
+/* contact */
+.end{background:var(--ink);color:#fff;padding:72px 0}
+.end .wrap{display:grid;gap:26px}
+.end h2{font-size:clamp(40px,11vw,76px)}
+.end p{color:#cfe0d3;font-size:18px;max-width:44ch}
+.big{font-family:"Familjen Grotesk",sans-serif;font-weight:700;font-size:clamp(38px,11vw,64px);letter-spacing:-.03em;color:#8fdc74;text-decoration:none;line-height:1;white-space:nowrap}
+.big:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:8px}
+.end .btn{background:#fff;color:var(--ink);border-color:#fff}
+.end .btn:hover{background:#dff0e2}
+.end .mail{color:#fff;font-weight:600}
+.end :focus-visible{outline-color:#fff}
+footer{background:var(--ink);color:#cfe0d3;font-size:15px;border-top:1px solid #2e4a39;padding:22px 0 96px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+footer a{color:#fff}
+.stick{position:fixed;left:14px;bottom:14px;z-index:40;min-height:48px;padding:10px 20px;border-radius:999px;box-shadow:0 6px 22px rgba(0,0,0,.28)}
+
+dialog{border:0;padding:0;width:min(480px,100vw - 28px);max-height:calc(100vh - 28px);color:var(--ink);background:#fff;border-radius:8px}
+dialog::backdrop{background:rgba(8,24,14,.62)}
+dialog form,.done{padding:24px 22px;display:grid;gap:14px}
+dialog h2{font-size:28px}
+dialog label{display:grid;gap:6px;font-weight:600;font-size:15px}
+dialog input,dialog textarea{font:400 16px/1.4 Figtree,sans-serif;padding:12px;border:1.5px solid #7f9486;border-radius:6px;width:100%;color:var(--ink)}
+dialog textarea{min-height:120px;resize:vertical}
+.dl{display:flex;flex-wrap:wrap;gap:10px}
+[hidden]{display:none!important}
+
+@media(min-width:860px){
+ nav{display:flex}
+ header .wrap{padding:22px 0}
+ .hero .wrap{grid-template-columns:1.08fr .92fr;grid-template-rows:auto auto 1fr;column-gap:56px;row-gap:26px;padding:20px 0 84px}
+ .hero h1{grid-column:1;align-self:end;padding-top:24px}
+ .hero p,.hero .acts{grid-column:1}
+ .hero p{font-size:21px}
+ .hero figure{margin:0;grid-column:2;grid-row:1/4;order:0}
+ .hero figure img{height:100%;max-height:540px;min-height:480px;object-position:50% 60%}
+ .sketch{padding:88px 0}
+ .board{display:grid;grid-template-columns:minmax(0,1fr) 340px;grid-template-rows:auto auto 1fr}
+ .bar{grid-column:1/3}
+ .stage{display:flex;align-items:center;grid-column:1;grid-row:2/4;border-right:1px solid var(--line)}
+ .move{grid-column:2;border-top:0}
+ .tools{grid-column:2}
+ .rooms{padding:100px 0}
+ .plan{grid-template-columns:repeat(12,1fr);padding:9px;gap:9px}
+ .room:nth-child(1){grid-column:1/8}
+ .room:nth-child(2){grid-column:8/13}
+ .room:nth-child(3){grid-column:1/6}
+ .room:nth-child(4){grid-column:6/13}
+ .room img{aspect-ratio:auto;height:390px;flex:none}
+ .room:nth-child(3) img,.room:nth-child(4) img{height:360px}
+ .room svg{bottom:-9px;height:61px}
+ .do dl>div{grid-template-columns:4fr 7fr;gap:32px;padding:28px 0 34px}
+ .do dt{font-size:32px}
+ .do dd{font-size:18px}
+ .who{padding:92px 0}
+ .who .wrap{grid-template-columns:7fr 5fr;gap:64px;align-items:end}
+ .end{padding:100px 0}
+ footer{padding-bottom:30px}
+ .stick{display:none}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<script src="/rf-track.js" defer></script>
+<script src="/rf-interest.js" defer></script>
+</head>
+<body>
+<div class="ribbon">Free preview built for Pencare Total Office by Revenue Fuel · Not live yet</div>
+<header><div class="wrap">
+ <a class="name" href="#top"><b>Pencare</b> Total Office</a>
+ <nav aria-label="Main"><a href="#sketch">Sketch a room</a><a href="#rooms">Furniture</a><a href="#do">What we do</a><a href="#who">Who we are</a></nav>
+ <a class="hcall" href="tel:+13369900774">336-990-0774</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+ <h1>From the break room to the board room.</h1>
+ <p>Office furniture and office supplies from a locally owned dealership in North Wilkesboro, North Carolina.</p>
+ <div class="acts"><a class="btn" href="tel:+13369900774">Call 336-990-0774</a><button class="btn line" type="button" data-ask="">Request a quote</button></div>
+ <figure><img src="assets/front-desk-display.jpg" width="800" height="760" alt="A dark wood front counter with a frosted panel, a desk with sunflowers and office chairs in front of a burgundy wall"></figure>
+</div></section>
+
+<section class="sketch" id="sketch"><div class="wrap">
+ <h2>Rough out your room</h2>
+ <p class="intro">Before you order, Pencare can draw your space for you in 2&#8209;D and 3&#8209;D, even in color. Start with a quick sketch of your own and bring it to us.</p>
+ <div class="board">
+  <div class="bar" role="group" aria-label="Start with a room">
+   <button class="chip" type="button" data-start="office" aria-pressed="true">Private office</button>
+   <button class="chip" type="button" data-start="board" aria-pressed="false">Board room</button>
+   <button class="chip" type="button" data-start="front" aria-pressed="false">Front desk</button>
+   <button class="chip" type="button" data-start="empty" aria-pressed="false">Empty room</button>
+  </div>
+  <div class="stage"><svg id="cv" role="group" aria-label="Room sketch" aria-describedby="how"></svg><span class="tag">Sketch only, not to scale</span></div>
+  <div class="move" role="group" aria-label="Selected piece">
+   <span class="sel" id="sel" aria-live="polite">Tap a piece to pick it, then drag it.</span>
+   <button type="button" data-mv="-1,0" aria-label="Move left">←</button><button type="button" data-mv="0,-1" aria-label="Move back">↑</button><button type="button" data-mv="0,1" aria-label="Move forward">↓</button><button type="button" data-mv="1,0" aria-label="Move right">→</button><span class="brk"></span><button type="button" id="turn">Turn</button><button type="button" id="del">Remove</button>
+  </div>
+  <div class="tools">
+   <div class="sets">
+    <div><div class="lab" id="l1">View</div><div class="row" role="group" aria-labelledby="l1"><button class="chip" type="button" data-view="3" aria-pressed="true">3-D</button><button class="chip" type="button" data-view="2" aria-pressed="false">2-D plan</button></div></div>
+    <div><div class="lab" id="l2">Add a piece</div><div class="row" role="group" aria-labelledby="l2"><button class="chip" type="button" data-add="desk">Desk</button><button class="chip" type="button" data-add="chair">Chair</button><button class="chip" type="button" data-add="table">Conference table</button><button class="chip" type="button" data-add="book">Bookcase</button><button class="chip" type="button" data-add="counter">Front counter</button></div></div>
+    <div><div class="lab" id="l3">Wood</div><div class="row" role="group" aria-labelledby="l3" id="woods"></div></div>
+    <div><div class="lab" id="l4">Walls</div><div class="row" role="group" aria-labelledby="l4" id="walls"></div></div>
+   </div>
+   <div class="out"><p id="list"></p><button class="btn" type="button" id="askroom">Ask about this room</button>
+   <p class="fine" id="how">With a keyboard: Tab to a piece, arrow keys to move it, R to turn it, Delete to remove it. Colors are only for the sketch.</p></div>
+  </div>
+ </div>
+</div></section>
+
+<section class="rooms" id="rooms"><div class="wrap">
+ <h2>Take a walk through the furniture</h2>
+ <p class="intro">Desks, seating, conference tables and front counters, in photos from the Pencare website.</p>
+ <div class="plan">
+  <figure class="room"><img src="assets/board-room.jpg" loading="lazy" width="680" height="510" alt="A long cherry-colored conference table with black and pale chairs, a sideboard and a wall unit with a screen"><figcaption>Board room</figcaption></figure>
+  <figure class="room"><img src="assets/reception-counter.jpg" loading="lazy" width="620" height="637" alt="A curved reddish wood reception counter with tall table lamps"><figcaption>Front desk</figcaption></figure>
+  <figure class="room"><img src="assets/work-area.jpg" loading="lazy" width="680" height="510" alt="A light wood desk facing a gray corner desk with overhead storage"><figcaption>Work area</figcaption></figure>
+  <figure class="room"><img src="assets/private-office.jpg" loading="lazy" width="680" height="510" alt="A dark polished desk with a black high-back chair and framed art on the wall"><figcaption>Private office</figcaption></figure>
+ </div>
+</div></section>
+
+<section class="do" id="do"><div class="wrap">
+ <h2>One call for the whole office</h2>
+ <dl>
+  <div><dt>Office furniture</dt><dd>Desks, credenzas, conference tables, bookcases, workstations and ergonomic seating, whatever the size of the project.</dd></div>
+  <div><dt>Design help</dt><dd>A professional designer can help you pick paint, fabrics, finishes and carpet, and we can draw your space in 2&#8209;D and 3&#8209;D so you can see it before you order.</dd></div>
+  <div><dt>Installing and moving</dt><dd>Professional installers put new furniture together, and they can take apart and move what you already have.</dd></div>
+  <div><dt>Office supplies</dt><dd>The office supply catalog is online, and our team is a phone call away.<br><a href="https://www.pencarellc.com/index.html">Find the catalog on Pencare’s website</a></dd></div>
+ </dl>
+</div></section>
+
+<section class="who" id="who"><div class="wrap">
+ <h2>Locally owned, right here in North Wilkesboro</h2>
+ <div class="say"><p>Many of our customers are like family.</p><p>We’re proud to offer many products made here in North Carolina and in nearby states.</p><p class="own"><b>David Pennell</b>Owner</p></div>
+</div></section>
+
+<section class="end" id="contact"><div class="wrap">
+ <h2>Tell us about your office</h2>
+ <p>Don’t know where to start? Give us a call and one of our salespeople will help. The showroom is in North Wilkesboro. Call for hours.</p>
+ <div><a class="big" href="tel:+13369900774">336-990-0774</a></div>
+ <div><button class="btn" type="button" data-ask="">Request a quote</button></div>
+ <p>Or write to <a class="mail" href="mailto:orders@pencarellc.com">orders@pencarellc.com</a></p>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Pencare Total Office · North Wilkesboro, NC</span><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></div></footer>
+<a class="btn stick" href="tel:+13369900774">Call Pencare</a>
+
+<dialog id="dlg" aria-labelledby="dt">
+ <form id="fm" novalidate>
+  <h2 id="dt">Request a quote</h2>
+  <label>Your name<input name="n" autocomplete="name"></label>
+  <label>Phone or email<input name="c"></label>
+  <label>What do you need?<textarea name="m"></textarea></label>
+  <div class="dl"><button class="btn" type="submit">Send request</button><button class="btn line" type="button" data-x>Close</button></div>
+ </form>
+ <div class="done" id="done" tabindex="-1" hidden><h2>This is a preview</h2><p>Nothing was sent. On the finished site, this request would go to Pencare. To reach them today, call <a href="tel:+13369900774">336-990-0774</a>.</p><div class="dl"><button class="btn" type="button" data-x>Close</button></div></div>
+</dialog>
+
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)},$$=function(s){return [].slice.call(document.querySelectorAll(s))};
+/* doors on the floor plan */
+$$('.room').forEach(function(r){r.insertAdjacentHTML('beforeend','<svg viewBox="0 0 52 59" preserveAspectRatio="none" aria-hidden="true"><path d="M2 52h48v7H2z" fill="#fff"/><path d="M2 52V4A48 48 0 0 1 50 52" fill="none" stroke="#0f2a1a" stroke-width="1.5"/><path d="M2 52V4" stroke="#0f2a1a" stroke-width="3"/></svg>')});
+
+/* sketch */
+var W=20,D=15,H=7.5,cv=$('#cv'),NS='http://www.w3.org/2000/svg';
+var T={desk:{n:'desk',w:6,d:3},chair:{n:'chair',w:2,d:2},table:{n:'conference table',w:9,d:4},book:{n:'bookcase',w:5,d:1},counter:{n:'front counter',w:7,d:2}};
+var WOOD={'Dark cherry':'#6b2d22','Walnut':'#5a4030','Light oak':'#c69a62'},WALL={'Stone':'#d3c9c0','Burgundy':'#7c2438','Soft gold':'#d9cb82','Sage':'#a9c0a5'};
+var START={office:[['desk',7,5,0],['chair',9,2,2],['chair',7,10,0],['chair',11,10,0],['book',1,0,0],['book',15,0,0]],
+ board:[['table',5,6,0],['chair',5.5,3,2],['chair',8.5,3,2],['chair',11.5,3,2],['chair',5.5,11,0],['chair',8.5,11,0],['chair',11.5,11,0],['book',7,0,0]],
+ front:[['counter',6,7,0],['chair',8,4,2],['book',1,0,0],['chair',16,2,3],['chair',16,5,3]],empty:[]};
+var S={view:3,wood:'Dark cherry',wall:'Burgundy',items:[],sel:null,room:'office'},uid=0;
+function size(i){var t=T[i.k];return i.r%2?{w:t.d,d:t.w}:{w:t.w,d:t.d}}
+function free(i,x,y,w,d){return x>=0&&y>=0&&x+w<=W&&y+d<=D&&S.items.every(function(o){if(o===i)return true;var s=size(o);return x+w<=o.x||o.x+s.w<=x||y+d<=o.y||o.y+s.d<=y})}
+function shade(h,f){var n=parseInt(h.slice(1),16);return 'rgb('+[n>>16,n>>8&255,n&255].map(function(c){return Math.round(f>1?c+(255-c)*(f-1):c*f)}).join(',')+')'}
+/* parts of each piece, in its own unturned box: x,y,w,d,z0,z1,colour */
+function parts(k){var w=WOOD[S.wood],b='#23282b';
+ if(k=='desk')return [[.2,.2,.3,2.6,0,2.5,w],[5.5,.2,.3,2.6,0,2.5,w],[.5,2.3,5,.2,.5,2.5,w],[0,0,6,3,2.5,2.8,w]];
+ if(k=='chair')return [[.85,.85,.3,.3,0,1.4,b],[.2,.2,1.6,1.6,1.4,1.8,b],[.2,1.6,1.6,.25,1.8,3.7,b]];
+ if(k=='table')return [[1.2,1,1.2,2,0,2.5,b],[6.6,1,1.2,2,0,2.5,b],[0,0,9,4,2.5,2.8,w]];
+ if(k=='book')return [[0,0,5,1,0,5.6,w]];
+ return [[0,.5,7,1.5,0,2.6,w],[.2,.7,6.6,1.1,2.6,3.4,'#dfe6e4'],[0,.4,7,1.6,3.4,3.7,w]]}
+function rot(p,i){var t=T[i.k],x=p[0],y=p[1],w=p[2],d=p[3];for(var n=0,tw=t.w,td=t.d;n<i.r;n++){var nx=td-y-d,ny=x;x=nx;y=ny;var a=w;w=d;d=a;a=tw;tw=td;td=a}return [i.x+x,i.y+y,w,d,p[4],p[5],p[6]]}
+function P(x,y,z){return S.view==3?[(x-y)*.866,(x+y)*.5-z]:[x,y]}
+function poly(pts,fill,ex){return '<polygon points="'+pts.map(function(p){var q=P(p[0],p[1],p[2]||0);return q[0].toFixed(2)+','+q[1].toFixed(2)}).join(' ')+'" fill="'+fill+'" '+(ex||'')+'/>'}
+var ED='stroke="rgba(10,20,14,.35)" stroke-width=".05" stroke-linejoin="round"';
+function box(b){var x=b[0],y=b[1],X=x+b[2],Y=y+b[3],z=b[4],Z=b[5],c=b[6];
+ return poly([[X,y,z],[X,Y,z],[X,Y,Z],[X,y,Z]],shade(c,.72),ED)+poly([[x,Y,z],[X,Y,z],[X,Y,Z],[x,Y,Z]],shade(c,.9),ED)+poly([[x,y,Z],[X,y,Z],[X,Y,Z],[x,Y,Z]],shade(c,1.16),ED)}
+function face(i){ /* shelves on the bookcase, shown on whichever long side faces the viewer */
+ var s=size(i),o='',z;for(z=.5;z<5;z+=1.65){o+=i.r%2?poly([[i.x+s.w,i.y+.3,z],[i.x+s.w,i.y+s.d-.3,z],[i.x+s.w,i.y+s.d-.3,z+1.35],[i.x+s.w,i.y+.3,z+1.35]],'rgba(0,0,0,.42)'):poly([[i.x+.3,i.y+s.d,z],[i.x+s.w-.3,i.y+s.d,z],[i.x+s.w-.3,i.y+s.d,z+1.35],[i.x+.3,i.y+s.d,z+1.35]],'rgba(0,0,0,.42)')}return o}
+function flat(i){var s=size(i),w=WOOD[S.wood],c=i.k=='chair'?'#23282b':w,o=poly([[i.x+.08,i.y+.08],[i.x+s.w-.08,i.y+.08],[i.x+s.w-.08,i.y+s.d-.08],[i.x+.08,i.y+s.d-.08]],shade(c,1.12),'stroke="#0f2a1a" stroke-width=".12"');
+ if(i.k=='chair'){var b=rot([.15,1.5,1.7,.35,0,0,''],i);o+=poly([[b[0],b[1]],[b[0]+b[2],b[1]],[b[0]+b[2],b[1]+b[3]],[b[0],b[1]+b[3]]],'#8fa097')}
+ if(i.k=='counter'){var q=rot([.4,.5,6.2,.7,0,0,''],i);o+=poly([[q[0],q[1]],[q[0]+q[2],q[1]],[q[0]+q[2],q[1]+q[3]],[q[0],q[1]+q[3]]],'#dfe6e4')}
+ return o}
+function order(a,b){var s=size(a),t=size(b); /* a is behind b? */
+ if(a.x+s.w<=b.x||a.y+s.d<=b.y)return (b.x+t.w<=a.x||b.y+t.d<=a.y)?(a.x+a.y+(s.w+s.d)/2)-(b.x+b.y+(t.w+t.d)/2):-1;return 1}
+function sorted(){var left=S.items.slice(),out=[];while(left.length){var j=left.findIndex(function(a){return left.every(function(b){return a===b||order(a,b)<=0||!(order(b,a)<0)})});if(j<0)j=0;out.push(left.splice(j,1)[0])}return out}
+function label(i){var n=0,k=0;S.items.forEach(function(o){if(o.k==i.k){k++;if(o===i)n=k}});var t=T[i.k].n;return t.charAt(0).toUpperCase()+t.slice(1)+(k>1?' '+n:'')}
+function draw(focus){
+ var o='',wl=WALL[S.wall],x,y;
+ if(S.view==3){cv.setAttribute('viewBox',[-D*.866-.6,-H-.6,(W+D)*.866+1.2,(W+D)*.5+H+1.4].join(' '));
+  o+=poly([[0,0,0],[0,D,0],[0,D,H],[0,0,H]],shade(wl,.86))+poly([[0,0,0],[W,0,0],[W,0,H],[0,0,H]],wl);
+  o+=poly([[0,0,0],[W,0,0],[W,D,0],[0,D,0]],'#cdbfae');
+ }else{cv.setAttribute('viewBox',[-1.2,-1.2,W+2.4,D+2.4].join(' '));
+  o+='<rect x="-.6" y="-.6" width="'+(W+1.2)+'" height="'+(D+1.2)+'" fill="'+wl+'" stroke="#0f2a1a" stroke-width=".15"/>'+poly([[0,0],[W,0],[W,D],[0,D]],'#fff','stroke="#0f2a1a" stroke-width=".1"')}
+ var g='';for(x=1;x<W;x++){var a=P(x,0,0),b=P(x,D,0);g+='M'+a+'L'+b}for(y=1;y<D;y++){a=P(0,y,0);b=P(W,y,0);g+='M'+a+'L'+b}
+ o+='<path d="'+g+'" stroke="'+(S.view==3?'rgba(60,40,20,.13)':'#dbe6dd')+'" stroke-width=".05" fill="none"/>';
+ (S.view==3?sorted():S.items).forEach(function(i){var s=size(i),m='';
+  if(S.view==3){m=parts(i.k).map(function(p){return rot(p,i)}).sort(function(a,b){return (a[0]+a[1]+(a[2]+a[3])/2+a[4]*3)-(b[0]+b[1]+(b[2]+b[3])/2+b[4]*3)}).map(box).join('')+(i.k=='book'?face(i):'')}else m=flat(i);
+  o+='<g class="pc'+(S.sel===i.id?' on':'')+'" data-id="'+i.id+'" tabindex="0" role="button" aria-pressed="'+(S.sel===i.id)+'" aria-label="'+label(i)+'">'+poly([[i.x-.2,i.y-.2],[i.x+s.w+.2,i.y-.2],[i.x+s.w+.2,i.y+s.d+.2],[i.x-.2,i.y+s.d+.2]],'','class="halo"').replace('fill="" ','')+m+'</g>'});
+ cv.innerHTML=o;
+ if(focus){var f=cv.querySelector('[data-id="'+focus+'"]');if(f)f.focus({preventScroll:true})}
+ var it=cur();$$('.move button').forEach(function(b){b.disabled=!it});
+ $('#list').textContent=S.items.length?'Your sketch: '+summary()+'.':'Your room is empty. Add a piece to start.';
+}
+function cur(){return S.items.find(function(i){return i.id===S.sel})}
+function summary(){return Object.keys(T).map(function(k){var n=S.items.filter(function(i){return i.k==k}).length;return n?n+' '+T[k].n+(n>1?'s':''):''}).filter(Boolean).join(', ')}
+function say(t){$('#sel').textContent=t}
+function pick(id,f){S.sel=id;var i=cur();say(i?label(i)+' selected.':'Tap a piece to pick it, then drag it.');draw(f?id:0)}
+function move(dx,dy,f){var i=cur();if(!i)return;var s=size(i);if(free(i,i.x+dx,i.y+dy,s.w,s.d)){i.x+=dx;i.y+=dy;say(label(i)+' moved.')}else say(label(i)+' can’t go any further that way.');draw(f?i.id:0)}
+function turn(f){var i=cur();if(!i)return;var r=i.r,s,ok=false,q,cand=[[0,0],[-1,0],[0,-1],[1,0],[0,1],[-2,0],[0,-2],[2,0],[0,2],[-3,0],[0,-3],[3,0],[0,3],[-2,-2],[-4,0],[0,-4],[-5,0],[0,-5]];
+ for(var n=1;n<4&&!ok;n++){i.r=(r+n)%4;s=size(i);q=cand.find(function(c){return free(i,i.x+c[0],i.y+c[1],s.w,s.d)});if(q){i.x+=q[0];i.y+=q[1];ok=true}}
+ if(!ok)i.r=r;say(ok?label(i)+' turned.':'There isn’t room to turn it here.');draw(f?i.id:0)}
+function remove(){var i=cur();if(!i)return;var n=label(i);S.items.splice(S.items.indexOf(i),1);S.sel=null;draw();say(n+' removed.');$('[data-add='+i.k+']').focus({preventScroll:true})}
+function add(k){var t=T[k],best=null,i={id:++uid,k:k,x:0,y:0,r:0};
+ for(var y=0;y+t.d<=D;y++)for(var x=0;x+t.w<=W;x++)if(free(i,x,y,t.w,t.d)){var c=k=='book'?y*3+x*.1:Math.abs(x+t.w/2-W/2)+Math.abs(y+t.d/2-D/2);if(!best||c<best[2])best=[x,y,c]}
+ if(!best){say('There’s no space left for that. Move or remove a piece first.');return}
+ i.x=best[0];i.y=best[1];S.items.push(i);S.sel=i.id;draw();say(label(i)+' added.')}
+function start(r){S.room=r;S.sel=null;S.items=START[r].map(function(a){return {id:++uid,k:a[0],x:a[1],y:a[2],r:a[3]}});press('[data-start]','start',r);say('Tap a piece to pick it, then drag it.');draw()}
+function press(q,k,v){$$(q).forEach(function(b){b.setAttribute('aria-pressed',b.dataset[k]==v)})}
+function sw(id,map,key,def){Object.keys(map).forEach(function(n){var b=document.createElement('button');b.type='button';b.className='chip sw';b.dataset[key]=n;b.setAttribute('aria-pressed',n==def);b.innerHTML='<i style="background:'+map[n]+'"></i>'+n;b.onclick=function(){S[key]=n;press('[data-'+key+']',key,n);draw()};$(id).appendChild(b)})}
+sw('#woods',WOOD,'wood',S.wood);sw('#walls',WALL,'wall',S.wall);
+$$('[data-start]').forEach(function(b){b.onclick=function(){start(b.dataset.start)}});
+$$('[data-view]').forEach(function(b){b.onclick=function(){S.view=+b.dataset.view;press('[data-view]','view',b.dataset.view);draw()}});
+$$('[data-add]').forEach(function(b){b.onclick=function(){add(b.dataset.add)}});
+$$('[data-mv]').forEach(function(b){b.onclick=function(){var m=b.dataset.mv.split(',');move(+m[0],+m[1])}});
+$('#turn').onclick=function(){turn()};$('#del').onclick=remove;
+/* dragging */
+function floor(e){var p=cv.createSVGPoint();p.x=e.clientX;p.y=e.clientY;p=p.matrixTransform(cv.getScreenCTM().inverse());if(S.view==2)return [p.x,p.y];var a=p.x/.866,b=p.y*2;return [(a+b)/2,(b-a)/2]}
+var drag=null;
+/* while a piece is dragged its own drawing stays put in the page and only shifts, so a finger never loses it */
+function node(id){return cv.querySelector('[data-id="'+id+'"]')}
+function glide(){var i=drag.i,g=drag.g,a=P(drag.x,drag.y,0),b=P(i.x,i.y,0),past=false;g.setAttribute('transform','translate('+(b[0]-a[0])+' '+(b[1]-a[1])+')');
+ if(S.view==3)sorted().forEach(function(o){if(o===i){past=true;return}var n=node(o.id);if(past)cv.appendChild(n);else cv.insertBefore(n,g)})}
+cv.addEventListener('pointerdown',function(e){if(drag)return;var g=e.target.closest('.pc');if(!g){if(S.sel){S.sel=null;draw();say('Tap a piece to pick it, then drag it.')}return}
+ S.sel=+g.dataset.id;var i=cur(),f=floor(e);$$('.pc').forEach(function(n){n.classList.toggle('on',n===g);n.setAttribute('aria-pressed',n===g)});$$('.move button').forEach(function(b){b.disabled=false});say(label(i)+' selected.');
+ drag={i:i,g:g,x:i.x,y:i.y,dx:f[0]-i.x,dy:f[1]-i.y,p:e.pointerId}});
+addEventListener('pointermove',function(e){if(!drag||e.pointerId!==drag.p)return;var i=drag.i,f=floor(e),s=size(i),x=Math.max(0,Math.min(W-s.w,Math.round(f[0]-drag.dx))),y=Math.max(0,Math.min(D-s.d,Math.round(f[1]-drag.dy)));var to=[[x,y],[x,i.y],[i.x,y]].find(function(c){return (c[0]!=i.x||c[1]!=i.y)&&free(i,c[0],c[1],s.w,s.d)});if(to){i.x=to[0];i.y=to[1];glide()}});
+['pointerup','pointercancel'].forEach(function(n){addEventListener(n,function(e){if(!drag||e.pointerId!==drag.p)return;var i=drag.i,m=i.x!=drag.x||i.y!=drag.y;drag=null;draw(i.id);if(m)say(label(i)+' moved.')})});
+cv.addEventListener('touchstart',function(e){if(e.target.closest('.pc'))e.preventDefault()},{passive:false});
+cv.addEventListener('keydown',function(e){var g=e.target.closest('.pc');if(!g)return;var id=+g.dataset.id,m={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];
+ if(m){e.preventDefault();S.sel=id;move(m[0],m[1],true)}else if(e.key=='r'||e.key=='R'){S.sel=id;turn(true)}else if(e.key=='Delete'||e.key=='Backspace'){e.preventDefault();S.sel=id;remove()}else if(e.key=='Enter'||e.key==' '){e.preventDefault();pick(id,true)}});
+start('office');
+
+/* request dialog: a preview, sends nothing */
+var dlg=$('#dlg'),fm=$('#fm'),done=$('#done');
+function ask(t){fm.hidden=false;done.hidden=true;dlg.setAttribute('aria-labelledby','dt');fm.m.value=t||'';dlg.showModal()}
+$$('[data-ask]').forEach(function(b){b.onclick=function(){ask('')}});
+$('#askroom').onclick=function(){var r={office:'a private office',board:'a board room',front:'a front desk area',empty:'a room'}[S.room];ask(S.items.length?'I sketched '+r+': '+summary()+'. Wood: '+S.wood.toLowerCase()+'. Walls: '+S.wall.toLowerCase()+'.':'I’d like help planning a room.')};
+fm.addEventListener('submit',function(e){e.preventDefault();fm.hidden=true;done.hidden=false;done.focus()});
+$$('[data-x]').forEach(function(b){b.onclick=function(){dlg.close()}});
+dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
+})();
+</script>
+</body>
+</html>

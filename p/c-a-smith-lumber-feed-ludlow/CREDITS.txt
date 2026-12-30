@@ -1,0 +1,8 @@
+All photos and the logo are C.A. Smith's own, from http://casmithlumber.com/ , saved Dec 30 2026. No stock images. Cropped and converted to JPEG only, no retouching.
+store.jpg: images/logos/banner52.gif (home), left 602 px, before the color panel
+boxtruck.jpg: BOX-TRUCK280-186.gif (home)
+racks.jpg: storagewarp280-186.gif (home), cropped
+logo.png: images/logos/TransparentLogo.gif, round "Over 75 years" badge left out
+og.jpg: logo, text and the drawn pile
+The lumber pile, board sizes and product symbols are drawn in code for this page.
+Fonts: Big Shoulders and Barlow (Google Fonts, OFL)

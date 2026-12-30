@@ -1,0 +1,10 @@
+Photos: all from the shop's own site, cropped and resized only.
+storefront.jpg: http://haroldsshoerepair.com/img/lightbox/Storefront.jpg (cropped above the street number)
+shelves.jpg: http://haroldsshoerepair.com/img/storefront.JPG
+sign-purse.jpg, sign-hockey.jpg, sign-ball.jpg, polish.jpg: http://haroldsshoerepair.com/img/100_0929.JPG
+sign-sharpen.jpg: http://haroldsshoerepair.com/img/lightbox/Sharpen.jpg
+sign-zipper.jpg: http://haroldsshoerepair.com/img/lightbox/Home%202.JPG
+belts.jpg: http://haroldsshoerepair.com/img/Products%201.JPG (cropped below the price sign)
+og.jpg: page type plus sign-purse.jpg
+Boot and letter jacket: drawn for this page. No stock photos.
+Fonts: Archivo Black, Damion, Public Sans (Google Fonts).

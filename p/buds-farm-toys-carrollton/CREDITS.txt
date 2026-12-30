@@ -1,0 +1,7 @@
+All photos are the shop's own, from http://www.budsfarmtoys.net/ (fetched Dec 30 2026), resized and lightly brightened. No stock images.
+counter.webp, collector, trucks, bruder, pedal, horses, layout, plush, signs, diecast: /images/600_102_5540, 5578, 5537, 5542, 5577, 5546, 5064, 5549, 5551, 5579 (.JPG), linked from products.html and featureditems.html
+inside.webp: /images/451_100_0462.JPG (home page, captioned "Bud's Farm Toys - Entrance")
+shop-wall.webp: /images/180_337599_..._o.jpg (aboutus.html; only 180 px wide, enlarged 2x)
+logo.webp: /images/signf.jpg (the site's own header sign)
+og.jpg: made from the counter photo and the sign
+The tractor, quarter and ruler are generic drawings made for this preview. No brand, model or logo is copied.

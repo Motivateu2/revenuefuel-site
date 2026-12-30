@@ -1,0 +1,11 @@
+All photos are Nevis Lumber's own, saved Dec 30 2026 from http://nevislumber.biz/ . No stock images.
+loft.jpg: Projects/images/Large/Projects-120.jpg (projects page)
+bunkroom.jpg: Projects/images/Large/Projects-20.jpg (projects page; bottom strip with the camera date cropped off)
+pineroom.jpg: projects/images/Large/Projects-05.JPG (home page and projects page)
+vgroove.jpg: products/images/Large/vgendmatch/PREMIUMPINEVGROOVE.jpg (End-Match and V-Groove page)
+shed.jpg: products/images/Large/shed-23.jpg (Sheds page; bottom strip with a software mark cropped off)
+stair.jpg: Projects/images/Large/Projects-121.jpg (projects page; cropped)
+logo.png: rooflogo.jpg (their own logo, white background removed, nothing redrawn)
+og.jpg: made from logo.png, loft.jpg, pineroom.jpg and bunkroom.jpg with text
+The cabin, the lake, the wall boards and the hero house outline are drawn in code for this page.
+Fonts: Archivo and Hanken Grotesk (Google Fonts, OFL)

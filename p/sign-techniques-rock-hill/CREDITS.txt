@@ -1,0 +1,13 @@
+All photos are the shop's own, from http://www.sign-techniques.com (read Dec 30 2026). Cropped and resized down only; no retouching, nothing enlarged. No stock photos.
+
+stop-sign.jpg        images/Exterior/lightboxes/F.jpg, cropped below the street names
+thank-you-sign.jpg   images/Exterior/lightboxes/I.jpg, cropped between the neighborhood's badge and its name
+restroom-sign.jpg    images/Interior/lightboxes/E.jpg
+elevator-sign.jpg    images/Interior/lightboxes/D.jpg
+word-panels.jpg      images/Interior/lightboxes/F.jpg, side edges cropped
+hat-towel.jpg        images/Screenprint-Embroidery/lightboxes/A.jpg, top cropped (printed words on a shelf behind)
+monogram-shoe.jpg    images/Screenprint-Embroidery/lightboxes/C.jpg, cropped to one shoe (a shoe brand's patch showed on the other)
+og.jpg               picture of this page's own drawing
+
+Road scene, sign sketches and small sign icons: drawn in code for this page.
+Fonts: Overpass, Atkinson Hyperlegible (Google Fonts, open licences).

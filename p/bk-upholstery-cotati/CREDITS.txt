@@ -1,0 +1,8 @@
+All photos are from https://www.bkupholstery.biz (read Dec 30 2026). Unretouched. No stock photos.
+morgan-back.jpg, morgan-front.jpg, morgan-door.jpg (MORGANHANDMADETOP4): GP_CONV02.html ("Morgan convertible top custom hand made")
+grey-top.jpg (IMG_2266), motorcycle-seat.jpg (IMG_1680), shop.jpg (IMG_1955): services.html
+pale-top.jpg (67CADDY): GP_CONV01.html, cropped 25 px at the top to leave out parked trucks
+boat-interior.jpg (IMG_1960), boat-cover.jpg (IMG_1395, cropped at the bottom): GP_BOATS01.html
+chair.jpg (026), sofa.jpg (131): GP_FURNITURE01.html
+The convertible is drawn in code for this page and shows no make. og.jpg is a picture of this page.
+Fonts: Saira, Work Sans, Yellowtail (Google Fonts).

@@ -1,0 +1,13 @@
+All photos are Plumb KCrazy's own, saved from their Facebook Page (https://www.facebook.com/profile.php?id=61575036626963) on 2026-12-30. No stock images are used.
+
+assets/toilet-pull-drain-machine.jpg   their photo (hero, gallery), unedited
+assets/drain-machine-floor-drain.jpg   crop of the man and drain machine from their flyer; flyer headline, price, phone text, dashed line and logo removed/cropped out
+assets/commercial-water-heater.jpg     their photo, unedited
+assets/backflow-assembly.jpg           their photo, top cropped to remove a workplace poster
+assets/basement-bath-drain-piping.jpg  their photo, unedited
+assets/tank-install-dig.jpg            their photo, unedited
+assets/tank-set-in-trench.jpg          their photo, unedited
+assets/og.jpg                          1200x630 share image made from toilet-pull-drain-machine.jpg with their name set on it
+
+Not used on the page: business-card-reference.jpg (reference only).
+Fonts: Archivo and Zilla Slab (Google Fonts, SIL Open Font License).

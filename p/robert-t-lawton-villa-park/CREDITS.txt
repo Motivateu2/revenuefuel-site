@@ -1,0 +1,6 @@
+assets/robert.jpg   Firm's own photo, https://www.lawtoncpas.com/images/websiteupdatedpic1.png (213x159), inside the "Robert T. Lawton, CPA" heading on aboutus.html. Smoothly resized to 2x for sharp screens; shown no larger than its original 213 px.
+assets/matthew.jpg  Firm's own photo, https://www.lawtoncpas.com/images/websteupdatedpic2.png (213x159), inside the "Matthew L. Lawton, CPA" heading on aboutus.html. Same treatment.
+assets/sign.png     Firm's own name plate, cropped from https://www.lawtoncpas.com/images/LawtonHeader.png
+assets/og.jpg       Made from the three above.
+Switchboard, cords and listings: drawn in code. No stock pictures.
+Fonts: Sofia Sans Condensed, Libre Franklin (Google Fonts).

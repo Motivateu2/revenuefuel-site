@@ -1,0 +1,14 @@
+All photos are the studio's own, from https://www.fernhillglass.com/ . No stock photos.
+float-*.webp: images/*-Float.jpg (floats.php), cut out along the ball
+weight-tidepool.webp: new_pics/new_tidepool.jpg ; weight-reef.webp: new_pics/IMG_5276.JPG (paper.php, tide pool paperweights), cut out
+frogs.webp: images/Frogs--Tad-Poles.jpg (frogs.php)
+amber.webp: images/Amber-Vases--Ruffeled-Bowls.jpg (amber.php)
+basket.webp: images/Basket-Group-Pic.jpg (basket.php)
+mugs-row.webp: images/Mug-Group-2.jpg (mugs.php)
+vase.webp: images/vase-blue.JPG (vases.php)
+hanging.webp: new_pics/IMG_5296.JPG (other.php), cropped
+heart.webp: new_pics/mem_heart.jpg (home page, memorial section)
+bench.webp: images/studio_claude.jpg (home page), cropped
+studio.webp: images/studio_front.jpg (home page)
+og.jpg: made from the cut-outs above
+Furnace sketch and water: drawn in code. Fonts: Bagel Fat One, Hanken Grotesk (Google Fonts, open licence).

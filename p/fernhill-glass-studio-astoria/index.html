@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Fernhill Glass Studios | Hand blown glass in Astoria, Oregon</title>
+<meta name="description" content="Hand blown floats, mugs, vases, frogs and paperweights by Claude Kurtz of Fernhill Glass Studios in Astoria, Oregon.">
+<meta property="og:title" content="Fernhill Glass Studios · Glassblowing · Astoria, OR">
+<meta property="og:description" content="Hand blown floats, mugs, vases, frogs and paperweights by Claude Kurtz in Astoria, Oregon.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/fernhill-glass-studio-astoria/">
+<meta property="og:image" content="https://revenuefuel.ai/p/fernhill-glass-studio-astoria/assets/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0b2c36;--mist:#e3f0ee;--shell:#f5faf8;--sea:#0d5a6d;--deep:#083440;--kelp:#1c5637;--lip:#f0a3bd;--cobalt:#1b2c9c;--hot:#cf3f0c;--line:#b9d2cf}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--shell);color:var(--ink);font:400 17px/1.6 "Hanken Grotesk",system-ui,sans-serif;padding-bottom:70px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:"Bagel Fat One","Hanken Grotesk",sans-serif;font-weight:400;line-height:1.02;text-wrap:balance}
+h2{font-size:clamp(36px,5vw,60px)}
+h3{font-size:21px;font-weight:700;line-height:1.25}
+a{color:inherit}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.lead{font-size:18.5px;max-width:34em;margin-top:20px}
+.ribbon{background:var(--deep);color:#fff;font-size:13px;line-height:1.45;text-align:center;padding:9px 16px;text-wrap:balance}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border-radius:26px;border:2px solid transparent;font:700 17px/1.2 "Hanken Grotesk",sans-serif;text-decoration:none;cursor:pointer;text-align:center}
+.btn.hot{background:var(--hot);color:#fff}.btn.hot:hover{background:#b03207}
+.btn.line{background:none;border-color:currentColor;color:inherit}.btn.line:hover{background:rgba(127,190,195,.2)}
+.btn[disabled]{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid #f7b733;outline-offset:3px}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+
+/* hero: a tide pool seen from the side */
+.hero{position:relative;background:linear-gradient(#f5faf8,#cfe6e6 62%);overflow:hidden}
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0;gap:14px}
+.mark{font:400 25px/1 "Bagel Fat One",sans-serif;text-decoration:none;color:var(--cobalt)}
+.top nav{display:none;gap:26px;font-weight:600;font-size:16px}
+.top nav a{text-decoration:none}.top nav a:hover{text-decoration:underline}
+.top .tel{font-weight:700;text-decoration:none;white-space:nowrap}
+.hero h1{font-size:clamp(46px,7.6vw,104px);color:var(--cobalt);max-width:9.5em;padding-top:26px;line-height:.96}
+.hero .lead{max-width:30em}
+.pool{position:relative;height:520px;margin-top:26px}
+.water,.swell{position:absolute;left:0;width:100%}
+.water{top:96px;bottom:0;background:linear-gradient(#2b8c9b,#0d5a6d 46%,#0a4a5a)}
+.swell{height:46px;top:52px;color:#2b8c9b}
+.front{position:absolute;left:0;width:100%;top:66px;height:150px}
+.sand{position:absolute;left:0;bottom:-1px;width:100%;height:92px;color:#cdbf9d}
+.fl{position:absolute;border-radius:50%;animation:bob 5s ease-in-out infinite alternate}
+.fl:nth-of-type(2n){animation-duration:6.4s;animation-delay:-2s}
+@keyframes bob{from{transform:translateY(-5px) rotate(-5deg)}to{transform:translateY(7px) rotate(5deg)}}
+.f1{width:112px;left:4%;top:34px}.f2{width:82px;left:36%;top:56px}.f3{width:100px;right:5%;top:42px}.f4,.f5,.f6{display:none}
+.w{position:absolute;border-radius:50%}
+.w1{width:200px;right:10px;bottom:26px}.w2{width:138px;left:16px;bottom:18px}
+.poolnote{position:absolute;left:20px;top:206px;color:#fff;font-size:15.5px;line-height:1.45;width:158px;font-weight:500}
+
+/* furnace */
+.furnace{background:#0a2027;color:#f2f7f5;padding:72px 0 78px}
+.furnace h2{color:#ffc27a}
+.fgrid{display:grid;gap:26px;margin-top:30px}
+canvas{display:block;width:100%;border-radius:22px;background:#0f2e37;touch-action:pan-y;cursor:grab}
+canvas:active{cursor:grabbing}
+.tag{font-size:14.5px;color:#b9ced0;margin-top:10px}
+fieldset{border:0;padding:0;margin:0 0 22px;min-width:0}
+legend{font-weight:700;font-size:18px;padding:0;margin-bottom:11px}
+.opts{display:flex;flex-wrap:wrap;gap:9px}
+.opts label{position:relative;cursor:pointer}
+.opts input{position:absolute;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.opts span{display:block;padding:11px 17px;border-radius:24px;border:2px solid #4d7079;font-weight:600;font-size:16px}
+.opts input:checked+span{background:#ffc27a;border-color:#ffc27a;color:#0a2027}
+.opts input:focus-visible+span,.cols input:focus-visible+span{outline:3px solid #fff;outline-offset:3px}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:12px 8px}
+.cols label{position:relative;cursor:pointer;text-align:center;font-size:14.5px;line-height:1.25}
+.cols input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.cols span{display:block;border-radius:16px;padding:9px 4px 10px;border:2px solid transparent}
+.cols img{width:60px;margin:0 auto 7px;border-radius:50%}
+.cols input:checked+span{border-color:#ffc27a;background:#143842}
+.work{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:16px}.work .btn{min-width:190px}
+.say{font-weight:600;font-size:17px;line-height:1.4;min-height:2.8em;flex:1 1 250px;display:flex;align-items:center}
+.note{background:#f5faf8;color:var(--ink);border-radius:18px;padding:22px;margin-top:22px}
+.note p.t{margin-top:8px;white-space:pre-line;overflow-wrap:anywhere}
+.note .row{margin-top:16px}
+.note[hidden]{display:none}
+
+/* floats */
+.floats{padding:78px 0;background:var(--mist)}
+.floats h2{color:var(--cobalt)}
+.balls{list-style:none;margin:38px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:32px 18px}
+.balls img{width:134px;border-radius:50%;filter:drop-shadow(0 12px 10px rgba(8,52,64,.28))}
+.balls h3{font-size:18.5px;margin-top:16px}
+.balls p{font-size:15.5px;line-height:1.45;margin-top:3px}
+
+/* frogs */
+.frogs{background:var(--kelp);color:#f1f8f1}
+.frogs .in{display:grid}
+.frogs .txt{padding:64px 20px 60px}
+.frogs h2{color:var(--lip)}
+.frogs img{width:100%;height:100%;object-fit:cover}
+
+/* shelves */
+.shelf{padding:80px 0}
+.shelf h2{color:var(--sea)}
+.sg{display:grid;gap:40px;margin-top:36px}
+.sg figure{margin:0}
+.sg img{width:100%;border-radius:18px;object-fit:cover}
+.sg h3{margin-top:16px}
+.sg p{margin-top:5px;max-width:32em}
+
+/* memorial: quiet on purpose */
+.mem{background:#eee8f0;color:#2f2140;padding:76px 0}
+.mem .wrap{display:grid;gap:32px}
+.mem h2{font-family:"Hanken Grotesk",sans-serif;font-weight:600;font-size:clamp(31px,3.6vw,46px);line-height:1.14;letter-spacing:-.015em}
+.mem img{width:min(330px,86%);border-radius:18px;margin-inline:auto}
+.mem .btn.dark{background:#4d2a5e;color:#fff}
+
+/* claude */
+.maker{padding:80px 0 76px}
+.maker h2{color:var(--hot);font-size:clamp(36px,4vw,52px);margin-top:26px}
+.maker .pic{width:100%;border-radius:18px}
+.maker .cap{font-size:15px;margin-top:9px;color:#3c5a62}
+.story{display:grid;gap:18px;margin-top:30px}
+.story p{max-width:36em}
+
+/* visit */
+.visit{background:var(--cobalt);color:#fff}
+.visit .in{display:grid}
+.visit .txt{padding:66px 20px 62px}
+.visit h2{color:#bfe3f2}
+.visit img{width:100%;height:100%;max-height:560px;object-fit:cover;object-position:50% 40%}
+.facts{margin-top:26px;font-size:18px;line-height:1.7}
+.facts a{font-weight:700;overflow-wrap:anywhere}
+footer{background:var(--deep);color:#d7e8e8;padding:38px 0 42px;font-size:15.5px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 34px;justify-content:space-between}
+
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;gap:10px;padding:9px 12px calc(9px + env(safe-area-inset-bottom));background:#f5faf8;border-top:1px solid var(--line)}
+.bar .btn{flex:1;min-height:50px;padding:8px 10px;font-size:16px}
+
+dialog{border:0;border-radius:22px;padding:26px 22px;width:min(480px,calc(100% - 28px));color:var(--ink);background:#f5faf8;max-height:90vh;overflow:auto}
+dialog::backdrop{background:rgba(5,28,36,.72)}
+dialog h2{font-size:32px;color:var(--cobalt)}
+dialog label{display:block;font-weight:600;margin-top:15px;font-size:16px}
+dialog input,dialog textarea{width:100%;margin-top:5px;font:400 17px/1.45 "Hanken Grotesk",sans-serif;padding:11px 13px;border:2px solid #8fb2b3;border-radius:12px;background:#fff;color:var(--ink)}
+dialog textarea{min-height:132px;resize:vertical}
+.done{background:#ffe3c4;border-radius:12px;padding:14px 16px;margin-top:16px;font-weight:600}
+.done:empty{display:none}
+
+@media(max-width:819px){.picks{order:-1}.picks fieldset:last-child{margin-bottom:0}.sg{grid-template-columns:1fr 1fr;gap:36px 16px}.s1,.s2,.s3{grid-column:1/-1}.s4 img,.s5 img{aspect-ratio:.72}.maker h2{margin-top:30px}}
+@media(min-width:820px){
+ body{padding-bottom:0}.bar{display:none}
+ .top nav{display:flex}
+ .hero h1{padding-top:22px}
+ .pool{height:560px;margin-top:-40px}
+ .water{top:150px}.swell{top:106px}.front{top:122px;height:190px}
+ .f1{width:164px;left:5%;top:64px}.f2{width:120px;left:25%;top:96px}.f3{width:158px;left:44%;right:auto;top:72px}
+ .f4,.f5,.f6{display:block}.f4{width:128px;left:62%;top:88px}.f5{width:166px;left:76%;top:58px}.f6{width:112px;left:92%;top:100px}
+ .w1{width:320px;right:9%;bottom:36px}.w2{width:226px;left:47%;bottom:24px}
+ .poolnote{left:max(20px,calc(50vw - 590px));top:300px;font-size:18px;width:330px}
+ .fgrid{grid-template-columns:1.35fr 1fr;gap:44px;align-items:start}
+ .furnace,.floats,.shelf,.mem,.maker{padding:104px 0}
+ .balls{grid-template-columns:repeat(5,1fr);gap:46px 26px}.balls img{width:158px}
+ .frogs .in{grid-template-columns:1fr min(50%,640px);align-items:stretch}.visit .in{grid-template-columns:min(46%,560px) 1fr;align-items:stretch}
+ .frogs .txt,.visit .txt{padding:96px 60px 96px max(20px,calc(50vw - 590px));align-self:center}
+ .frogs .pic{min-height:520px}
+ .visit .pic{order:-1}.visit .txt{padding:96px 40px 96px 70px}
+ .visit img{max-height:640px}
+ .sg{grid-template-columns:repeat(12,1fr);gap:56px 34px;align-items:end}
+ .s1{grid-column:1/7}.s2{grid-column:8/12}.s3{grid-column:1/5}.s4{grid-column:6/9}.s5{grid-column:10/13}.s3,.s4,.s5{align-self:start}
+ .s4 img,.s5 img{aspect-ratio:.76}.s1 img{aspect-ratio:1.24}.s2 img{aspect-ratio:1.55}
+ .mem .wrap{grid-template-columns:330px 1fr;gap:80px;align-items:center}.mem img{width:330px}
+ .mgrid{display:grid;grid-template-columns:700px 1fr;gap:54px;align-items:center}
+ .story{margin-top:22px}
+}
+@media(min-width:820px) and (max-width:1200px){.mgrid{grid-template-columns:1.2fr 1fr}.top nav{gap:18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fl{animation:none}}
+</style>
+<script src="/rf-track.js" defer></script>
+<script src="/rf-interest.js" defer></script>
+</head>
+<body>
+<div class="ribbon">Free preview built for Fernhill Glass Studios by Revenue Fuel · Not live yet</div>
+
+<header class="hero" id="top">
+ <div class="wrap">
+  <div class="top">
+   <a class="mark" href="#top">Fernhill Glass</a>
+   <nav aria-label="Main"><a href="#sketch">Try the pipe</a><a href="#floats">Floats</a><a href="#frogs">Frogs</a><a href="#shelves">Mugs and vases</a><a href="#memorial">Memorial glass</a><a href="#visit">Visit</a></nav>
+   <a class="tel" href="tel:+15033253448">503-325-3448</a>
+  </div>
+  <h1>Hand blown glass with the tide in it</h1>
+  <p class="lead">Floats, mugs, vases, frogs and paperweights by Claude Kurtz of Fernhill Glass Studios in Astoria, Oregon.</p>
+  <div class="row"><a class="btn hot" href="tel:+15033253448">Call 503-325-3448</a><button class="btn line" type="button" data-ask="">Ask about a piece</button></div>
+ </div>
+ <div class="pool">
+  <svg class="swell" viewBox="0 0 1200 46" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 30C100 8 200 8 300 28S500 50 600 28 800 6 900 28s200 22 300 0V47H0z"/></svg>
+  <div class="water"></div>
+  <img class="fl f1" src="assets/float-tie-dye.webp" width="157" height="159" alt="Round glass float with twisted rainbow stripes">
+  <img class="fl f2" src="assets/float-blue.webp" width="162" height="159" alt="Cobalt blue glass float">
+  <img class="fl f3" src="assets/float-greenyellow.webp" width="157" height="159" alt="Green and yellow striped glass float">
+  <img class="fl f4" src="assets/float-purple.webp" width="163" height="162" alt="Purple swirled glass float">
+  <img class="fl f5" src="assets/float-fish-net.webp" width="160" height="161" alt="Green glass float with a fish net pattern">
+  <img class="fl f6" src="assets/float-amber.webp" width="163" height="161" alt="Amber glass float">
+  <svg class="front" viewBox="0 0 1200 160" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="wg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b8c9b" stop-opacity=".85"/><stop offset="1" stop-color="#1d7284" stop-opacity="0"/></linearGradient></defs><path fill="url(#wg)" d="M0 14C130 34 210 34 330 16S520 0 640 14 850 36 960 18s170-16 240 0V160H0z"/></svg>
+  <svg class="sand" viewBox="0 0 1200 92" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 46C180 10 330 62 540 42S900 4 1200 38V93H0z"/></svg>
+  <img class="w w2" src="assets/weight-reef.webp" width="340" height="340" alt="Dark red glass paperweight with green, white and yellow swirls set inside">
+  <img class="w w1" src="assets/weight-tidepool.webp" width="480" height="480" alt="Clear glass paperweight with yellow, red and green shapes inside, like a tide pool">
+  <p class="poolnote">The hollow floats ride on top. The tide pool paperweights sit on the bottom.</p>
+ </div>
+</header>
+
+<main>
+<section class="furnace" id="sketch">
+ <div class="wrap">
+  <h2>Take a turn at the pipe</h2>
+  <p class="lead">Pick a shape and a color, gather some glass from the furnace, then keep the pipe turning until the piece takes form.</p>
+  <div class="fgrid">
+   <div>
+    <canvas id="cv" width="800" height="660" tabindex="0" role="img" aria-label="Drawn sketch of a glassblowing pipe and furnace. Use the buttons to gather and turn, or the left and right arrow keys once there is glass on the pipe."></canvas>
+    <div class="work"><button class="btn hot" type="button" id="go">Gather the glass</button><p class="say" id="say" role="status">The furnace is hot and the pipe is ready.</p></div>
+    <p class="tag">This is a drawn sketch, just for fun. Real glass comes out its own way, so ask the studio what is possible.</p>
+   </div>
+   <div class="picks">
+    <fieldset><legend>Shape</legend><div class="opts" id="shapes">
+     <label><input type="radio" name="shape" value="float" checked><span>Float</span></label>
+     <label><input type="radio" name="shape" value="mug"><span>Beer mug</span></label>
+     <label><input type="radio" name="shape" value="vase"><span>Tall vase</span></label>
+     <label><input type="radio" name="shape" value="bowl"><span>Ruffled bowl</span></label>
+     <label><input type="radio" name="shape" value="frog"><span>Frog</span></label></div></fieldset>
+    <fieldset><legend>Color, from the studio's own floats</legend><div class="cols" id="colors">
+     <label><input type="radio" name="color" value="blue" checked><span><img src="assets/float-blue.webp" width="60" height="60" alt="">Cobalt and light blue</span></label>
+     <label><input type="radio" name="color" value="purple"><span><img src="assets/float-purple.webp" width="60" height="60" alt="">Purple, cranberry, white</span></label>
+     <label><input type="radio" name="color" value="beach"><span><img src="assets/float-beach.webp" width="60" height="60" alt="">Blue over sandy beach</span></label>
+     <label><input type="radio" name="color" value="amber"><span><img src="assets/float-amber.webp" width="60" height="60" alt="">Amber with accents</span></label>
+     <label><input type="radio" name="color" value="green"><span><img src="assets/float-greenyellow.webp" width="60" height="60" alt="">Green and yellow</span></label>
+     <label><input type="radio" name="color" value="orange"><span><img src="assets/float-blackorange.webp" width="60" height="60" alt="">Black and orange</span></label></div></fieldset>
+   </div>
+  </div>
+  <div class="note" id="note" hidden>
+   <h3>A note you can send the studio</h3>
+   <p class="t" id="noteText"></p>
+   <div class="row"><button class="btn hot" type="button" id="useNote">Put it in the message form</button><button class="btn line" type="button" id="copyNote">Copy the note</button></div>
+   <p id="copied" role="status" style="margin-top:10px"></p>
+  </div>
+ </div>
+</section>
+
+<section class="floats" id="floats">
+ <div class="wrap">
+  <h2>Claude's floats</h2>
+  <p class="lead">Round, hollow and five to six inches across. They recall the old Japanese fish net floats, only much more colorful, and each one has a flat glass foot so it won't roll away. Custom colors and sizes can be made too.</p>
+  <ul class="balls">
+   <li><img loading="lazy" src="assets/float-m-class.webp" width="162" height="159" alt="M-Class float in blue, green and brown"><h3>M-Class</h3><p>A planet that would support earthly life. Blue, green, white and browns.</p></li>
+   <li><img loading="lazy" src="assets/float-tie-dye.webp" width="157" height="159" alt="Tie Dye float"><h3>Tie Dye</h3><p>Rainbow colors with twisted stripes.</p></li>
+   <li><img loading="lazy" src="assets/float-beach.webp" width="151" height="149" alt="Beach float"><h3>Beach</h3><p>Blue gray swirl on top, sandy beach on the bottom.</p></li>
+   <li><img loading="lazy" src="assets/float-silver-amber.webp" width="158" height="157" alt="Silver Amber float"><h3>Silver Amber</h3><p>Transparent amber with a textured, reflective silver surface.</p></li>
+   <li><img loading="lazy" src="assets/float-purple.webp" width="163" height="162" alt="Purple float"><h3>Purple</h3><p>Purple, cranberry and white swirl.</p></li>
+   <li><img loading="lazy" src="assets/float-blue.webp" width="162" height="159" alt="Blue float"><h3>Blue</h3><p>Dark cobalt and light blue swirl.</p></li>
+   <li><img loading="lazy" src="assets/float-amber.webp" width="163" height="161" alt="Amber float"><h3>Amber</h3><p>Amber and white with red, blue, green and purple accents.</p></li>
+   <li><img loading="lazy" src="assets/float-greenyellow.webp" width="157" height="159" alt="Green and yellow float"><h3>Green and Yellow</h3><p>Green and yellow twisted stripes.</p></li>
+   <li><img loading="lazy" src="assets/float-blackorange.webp" width="161" height="159" alt="Black and orange float"><h3>Black and Orange</h3><p>Black and orange twisted stripes.</p></li>
+   <li><img loading="lazy" src="assets/float-fish-net.webp" width="160" height="161" alt="Fish Net float"><h3>Fish Net</h3><p>Green, brown and white with a fish net pattern.</p></li>
+  </ul>
+ </div>
+</section>
+
+<section class="frogs" id="frogs">
+ <div class="in">
+  <div class="txt">
+   <h2>Which came first, the frog or the tadpole?</h2>
+   <p class="lead">Here it was the frogs, defying the laws of nature. Each one has its own personality, and all the limbs, eyes, hands and feet go on while the glass is still hot.</p>
+   <p class="lead">They're made as vases, beer mugs and card holders, or simply to sit there and look at you.</p>
+   <div class="row"><button class="btn line" type="button" data-ask="Hello, I'd like to ask about a glass frog.">Ask about a frog</button></div>
+  </div>
+  <div class="pic"><img loading="lazy" src="assets/frogs.webp" width="600" height="438" alt="Seven green glass frogs and tadpoles with pink lips, some sitting upright and some on all fours"></div>
+ </div>
+</section>
+
+<section class="shelf" id="shelves">
+ <div class="wrap">
+  <h2>Along the shelves</h2>
+  <p class="lead">The mugs and vases are hand blown at temperatures of up to 2200 degrees.</p>
+  <div class="sg">
+   <figure class="s1"><img loading="lazy" src="assets/amber.webp" width="580" height="467" alt="Amber glass vases in three sizes beside two ruffled bowls"><h3>Amber series</h3><p>Soft peachy amber with highlights of white, red, blue, purple and green, in vases and ruffled bowls.</p></figure>
+   <figure class="s2"><img loading="lazy" src="assets/basket.webp" width="400" height="244" alt="Basket patterned glass: two round vessels, a cylinder and two ruffled bowls with blue insides"><h3>Basket series</h3><p>Brown and beige basket weave on the outside. Blue, green and purple on the inside.</p></figure>
+   <figure class="s3"><img loading="lazy" src="assets/mugs-row.webp" width="392" height="260" alt="Eight colorful glass beer mugs with clear twisted handles"><h3>Beer mugs</h3><p>Individually made to fit your hand. Cold drinks only, and wash them by hand like Grandma's fine china.</p></figure>
+   <figure class="s4"><img loading="lazy" src="assets/vase.webp" width="300" height="423" style="object-position:50% 40%" alt="Tall blue glass jar with a cork lid, shading from pale sky blue down to deep cobalt"><h3>Vases and cork jars</h3><p>Vases use traditional old world techniques plus the latest in dichroic technology. Cork jars come in all sizes.</p></figure>
+   <figure class="s5"><img loading="lazy" src="assets/hanging.webp" width="420" height="533" style="object-position:50% 75%" alt="Red and purple glass hummingbird feeders and netted dark blue floats hanging from a branch"><h3>And the rest</h3><p>Hummingbird feeders, soap pumps and oil cruets.</p></figure>
+  </div>
+  <p class="lead" style="margin-top:44px"><strong>Custom orders are always welcome.</strong> Color, size and how hard the piece is to make all play a part, so start by asking.</p>
+  <div class="row"><button class="btn hot" type="button" data-ask="Hello, I'd like to ask about a custom piece.">Ask about a custom piece</button></div>
+ </div>
+</section>
+
+<section class="mem" id="memorial">
+ <div class="wrap">
+  <img loading="lazy" src="assets/heart.webp" width="460" height="626" alt="Glass heart with rose, violet and white swirls standing on a clear glass base">
+  <div>
+   <h2>Memorial paperweights and hearts</h2>
+   <p class="lead">A swirl of a loved one's remains, held in glass, in a color you choose.</p>
+   <p class="lead">Please call or email Claude Kurtz with any special requests.</p>
+   <div class="row"><a class="btn dark" href="tel:+15033253448">Call 503-325-3448</a><button class="btn line" type="button" data-ask="Hello, I'd like to ask about a memorial piece.">Write a message</button></div>
+  </div>
+ </div>
+</section>
+
+<section class="maker" id="claude">
+ <div class="wrap mgrid">
+  <div><img class="pic" loading="lazy" src="assets/bench.webp" width="700" height="381" alt="Shaping glowing orange glass at the bench, with shelves of finished pieces behind and trays of blue color in front"><p class="cap">At the bench, from the studio's website.</p></div>
+  <div>
+   <h2><span style="white-space:nowrap">Ocean-touched</span> at seven</h2>
+   <div class="story">
+    <p>A son of Portland, Claude Kurtz began spending summers in Lincoln City at age seven, exploring coastal life and tide pools "all day, everyday." The shifting light of the water and a bright palette still run through his work.</p>
+    <p>He came to hot glass by way of stained glass and Portland's Uroboros Glass Studio. One class in glass blowing turned into a passion, then into assisting his own teacher, and then into a partnership running The Gorge Glashaus, a demonstration studio and gallery at McMenamins Edgefield in Troutdale.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="visit" id="visit">
+ <div class="in">
+  <div class="txt">
+   <h2>Come see it, but call first</h2>
+   <p class="lead">Visitors are welcome at the studio in Astoria. Call before you set out, so you know when Claude is there and how to find him.</p>
+   <div class="facts">
+    <div>Phone: <a href="tel:+15033253448">503-325-3448</a></div>
+    <div>Email: <a href="mailto:info@fernhillglass.com">info@fernhillglass.com</a></div>
+    <div><a href="https://www.facebook.com/fernhillglassstudio" rel="noopener">Fernhill Glass on Facebook</a></div>
+   </div>
+   <div class="row"><a class="btn hot" href="tel:+15033253448">Call the studio</a><button class="btn line" type="button" data-ask="Hello, I'd like to visit the studio. When would be a good time to come by?">Ask about visiting</button></div>
+  </div>
+  <div class="pic"><img loading="lazy" src="assets/studio.webp" width="560" height="644" alt="The white studio building with green trim among tall evergreens, its big door open"></div>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>Fernhill Glass Studios · Astoria, Oregon</span><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></div></footer>
+
+<div class="bar"><a class="btn hot" href="tel:+15033253448">Call the studio</a><button class="btn line" type="button" data-ask="">Ask</button></div>
+
+<dialog id="dlg" aria-labelledby="dt">
+ <form id="fm" novalidate>
+  <h2 id="dt">Ask the studio</h2>
+  <label>Your name<input name="name" autocomplete="name"></label>
+  <label>Phone or email<input name="reach" autocomplete="email"></label>
+  <label>Your message<textarea name="msg" id="msg"></textarea></label>
+  <div class="done" id="done" role="status"></div>
+  <div class="row"><button class="btn hot" type="submit">Send</button><button class="btn line" type="button" id="cl">Close</button></div>
+ </form>
+</dialog>
+
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+/* ---------- message form (sends nothing) ---------- */
+var dlg=$('dlg');
+var auto='';
+function ask(t){$('done').textContent='';if($('msg').value===auto){$('msg').value=t;auto=t}dlg.showModal()} // keeps anything the visitor typed
+document.querySelectorAll('[data-ask]').forEach(function(b){b.addEventListener('click',function(){ask(b.getAttribute('data-ask'))})});
+$('fm').addEventListener('submit',function(e){e.preventDefault();$('done').textContent='This is a preview, so nothing was sent. On the finished site, your message would go to the studio.';$('done').scrollIntoView({block:'nearest'})});
+$('cl').addEventListener('click',function(){dlg.close()});
+dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
+
+/* ---------- the furnace sketch ---------- */
+var cv=$('cv'),cx=cv.getContext('2d'),W=400,H=330,K=2;
+var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var S={g:0,e:0,f:0,cool:0,rot:.4,shape:'float',color:'blue'}; // g gathered, e formed, f off the pipe and upright, cool 0 hot..1 cold
+var NAMES={float:'float',mug:'beer mug',vase:'tall vase',bowl:'ruffled bowl',frog:'frog'};
+var COLS={blue:'cobalt and light blue',purple:'purple, cranberry and white',beach:'blue over sandy beach',amber:'amber with colored accents',green:'green and yellow stripes',orange:'black and orange stripes'};
+function mix(a,b,t){return[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t,a[2]+(b[2]-a[2])*t]}
+function cl(v){return v<0?0:v>1?1:v}
+function sm(a,b,v){v=cl((v-a)/(b-a));return v*v*(3-2*v)}
+function css(c){return'rgb('+(c[0]|0)+','+(c[1]|0)+','+(c[2]|0)+')'}
+function pts(P){return function(t){for(var i=1;i<P.length;i++)if(t<=P[i][0]){var a=P[i-1],b=P[i],p=P[i-2]||a,n=P[i+1]||b,d=b[0]-a[0],k=(t-a[0])/d,m0=(b[1]-p[1])/(b[0]-p[0])*d,m1=(n[1]-a[1])/(n[0]-a[0])*d,k2=k*k,k3=k2*k;return(2*k3-3*k2+1)*a[1]+(k3-2*k2+k)*m0+(3*k2-2*k3)*b[1]+(k3-k2)*m1}return P[P.length-1][1]}}
+var SH={
+ float:{h:124,r:function(t){return 62*Math.sqrt(Math.max(0,1-(2*t-1)*(2*t-1)))}},
+ mug:{h:150,open:1,ry:9,r:function(t){return t>.95?46-7*Math.pow((t-.95)/.05,2):45+3*Math.sin(Math.PI*t)}},
+ vase:{h:190,open:1,ry:8,r:pts([[0,38],[.05,28],[.11,24],[.22,35],[.42,50],[.7,42],[1,29]])},
+ bowl:{h:88,open:1,ry:21,amp:7,r:function(t){return 34+60*Math.pow(1-t,1.25)}},
+ frog:{h:156,open:1,ry:7,r:pts([[0,29],[.1,27],[.3,33],[.72,49],[.93,46],[1,36]])}};
+var LIP={blue:[96,176,232],purple:[226,206,120],beach:[232,150,170],amber:[176,44,34],green:[238,232,70],orange:[22,20,24]};
+function hash(a,b){var s=Math.sin(a*127.1+b*311.7)*43758.5453;return s-Math.floor(s)}
+function stripe(u,v,tw,cs,n){ // feathered twisted stripes, like the striped floats
+ var a=v/13+u*.55*tw+.42*Math.abs(Math.sin(u*n/2+v*.012*tw)),i=Math.floor(a),k=a-i,q=sm(.86,1,k),L=cs.length;
+ return mix(cs[((i%L)+L)%L],cs[(((i+1)%L)+L)%L],q)}
+function frit(u,v,base,cs,dens){
+ var n=17,cu=(u/(2*Math.PI)+20)*n+v*.018,cvv=v/15+.35*Math.sin(u*3),c=base,iu=Math.floor(cu),iv=Math.floor(cvv);
+ for(var i=-1;i<2;i++)for(var j=-1;j<2;j++){var a=((iu+i)%n+n)%n,b=iv+j,h=hash(a,b);if(h>dens)continue;
+  var dx=cu-(iu+i)-.2-.6*hash(b,a+7),dy=cvv-b-.2-.6*hash(a+3,b),d=Math.sqrt(dx*dx*(2.2+3*hash(b,a))+dy*dy*(.35+.8*hash(a,b+5)));
+  c=mix(c,cs[Math.floor(h/dens*cs.length)%cs.length],(1-sm(.22,.62,d))*.88)}
+ return c}
+function pat(c,u,v,tw){var s;
+ if(c==='green')return stripe(u,v,tw,[[196,214,20],[196,214,20],[24,104,32]],8);
+ if(c==='orange')return stripe(u,v,tw,[[24,18,20],[24,18,20],[226,120,22]],8);
+ if(c==='blue'){s=.5+.5*Math.sin(2*u+v*.055*(1+tw)+1.7*Math.sin(u+v*.03));return mix([14,22,150],[70,140,235],s*s*.85)}
+ if(c==='purple'){s=.5+.5*Math.sin(3*u+v*.09*(1+tw)+1.2*Math.sin(2*u-v*.04));var p=mix([76,24,84],[162,52,98],sm(.1,.6,s));return mix(p,[232,214,232],sm(.82,1,s)*.75)}
+ if(c==='beach'){s=.5+.5*Math.sin(2*u+v*.07*(1+tw)+Math.sin(u*2+v*.05));return mix([22,96,168],[120,170,200],s*s)}
+ return frit(u,v,[208,122,34],[[150,34,20],[240,180,70],[30,52,140],[34,96,50],[248,226,180],[176,66,24]],.86)}
+var B=document.createElement('canvas'),BW=230,BH=250,OX=115,OY=34;B.width=BW*K;B.height=BH*K;var bx=B.getContext('2d'),im=bx.createImageData(B.width,B.height);
+function rimF(sh,s,rot,f){var th=Math.asin(s<-1?-1:s>1?1:s);return f*(sh.ry*Math.cos(th)+(sh.amp?sh.amp*Math.sin(6*th+rot*2):0))}
+function piece(){
+ var sh=SH[S.shape],e=S.e,f=S.f,D=im.data,hh=54+(sh.h-54)*e,rot=S.rot,tw=e,heat=1-Math.max(.72*e*e,S.cool),open=sh.open?f:0,R0;
+ D.fill(0);
+ function R(t){var g=33*Math.pow(Math.sin(Math.PI*Math.pow(cl(t),.72)),.62)||0,r=sh.r(t),c=sh.open?Math.sqrt(cl((t+.012)/.16)):1;r*=c+(1-c)*f;return g+(r-g)*e}
+ R0=Math.max(R(0),.01);
+ for(var y=0;y<B.height;y++){var py=y/K-OY;if(py<-32||py>hh+1)continue;var t=cl(py/hh),r=py<0?R0:R(t);if(r<.8)continue;
+  for(var x=Math.max(0,Math.floor((OX-r-1)*K)),xe=Math.min(B.width-1,Math.ceil((OX+r+1)*K));x<=xe;x++){
+   var px=x/K-OX,a=cl((r-Math.abs(px))*K+.5)*cl((hh-py)*K+.5);if(a<=0)continue;var s=cl((px/r+1)/2)*2-1;
+   var top=open>0?rimF(sh,s,rot,open):0;if(py<top)continue;
+   var nz=Math.sqrt(1-s*s),u=Math.asin(s)+rot,c=pat(S.color,u,py,tw);
+   if(S.color==='beach'){var edge=hh*.66+6*Math.sin(2*u)+4*Math.sin(5*u);if(py>edge-4)c=mix(c,frit(u,py,[176,162,104],[[226,212,158],[120,118,70],[70,110,130]],.7),sm(-4,5,py-edge))}
+   var li=.42+.62*nz+.12*(1-t)-.1*t;c=[c[0]*li,c[1]*li,c[2]*li];
+   var m=mix([226,58,4],[255,206,98],nz*nz*(.75+.25*Math.sin(u*2+py*.05)));c=mix(c,m,heat);
+   c=mix(c,[255,255,255],.2*sm(.72,.93,s)*(1-sm(.93,1,s)));
+   var hs=(s+.44)/.13,w=Math.max(0,1-hs*hs)*sm(.06,.2,t)*(1-sm(.5,.8,t));c=mix(c,[255,255,255],w*w*.72);
+   var i=(y*B.width+x)*4;D[i]=c[0];D[i+1]=c[1];D[i+2]=c[2];D[i+3]=a*255}}
+ bx.putImageData(im,0,0);bx.save();bx.scale(K,K);bx.translate(OX,OY);
+ if(open>0){var N=72,k,th,Q=[],lip=mix(S.shape==='frog'?[214,104,146]:LIP[S.color],[255,150,50],heat*.8);
+  for(k=0;k<N;k++){th=k/N*2*Math.PI;var fr=Math.cos(th),b=sh.ry*fr+(sh.amp?sh.amp*Math.sin(6*th+rot*2):0);Q.push([R0*Math.sin(th),b*open])}
+  bx.beginPath();Q.forEach(function(q,k){k?bx.lineTo(q[0],q[1]):bx.moveTo(q[0],q[1])});bx.closePath();
+  var inn=mix(pat(S.color,rot+1,20,1),[8,14,24],S.shape==='bowl'?.3:.58);var gr=bx.createLinearGradient(0,-sh.ry,0,sh.ry);gr.addColorStop(0,css(mix(inn,[255,255,255],.16)));gr.addColorStop(1,css(mix(inn,[0,0,0],.35)));
+  bx.fillStyle=gr;bx.fill();bx.lineWidth=S.shape==='bowl'?4:5.5;bx.lineJoin='round';bx.strokeStyle=css(lip);bx.stroke();
+  bx.lineWidth=1.2;bx.strokeStyle='rgba(255,255,255,.55)';bx.beginPath();for(k=44;k<62;k++){bx[k===44?'moveTo':'lineTo'](Q[k][0],Q[k][1]-1)}bx.stroke()}
+ bx.restore();return hh}
+function tube(p,w,c){ // a hot bit of glass laid on: handle or limb
+ cx.lineCap='round';cx.lineJoin='round';cx.strokeStyle=css(mix(c,[0,0,0],.42));cx.lineWidth=w;cx.stroke(p);
+ cx.strokeStyle=css(c);cx.lineWidth=w*.68;cx.stroke(p);cx.save();cx.translate(-w*.14,-w*.14);cx.strokeStyle='rgba(255,255,255,.5)';cx.lineWidth=w*.16;cx.stroke(p);cx.restore()}
+function ell(x,y,a,b,c){cx.beginPath();cx.ellipse(x,y,a,b,0,0,7);cx.fillStyle=c;cx.fill()}
+function draw(){
+ var w=cv.width/W;cx.setTransform(w,0,0,w,0,0);cx.globalAlpha=1;
+ var g=cx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#12333d');g.addColorStop(1,'#0c252d');cx.fillStyle=g;cx.fillRect(0,0,W,H);
+ var FX=318,FY=128;
+ g=cx.createRadialGradient(FX,FY,20,FX,FY,230);g.addColorStop(0,'rgba(255,132,36,.55)');g.addColorStop(.45,'rgba(255,100,24,.16)');g.addColorStop(1,'rgba(255,90,20,0)');cx.fillStyle=g;cx.fillRect(0,0,W,H);
+ // furnace
+ cx.fillStyle='#3a4a4f';rr(FX-88,FY-94,190,226,14);cx.fill();cx.fillStyle='#2b383d';rr(FX-88,FY+100,190,32,0);cx.fill();
+ ell(FX,FY,72,72,'#6b4a36');ell(FX,FY,64,64,'#a34d1e');g=cx.createRadialGradient(FX+4,FY+8,4,FX,FY,58);g.addColorStop(0,'#fff3c4');g.addColorStop(.4,'#ffc24d');g.addColorStop(.8,'#f4701a');g.addColorStop(1,'#b93a08');ell(FX,FY,56,56,g);
+ // bench
+ cx.fillStyle='#8fa3a8';cx.fillRect(0,282,W,7);cx.fillStyle='#4c6067';cx.fillRect(0,289,W,41);cx.fillStyle='#d5e1e3';cx.fillRect(0,282,W,1.6);
+ [[336,'#1f6f86'],[372,'#2c3bb4']].forEach(function(d){cx.fillStyle=d[1];cx.beginPath();cx.ellipse(d[0],276,13,7,0,Math.PI,0);cx.fill();cx.fillStyle='#c3d0d3';cx.beginPath();cx.moveTo(d[0]-16,275);cx.lineTo(d[0]+16,275);cx.lineTo(d[0]+9,283);cx.lineTo(d[0]-9,283);cx.fill()});
+ var sh=SH[S.shape],hh=piece(),tipX=S.g<1?236+60*Math.sin(Math.PI*S.g/2):296-206*sm(0,.25,S.e),tipY=FY+6;
+ var px=tipX-S.f*290;
+ // pipe
+ if(S.f<1){cx.globalAlpha=1-S.f*S.f;g=cx.createLinearGradient(0,tipY-5,0,tipY+5);g.addColorStop(0,'#eef4f5');g.addColorStop(.4,'#9fb0b5');g.addColorStop(1,'#46565b');cx.fillStyle=g;cx.fillRect(-300,tipY-4.5,px+302,9);
+  cx.fillStyle='rgba(255,110,30,.6)';cx.fillRect(px-26,tipY-4.5,28,9);
+  cx.fillStyle='#20343a';for(var q=0;q<3;q++){var yy=Math.sin(S.rot+q*2.1),zz=Math.cos(S.rot+q*2.1);if(zz>0)cx.fillRect(px-92+q*7,tipY+yy*3.6-1,5,2)}cx.globalAlpha=1}
+ // glass
+ var gs=S.g;if(gs>0){var fe=S.f*S.f*(3-2*S.f),ax=tipX+(168-tipX)*fe,foot=S.shape==='float'?9:0,ay=tipY+(282-foot-hh-tipY)*fe,an=-Math.PI/2*(1-fe),heat=1-Math.max(.72*S.e*S.e,S.cool),mx=ax+Math.sin(-an)*hh/2,my=ay+Math.cos(an)*hh/2;
+  if(heat>.02){g=cx.createRadialGradient(mx,my,10,mx,my,120);g.addColorStop(0,'rgba(255,140,40,'+.5*heat*gs+')');g.addColorStop(1,'rgba(255,110,20,0)');cx.fillStyle=g;cx.fillRect(0,0,W,H)}
+  if(fe>.9){ell(ax,284,sh.r(.97)*1.05+(S.shape==='float'?26:4),5,'rgba(5,20,26,'+.45*fe+')')}
+  var base=pat(S.color,1,60,1),limb=S.shape==='frog'?mix(base,[0,0,0],.12):LIP[S.color],af=sm(.75,1,S.f);
+  if(S.color==='orange'&&S.shape==='mug')limb=[232,112,64];
+  if(af>0&&S.shape==='mug'){cx.globalAlpha=af;tube(new Path2D('M'+(ax+42)+' '+(ay+30)+' C'+(ax+104)+' '+(ay+2)+' '+(ax+94)+' '+(ay+92)+' '+(ax+45)+' '+(ay+116)+' q4 14 14 8'),12,mix(limb,[255,140,50],heat));cx.globalAlpha=1}
+  if(af>0&&S.shape==='float'){cx.globalAlpha=af;ell(ax,276,29,7.5,'rgba(196,222,226,.75)');ell(ax,274,24,4,'rgba(255,255,255,.55)');cx.globalAlpha=1}
+  if(af>0&&S.shape==='frog'){cx.globalAlpha=af;[-1,1].forEach(function(d){tube(new Path2D('M'+(ax+d*40)+' '+(ay+120)+' q'+d*34+' -34 '+d*28+' 10 T'+(ax+d*54)+' '+(ay+152)),13,limb)});cx.globalAlpha=1}
+  cx.save();cx.translate(ax,ay);cx.rotate(an);var sc=S.e>0?1:.35+.65*gs;cx.scale(sc,sc);cx.imageSmoothingQuality='high';cx.drawImage(B,-OX,-OY,BW,BH);cx.restore();
+  if(af>0&&S.shape==='frog'){cx.globalAlpha=af;[-1,1].forEach(function(d){
+    tube(new Path2D('M'+(ax+d*33)+' '+(ay+62)+' q'+d*30+' 22 '+d*4+' 38 l'+(-d*14)+' 4'),10,limb);
+    [-6,0,6].forEach(function(z){tube(new Path2D('M'+(ax+d*50)+' '+(ay+150)+' l'+(d*13+z*.7)+' '+(4-Math.abs(z)*.3+z*.25)),5,limb)});
+    ell(ax+d*23,ay+25,8.5,8.5,'#0b1213');ell(ax+d*23-2.6,ay+21.6,2.4,2.4,'#fff')});cx.globalAlpha=1}
+ }}
+function rr(x,y,w,h,r){cx.beginPath();cx.moveTo(x+r,y);cx.arcTo(x+w,y,x+w,y+h,r);cx.arcTo(x+w,y+h,x,y+h,r);cx.arcTo(x,y+h,x,y,r);cx.arcTo(x,y,x+w,y,r)}
+var busy=false;
+function tween(to,ms,done){ if(still||document.hidden){for(var k in to)S[k]=to[k];draw();done&&done();return}
+ busy=true;var fr={},t0=performance.now();for(var k in to)fr[k]=S[k];
+ (function step(n){var p=cl((n-t0)/ms),q=p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2;for(var k in to)S[k]=fr[k]+(to[k]-fr[k])*q;draw();if(p<1)requestAnimationFrame(step);else{busy=false;done&&done()}})(t0)}
+var go=$('go'),say=$('say');
+function label(){return NAMES[S.shape]+' in '+COLS[S.color]}
+function noteUp(){$('noteText').textContent='Hello, I tried the glass sketch on your site and made a '+label()+'. Could we talk about something along those lines?';$('copied').textContent=''}
+function ui(){
+ if(S.g<1){go.textContent='Gather the glass';return}
+ if(S.f>=1){go.textContent='Start another';return}
+ go.textContent='Turn the pipe'}
+function finish(){S.e=1;tween({f:1,rot:S.rot+.6},1100,function(){tween({cool:1},900,function(){say.textContent='There it is: a '+label()+'. Drag it or use the arrow keys to look around it.';noteUp();$('note').hidden=false;ui()})})}
+function msg(){say.textContent=S.e<.3?'Glowing hot. Keep it turning, or it sags.':S.e<.6?'The shape is starting to show.':S.e<.9?'Now the color comes through. Nearly there.':'One last turn.'}
+go.addEventListener('click',function(){if(busy)return;
+ if(S.g<1){say.textContent='The pipe goes into the furnace.';tween({g:1,rot:S.rot+4},1100,function(){say.textContent='You have a gather of molten glass. Now turn the pipe.';ui()});return}
+ if(S.f>=1){S.g=0;S.e=0;S.f=0;S.cool=0;$('note').hidden=true;say.textContent='The furnace is hot and the pipe is ready.';draw();ui();return}
+ var e=Math.min(1,S.e+.25);tween({e:e,rot:S.rot+Math.PI*2},1000,function(){if(e>=1)finish();else msg()})});
+function pick(k){return function(ev){S[k]=ev.target.value;if(!busy)draw();if(S.f>=1){noteUp();say.textContent='Now a '+label()+'.'}}}
+$('shapes').addEventListener('change',pick('shape'));$('colors').addEventListener('change',pick('color'));
+function nudge(d){if(busy||S.g<1)return;S.rot+=d;if(S.f<1){S.e=Math.min(1,S.e+Math.abs(d)/22);if(S.e>=1){drag=null;finish();return}msg()}draw()}
+var drag=null;
+cv.addEventListener('pointerdown',function(e){drag=e.clientX;cv.setPointerCapture(e.pointerId)});
+cv.addEventListener('pointermove',function(e){if(drag===null)return;var d=e.clientX-drag;drag=e.clientX;nudge(-d*.022)});
+['pointerup','pointercancel'].forEach(function(n){cv.addEventListener(n,function(){drag=null})});
+cv.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();nudge(e.key==='ArrowLeft'?.45:-.45)}});
+$('useNote').addEventListener('click',function(){ask($('noteText').textContent)});
+$('copyNote').addEventListener('click',function(){var t=$('noteText').textContent,ok=function(){$('copied').textContent='Copied. Paste it into an email or a text.'},no=function(){$('copied').textContent='Press and hold the note above to copy it.'};
+ if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(ok,no);else no()});
+draw();
+})();
+</script>
+</body>
+</html>

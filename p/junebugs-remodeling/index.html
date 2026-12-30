@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Junebug's Remodeling LLC · Kitchen, bath and basement remodeling · Topeka, KS</title>
+<meta name="description" content="Junebug's Remodeling LLC is a locally owned remodeling business in Topeka, Kansas. Call (785) 596-5725 for your FREE estimate.">
+<meta property="og:title" content="Junebug's Remodeling LLC · Kitchen, bath and basement remodeling · Topeka, KS">
+<meta property="og:description" content="Junebug's Remodeling LLC is a locally owned remodeling business in Topeka, Kansas. Call (785) 596-5725 for your FREE estimate.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/junebugs-remodeling/">
+<meta property="og:image" content="https://revenuefuel.ai/p/junebugs-remodeling/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,500..900&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#13212b;        /* deep slate, the shadow side of his cabinets */
+  --ink2:#1c2f3c;
+  --blue:#5d8299;       /* the cabinet blue */
+  --blue-l:#a9c3d1;
+  --sun:#f2c53d;        /* the basement wall yellow */
+  --wood:#b97a3c;       /* herringbone countertop */
+  --wood-d:#6b3f1d;
+  --cream:#f7f2e8;
+  --paper:#fffdf8;
+  --line:rgba(19,33,43,.14);
+  --mut:#51616c;
+  --disp:"Archivo",system-ui,sans-serif;
+  --body:"Figtree",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--cream);font-size:17px;line-height:1.55;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--disp);font-stretch:88%;font-weight:800;line-height:1.02;letter-spacing:-.015em;margin:0;text-wrap:balance}
+p{margin:0}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+svg{flex:none}
+
+/* ribbon */
+.ribbon{background:var(--sun);color:var(--ink);font-size:12.5px;font-weight:600;line-height:1.35;text-align:center;padding:8px 14px}
+
+/* header */
+.top{background:var(--ink);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px}
+.brand{font-family:var(--disp);font-stretch:84%;font-weight:800;font-size:19px;line-height:1.05;letter-spacing:-.01em;text-decoration:none;color:#fff}
+.brand small{display:block;font-family:var(--body);font-weight:600;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--sun);margin-top:4px}
+.callpill{display:inline-flex;align-items:center;gap:8px;background:var(--sun);color:var(--ink);font-weight:700;font-size:15px;text-decoration:none;border-radius:999px;padding:10px 16px;white-space:nowrap}
+.callpill .num{display:none}
+
+/* hero */
+.hero{background:var(--ink);color:#fff;position:relative}
+.hero-photo{position:relative;height:330px;overflow:hidden}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:58% 40%}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(19,33,43,.15) 0%,rgba(19,33,43,0) 35%,rgba(19,33,43,.55) 78%,var(--ink) 100%)}
+.stamp{position:absolute;left:20px;top:16px;z-index:2;background:rgba(19,33,43,.82);backdrop-filter:blur(6px);color:#fff;font-size:12px;font-weight:600;letter-spacing:.04em;border-radius:999px;padding:7px 12px;display:flex;align-items:center;gap:8px}
+.stamp i{width:8px;height:8px;border-radius:50%;background:var(--sun);display:block}
+.hero-copy{position:relative;z-index:2;margin-top:-58px;padding-bottom:44px}
+.eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--sun);display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:26px;height:3px;background:currentColor;display:block}
+.hero h1{font-size:clamp(42px,11.6vw,84px);font-weight:900;font-stretch:80%;margin-top:14px}
+.hero h1 em{font-style:normal;color:var(--sun)}
+.hero .lede{margin-top:18px;font-size:18px;color:#d5e0e6;max-width:520px}
+.cta{display:flex;flex-direction:column;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--body);font-weight:700;font-size:17px;text-decoration:none;border-radius:14px;padding:17px 22px;border:2px solid transparent;cursor:pointer;line-height:1.1}
+.btn-sun{background:var(--sun);color:var(--ink);box-shadow:0 14px 30px -14px rgba(242,197,61,.75)}
+.btn-ghost{border-color:rgba(255,255,255,.34);color:#fff;background:transparent}
+.btn-ink{background:var(--ink);color:#fff}
+.theirs{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:0;border-top:1px solid rgba(255,255,255,.16)}
+.theirs li{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.16);display:flex;gap:12px;align-items:baseline;font-size:15.5px;color:#d5e0e6}
+.theirs b{font-family:var(--disp);font-stretch:86%;font-weight:800;font-size:18px;color:#fff;white-space:nowrap}
+
+/* herringbone rule, after his countertops */
+.herring{height:28px;background:
+  repeating-linear-gradient(45deg,var(--wood) 0 9px,#d79a55 9px 18px,var(--wood-d) 18px 20px) top/100% 14px no-repeat,
+  repeating-linear-gradient(-45deg,var(--wood) 0 9px,#d79a55 9px 18px,var(--wood-d) 18px 20px) bottom/100% 14px no-repeat}
+
+/* sections */
+section{padding:64px 0}
+.kicker{font-size:12.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--wood-d);display:flex;align-items:center;gap:10px}
+.kicker::before{content:"";width:26px;height:3px;background:var(--wood);display:block}
+.h2{font-size:clamp(34px,8.6vw,58px);margin-top:12px}
+.sub{margin-top:14px;color:var(--mut);max-width:600px}
+
+/* rooms */
+.room{margin-top:44px;display:grid;gap:20px}
+.room + .room{margin-top:60px;padding-top:60px;border-top:1px solid var(--line)}
+.room-no{font-family:var(--disp);font-stretch:80%;font-weight:900;font-size:15px;letter-spacing:.08em;color:var(--blue)}
+.room h3{font-size:clamp(30px,7.6vw,44px);margin-top:6px}
+.room p{margin-top:12px;color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;padding:0;list-style:none}
+.chips li{font-size:14px;font-weight:600;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:7px 13px}
+.said{margin-top:20px;border-left:4px solid var(--sun);padding:4px 0 4px 16px;font-size:16px;color:var(--ink)}
+.said cite{display:block;font-style:normal;font-size:13px;color:var(--mut);margin-top:6px;font-weight:600}
+.ph{position:relative;border-radius:18px;overflow:hidden;background:var(--ink2);box-shadow:0 26px 50px -28px rgba(19,33,43,.55)}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph-kitchen{aspect-ratio:1235/869}
+.tag{position:absolute;display:flex;align-items:center;gap:7px;background:rgba(19,33,43,.86);color:#fff;font-size:12.5px;font-weight:700;border-radius:999px;padding:6px 11px 6px 8px;white-space:nowrap}
+.tag::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--sun);box-shadow:0 0 0 3px rgba(242,197,61,.3)}
+.lab{position:absolute;left:12px;bottom:12px;background:rgba(19,33,43,.86);color:#fff;font-size:12.5px;font-weight:700;border-radius:999px;padding:6px 12px}
+.lab.sun{background:var(--sun);color:var(--ink)}
+
+/* basement stages */
+.stages{display:grid;gap:12px}
+.stage{aspect-ratio:4/3}
+.stage-tabs{display:none}
+.bath-pair{display:grid;grid-template-columns:1.25fr 1fr;gap:12px;align-items:stretch}
+.bath-pair .ph:first-child{aspect-ratio:3/4}
+.bath-pair .ph:first-child img{object-position:50% 20%}
+.bath-pair .ph:last-child img{object-position:35% 50%}
+
+/* more work band */
+.more{background:var(--ink);color:#fff;padding:0}
+.more-grid{display:grid}
+.more-photo{height:300px;position:relative;overflow:hidden}
+.more-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 70%}
+.more-copy{padding:48px 20px 56px}
+.more .kicker{color:var(--sun)}.more .kicker::before{background:var(--sun)}
+.more-list{list-style:none;margin:26px 0 0;padding:0;border-top:1px solid rgba(255,255,255,.16)}
+.more-list li{display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:15px 0;border-bottom:1px solid rgba(255,255,255,.16)}
+.more-list b{font-family:var(--disp);font-stretch:86%;font-weight:800;font-size:20px}
+.more-list span{color:#b9c9d2;font-size:14.5px;text-align:right}
+
+/* junior */
+.junior{background:var(--paper)}
+.j-grid{display:grid;gap:28px}
+.j-photo{width:100%;max-width:340px;aspect-ratio:1/1;border-radius:22px;overflow:hidden;position:relative;box-shadow:14px 14px 0 var(--sun)}
+.j-photo img{width:100%;height:100%;object-fit:cover}
+.j-name{margin-top:30px;font-size:14.5px;color:var(--mut);font-weight:600;line-height:1.3}
+.j-name b{font-family:var(--disp);font-stretch:86%;font-size:30px;font-weight:800;display:block;color:var(--ink)}
+.bigq{font-family:var(--disp);font-stretch:86%;font-weight:700;font-size:clamp(22px,5.6vw,30px);line-height:1.22;letter-spacing:-.01em;margin-top:18px;text-wrap:balance}
+.bigq mark{background:linear-gradient(transparent 62%,var(--sun) 62%);color:inherit}
+.src{font-size:13.5px;color:var(--mut);margin-top:12px;font-weight:600}
+.j-copy p.body{margin-top:18px;color:var(--mut)}
+.j-copy .btn{margin-top:24px;width:100%}
+
+/* planner */
+.plan{background:var(--blue);color:#fff;position:relative;overflow:hidden}
+.plan .kicker{color:var(--ink)}.plan .kicker::before{background:var(--ink)}
+.plan .sub{color:#eaf2f6}
+.plan-grid{display:grid;gap:22px;margin-top:30px}
+.card{background:var(--paper);color:var(--ink);border-radius:22px;padding:22px 18px;box-shadow:0 30px 60px -30px rgba(19,33,43,.7)}
+.step{font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--mut)}
+.rooms{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.rooms button{font:700 15.5px/1.15 var(--body);padding:14px 10px;border-radius:12px;border:2px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;text-align:center}
+.rooms button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.parts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;min-height:44px}
+.parts label{cursor:pointer}
+.parts input{position:absolute;opacity:0;pointer-events:none}
+.parts span{display:inline-flex;align-items:center;gap:7px;font-size:15px;font-weight:600;border:2px solid var(--line);background:#fff;border-radius:999px;padding:9px 14px}
+.parts span::before{content:"+";font-weight:700;color:var(--blue)}
+.parts input:checked + span{background:var(--sun);border-color:var(--sun)}
+.parts input:checked + span::before{content:"✓";color:var(--ink)}
+.parts input:focus-visible + span,.rooms button:focus-visible,.btn:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.card .step + .step,.card .mt{margin-top:22px}
+.note{background:#fff7d9;border:1px dashed #cfa91f;border-radius:14px;padding:16px;margin-top:12px;font-size:16px;line-height:1.5;min-height:92px}
+.fields{display:grid;gap:10px;margin-top:14px}
+.fields input{font:500 16px var(--body);padding:14px;border-radius:12px;border:2px solid var(--line);background:#fff;color:var(--ink);width:100%}
+.fields input:focus{outline:none;border-color:var(--blue)}
+.card .btn{width:100%;margin-top:12px}
+.or{font-size:14.5px;color:var(--mut);text-align:center;margin-top:14px}
+.or a{font-weight:700;color:var(--ink)}
+
+/* footer */
+footer{background:var(--ink);color:#c8d5dc;padding:48px 0 96px}
+.f-name{font-family:var(--disp);font-stretch:82%;font-weight:900;font-size:clamp(34px,9vw,56px);line-height:1;color:#fff}
+.f-row{margin-top:22px;display:grid;gap:8px;font-size:16px}
+.f-row a{color:#fff;font-weight:700;text-decoration:none}
+.f-big{font-family:var(--disp);font-stretch:86%;font-weight:800;font-size:28px;color:var(--sun)!important}
+.f-bot{margin-top:34px;padding-top:20px;border-top:1px solid rgba(255,255,255,.16);font-size:13.5px;display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between}
+.f-bot a{color:#c8d5dc}
+
+/* dialog */
+dialog{border:0;border-radius:22px;padding:0;width:100%;max-width:min(420px,calc(100vw - 32px));margin:auto;color:var(--ink);background:var(--paper);box-shadow:0 40px 90px -20px rgba(0,0,0,.6)}
+dialog::backdrop{background:rgba(19,33,43,.66)}
+.dlg{padding:28px 24px 24px}
+.dlg h3{font-size:28px}
+.dlg p{margin-top:12px;color:var(--mut)}
+.dlg .btn{width:100%;margin-top:18px}
+.dlg .close{background:none;border:0;font:700 15px var(--body);color:var(--mut);width:100%;padding:14px 0 0;cursor:pointer}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+@media (min-width:600px){
+  .callpill .num{display:inline}.callpill .word{display:none}
+  .cta{flex-direction:row}
+  .stages{grid-template-columns:1fr 1fr}
+  .rooms{grid-template-columns:repeat(3,1fr)}
+  .card{padding:28px}
+}
+@media (min-width:900px){
+  body{font-size:18px}
+  .wrap{padding:0 36px}
+  .brand{font-size:23px}
+  .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);min-height:660px}
+  .hero-photo{order:2;height:auto}
+  .hero-photo img{object-position:50% 50%}
+  .hero-photo::after{background:linear-gradient(90deg,var(--ink) 0%,rgba(19,33,43,.25) 22%,rgba(19,33,43,0) 50%)}
+  .stamp{left:auto;right:28px;top:24px}
+  .hero-copy{margin:0;padding:64px 20px 64px max(36px,calc((100vw - 1160px)/2 + 36px));align-self:center}
+  .hero h1{font-size:clamp(56px,5.6vw,84px)}
+  section{padding:104px 0}
+  .room{grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:56px;align-items:center}
+  .room.flip{grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr)}
+  .room.flip .room-media{order:-1}
+  .room + .room{margin-top:88px;padding-top:88px}
+  .more-grid{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
+  .more-photo{height:auto;min-height:560px}
+  .more-copy{padding:96px 64px}
+  .j-grid{grid-template-columns:340px minmax(0,1fr);gap:72px;align-items:center}
+  .j-copy .btn{width:auto}
+  .plan-grid{grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+  .tag{font-size:14px}
+  footer{padding-bottom:64px}
+}
+</style>
+<script src="/rf-track.js" defer></script>
+<script src="/rf-interest.js" defer></script>
+</head>
+<body>
+
+<div class="ribbon">Free preview built for Junebug's Remodeling LLC by Revenue Fuel · Not live yet</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Junebug's Remodeling LLC<small>Topeka, KS</small></a>
+    <a class="callpill" href="tel:7855965725" aria-label="Call Junebug's Remodeling LLC at (785) 596-5725">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.900.7 2.800a2 2 0 0 1-.5 2.100L8.100 9.900a16 16 0 0 0 6 6l1.300-1.300a2 2 0 0 1 2.100-.400c.900.300 1.800.600 2.800.700a2 2 0 0 1 1.700 2z"/></svg>
+      <span class="word">Call</span><span class="num">(785) 596-5725</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="hero-photo">
+    <img src="assets/kitchen-wide.jpg" alt="A kitchen remodeled by Junebug's Remodeling LLC: blue cabinets, herringbone countertops and a tile backsplash" width="1235" height="869">
+    <div class="stamp"><i></i>Finished December 2026</div>
+  </div>
+  <div class="wrap hero-copy">
+    <p class="eyebrow">New year · Inside work</p>
+    <h1>Kitchens, baths <em>&amp; basements,</em> remodeled.</h1>
+    <p class="lede">Junebug's Remodeling LLC is a locally owned small business in Topeka, Kansas. Tell Junior what you want done and get your FREE estimate.</p>
+    <div class="cta">
+      <a class="btn btn-sun" href="tel:7855965725">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+        Call (785) 596-5725</a>
+      <a class="btn btn-ghost" href="#plan">Plan my project</a>
+    </div>
+    <ul class="theirs">
+      <li><b>Over 20 years</b> experience in new and old construction</li>
+      <li><b>FREE estimate</b> on your project, just call</li>
+      <li><b>Locally owned</b> small business in Topeka</li>
+    </ul>
+  </div>
+</div>
+<div class="herring" aria-hidden="true"></div>
+
+<section id="rooms">
+  <div class="wrap">
+    <p class="kicker">Room by room</p>
+    <h2 class="h2">Cold outside. Good time to fix up the inside.</h2>
+    <p class="sub">Every photo on this page is a real Junebug's Remodeling LLC job. Start with the room that bothers you most.</p>
+
+    <article class="room rv">
+      <div>
+        <div class="room-no">01 / KITCHENS</div>
+        <h3>The full kitchen remodel</h3>
+        <p>This one wrapped up in December 2026: blue cabinets, herringbone-pattern countertops, a tile backsplash and new lights.</p>
+        <ul class="chips"><li>Cabinets</li><li>Countertops</li><li>Backsplash</li><li>Paint</li><li>Lights</li></ul>
+        <p class="said">“Kitchen project done and ready for the next.”<cite>Junior, December 10, 2026</cite></p>
+      </div>
+      <div class="room-media">
+        <div class="ph ph-kitchen">
+          <img src="assets/kitchen-sink-counters.jpg" alt="Sink corner of the finished kitchen with herringbone countertops, tile backsplash and blue cabinets" width="1235" height="869" loading="lazy">
+          <span class="tag" style="left:58%;top:10%">Cabinets</span>
+          <span class="tag" style="left:17%;top:45%">Backsplash</span>
+          <span class="tag" style="left:6%;top:76%">Countertops</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="room flip rv">
+      <div>
+        <div class="room-no">02 / BASEMENTS</div>
+        <h3>The full basement remodel</h3>
+        <p>From bare walls to a room you want to sit in. Framing, drywall, drop ceilings, flooring, paint and lights.</p>
+        <ul class="chips"><li>Framing</li><li>Drywall</li><li>Drop ceilings</li><li>Flooring</li><li>Paint</li><li>Lights</li></ul>
+        <p class="said">“We've just finished hanging drywall and installing this drop down ceiling. Next will be mud and sanding!”<cite>From a Junebug's Remodeling LLC job update</cite></p>
+      </div>
+      <div class="room-media stages">
+        <div class="ph stage"><img src="assets/basement-tv-wall.jpg" alt="Basement with new drywall hung and a TV mounted, before mud and paint" width="1235" height="869" loading="lazy"><span class="lab">In progress · drywall hung</span></div>
+        <div class="ph stage"><img src="assets/basement-room-finished.jpg" alt="Finished basement room with yellow walls, blue trim, dark plank floor and a new light" width="1235" height="869" loading="lazy"><span class="lab sun">Finished · floor, paint, light</span></div>
+      </div>
+    </article>
+
+    <article class="room rv">
+      <div>
+        <div class="room-no">03 / BATHROOMS</div>
+        <h3>Showers, vanities and the rest of the bath</h3>
+        <p>A new shower surround, a new vanity top and sink, or a fresh coat of color on the cabinet you already have.</p>
+        <ul class="chips"><li>Showers</li><li>Vanities</li><li>Vanity tops and sinks</li><li>Cabinet painting</li></ul>
+      </div>
+      <div class="room-media bath-pair">
+        <div class="ph"><img src="assets/bathroom-shower.jpg" alt="New grey tile-look shower surround with a built-in shelf" width="810" height="1200" loading="lazy"><span class="lab">New shower</span></div>
+        <div class="ph"><img src="assets/vanity-painted-navy.jpg" alt="Bathroom vanity cabinet being painted navy with the doors and drawers off" width="1235" height="869" loading="lazy"><span class="lab">Vanity going navy</span></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="more" aria-label="More work">
+  <div class="more-grid">
+    <div class="more-photo"><img src="assets/hardwood-floor-install.jpg" alt="Oak hardwood flooring being installed in a room" width="739" height="927" loading="lazy"><span class="lab">Hardwood going down</span></div>
+    <div class="more-copy rv">
+      <p class="kicker">Also on the list</p>
+      <h2 class="h2">“Need a wall taken out or put up?”</h2>
+      <ul class="more-list">
+        <li><b>Flooring</b><span>Hardwood and plank</span></li>
+        <li><b>Framing</b><span>Walls out, walls up</span></li>
+        <li><b>Drywall</b><span>Hung, mudded, sanded</span></li>
+        <li><b>Drop ceilings</b><span>Installed and finished</span></li>
+        <li><b>Interior and exterior</b><span>Home and custom remodeling</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="junior">
+  <div class="wrap j-grid">
+    <div class="rv">
+      <div class="j-photo"><img src="assets/junior.jpg" alt="Junior, owner of Junebug's Remodeling LLC, on a job" width="820" height="820" loading="lazy"></div>
+      <div class="j-name"><b>Junior</b>Owner, Junebug's Remodeling LLC</div>
+    </div>
+    <div class="j-copy rv">
+      <p class="kicker">Who you'll talk to</p>
+      <p class="bigq">“If y'all need any kitchen, bathroom, any home remodeling done <mark>just holler at me.</mark>”</p>
+      <p class="src">Junior, on the Junebug's Remodeling LLC Facebook Page</p>
+      <p class="body">In their own words, Junebug's Remodeling LLC has “over 20 years experience in both new and old construction, interior, exterior, home, kitchen, bath and custom remodeling.”</p>
+      <a class="btn btn-ink" href="tel:7855965725">Holler at Junior · (785) 596-5725</a>
+    </div>
+  </div>
+</section>
+
+<section class="plan" id="plan">
+  <div class="wrap">
+    <p class="kicker">Your FREE estimate</p>
+    <h2 class="h2">Build your project in three taps.</h2>
+    <p class="sub">Pick the room, pick the pieces, and your note to Junior writes itself.</p>
+    <div class="plan-grid">
+      <div class="card">
+        <p class="step">1 · Which room?</p>
+        <div class="rooms" id="rooms-pick" role="group" aria-label="Which room">
+          <button type="button" data-room="kitchen" aria-pressed="true">Kitchen</button>
+          <button type="button" data-room="bathroom" aria-pressed="false">Bathroom</button>
+          <button type="button" data-room="basement" aria-pressed="false">Basement</button>
+          <button type="button" data-room="floors" aria-pressed="false">Floors</button>
+          <button type="button" data-room="walls" aria-pressed="false">Walls</button>
+          <button type="button" data-room="other" aria-pressed="false">Something else</button>
+        </div>
+        <p class="step mt">2 · What needs doing?</p>
+        <div class="parts" id="parts" role="group" aria-label="What needs doing"></div>
+      </div>
+      <form class="card" id="quote" novalidate>
+        <p class="step">3 · Your note to Junior</p>
+        <div class="note" id="note" aria-live="polite"></div>
+        <div class="fields">
+          <input type="text" name="name" placeholder="Your name" autocomplete="name" aria-label="Your name">
+          <input type="tel" name="phone" placeholder="Your phone number" autocomplete="tel" aria-label="Your phone number">
+        </div>
+        <button class="btn btn-sun" type="submit">Ask for my FREE estimate</button>
+        <p class="or">Rather talk it through? <a href="tel:7855965725">Call (785) 596-5725</a></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<div class="herring" aria-hidden="true"></div>
+<footer>
+  <div class="wrap">
+    <div class="f-name">Junebug's Remodeling LLC</div>
+    <div class="f-row">
+      <a class="f-big" href="tel:7855965725">(785) 596-5725</a>
+      <span>Topeka, KS</span>
+      <span>Kitchen, bath and basement remodeling</span>
+    </div>
+    <div class="f-bot">
+      <span>© 2026 Junebug's Remodeling LLC</span>
+      <a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a>
+    </div>
+  </div>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dlg-h">
+  <div class="dlg">
+    <h3 id="dlg-h">This is a preview</h3>
+    <p>Nothing was sent. Once this site is live, this button will send your note straight to Junior. To reach him today, call.</p>
+    <a class="btn btn-sun" href="tel:7855965725">Call (785) 596-5725</a>
+    <button class="close" type="button" id="dlg-x">Close</button>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  var ROOMS={
+    kitchen:{say:"a kitchen remodel",parts:["Cabinets","Countertops","Backsplash","Paint","Lights","Flooring"]},
+    bathroom:{say:"a bathroom remodel",parts:["Shower","Vanity","Vanity top and sink","Cabinet painting","Flooring"]},
+    basement:{say:"a basement remodel",parts:["Framing","Drywall","Drop ceiling","Flooring","Paint","Lights"]},
+    floors:{say:"new flooring",parts:["Hardwood","Plank flooring"]},
+    walls:{say:"some wall work",parts:["Take a wall out","Put a wall up","Framing","Drywall"]},
+    other:{say:"a remodeling project",parts:["Interior","Exterior","Custom remodeling"]}
+  };
+  var room="kitchen",pick=document.getElementById("rooms-pick"),parts=document.getElementById("parts"),
+      note=document.getElementById("note"),form=document.getElementById("quote"),dlg=document.getElementById("dlg");
+  function list(a){a=a.map(function(s){return s.toLowerCase()});
+    if(a.length<2)return a.join("");return a.slice(0,-1).join(", ")+" and "+a[a.length-1]}
+  function write(){
+    var on=[].map.call(parts.querySelectorAll("input:checked"),function(i){return i.value});
+    var name=form.elements.name.value.trim(),phone=form.elements.phone.value.trim();
+    var t="Hi Junior, I'd like a FREE estimate on "+ROOMS[room].say;
+    t+=on.length?": "+list(on)+".":".";
+    if(name||phone){t+=" This is "+(name||"a Topeka homeowner")+(phone?", "+phone:"")+"."}
+    note.textContent=t;
+  }
+  function draw(){
+    parts.innerHTML="";
+    ROOMS[room].parts.forEach(function(p){
+      var l=document.createElement("label"),i=document.createElement("input"),s=document.createElement("span");
+      i.type="checkbox";i.value=p;s.textContent=p;l.appendChild(i);l.appendChild(s);parts.appendChild(l);
+    });
+    write();
+  }
+  pick.addEventListener("click",function(e){
+    var b=e.target.closest("button");if(!b)return;
+    room=b.dataset.room;
+    [].forEach.call(pick.children,function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});
+    draw();
+  });
+  parts.addEventListener("change",write);
+  form.addEventListener("input",write);
+  form.addEventListener("submit",function(e){e.preventDefault();if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","")});
+  document.getElementById("dlg-x").addEventListener("click",function(){dlg.close()});
+  dlg.addEventListener("click",function(e){if(e.target===dlg)dlg.close()});
+  draw();
+
+  var rv=document.querySelectorAll(".rv");
+  if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion:reduce)").matches){[].forEach.call(rv,function(n){n.classList.add("in")})}
+  else{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{rootMargin:"0px 0px -8% 0px"});
+    [].forEach.call(rv,function(n){io.observe(n)})}
+})();
+</script>
+</body>
+</html>

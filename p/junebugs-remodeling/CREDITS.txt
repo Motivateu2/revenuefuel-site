@@ -1,0 +1,19 @@
+Junebug's Remodeling LLC preview: image credits
+
+All photos are the business's own, saved from its Facebook Page
+(https://www.facebook.com/profile.php?id=61563180857962) on 2026-12-30.
+Source copies: ~/revenue-fuel/website-ads/desk/photos/junebugs-remodeling/
+No stock photos are used anywhere on the page.
+
+assets/kitchen-wide.jpg            their photo: finished kitchen (Dec 2026 post). Hero.
+assets/kitchen-sink-counters.jpg   their photo: same kitchen, sink corner.
+assets/basement-tv-wall.jpg        their photo: basement, drywall hung (shown as in progress).
+assets/basement-room-finished.jpg  their photo: finished basement room.
+assets/bathroom-shower.jpg         their photo: bathroom, cropped to the shower (tools and caulk gun cropped out).
+assets/vanity-painted-navy.jpg     their photo: vanity being painted navy (shown as in progress).
+assets/hardwood-floor-install.jpg  their photo: oak hardwood floor going down.
+assets/junior.jpg                  their photo: owner selfie, cropped to head and shoulders (T-shirt logo out of frame).
+assets/og.jpg                      made from kitchen-wide.jpg, 1200x630, with the business name set in type.
+
+Fonts: Archivo and Figtree (Google Fonts, Open Font License).
+The business's logo was not used or imitated; the name is set in type.

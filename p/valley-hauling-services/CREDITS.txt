@@ -1,0 +1,16 @@
+Valley Hauling & Services preview: image credits
+
+All photos are the business's own, saved from the Valley Hauling & Services Facebook Page
+(https://www.facebook.com/profile.php?id=61591574638713) on 2026-12-30. No stock photos are used.
+
+assets/hero-crew-on-load.jpg    Their photo "crew-on-load": crew member on a full dump trailer. Bottom cropped so the trailer maker's badge is out of frame.
+assets/trailer-loaded.jpg       Their photo "trailer-loaded": loaded dump trailer in a driveway. Bottom cropped so the trailer maker's badge is out of frame.
+assets/dump-trailer.jpg         Their photo "dump-trailer-empty": dump trailer raised, empty. Cropped above the tailgate so the maker's badge is out of frame.
+assets/garage-before-after.jpg  Their own before/after graphic of the Austintown garage cleanout, shown whole and unedited.
+assets/garage-cleared.jpg       Their photo of a garage swept empty after a cleanout.
+assets/faces-behind-company.jpg Their own "The Faces Behind the Company" graphic, shown whole and unedited.
+assets/crew-with-trailer.jpg    Their photo of the crew with the dump trailer (thumbnail use).
+assets/og.jpg                   Link-preview image (1200x630) made from hero-crew-on-load.jpg with the business name set on it.
+
+Drawn for this page (not photos): the mountain-and-pines mark in the header/footer and the Youngstown graphic (redrawn in the style of their logo), the dump trailer illustration in the estimate builder, and the icons.
+Fonts: Archivo and Inter (Google Fonts, SIL Open Font License).

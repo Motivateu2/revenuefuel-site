@@ -1,0 +1,13 @@
+Xpress Plumbing and Heat preview: image credits
+All photos are the business's own, saved from its Facebook Page
+(https://www.facebook.com/p/Xpress-Plumbing-and-Heat-100092608105745/) on 2026-12-30.
+No stock images are used.
+
+assets/basement-furnace-install.jpg  their photo, uncropped (crew installing a furnace and ductwork). Hero.
+assets/restroom-fixtures.jpg         their photo, uncropped (commercial restroom).
+assets/commercial-sink.jpg           their photo, uncropped (three-bay sink and grease trap).
+assets/ac-service-roof.jpg           their photo, uncropped (rooftop condenser service).
+assets/sewer-dig.jpg                 their sewer-camera photo, cropped to the top 412px so the camera maker's name is out.
+assets/crew-member.jpg               their tech-in-shop photo, cropped to head and shoulders so the branded cup and insulation branding are out.
+assets/van-cat.jpg                   their van photo, cropped to roof, cat and logo so the old phone number on the van side is out.
+assets/og.jpg                        1200x630 share image made from basement-furnace-install.jpg with the name set in type.

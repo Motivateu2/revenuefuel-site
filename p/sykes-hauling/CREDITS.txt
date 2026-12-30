@@ -1,0 +1,16 @@
+Sykes Hauling LLC preview: image credits
+
+All photos are the business's own, saved from the Sykes Hauling Facebook Page
+(https://www.facebook.com/SykesHauling) on 2026-12-30. No stock images are used.
+
+assets/hero.jpg                   Their lettered truck and dump trailer at sunrise (Facebook Page photo)
+assets/rig-side.jpg               Their truck and trailer side-on in front of trees (Facebook Page photo)
+assets/rig-wide.jpg               The same rig from farther back (Facebook Page photo)
+assets/driveway-before-after.jpg  Their own stacked before/after of a driveway pile, shown whole with their watermark (Facebook Page photo)
+assets/shed-before-after.jpg      Their own stacked before/after of a shed and debris pile, shown whole with their watermark (Facebook Page photo)
+assets/garage-slab.jpg            Bare concrete slab where a garage stood, after removal (Facebook Page photo)
+assets/og.jpg                     Share image made from hero.jpg with the business name, town and phone set on it
+
+Not used: junk-removal-graphic.jpg (their own text graphic over the sunrise photo).
+Fonts: Big Shoulders Display, Big Shoulders Stencil Display, Barlow (Google Fonts, SIL Open Font License).
+The trailer in the "Load the trailer" section is drawn in CSS, not a photo.

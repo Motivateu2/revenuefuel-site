@@ -1,0 +1,18 @@
+Wellman's Handyman Services LLC preview: image credits
+
+ALL REAL. Every photo is the business's own job photo, saved from its Facebook Page
+(https://www.facebook.com/people/Wellmans-Handyman-Services/61568554537767/) on 2026-12-30.
+Source copies: ~/revenue-fuel/website-ads/desk/photos/wellmans-handyman/. Confirm use with Dustin before launch.
+
+  assets/hero.jpg    house-front-entry.jpg     Brick two-story house at dusk, new black front door and shutters (hero)
+  assets/door.jpg    front-door-new.jpg        New dark grey entry door with sidelights ("Entry doors" card)
+  assets/attic.jpg   attic-insulation.jpg      Fresh blown-in attic insulation, Dec 29 2026 post ("Attic insulation" card)
+  assets/bath.jpg    bathroom-vanity.jpg       Half bath, new navy vanity, marble-look top, light ("Bathroom updates" card)
+  assets/siding.jpg  siding-repair-sheathing.jpg  Wall mid-repair, new sheathing, flashed windows ("Siding and sheathing repair" card)
+  assets/porch.jpg   porch-ceiling.jpg         Porch ceiling in vinyl soffit panels ("Porch ceilings and soffit" card)
+  assets/fence.jpg   fence-repair.jpg          Repaired privacy fence section; 79px trimmed off the bottom edge ("Fence repair" card)
+  assets/og.jpg      built from hero.jpg       1200x630 share image with the name, town and phone set in type
+
+STOCK: none.
+DRAWN: the service-area diagram and all icons are inline SVG made for this page. No logo was imitated; the name is set in type (Archivo).
+Fonts: Archivo, Instrument Sans, Kalam (Google Fonts, SIL Open Font License).

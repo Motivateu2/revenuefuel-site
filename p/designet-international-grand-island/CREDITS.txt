@@ -1,0 +1,9 @@
+deSignet International preview: image credits
+All photos and drawings are the business's own, from www.raru.com. Cropped and re-saved only, never retouched. No stock images.
+- sketch-butterfly, sketch-detail, butterfly-wire, butterfly-wire1, butterfly-wire2, butterfly-finished, monogram-sketch, monogram-finished (.jpg): /custom/images/ (custom jewelry page)
+- sketch-leaf-band.jpg: /sketches/rjmgmbandwleaves.jpg
+- showroom.jpg: /images/roots/showroomrightlg.jpg (Our Roots page, captioned Our Showroom)
+- claddagh, rose-gold, initial-band, reverse-cradle, money-clip, cuff (.jpg): /images/FP/ ; gimmel.jpg: /frontpage/ ; celtic-band.jpg: /script/images/ (home page)
+- og.jpg: built from sketch-butterfly.jpg and butterfly-finished.jpg
+Ring sketch: drawn for this preview in code.
+Fonts: Bricolage Grotesque, Atkinson Hyperlegible (Google Fonts, OFL).

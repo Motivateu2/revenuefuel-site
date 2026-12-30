@@ -1,0 +1,11 @@
+All photos are Eliason Lumber's own, saved Dec 30 2026 from http://www.eliasonlumber.com/ . No stock images.
+yard.jpg, logo*.png: images/866x531home.jpg (home page picture). yard = crop below the wordmark; logo = the same wordmark lifted off the sky, nothing redrawn.
+bear.jpg: contact.html (no caption there)
+boards.jpg (fence1), splitrail.jpg (fence4): fencing.html
+treated.jpg: pressure-treated.html
+logcabin.jpg, table.jpg, topcap.jpg: services.html (captions come from the site's own file names)
+batten.jpg, inside.jpg (0160-202): siding.html
+pulls.jpg, latch.jpg: hardware.html (captions from file names)
+og.jpg: yard.jpg and logo.png with text
+All boards, the rack, the measure and the ruler are drawn in code for this page.
+Fonts: Sofia Sans and Sofia Sans Extra Condensed (Google Fonts, OFL)

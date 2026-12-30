@@ -1,0 +1,19 @@
+Gemini Residential & Mobile RV Services: image credits
+
+Every photo on the page is the business's own, saved from their Facebook Page
+(https://www.facebook.com/Gemini.Res.Service/) on Dec 30 2026. No stock images are used.
+
+assets/hero-wide.jpg            their photo: technician in the Gemini shirt at an outdoor AC condenser (wide)
+assets/hero-tall.jpg            their photo: same job, tall framing (phone hero)
+assets/shirt.jpg                their photo: back of the company shirt, rotated upright and cropped
+assets/truck.jpg                their photo: work truck with ladder rack and sign; bottom cropped to remove the licence plate
+assets/sign.jpg                 their photo: tailgate sign close-up; cropped to the sign, plate removed
+assets/rv-minisplit.jpg         their photo: mini-split mounted inside an RV
+assets/rv-interior-flooring.jpg their photo: RV living area with plank flooring
+assets/rv-water-heater.jpg      their photo: RV water heater "After Install" (their caption is part of the image)
+assets/mobile-home-skirting.jpg their photo: mobile home with metal skirting
+assets/hallway-plank-flooring.jpg their photo: plank flooring through a hallway
+assets/og.jpg                   share image made from hero-wide.jpg with their name and phone set on it
+
+Drawn in code (not photos): four-colour square mark (colours taken from their shirt icons), service-area diagram.
+Fonts: Barlow Condensed, Figtree (Google Fonts).

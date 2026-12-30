@@ -1,0 +1,8 @@
+All photos are from https://www.penndelhardware.com/, read Dec 30 2026. Cropped only: no retouching, recolouring, upscaling or blending on the page. No stock photos.
+assets/storefront-sign.jpg  = resources/IMG_2971.jpg (home page), top strip. The door with the street number, the window figure, the window logo, the grill gas sign and the fax and copy sheet are cropped out.
+assets/rakes-out-front.jpg  = resources/IMG_2971.jpg, the rack of rakes and shovels by the window; the poster is cropped out.
+NOT USED, do not publish: assets/fastener-drawers.jpg = resources/IMG_2966.jpg (gallery shared by both stores; may be the Hatboro store).
+assets/og.jpg = layout of the sign photo at true size, with text.
+Not used: IMG_2965.jpg (brands and prices), the old storefront photo, the man at the counter (About page), lamp, screen and puppy pictures (small or stock looking), diagrams from wefixfoggywindows.com, True Value logos.
+Drawers, icons, wrench and nut border and floorboards are drawn in code.
+Fonts: Kanit, Mulish (Google Fonts, OFL).

@@ -1,0 +1,6 @@
+The Looking Glass preview: image credits
+All images are the shop's own, from http://tlgstpete.com/ (home and inventory pages). No stock images.
+front.webp, og.jpg: storefront. The house number on the fascia and over the door was painted out; nothing else changed.
+butterfly, well, case, sphere, trip, chris, logo: home page photos.
+c1: home page. c2, c4 to c16: inventory page display photos.
+Fonts: Philosopher, Nunito Sans (Google Fonts, OFL).

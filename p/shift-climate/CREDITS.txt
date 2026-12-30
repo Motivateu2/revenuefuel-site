@@ -1,0 +1,16 @@
+Shift Climate LLC preview: image credits
+
+All photos are the business's own, saved from the Shift Climate LLC Facebook Page
+(https://www.facebook.com/profile.php?id=61595754951123) on 2026-12-30. No stock images are used.
+
+assets/hero.jpg              their photo "new-lennox-condenser-pad" (hero and gallery)
+assets/condenser-gravel.jpg  their photo "new-condenser-pad-gravel" (gallery)
+assets/level.jpg             their photo "lennox-level-on-unit" (gallery)
+assets/furnace-basement.jpg  their photo "lennox-furnace-basement" (gallery)
+assets/furnace-gas-line.jpg  their photo "new-furnace-gas-line" (gallery)
+assets/before.jpg            their photo "old-condenser-before", cropped to line up with the after shot
+assets/after.jpg             their photo "new-lennox-condenser-wall", cropped (Facebook carousel arrows cut off the edges)
+assets/og.jpg                share image: their "new-lennox-condenser-pad" photo with the business name set beside it
+
+The Lennox badge visible in photos is the equipment maker's mark on the units.
+Icons are hand-written inline SVG. Fonts: Archivo and Instrument Sans (Google Fonts, Open Font License).

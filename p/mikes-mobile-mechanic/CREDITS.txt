@@ -1,0 +1,17 @@
+Mike's Mobile Mechanic LLC preview: image credits
+All photos are the business's own, saved from its Facebook Page
+(https://www.facebook.com/profile.php?id=100085127169967) on 2026-12-30. No stock images are used.
+
+assets/hero-wide.jpg, assets/hero-truck.jpg  <- service-truck-plow-snow.jpg (cropped; photographer's thumb cut off)
+assets/og.jpg            <- service-truck-plow-snow.jpg, with the business name, town and phone set on it (1200x630)
+assets/box-truck.jpg     <- box-truck-snow.jpg (cropped)
+assets/tire-job.jpg      <- jeep-tire-job-box-truck.jpg (cropped; the customer's licence plate is blurred)
+assets/truck-driveway.jpg <- service-truck-driveway.jpg (cropped to the cab so the other company's food truck is out of frame)
+assets/truck-night.jpg   <- service-truck-night.jpg (cropped)
+assets/plow-lot.jpg      <- plow-truck-snow-lot.jpg (straightened 14 degrees and cropped)
+assets/brake-rotor.jpg   <- brake-rotor-new.jpg (cropped)
+assets/new-tire.jpg      <- new-tire-truck.jpg (cropped)
+
+Not used: mike-driveway-job.jpg (a small child is beside the owner and cannot be cropped out cleanly).
+Header wrench mark and phone icons: drawn inline as SVG for this page.
+Fonts: Barlow and Barlow Condensed (Google Fonts, SIL Open Font License).

@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mike's Mobile Mechanic LLC · Mobile auto repair and tire service · Cuyahoga Falls, OH</title>
+<meta name="description" content="Mike's Mobile Mechanic LLC comes to you and repairs your vehicle in your driveway: brakes, batteries, starters, alternators, tires and more, plus snow removal.">
+<meta property="og:title" content="Mike's Mobile Mechanic LLC · Mobile auto repair and tire service · Cuyahoga Falls, OH">
+<meta property="og:description" content="Mike comes to you and repairs your vehicle in your driveway: brakes, batteries, starters, alternators, tires and more, plus snow removal.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/mikes-mobile-mechanic/">
+<meta property="og:image" content="https://revenuefuel.ai/p/mikes-mobile-mechanic/assets/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0d0e10; --ink2:#16181c; --ink3:#22252b; --line:#2e3239;
+  --red:#d9242b; --red2:#b3161d; --snow:#f2f4f6; --paper:#ffffff;
+  --steel:#9aa3ad; --text:#1a1c20; --mute:#5b626c;
+  --disp:"Barlow Condensed","Arial Narrow",sans-serif; --body:"Barlow",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);color:var(--text);background:var(--snow);font-size:17px;line-height:1.55;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--disp);text-transform:uppercase;line-height:.95;margin:0;text-wrap:balance;letter-spacing:.005em}
+p{margin:0}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+.ribbon{background:var(--red);color:#fff;text-align:center;font-size:12.5px;font-weight:600;padding:7px 14px;line-height:1.35}
+
+/* header */
+.top{position:sticky;top:0;z-index:40;background:rgba(13,14,16,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:62px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;min-width:0}
+.brand svg{flex:none}
+.brand b{font-family:var(--disp);font-weight:800;font-size:17px;white-space:nowrap;line-height:1;text-transform:uppercase;letter-spacing:.02em;display:block}
+.brand small{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--steel);font-weight:600;margin-top:3px}
+.nav{display:none;gap:28px;font-weight:600;font-size:15px}
+.nav a{color:#d6dae0;text-decoration:none}
+.nav a:hover{color:#fff}
+.callbtn{display:inline-flex;align-items:center;gap:8px;background:var(--red);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:10px 16px;border-radius:8px;white-space:nowrap;flex:none}
+.callbtn .num{display:none}
+
+/* hero */
+.hero{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.hero-img{position:relative;aspect-ratio:5/4}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.hero-img:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,14,16,.35) 0%,rgba(13,14,16,0) 26%,rgba(13,14,16,0) 52%,rgba(13,14,16,.86) 86%,var(--ink) 100%)}
+.hero-body{position:relative;margin-top:-64px;padding-bottom:44px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.eyebrow:before{content:"";width:26px;height:3px;background:var(--red);flex:none}
+.hero .eyebrow{color:#fff}
+.hero h1{font-weight:900;font-size:clamp(54px,15.5vw,104px);margin:14px 0 18px;line-height:.86}
+.hero h1 em{font-style:normal;color:var(--red);display:block}
+.hero p.lead{font-size:18px;color:#d5d9df;max-width:520px}
+.cta{display:flex;flex-direction:column;gap:12px;margin-top:26px;max-width:440px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;font-family:var(--body);font-weight:700;font-size:18px;padding:17px 22px;border-radius:10px;text-decoration:none;border:0;cursor:pointer;line-height:1.1}
+.btn.red{background:var(--red);color:#fff;box-shadow:0 10px 28px rgba(217,36,43,.36)}
+.btn.red:hover{background:var(--red2)}
+.btn.ghost{background:transparent;color:#fff;border:2px solid #4a4f58}
+.btn.ghost:hover{border-color:#fff}
+.btn.dark{background:var(--ink);color:#fff}
+.proof{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.proof span{font-size:13.5px;font-weight:600;color:#e6e9ed;border:1px solid #3a3f47;border-radius:99px;padding:7px 13px;background:rgba(255,255,255,.04)}
+.proof span b{color:#fff}
+
+/* lettering strip */
+.strip{background:var(--red);color:#fff;overflow:hidden}
+.strip .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 0;padding-top:15px;padding-bottom:15px;font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:19px;letter-spacing:.06em;line-height:1.5;text-align:center}
+.strip span{white-space:nowrap}.strip span+span:before{content:"·";opacity:.55;margin:0 8px}
+
+section{padding:64px 0}
+.sec-h{font-weight:900;font-size:clamp(42px,11vw,68px);margin:12px 0 14px}
+.sec-p{color:var(--mute);max-width:600px;font-size:17.5px}
+.red-t{color:var(--red)}
+
+/* winter */
+.winter{background:var(--paper)}
+.wgrid{display:grid;gap:14px;margin-top:30px}
+.wcard{background:var(--snow);border-radius:14px;padding:22px 20px 22px 22px;border-left:5px solid var(--red);display:flex;gap:16px;align-items:flex-start}
+.wcard .n{font-family:var(--disp);font-weight:900;font-size:34px;line-height:.9;color:#c9ced5;flex:none;width:36px}
+.wcard h3{font-size:27px;font-weight:800;margin-bottom:6px}
+.wcard p{font-size:16px;color:var(--mute);line-height:1.45}
+
+/* ticket builder */
+.build{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.build:before{content:"";position:absolute;left:0;right:0;top:0;height:8px;background:repeating-linear-gradient(135deg,var(--red) 0 16px,var(--ink) 16px 32px)}
+.build .sec-p{color:#b8bec7}
+.bgrid{display:grid;gap:26px;margin-top:32px}
+.step-l{font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--steel);margin:0 0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:26px}
+.chip{font-family:var(--body);font-size:16px;font-weight:600;color:#fff;background:var(--ink3);border:1.5px solid #3a3f47;border-radius:10px;padding:12px 15px;cursor:pointer;line-height:1.1;transition:background .15s,border-color .15s,transform .1s}
+.chip:active{transform:scale(.97)}
+.chip[aria-pressed="true"]{background:var(--red);border-color:var(--red)}
+.chip[aria-pressed="true"]:before{content:"✓ ";font-weight:700}
+.field{width:100%;font-family:var(--body);font-size:16px;color:#fff;background:var(--ink3);border:1.5px solid #3a3f47;border-radius:10px;padding:14px 15px}
+.field::placeholder{color:#7d858f}
+.field:focus{outline:none;border-color:#fff}
+.ticket{background:#fff;color:var(--text);border-radius:14px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.5);align-self:start}
+.ticket-top{background:var(--snow);padding:16px 20px;display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:2px dashed #c9ced5}
+.ticket-top b{white-space:nowrap;font-family:var(--disp);font-weight:800;font-size:22px;text-transform:uppercase;letter-spacing:.03em}
+.ticket-top span{text-align:right;line-height:1.35;font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.ticket-body{padding:6px 20px 4px}
+.row{display:grid;grid-template-columns:86px 1fr;gap:10px;padding:13px 0;border-bottom:1px solid #e3e6ea;font-size:16px}
+.row:last-child{border-bottom:0}
+.row dt{font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);padding-top:3px}
+.row dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+.row dd.empty{color:#9aa1aa;font-weight:500}
+.ticket-foot{padding:6px 20px 20px;display:grid;gap:10px}
+.ticket-foot .btn{font-size:17px;padding:15px 16px}
+.ticket-foot small{display:block;text-align:center;color:var(--mute);font-size:13.5px}
+
+/* services */
+.svc{background:var(--snow)}
+.sgrid{display:grid;gap:18px;margin-top:30px}
+.scard{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 8px 26px rgba(13,14,16,.07)}
+.scard .ph{aspect-ratio:4/3;overflow:hidden;background:#ddd}
+.scard .ph img{width:100%;height:100%;object-fit:cover}
+.scard .tx{padding:20px 20px 22px}
+.scard h3{font-size:30px;font-weight:800;margin-bottom:8px}
+.scard p{color:var(--mute);font-size:16px;line-height:1.5}
+.more{margin-top:20px;background:var(--ink);color:#fff;border-radius:16px;padding:26px 22px}
+.more h3{font-size:28px;font-weight:800;margin-bottom:14px}
+.more ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+.more li{font-family:var(--disp);font-weight:700;text-transform:uppercase;white-space:nowrap;font-size:19px;letter-spacing:.03em;padding:11px 0;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:10px}
+.more li:before{content:"";width:9px;height:9px;border:2.5px solid var(--red);border-radius:50%;flex:none}
+.more p{margin-top:16px;color:#b8bec7;font-size:15.5px}
+
+/* how */
+.how{background:#fff}
+.hgrid{display:grid;gap:26px;margin-top:30px;align-items:center}
+.hsteps{display:grid;gap:0;counter-reset:s}
+.hstep{display:grid;grid-template-columns:58px 1fr;gap:14px;padding:20px 0;border-bottom:1px solid #e3e6ea}
+.hstep:last-child{border-bottom:0}
+.hstep:before{counter-increment:s;content:counter(s);font-family:var(--disp);font-weight:900;font-size:30px;width:52px;height:52px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center}
+.hstep:first-child:before{background:var(--red)}
+.hstep h3{font-size:27px;font-weight:800;margin-bottom:5px}
+.hstep p{color:var(--mute);font-size:16px;line-height:1.5}
+.hphoto{border-radius:16px;overflow:hidden;position:relative;aspect-ratio:1/1}
+.hphoto img{width:100%;height:100%;object-fit:cover;object-position:60% 50%}
+.hphoto figcaption,.cap{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 13px;font-size:13.5px;font-weight:600;color:#fff;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.78))}
+figure{margin:0}
+
+/* snow */
+.snow{background:var(--ink);color:#fff;padding:0}
+.snow-img{position:relative;aspect-ratio:4/3;overflow:hidden}
+.snow-img img{width:100%;height:100%;object-fit:cover}
+.snow-tx{padding:40px 20px 56px}
+.snow .sec-p{color:#c3c8cf}
+.snow .cta{margin-top:24px}
+
+/* words */
+.words{background:var(--red);color:#fff;padding:60px 0}
+.words blockquote{margin:0;font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:clamp(31px,8.4vw,54px);line-height:1.02;text-wrap:balance;max-width:900px}
+.words cite{display:block;margin-top:20px;font-style:normal;font-weight:600;font-size:15px;opacity:.92}
+.words .rec{display:inline-flex;align-items:center;gap:12px;margin-top:28px;background:rgba(0,0,0,.2);border-radius:12px;padding:13px 18px}
+.words .rec b{font-family:var(--disp);font-size:40px;font-weight:900;line-height:.9}
+.words .rec span{font-size:14.5px;font-weight:600;line-height:1.3}
+
+/* gallery */
+.gal{background:var(--snow)}
+.ggrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:28px}
+.ggrid figure{position:relative;border-radius:12px;overflow:hidden;aspect-ratio:1/1;background:#ccc}
+.ggrid figure.w{grid-column:span 2;aspect-ratio:16/10}
+.ggrid img{width:100%;height:100%;object-fit:cover}
+.ggrid .cap{font-size:12.5px;padding:28px 11px 9px}
+
+/* contact */
+.contact{background:#fff}
+.cgrid{display:grid;gap:28px;margin-top:28px}
+.bigcall{display:block;background:var(--ink);color:#fff;border-radius:16px;padding:26px 22px;text-decoration:none}
+.bigcall small{display:block;font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--steel)}
+.bigcall b{display:block;font-family:var(--disp);font-weight:900;font-size:clamp(46px,13vw,64px);line-height:1;margin:8px 0 10px;white-space:nowrap}
+.bigcall span{color:#c3c8cf;font-size:15.5px}
+.facts{margin:18px 0 0;padding:0;list-style:none}
+.facts li{padding:13px 0;border-bottom:1px solid #e3e6ea;display:grid;grid-template-columns:96px 1fr;gap:10px;font-size:16px}
+.facts li b{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);padding-top:3px}
+form.q{background:var(--snow);border-radius:16px;padding:24px 20px;display:grid;gap:14px}
+form.q h3{font-size:30px;font-weight:800}
+form.q label{display:grid;gap:6px;font-size:14px;font-weight:600;color:#3a3f47}
+form.q input,form.q textarea{font-family:var(--body);font-size:16px;padding:13px 14px;border:1.5px solid #cfd4da;border-radius:10px;background:#fff;color:var(--text);width:100%}
+form.q textarea{min-height:104px;resize:vertical}
+form.q input:focus,form.q textarea:focus{outline:none;border-color:var(--ink)}
+
+footer{background:var(--ink);color:#aab1ba;padding:40px 0 96px;font-size:15px}
+footer .f1{font-family:var(--disp);font-weight:800;text-transform:uppercase;color:#fff;font-size:26px;line-height:1}
+footer .f2{margin-top:10px;line-height:1.7}
+footer .f2 a{color:#fff;text-decoration:none;font-weight:600}
+footer .f3{margin-top:24px;padding-top:18px;border-top:1px solid var(--line);font-size:13.5px}
+footer .f3 a{color:#d6dae0}
+
+dialog{border:0;border-radius:16px;padding:0;max-width:min(420px,calc(100vw - 32px));box-shadow:0 30px 80px rgba(0,0,0,.5)}
+dialog::backdrop{background:rgba(13,14,16,.7)}
+.dlg{padding:28px 24px 24px}
+.dlg h3{font-size:32px;font-weight:900;margin-bottom:10px}
+.dlg p{color:var(--mute);font-size:16px;margin-bottom:18px}
+.dlg .btn{width:100%;font-size:17px;padding:15px}
+.dlg .btn+.btn{margin-top:10px}
+.dlg .btn.plain{background:var(--snow);color:var(--text)}
+
+@media (min-width:600px){
+  .wgrid{grid-template-columns:1fr 1fr}
+  .sgrid{grid-template-columns:repeat(3,1fr)}
+  .ggrid{grid-template-columns:repeat(4,1fr)}
+  .cta{flex-direction:row;max-width:none}
+  .cta .btn{padding-left:28px;padding-right:28px}
+  .callbtn .num{display:inline}.callbtn .lbl{display:none}
+}
+@media (min-width:900px){
+  body{font-size:18px}
+  .brand b{font-size:20px}.more li{font-size:22px}
+  section{padding:96px 0}
+  .wrap{padding:0 36px}
+  .nav{display:flex}
+  .top .wrap{height:70px}
+  .hero{min-height:720px;display:flex;align-items:flex-end}
+  .hero-img{position:absolute;inset:0;aspect-ratio:auto}
+  .hero-img img{object-position:70% 42%}
+  .hero-img:after{background:linear-gradient(90deg,rgba(13,14,16,.93) 0%,rgba(13,14,16,.8) 30%,rgba(13,14,16,.12) 62%,rgba(13,14,16,0) 100%),linear-gradient(180deg,rgba(13,14,16,.25),rgba(13,14,16,0) 30%,rgba(13,14,16,.55) 100%)}
+  .hero-body{margin-top:0;padding:90px 0 76px;width:100%}
+  .hero h1{max-width:640px}
+  .wgrid{grid-template-columns:repeat(4,1fr)}
+  .wcard{flex-direction:column;gap:10px;padding:26px 22px}
+  .bgrid{grid-template-columns:1.1fr .9fr;gap:56px}
+  .more{padding:36px 40px}
+  .more ul{grid-template-columns:repeat(4,1fr)}
+  .hgrid{grid-template-columns:1fr 1fr;gap:64px}
+  .snow .wrap2{display:grid;grid-template-columns:1.15fr 1fr;align-items:stretch}
+  .snow-img{aspect-ratio:auto;min-height:540px}
+  .snow-tx{padding:80px 56px;align-self:center;max-width:580px}
+  .words{padding:96px 0}
+  .cgrid{grid-template-columns:1fr 1fr;gap:56px}
+  form.q{padding:34px 32px}
+  footer{padding-bottom:56px}
+}
+</style>
+<script src="/rf-track.js" defer></script>
+<script src="/rf-interest.js" defer></script>
+</head>
+<body>
+<div class="ribbon">Free preview built for Mike's Mobile Mechanic LLC by Revenue Fuel · Not live yet</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Mike's Mobile Mechanic LLC">
+      <svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="8" fill="#d9242b"/><path d="M27.6 10.2a5.6 5.6 0 0 0-7.3 6.9l-9.4 9.4a2 2 0 0 0 2.8 2.8l9.4-9.4a5.6 5.6 0 0 0 6.9-7.3l-3.3 3.3-2.6-.6-.6-2.6z" fill="#fff"/></svg>
+      <span><b>Mike's Mobile Mechanic LLC</b><small>Cuyahoga Falls, OH</small></span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#build">Request a visit</a><a href="#services">Services</a><a href="#snow">Snow removal</a><a href="#photos">Photos</a>
+    </nav>
+    <a class="callbtn" href="tel:+13306715688">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.500 19.500 0 0 1-6-6A19.800 19.800 0 0 1 2.100 4.200 2 2 0 0 1 4.100 2h3a2 2 0 0 1 2 1.700c.1 1 .4 1.900.7 2.800a2 2 0 0 1-.5 2.100L8.100 9.900a16 16 0 0 0 6 6l1.300-1.300a2 2 0 0 1 2.100-.4c.9.3 1.800.6 2.800.7a2 2 0 0 1 1.700 2z"/></svg>
+      <span class="lbl">Call</span><span class="num">(330) 671-5688</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="hero-img">
+    <picture>
+      <source media="(min-width:900px)" srcset="assets/hero-wide.jpg">
+      <img src="assets/hero-truck.jpg" alt="The white Mike's Mobile Mechanic LLC service truck with its red plow, parked beside a snowbank">
+    </picture>
+  </div>
+  <div class="hero-body">
+    <div class="wrap">
+      <span class="eyebrow">Mobile mechanic · Cuyahoga Falls, OH</span>
+      <h1>The shop comes <em>to your driveway.</em></h1>
+      <p class="lead">No time to leave your car at a shop? Mike drives to you and repairs your vehicle in your driveway. Auto repair, mobile tire service and snow removal.</p>
+      <div class="cta">
+        <a class="btn red" href="tel:+13306715688">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.500 19.500 0 0 1-6-6A19.800 19.800 0 0 1 2.100 4.200 2 2 0 0 1 4.100 2h3a2 2 0 0 1 2 1.700c.1 1 .4 1.900.7 2.800a2 2 0 0 1-.5 2.100L8.100 9.900a16 16 0 0 0 6 6l1.300-1.300a2 2 0 0 1 2.100-.4c.9.3 1.800.6 2.800.7a2 2 0 0 1 1.700 2z"/></svg>
+          Call (330) 671-5688</a>
+        <a class="btn ghost" href="#build">Build a repair request</a>
+      </div>
+      <div class="proof">
+        <span><b>100% recommend</b> · 110 Facebook reviews</span>
+        <span>Homes and businesses</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="strip"><div class="wrap"><span>Tune-Ups</span><span>Batteries</span><span>Starters</span><span>Alternators</span><span>Suspension</span><span>Brakes</span><span>Tires</span><span>Lift Kits</span><span>Snow Removal</span></div></div>
+
+<section class="winter">
+  <div class="wrap">
+    <span class="eyebrow">Winter in northeast Ohio</span>
+    <h2 class="sec-h">Cold morning. <span class="red-t">Car won't go.</span></h2>
+    <p class="sec-p">The usual winter trouble is on the side of Mike's truck. Leave the car where it sits and call.</p>
+    <div class="wgrid">
+      <div class="wcard"><span class="n">01</span><div><h3>Batteries</h3><p>A dead battery replaced right where the car is parked.</p></div></div>
+      <div class="wcard"><span class="n">02</span><div><h3>Starters &amp; alternators</h3><p>Turns the key and nothing happens? Both are on the truck's list.</p></div></div>
+      <div class="wcard"><span class="n">03</span><div><h3>Brakes</h3><p>Brake work done at your place, not in a waiting room.</p></div></div>
+      <div class="wcard"><span class="n">04</span><div><h3>Tires</h3><p>Mobile tire service. The tire truck comes to the vehicle.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="build" id="build">
+  <div class="wrap">
+    <span class="eyebrow">Request a visit</span>
+    <h2 class="sec-h">Tell Mike what it's doing.</h2>
+    <p class="sec-p">Tap what you need and the work order fills itself in. Then call with it in front of you, or send it.</p>
+    <div class="bgrid">
+      <div>
+        <p class="step-l">1 · What do you need?</p>
+        <div class="chips" id="needs">
+          <button type="button" class="chip" aria-pressed="false">Battery</button>
+          <button type="button" class="chip" aria-pressed="false">Starter</button>
+          <button type="button" class="chip" aria-pressed="false">Alternator</button>
+          <button type="button" class="chip" aria-pressed="false">Brakes</button>
+          <button type="button" class="chip" aria-pressed="false">Tires</button>
+          <button type="button" class="chip" aria-pressed="false">Suspension</button>
+          <button type="button" class="chip" aria-pressed="false">Tune-up</button>
+          <button type="button" class="chip" aria-pressed="false">Lift kit</button>
+          <button type="button" class="chip" aria-pressed="false">Snow removal</button>
+          <button type="button" class="chip" aria-pressed="false">Not sure yet</button>
+        </div>
+        <p class="step-l">2 · Where is the vehicle?</p>
+        <div class="chips" id="where">
+          <button type="button" class="chip" aria-pressed="false">At home</button>
+          <button type="button" class="chip" aria-pressed="false">At work or a business</button>
+        </div>
+        <p class="step-l">3 · What are you driving?</p>
+        <input class="field" id="veh" type="text" placeholder="Year, make and model" autocomplete="off" aria-label="Year, make and model">
+      </div>
+      <div class="ticket" aria-live="polite">
+        <div class="ticket-top"><b>Work order</b><span>Mike's Mobile Mechanic LLC</span></div>
+        <dl class="ticket-body" style="margin:0">
+          <div class="row"><dt>Need</dt><dd id="o-need" class="empty">Tap what you need</dd></div>
+          <div class="row"><dt>Where</dt><dd id="o-where" class="empty">Home or business</dd></div>
+          <div class="row"><dt>Vehicle</dt><dd id="o-veh" class="empty">Year, make and model</dd></div>
+        </dl>
+        <div class="ticket-foot">
+          <a class="btn red" href="tel:+13306715688">Call (330) 671-5688</a>
+          <button type="button" class="btn dark" data-preview>Send this request</button>
+          <small>Ask about pricing when you call.</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="svc" id="services">
+  <div class="wrap">
+    <span class="eyebrow">On-site auto repair</span>
+    <h2 class="sec-h">Done where <span class="red-t">you're parked.</span></h2>
+    <p class="sec-p">Residential and commercial locations. These are photos from Mike's own jobs.</p>
+    <div class="sgrid">
+      <article class="scard">
+        <div class="ph"><img src="assets/brake-rotor.jpg" alt="A new brake rotor and caliper fitted on a car in a driveway" style="object-position:50% 45%" loading="lazy"></div>
+        <div class="tx"><h3>Brakes</h3><p>New rotor on, caliper back in place. Brake work done on site.</p></div>
+      </article>
+      <article class="scard">
+        <div class="ph"><img src="assets/tire-job.jpg" alt="The Mike's Mobile Mechanic box truck open beside a Jeep on a floor jack with a wheel off" style="object-position:50% 60%" loading="lazy"></div>
+        <div class="tx"><h3>Mobile tire service</h3><p>The box truck pulls up next to your vehicle with the tires and the tools on board.</p></div>
+      </article>
+      <article class="scard">
+        <div class="ph"><img src="assets/new-tire.jpg" alt="A new all-terrain tire fitted on a pickup truck" style="object-position:55% 50%" loading="lazy"></div>
+        <div class="tx"><h3>Tires fitted</h3><p>A new all-terrain tire fitted on a pickup. Tires are on the truck's list, too.</p></div>
+      </article>
+    </div>
+    <div class="more">
+      <h3>Also lettered on the trucks</h3>
+      <ul>
+        <li>Tune-ups</li><li>Batteries</li><li>Starters</li><li>Alternators</li><li>Suspension</li><li>Lift kits</li><li>Brakes</li><li>Snow removal</li>
+      </ul>
+      <p>Need something that isn't listed? Call and ask Mike.</p>
+    </div>
+  </div>
+</section>
+
+<section class="how">
+  <div class="wrap">
+    <span class="eyebrow">How it works</span>
+    <h2 class="sec-h">Skip the shop.</h2>
+    <div class="hgrid">
+      <div class="hsteps">
+        <div class="hstep"><div><h3>Call Mike</h3><p>Say what the vehicle is doing and where it's parked.</p></div></div>
+        <div class="hstep"><div><h3>The truck comes to you</h3><p>Your home or your business. No waiting room.</p></div></div>
+        <div class="hstep"><div><h3>Repaired in your driveway</h3><p>The work happens on site while you get on with your day.</p></div></div>
+      </div>
+      <figure class="hphoto">
+        <img src="assets/truck-driveway.jpg" alt="The Mike's Mobile Mechanic LLC service truck parked at a customer's driveway" loading="lazy">
+        <figcaption>The service truck at a customer's driveway.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="snow" id="snow">
+  <div class="wrap2">
+    <div class="snow-img"><img src="assets/plow-lot.jpg" alt="Mike's plow truck clearing deep snow outside a brick building" loading="lazy"></div>
+    <div class="snow-tx">
+      <span class="eyebrow">Snow removal</span>
+      <h2 class="sec-h">The truck carries <span class="red-t">a plow, too.</span></h2>
+      <p class="sec-p">Snow removal is lettered on the service truck next to brakes and batteries, and the red plow is on the front in these photos. Call to ask about plowing.</p>
+      <div class="cta"><a class="btn red" href="tel:+13306715688">Call about snow removal</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="words">
+  <div class="wrap">
+    <blockquote>"Don't have the time to let your car be in the shop. Well let me change that. I come to you and repair your vehicle in your drive way!!!"</blockquote>
+    <cite>Mike's Mobile Mechanic LLC, in its own words on Facebook</cite>
+    <div><div class="rec"><b>100%</b><span>recommend on Facebook<br>110 reviews</span></div></div>
+  </div>
+</section>
+
+<section class="gal" id="photos">
+  <div class="wrap">
+    <span class="eyebrow">Photos</span>
+    <h2 class="sec-h">Out on the job.</h2>
+    <div class="ggrid">
+      <figure class="w"><img src="assets/box-truck.jpg" alt="The lettered Mike's Mobile Mechanic box truck in a snowy lot" style="object-position:60% 55%" loading="lazy"><span class="cap">The mobile tire service truck</span></figure>
+      <figure><img src="assets/truck-night.jpg" alt="The service truck with its plow in a lot at night" style="object-position:48% 50%" loading="lazy"><span class="cap">The service truck at night</span></figure>
+      <figure><img src="assets/brake-rotor.jpg" alt="New brake rotor close up" loading="lazy"><span class="cap">New rotor</span></figure>
+      <figure><img src="assets/new-tire.jpg" alt="New all-terrain tire on a pickup" loading="lazy"><span class="cap">New tire</span></figure>
+      <figure><img src="assets/tire-job.jpg" alt="Jeep on a floor jack beside the box truck" style="object-position:70% 60%" loading="lazy"><span class="cap">Tire job, on site</span></figure>
+      <figure class="w"><img src="assets/hero-wide.jpg" alt="The service truck with the plow beside a snowbank" style="object-position:62% 45%" loading="lazy"><span class="cap">Plow on, ready for snow</span></figure>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <span class="eyebrow">Get it fixed</span>
+    <h2 class="sec-h">One call. <span class="red-t">He comes to you.</span></h2>
+    <div class="cgrid">
+      <div>
+        <a class="bigcall" href="tel:+13306715688">
+          <small>Tap to call Mike</small>
+          <b>(330) 671-5688</b>
+          <span>Ask about pricing and when he can come out.</span>
+        </a>
+        <ul class="facts">
+          <li><b>Based</b><span>Cuyahoga Falls, OH</span></li>
+          <li><b>Work</b><span>A mobile mechanic in Akron, Ohio. On-site auto repair, mobile tire service, snow removal.</span></li>
+          <li><b>Where</b><span>Residential and commercial locations</span></li>
+        </ul>
+      </div>
+      <form class="q" id="qform" novalidate>
+        <h3>Or send the details</h3>
+        <label>Your name<input type="text" name="name" autocomplete="name"></label>
+        <label>Phone<input type="tel" name="phone" autocomplete="tel" inputmode="tel"></label>
+        <label>Year, make and model<input type="text" name="vehicle" id="f-veh"></label>
+        <label>What's going on?<textarea name="msg" id="f-msg"></textarea></label>
+        <button class="btn red" type="submit">Send request</button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f1">Mike's Mobile Mechanic LLC</div>
+    <div class="f2">Mobile auto repair · Mobile tire service · Snow removal<br>Cuyahoga Falls, OH · <a href="tel:+13306715688">(330) 671-5688</a></div>
+    <div class="f3"><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></div>
+  </div>
+</footer>
+
+<dialog id="pv" aria-labelledby="pv-h">
+  <div class="dlg">
+    <h3 id="pv-h">This is a preview</h3>
+    <p>The form isn't connected yet, so nothing was sent. To reach Mike's Mobile Mechanic LLC right now, call (330) 671-5688.</p>
+    <a class="btn red" href="tel:+13306715688">Call (330) 671-5688</a>
+    <button type="button" class="btn plain" id="pv-x">Close</button>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  var need=document.getElementById('needs'),where=document.getElementById('where'),veh=document.getElementById('veh');
+  var oN=document.getElementById('o-need'),oW=document.getElementById('o-where'),oV=document.getElementById('o-veh');
+  var fV=document.getElementById('f-veh'),fM=document.getElementById('f-msg');
+  function picked(el){return [].slice.call(el.querySelectorAll('[aria-pressed="true"]')).map(function(b){return b.textContent.trim()});}
+  function set(el,val,ph){el.textContent=val||ph;el.className=val?'':'empty';}
+  function render(){
+    var n=picked(need),w=picked(where),v=veh.value.trim();
+    set(oN,n.join(', '),'Tap what you need');
+    set(oW,w.join(''),'Home or business');
+    set(oV,v,'Year, make and model');
+    if(fV&&!fV.dataset.touched)fV.value=v;
+    if(fM&&!fM.dataset.touched)fM.value=(n.length?'Need: '+n.join(', ')+'. ':'')+(w.length?'Vehicle is '+w[0].toLowerCase()+'.':'');
+  }
+  need.addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');render();});
+  where.addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;var on=b.getAttribute('aria-pressed')==='true';[].forEach.call(where.querySelectorAll('.chip'),function(c){c.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed',on?'false':'true');render();});
+  veh.addEventListener('input',render);
+  [fV,fM].forEach(function(f){f.addEventListener('input',function(){f.dataset.touched='1'})});
+  var d=document.getElementById('pv');
+  function open(){if(d.showModal)d.showModal();else d.setAttribute('open','');}
+  document.getElementById('pv-x').addEventListener('click',function(){d.close()});
+  d.addEventListener('click',function(e){if(e.target===d)d.close()});
+  [].forEach.call(document.querySelectorAll('[data-preview]'),function(b){b.addEventListener('click',open)});
+  document.getElementById('qform').addEventListener('submit',function(e){e.preventDefault();open();});
+})();
+</script>
+</body>
+</html>

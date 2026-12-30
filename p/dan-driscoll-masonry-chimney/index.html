@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Dan Driscoll Masonry &amp; Chimney Service</title>
+<meta name="description" content="Chimneys and fireplaces built, repaired, relined and swept, with Dan Driscoll personally involved in the building of every project.">
+<meta property="og:title" content="Dan Driscoll Masonry &amp; Chimney Service · Chimneys &amp; Fireplaces · Braintree, Quincy, Hingham and nearby towns">
+<meta property="og:description" content="Chimneys and fireplaces built, repaired, relined and swept, with Dan Driscoll personally involved in the building of every project.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/dan-driscoll-masonry-chimney/">
+<meta property="og:image" content="https://revenuefuel.ai/p/dan-driscoll-masonry-chimney/assets/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@600;800&family=Sofia+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--sky:#1A68B6;--ink:#13212E;--brick:#8E3528;--brick2:#A9493A;--lime:#ECF0F1;--stone:#D3DBDE;--line:#E9FF47;--mute:#48586A}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--lime);color:var(--ink);font:400 18px/1.55 "Sofia Sans",system-ui,sans-serif}
+h1,h2,h3,.cond{font-family:"Sofia Sans Extra Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:.92;margin:0;text-wrap:balance}
+h2{font-size:clamp(50px,6.4vw,84px)}
+p{margin:0}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.dark :focus-visible{outline-color:#fff}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+.ribbon{background:var(--ink);color:#fff;font-size:13px;line-height:1.7;text-align:center;padding:7px 14px;text-wrap:balance}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:12px 24px;border-radius:4px;border:2px solid transparent;font-weight:700;font-size:18px;line-height:1.2;text-decoration:none;cursor:pointer;background:var(--ink);color:#fff}
+.btn.y{background:var(--line);color:var(--ink)}
+.btn.o{background:transparent;border-color:currentColor;color:inherit}
+.btn:hover{filter:brightness(1.12)}
+.dark{color:#fff}
+
+/* hero */
+.hero{background:var(--sky);overflow:hidden}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:18px;padding-bottom:18px}
+.mark{line-height:1.05}
+.mark b{display:block;font:800 29px/1 "Sofia Sans Extra Condensed","Arial Narrow",sans-serif}
+.mark span{font-size:14.5px}
+.top a.num{font-weight:700;text-decoration:none;white-space:nowrap;padding:10px 0}
+.hgrid{display:grid;gap:26px}
+h1{font-size:clamp(88px,25vw,176px);line-height:.84;padding-top:18px}
+.string{position:relative;height:2px;background:var(--line);margin:22px -20px 0;transform-origin:0 50%}
+.string:before,.string:after{content:"";position:absolute;top:-9px;width:12px;height:20px;border-radius:2px;background:#C99A5B}
+.string:before{left:20px}.string:after{right:20px}
+.sub{font-size:20px;line-height:1.45;max-width:32em;margin-top:24px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.hero figure{margin:0 -20px 0 34px}
+.hero figure img{width:100%;height:auto;aspect-ratio:456/560;object-fit:cover;object-position:50% 40%}
+@media (prefers-reduced-motion:no-preference){.string{animation:pull .9s cubic-bezier(.2,.8,.2,1) both}@keyframes pull{from{transform:scaleX(0)}}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* cutaway */
+section{padding:72px 0}
+.lead{font-size:20px;line-height:1.45;color:var(--mute);max-width:34em;margin-top:16px}
+.cut{margin-top:26px}
+.draw{position:relative;width:100%;max-width:440px;margin:0 auto;aspect-ratio:360/560}
+.draw svg{position:absolute;inset:0;width:100%;height:100%}
+.tag{position:absolute;transform:translateY(-50%);min-height:44px;padding:0 2px;border:0;background:none;cursor:pointer;font:600 20px/1 "Sofia Sans Extra Condensed","Arial Narrow",sans-serif;font-size:clamp(18px,5.1vw,24px);white-space:nowrap}
+.tag span{display:inline-block;padding:5px 7px 6px;background:#fff;border:1.5px solid var(--ink);border-radius:3px}
+.tag.l{left:0}.tag.r{right:0}
+.tag[aria-pressed=true] span{background:var(--ink);color:var(--line)}
+.part{cursor:pointer}
+.part .f{transition:fill .15s}
+.part.on .f{fill:var(--line);stroke:var(--ink);stroke-width:2}
+.panel{position:sticky;bottom:86px;background:var(--ink);color:#fff;border-radius:6px;padding:18px 20px 20px;margin-top:14px;min-height:212px;display:flex;flex-direction:column;align-items:flex-start}
+.panel h3{font-size:36px;color:var(--line)}
+.panel p{margin:6px 0 14px;font-size:17.5px;line-height:1.42}
+.panel button{margin-top:auto;min-height:46px;font-size:17px;padding:8px 18px}
+.panel :focus-visible{outline-color:#fff}
+.note{background:#fff;border:1.5px solid var(--ink);border-radius:6px;padding:22px 20px;margin-top:22px}
+.note h3{font-size:36px}
+.note label,.dlg label{display:block;font-weight:700;margin-top:16px;font-size:16.5px}
+.note select,.note textarea,.dlg input,.dlg textarea{display:block;width:100%;margin-top:6px;padding:12px;border:1.5px solid #75838F;border-radius:4px;background:#fff;min-height:50px;font-weight:400;font-size:17px}
+.out{margin:18px 0 0;padding:14px 16px;background:var(--lime);border-left:4px solid var(--sky);white-space:pre-line;overflow-wrap:anywhere;font-size:17.5px}
+.nb{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.fine{font-size:15.5px;color:var(--mute);margin-top:14px;line-height:1.45}
+
+/* work */
+.work{background:var(--stone)}
+.pics{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr;gap:26px 14px;margin-top:30px;align-items:start}
+.pics figure{margin:0}
+.pics img{width:100%;height:auto}
+.pics figcaption{font-size:16px;line-height:1.4;margin-top:8px}
+.pics .tall{grid-row:span 2}
+.pics .w{grid-column:1/-1}
+.pics .q{font:600 30px/1.02 "Sofia Sans Extra Condensed","Arial Narrow",sans-serif;margin-top:12px;text-wrap:balance}
+
+/* cleaning */
+.clean ul{list-style:none;margin:28px 0 0;padding:0;border-top:1.5px solid var(--ink)}
+.clean li{padding:18px 0;border-bottom:1.5px solid var(--ink);display:grid;gap:4px}
+.clean li b{font:800 31px/1 "Sofia Sans Extra Condensed","Arial Narrow",sans-serif}
+.nest{margin-top:26px;max-width:36em}
+
+/* joint */
+.joint{background:var(--sky)}
+.jg{display:grid;gap:30px}
+.jg svg{width:100%;height:auto;display:block}
+.jg p{margin-top:16px;max-width:34em}
+.jg .fine{color:#E3EFFA}
+
+/* dan */
+.dan{background:var(--brick)}
+.dan blockquote{margin:0;font:800 clamp(52px,8vw,104px)/.92 "Sofia Sans Extra Condensed","Arial Narrow",sans-serif;text-wrap:balance}
+.dan cite{display:block;font-style:normal;font-weight:700;margin-top:18px}
+.two{display:grid;gap:22px;margin-top:34px;padding-top:26px;border-top:2px solid var(--line)}
+
+/* contact */
+.bricks{list-style:none;margin:26px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.bricks li{flex:1 1 auto;text-align:center;background:var(--brick);color:#fff;padding:9px 14px;font-weight:600;font-size:17px;border-radius:2px}
+.bricks li:last-child{flex-grow:0;min-width:32%}.bricks li:nth-child(3n){background:#7C2C21}.bricks li:nth-child(5n+1){background:#9A4032}
+.same{margin-top:44px;display:grid;gap:26px}
+.same h3{font-size:38px}
+.same p{margin-top:8px}
+.big{display:inline-block;font:800 clamp(56px,18.6vw,150px)/.9 "Sofia Sans Extra Condensed","Arial Narrow",sans-serif;text-decoration:none;margin-top:44px;white-space:nowrap}
+footer{background:var(--ink);color:#fff;padding:34px 0 120px;font-size:16px}
+footer .wrap{display:grid;gap:2px}footer a{display:inline-block;padding:11px 0}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--ink);z-index:20}
+.bar .btn{flex:1;min-height:52px;padding:8px 10px}
+.bar .btn.y{flex:1.5}
+
+.dlg{border:0;border-radius:8px;padding:0;width:min(480px,calc(100vw - 28px));color:var(--ink);background:#fff}
+.dlg::backdrop{background:rgba(19,33,46,.7)}
+.dlg form,.dlg .done{padding:24px 22px}
+.dlg h2{font-size:44px;padding-right:44px}
+.x{position:absolute;right:10px;top:10px;width:46px;height:46px;border:0;background:none;font-size:30px;line-height:1;cursor:pointer}
+.dlg .btn{width:100%;margin-top:18px}
+[hidden]{display:none!important}
+
+@media (min-width:520px) and (max-width:859px){.hero figure{margin:0;max-width:456px}.pics{grid-template-columns:288px minmax(0,384px)}.pics .c2{grid-column:2}.pics .w{max-width:430px}.pics .f{max-width:404px}}
+@media (min-width:860px){
+ .bar{display:none}footer{padding-bottom:40px}
+ section{padding:104px 0}
+ .hgrid{grid-template-columns:1fr 440px;gap:64px;align-items:end}
+ .hero figure{margin:0}
+ .hero figure img{aspect-ratio:456/640}
+ h1{font-size:clamp(130px,15vw,196px);padding-top:0}
+ .string{margin:30px 0 0}
+ .htext{padding-bottom:58px}
+ .cut{display:grid;grid-template-columns:440px 1fr;gap:0 72px;align-items:start;margin-top:40px}
+ .draw{grid-row:1/3;margin:0}
+ .panel{position:static;margin:0;min-height:236px;padding:26px 28px}
+ .panel h3{font-size:46px}
+ .note{padding:26px 28px}
+ .pics{grid-template-columns:288fr 384fr 384fr;gap:34px 32px;margin-top:44px}
+ .pics .tall{grid-row:1/3}
+ .pics .w{grid-column:auto}
+ .bricks li:last-child{flex-grow:1;min-width:0}
+ .clean .cg{display:grid;grid-template-columns:4fr 7fr;gap:72px}
+ .clean ul{margin-top:6px}
+ .clean li{grid-template-columns:220px 1fr;gap:24px;align-items:baseline}
+ .jg{grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+ .two{grid-template-columns:1fr 1fr;gap:64px}
+}
+</style>
+<script src="/rf-track.js" defer></script>
+<script src="/rf-interest.js" defer></script>
+</head>
+<body>
+<div class="ribbon">Free preview built for Dan Driscoll Masonry &amp; Chimney Service by Revenue Fuel · Not live yet</div>
+
+<header class="hero dark">
+ <div class="wrap">
+  <div class="top">
+   <div class="mark"><b>Dan Driscoll</b><span>Masonry &amp; Chimney Service</span></div>
+   <a class="num" href="tel:7819642964">781-964-2964</a>
+  </div>
+  <div class="hgrid">
+   <div class="htext">
+    <h1>From the firebox to the cap.</h1>
+    <div class="string" aria-hidden="true"></div>
+    <p class="sub">Chimneys and fireplaces built, repaired, relined and swept. Dan is personally involved in the building of every project.</p>
+    <div class="cta"><a class="btn y" href="tel:7819642964">Call 781-964-2964</a><button class="btn o" type="button" data-ask>Ask about a job</button></div>
+   </div>
+   <figure><img src="assets/hero.jpg" width="456" height="640" alt="A tall red brick chimney with a stepped top and a black cap, with scaffolding beside it and a mason working on the roof"></figure>
+  </div>
+ </div>
+</header>
+
+<main>
+<section id="parts">
+ <div class="wrap">
+  <h2>What&rsquo;s that part called?</h2>
+  <p class="lead">Tap a part of the chimney to see its name and what we do there. Add the ones you want to ask about, and you&rsquo;ll have a tidy note for Dan.</p>
+  <div class="cut">
+   <div class="draw" id="draw">
+    <svg viewBox="0 0 360 560" aria-hidden="true" focusable="false">
+     <defs>
+      <pattern id="bk" width="22" height="14" patternUnits="userSpaceOnUse"><rect width="22" height="14" fill="#C9C2B8"/><rect x="0" y="0" width="20.6" height="5.6" fill="#A9493A"/><rect x="-11" y="7" width="20.6" height="5.6" fill="#9A3F31"/><rect x="11" y="7" width="20.6" height="5.6" fill="#9A3F31"/></pattern>
+     </defs>
+     <path d="M0 282 130 202H230L360 282V474H0Z" fill="#F9FBFB"/>
+     <path d="M0 484H360V560H0Z" fill="#CBD4D8"/>
+     <path d="M0 312H96M244 312H360" stroke="#13212E" stroke-width="2"/>
+     <path d="M0 276 130 196M230 196 360 276" stroke="#44525F" stroke-width="13"/>
+     <g class="part" data-p="joints"><path class="f" d="M130 72H230V332H244V556H96V332H130Z" fill="url(#bk)" stroke="#13212E" stroke-width="2"/></g>
+     <path d="M0 479H96M244 479H360" stroke="#7A5B3C" stroke-width="10"/>
+     <g class="part" data-p="liner"><path class="f" d="M156 58H204V324H156Z" fill="#D98F62" stroke="#13212E" stroke-width="1.5"/><path d="M164 58H196V324H164Z" fill="#26333F"/><path d="M156 108H164M156 158H164M156 208H164M156 258H164M196 108H204M196 158H204M196 208H204M196 258H204" stroke="#13212E" stroke-width="1.5"/></g>
+     <g class="part" data-p="smoke"><path class="f" d="M164 324H196L216 364H138Z" fill="#53626F" stroke="#13212E" stroke-width="1.5"/></g>
+     <g class="part" data-p="firebox"><path class="f" d="M96 388H136V374H214L200 466H96Z" fill="#E7C9A0" stroke="#13212E" stroke-width="2"/><g stroke="#5B3A22" stroke-width="9" stroke-linecap="round"><path d="M124 457H182M134 446 176 449"/></g></g>
+     <path d="M82 366H98V374H82Z" fill="#7A5B3C" stroke="#13212E" stroke-width="1.5"/>
+     <path d="M66 466H96V474H66Z" fill="#8D9AA5" stroke="#13212E" stroke-width="1.5"/>
+     <g class="part" data-p="damper"><path class="f" d="M136 364H216V374H136Z" fill="#13212E" stroke="#13212E" stroke-width="1.5"/></g>
+     <path d="M164 468H176V506H164Z" fill="#26333F"/><path d="M160 504H236V538H160Z" fill="#26333F"/>
+     <g class="part" data-p="cleanout"><path class="f" d="M234 502H247V540H234Z" fill="#8D9AA5" stroke="#13212E" stroke-width="2"/></g>
+     <g class="part" data-p="flashing"><path class="f" d="M130 160V198L100 216 96 208 121 192V166ZM230 160V198L260 216 264 208 239 192V166Z" fill="#B9C4CC" stroke="#13212E" stroke-width="1.5"/></g>
+     <g class="part" data-p="crown"><path class="f" d="M122 74 134 60H156V74ZM238 74 226 60H204V74Z" fill="#E4DFD5" stroke="#13212E" stroke-width="2"/></g>
+     <g class="part" data-p="cap"><path d="M142 60V38M160 60V38M180 60V38M200 60V38M218 60V38M142 49H218" stroke="#13212E" stroke-width="2"/><path class="f" d="M122 38 180 16 238 38Z" fill="#44525F" stroke="#13212E" stroke-width="2"/></g>
+     <g stroke="#13212E" stroke-width="1.5" fill="#13212E">
+      <path d="M330 30H222M40 82 126 70M40 134H138M40 238H66L108 208M330 120H201M330 330H192M330 384H284L212 370M40 426H112M330 521H244" fill="none"/>
+      <circle cx="222" cy="30" r="3.5"/><circle cx="126" cy="70" r="3.5"/><circle cx="138" cy="134" r="3.5"/><circle cx="108" cy="208" r="3.5"/><circle cx="201" cy="120" r="3.5"/><circle cx="192" cy="330" r="3.5"/><circle cx="212" cy="370" r="3.5"/><circle cx="112" cy="426" r="3.5"/><circle cx="244" cy="521" r="3.5"/>
+     </g>
+    </svg>
+    <button class="tag r" type="button" data-p="cap" style="top:5.4%"><span>Cap</span></button>
+    <button class="tag l" type="button" data-p="crown" style="top:14.6%"><span>Crown</span></button>
+    <button class="tag r" type="button" data-p="liner" style="top:21.4%"><span>Flue liner</span></button>
+    <button class="tag l" type="button" data-p="joints" style="top:24%"><span>Joints</span></button>
+    <button class="tag l" type="button" data-p="flashing" style="top:42.5%"><span>Flashing</span></button>
+    <button class="tag r" type="button" data-p="smoke" style="top:59%"><span>Smoke chamber</span></button>
+    <button class="tag r" type="button" data-p="damper" style="top:68.6%"><span>Damper</span></button>
+    <button class="tag l" type="button" data-p="firebox" style="top:76%"><span>Firebox</span></button>
+    <button class="tag r" type="button" data-p="cleanout" style="top:93%"><span>Cleanout door</span></button>
+   </div>
+   <div class="panel" aria-live="polite">
+    <h3 id="pn">Cap</h3>
+    <p id="pt">Sits on top and helps keep water and animals out of the chimney. We can order caps in any size and style.</p>
+    <button class="btn y" type="button" id="add">Add to my note</button>
+   </div>
+   <div class="note">
+    <h3>Your note for Dan</h3>
+    <label for="town">Your town</label>
+    <select id="town"><option value="">Choose a town</option></select>
+    <label for="more">Anything else?</label>
+    <textarea id="more" rows="2" maxlength="400"></textarea>
+    <p class="out" id="out" aria-live="polite"></p>
+    <div class="nb"><button class="btn" type="button" id="copy">Copy my note</button><button class="btn o" type="button" id="use">Put it in a request</button></div>
+    <p class="fine">The drawing is a simple sketch, not your chimney. It&rsquo;s here to help with names, and nothing is sent from this box.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="work">
+ <div class="wrap">
+  <h2>Some of our brick and stone</h2>
+  <div class="pics">
+   <figure class="tall"><img src="assets/tall.jpg" width="288" height="550" loading="lazy" alt="Full-height red brick chimney on the outside of a blue-gray shingled house, with an open brick lattice near the bottom"><figcaption>Full height, with an open brick lattice near the base.</figcaption></figure>
+   <figure class="c1"><img src="assets/corbel.jpg" width="384" height="452" loading="lazy" alt="Top of a red brick chimney with stepped courses and a checkered band of brick"><figcaption>Stepped courses under a checkered band.</figcaption></figure>
+   <figure class="c2"><img src="assets/saw.jpg" width="424" height="316" loading="lazy" alt="Close view of new stepped brickwork with a row of upright slots"><figcaption>Upright slots set above the stepped brick.</figcaption></figure>
+   <figure class="w t"><img src="assets/three.jpg" width="430" height="331" loading="lazy" alt="Wide brick chimney above a roof, with old and new brick blended together"><figcaption class="q">&ldquo;We added three feet to this chimney&hellip; Tough to tell where we started!&rdquo;</figcaption></figure>
+   <figure class="w f"><img src="assets/fire.jpg" width="404" height="270" loading="lazy" alt="Natural stone fireplace surround around a black arched insert, with the work still under way"><figcaption>A stone fireplace, stone by stone.</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="clean">
+ <div class="wrap cg">
+  <div>
+   <h2>More than a brush up the flue</h2>
+   <p class="lead">Here&rsquo;s what goes into a chimney cleaning.</p>
+  </div>
+  <div>
+   <ul>
+    <li><b>Your room</b><span>We spread drop cloths and use HEPA filtered vacuums.</span></li>
+    <li><b>The fireplace</b><span>We scrub the inside of it, too.</span></li>
+    <li><b>The damper door</b><span>We take it off and clean it, along with the smoke chamber above.</span></li>
+    <li><b>The right brush</b><span>Stiff wire for a flue lined with clay tiles. A less rigid brush for an unlined one.</span></li>
+    <li><b>Anything we find</b><span>We&rsquo;ll point it out so you can see it for yourself.</span></li>
+   </ul>
+   <p class="nest"><b>Something nesting in there?</b> We&rsquo;ll come and get it out, and we do our best to return animals to the wild.</p>
+  </div>
+ </div>
+</section>
+
+<section class="joint dark">
+ <div class="wrap jg">
+  <svg viewBox="0 0 480 300" role="img" aria-label="Sketch of two bricks from the side, with the old mortar cut out about three quarters of an inch deep and new mortar filling the space">
+   <rect width="480" height="300" fill="#F4F6F6"/>
+   <path d="M0 0H330V112H0ZM0 160H330V272H0Z" fill="#A9493A"/><path d="M0 272H330V300H0Z" fill="#B9B2A6"/>
+   <path d="M0 112H250V160H0Z" fill="#B9B2A6"/><path d="M250 112H330Q322 136 330 160H250Z" fill="#E9FF47" stroke="#13212E" stroke-width="2"/>
+   <path d="M0 112H330M0 160H330M0 272H330M330 0V112M330 160V272" stroke="#13212E" stroke-width="2" fill="none"/>
+   <g stroke="#13212E" stroke-width="2" fill="none"><path d="M250 176V206M330 176V206M250 194H330M258 188 250 194 258 200M322 188 330 194 322 200"/></g>
+   <rect x="232" y="208" width="116" height="36" rx="3" fill="#F4F6F6" stroke="#13212E" stroke-width="1.5"/>
+   <g fill="#13212E" font-family="Sofia Sans Extra Condensed,Arial Narrow,sans-serif" font-weight="800" font-size="28"><text x="290" y="234" text-anchor="middle">about &#190; in</text><text x="350" y="145">new mortar</text></g>
+   <g fill="#13212E" font-family="Sofia Sans Extra Condensed,Arial Narrow,sans-serif" font-weight="800" font-size="28"><text x="84" y="145">old mortar</text></g>
+   <text x="84" y="66" fill="#fff" font-family="Sofia Sans Extra Condensed,Arial Narrow,sans-serif" font-weight="800" font-size="28">brick</text>
+  </svg>
+  <div>
+   <h2>Old mortar out first</h2>
+   <p>When we repoint, we cut the old mortar back, usually about &frac34; of an inch, before any new mortar goes in. Then we mix the new mortar to match what&rsquo;s staying.</p>
+   <p>Repointing isn&rsquo;t the answer for every chimney. We&rsquo;ll give you the information you need to decide between repointing and rebuilding.</p>
+   <p class="fine">Drawing is a sketch, not to scale.</p>
+  </div>
+ </div>
+</section>
+
+<section class="dan dark">
+ <div class="wrap">
+  <blockquote>&ldquo;I absolutely love being able to see and touch my accomplishments at the end of the day.&rdquo;</blockquote>
+  <cite>Dan Driscoll, owner/operator</cite>
+  <div class="two">
+   <p>Dan first tried masonry at 14 and knew right away it would be his career. As owner/operator, he&rsquo;s personally involved in the actual building of every project.</p>
+   <p>Consultations come without pressure. We aren&rsquo;t alarmists, and we don&rsquo;t use scare tactics.</p>
+  </div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="wrap">
+  <h2>Now serving these towns</h2>
+  <ul class="bricks" id="bricks"></ul>
+  <div class="same">
+   <div><h3>Not a chimney?</h3><p>We take on walls, steps and walkways, too.</p></div>
+  </div>
+  <a class="big" href="tel:7819642964">781-964-2964</a>
+  <div class="cta"><a class="btn" href="tel:7819642964">Call Dan</a><button class="btn o" type="button" data-ask>Ask about a job</button></div>
+ </div>
+</section>
+</main>
+
+<footer class="dark"><div class="wrap">
+ <b>Dan Driscoll Masonry &amp; Chimney Service</b>
+ <span><a href="tel:7819642964">781-964-2964</a> · <a href="mailto:ddmcs1@gmail.com">ddmcs1@gmail.com</a></span>
+ <span><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></span>
+</div></footer>
+
+<div class="bar dark"><a class="btn y" href="tel:7819642964">Call 781-964-2964</a><button class="btn o" type="button" data-ask>Ask</button></div>
+
+<dialog class="dlg" id="dlg" aria-labelledby="dt">
+ <button class="x" type="button" id="x" aria-label="Close">&times;</button>
+ <form id="form" novalidate>
+  <h2 id="dt">Ask about a job</h2>
+  <label for="fn">Your name</label><input id="fn" autocomplete="name">
+  <label for="fp">Your phone</label><input id="fp" type="tel" autocomplete="tel">
+  <label for="fm">What do you need done?</label><textarea id="fm" rows="5"></textarea>
+  <button class="btn" type="submit">Send to Dan</button>
+ </form>
+ <div class="done" id="done" hidden tabindex="-1">
+  <h2>This is a preview</h2>
+  <p style="margin-top:12px">Nothing was sent. Once the site is live, this would go to Dan. For now, please call.</p>
+  <a class="btn" href="tel:7819642964">Call 781-964-2964</a>
+ </div>
+</dialog>
+
+<script>
+(function(){
+ var $=function(i){return document.getElementById(i)},all=function(s){return [].slice.call(document.querySelectorAll(s))};
+ var T=['Braintree','Quincy','Abington','Weymouth','Rockland','Whitman','Hanson','Pembroke','Hingham','Hull','Cohasset','Scituate','Marshfield','Duxbury','Hanover','Norwell'];
+ T.forEach(function(t){var l=document.createElement('li');l.textContent=t;$('bricks').appendChild(l);var o=document.createElement('option');o.textContent=t;$('town').appendChild(o)});
+ var P={
+  cap:['Cap','Sits on top and helps keep water and animals out of the chimney. We can order caps in any size and style.','the cap'],
+  crown:['Crown','The top surface around the flue. A cap big enough to cover the whole chimney does a better job of keeping water off it.','the crown'],
+  liner:['Flue liner','The lining of the passage that runs up the chimney. We install liners for fireplaces, furnaces and water heaters.','the flue liner'],
+  joints:['Joints','The mortar between the bricks. We cut the old mortar out and repoint with new mortar mixed to match.','the mortar joints'],
+  flashing:['Flashing','The metal where the chimney meets the roof. We replace flashing, and we find and repair leaks.','the flashing'],
+  smoke:['Smoke chamber','The large open area right above the damper. We clean it as part of a chimney cleaning.','the smoke chamber'],
+  damper:['Damper','The door between the fireplace and the flue. We take it off and clean it as part of a chimney cleaning.','the damper'],
+  firebox:['Firebox','Where the fire sits. We scrub it when we clean, and we rebuild fireboxes.','the firebox'],
+  cleanout:['Cleanout door','A small door low on the chimney that makes routine cleaning easier. We can talk about adding one.','a cleanout door']
+ },cur='cap',mine=[];
+ function pick(k){cur=k;$('pn').textContent=P[k][0];$('pt').textContent=P[k][1];
+  all('.tag').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.p===k))});
+  all('.part').forEach(function(g){g.classList.toggle('on',g.dataset.p===k)});btn()}
+ function btn(){$('add').textContent=mine.indexOf(cur)<0?'Add to my note':'Take out of my note'}
+ function join(a){return a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a[a.length-1]}
+ function text(){var s='Hi Dan, I\u2019d like to ask about '+(mine.length?join(mine.map(function(k){return P[k][2]})):'my chimney')+'.';
+  if($('town').value)s+=' I\u2019m in '+$('town').value+'.';var m=$('more').value.trim();if(m)s+='\n'+m;return s}
+ function show(){$('out').textContent=text();$('copy').textContent='Copy my note'}
+ all('.tag,.part').forEach(function(e){e.addEventListener('click',function(){pick(e.dataset.p)})});
+ $('add').addEventListener('click',function(){var i=mine.indexOf(cur);if(i<0)mine.push(cur);else mine.splice(i,1);btn();show()});
+ $('town').addEventListener('change',show);$('more').addEventListener('input',show);
+ function fallback(){var r=document.createRange();r.selectNodeContents($('out'));var s=getSelection();s.removeAllRanges();s.addRange(r);var ok=false;try{ok=document.execCommand('copy')}catch(e){}$('copy').textContent=ok?'Copied':'Selected, now copy it'}
+ $('copy').addEventListener('click',function(){if(navigator.clipboard&&isSecureContext)navigator.clipboard.writeText(text()).then(function(){$('copy').textContent='Copied'},fallback);else fallback()});
+ var d=$('dlg');
+ function open(m){$('form').hidden=false;$('done').hidden=true;if(m)$('fm').value=m;d.showModal();$('fn').focus()}
+ all('[data-ask]').forEach(function(b){b.addEventListener('click',function(){open('')})});
+ $('use').addEventListener('click',function(){open(text())});
+ $('x').addEventListener('click',function(){d.close()});
+ d.addEventListener('click',function(e){if(e.target===d)d.close()});
+ $('form').addEventListener('submit',function(e){e.preventDefault();$('form').hidden=true;$('done').hidden=false;$('done').focus()});
+ pick('cap');show();
+})();
+</script>
+</body>
+</html>

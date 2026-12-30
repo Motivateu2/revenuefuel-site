@@ -1,0 +1,10 @@
+All photos are the business's own, from its live site. Cropped and resized only.
+hero.jpg    http://www.ddmcs.com/image/142558422.jpg (home page)
+tall.jpg    http://www.ddmcs.com/image/142558420.jpg (home page; phone status bars cropped off)
+corbel.jpg  http://www.ddmcs.com/image/39130686_scaled_648x452.jpg (home page; man cropped out)
+saw.jpg     http://www.ddmcs.com/image/37789499_scaled_646x482.jpg (home page; man cropped out)
+three.jpg   http://www.ddmcs.com/image/66842809_scaled_673x505.jpg (masonry-work.html)
+fire.jpg    http://www.ddmcs.com/image/66842804_scaled_639x480.jpg (home page; man's face cropped out)
+og.jpg      made from hero.jpg
+Chimney cutaway and mortar joint: drawn for this preview. No stock images.
+Fonts: Sofia Sans and Sofia Sans Extra Condensed (Google Fonts, OFL).

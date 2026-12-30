@@ -1,0 +1,8 @@
+All photos are the shop's own, from www.toneofmusic.com, cropped and resized only. No stock.
+assets/turntable.jpg  <- https://www.toneofmusic.com/assets/images/DSC_3099.109224856.JPG (About Us page)
+assets/records.jpg    <- https://www.toneofmusic.com/assets/images/DSC_3309.109223729.JPG (Products page)
+assets/speakers.jpg   <- https://www.toneofmusic.com/assets/images/DSC_3017.109223918.JPG (Products page)
+assets/shelves.jpg    <- https://www.toneofmusic.com/assets/images/DSC_3308.109224245.JPG (Products page)
+assets/og.jpg         <- this page's own heading with turntable.jpg
+The room, speakers, chair and waves are drawn in code for this page.
+Fonts: Krona One and Albert Sans (Google Fonts, Open Font License).

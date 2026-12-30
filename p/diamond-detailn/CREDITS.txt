@@ -1,0 +1,16 @@
+Diamond Detailn LLC preview: image credits
+
+All photos are the business's own, saved from its Facebook Page (https://www.facebook.com/DiamondDetailn/) on 2026-12-29. No stock images are used anywhere on the page.
+
+assets/jaguar-front.jpg        their photo (green Jaguar XJS convertible, front); hero + gallery
+assets/jaguar-rear.jpg         their photo (same car, rear); the Mississippi licence plate has been blurred; services + gallery
+assets/jaguar-hood.jpg         their photo (hood reflecting the sky); quote band + gallery
+assets/jaguar-high.jpg         their photo (same car from above); gallery
+assets/traverse-red-shop.jpg   their photo (red Chevy Traverse in their shop bay); services + gallery
+assets/tahoe-silver-shop.jpg   their photo (silver Tahoe Z71 in the shop); services + gallery
+assets/silverado-grey.jpg      their photo (Silverado High Country); black side bars and viewer arrows cropped off; gallery
+assets/silverado-black.jpg     their photo (black Silverado HD); services + gallery
+assets/og.jpg                  made from jaguar-front.jpg (their photo) with the business name set on it, 1200x630
+
+Diamond icon in the header and favicon: drawn for this preview (inline SVG), echoing the diamond in their neon-style logo.
+Fonts: Archivo and Yellowtail (Google Fonts, Open Font License).

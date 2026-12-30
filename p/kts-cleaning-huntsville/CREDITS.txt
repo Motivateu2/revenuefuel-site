@@ -1,0 +1,17 @@
+KT's Cleaning Services preview: image credits
+
+All photos are the business's own, saved from the KT's Cleaning Services Facebook Page
+(https://www.facebook.com/p/KTs-Cleaning-Services-61580040834809/) on 2026-12-29.
+They show clients' homes right after Karen cleaned them.
+
+assets/kitchen-island.jpg   their Facebook Page (hero, gallery)
+assets/primary-bath.jpg     their Facebook Page (desktop hero inset, gallery)
+assets/marble-shower.jpg    their Facebook Page (Meet Karen, gallery)
+assets/powder-room.jpg      their Facebook Page (gallery)
+assets/mudroom-laundry.jpg  their Facebook Page (gallery)
+assets/living-room.jpg      their Facebook Page (gallery, service area)
+assets/butler-pantry.jpg    their Facebook Page (gallery)
+assets/og.jpg               made from kitchen-island.jpg with the business name, town and phone set on it
+
+No stock photos. Icons and sparkle shapes are drawn inline (SVG).
+Fonts: Gabarito, Figtree, Caveat (Google Fonts, Open Font License).

@@ -1,0 +1,597 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Diamond Detailn LLC · Auto detailing and ceramic coatings · Ellisville, MS</title>
+<meta name="description" content="Diamond Detailn LLC is a family-run auto detailing shop in Ellisville, MS offering full details, paint correction, ceramic coatings and custom lighting. Call (601) 433-5713.">
+<meta name="theme-color" content="#070B0A">
+<meta property="og:title" content="Diamond Detailn LLC · Auto detailing and ceramic coatings · Ellisville, MS">
+<meta property="og:description" content="Full details, paint correction, ceramic coatings and custom lighting from a family-run shop in Ellisville, MS.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/diamond-detailn/">
+<meta property="og:image" content="https://revenuefuel.ai/p/diamond-detailn/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070B0A'/%3E%3Cpath d='M20 16h24l10 12-22 24L10 28z' fill='none' stroke='%2345F08B' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M10 28h44M24 28l8 24 8-24M20 16l4 12 8-12 8 12 4-12' fill='none' stroke='%2345F08B' stroke-width='2.5' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Yellowtail&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#070B0A;
+  --bg-2:#0C1311;
+  --panel:#101A17;
+  --panel-2:#15221E;
+  --line:rgba(255,255,255,.1);
+  --racing:#0F3B2E;      /* the Jaguar's green */
+  --neon:#45F08B;        /* their neon-sign green */
+  --neon-dim:#2BB866;
+  --red:#FF4B4B;         /* their neon-sign red */
+  --text:#EEF4F1;
+  --muted:#9DB0A8;
+  --font:"Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --script:"Yellowtail", "Archivo", cursive;
+  --wrap:min(1180px, 100% - 36px);
+  --r:20px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--neon);outline-offset:3px;border-radius:8px}
+.wrap{width:var(--wrap);margin-inline:auto}
+h1,h2,h3{font-family:var(--font);font-stretch:118%;font-weight:800;letter-spacing:-.02em;line-height:1.02;margin:0;text-wrap:balance}
+p{margin:0}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:12.5px;line-height:1.3;letter-spacing:.18em;text-transform:uppercase;color:var(--neon);margin:0 0 16px}
+.eyebrow::before{content:"";width:9px;height:9px;transform:rotate(45deg);border:2px solid var(--neon);flex:none}
+.sec{padding:clamp(68px,9vw,120px) 0}
+.sec-head{margin-bottom:clamp(30px,4vw,52px);max-width:760px}
+.sec-head h2{font-size:clamp(2.1rem,5.6vw,3.9rem)}
+.sec-head p{margin-top:16px;color:var(--muted);max-width:36em}
+.neon{font-family:var(--script);font-weight:400;font-stretch:100%;letter-spacing:0;color:var(--neon);text-shadow:0 0 18px rgba(69,240,139,.55),0 0 46px rgba(69,240,139,.3)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border-radius:999px;border:0;font-weight:800;font-stretch:108%;font-size:17px;text-decoration:none;cursor:pointer;white-space:nowrap;transition:transform .15s ease, box-shadow .15s ease, background .15s ease}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-primary{background:var(--neon);color:#04150C;box-shadow:0 10px 34px rgba(69,240,139,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 40px rgba(69,240,139,.45)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+
+/* ribbon */
+.ribbon{background:var(--neon);color:#04150C;font-weight:700;font-size:13px;line-height:1.35;text-align:center;padding:8px 14px}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:40;background:rgba(7,11,10,.82);backdrop-filter:saturate(1.3) blur(14px);-webkit-backdrop-filter:saturate(1.3) blur(14px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:66px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.brand svg{width:34px;height:34px;flex:none;filter:drop-shadow(0 0 8px rgba(69,240,139,.6))}
+.brand span{font-family:var(--script);font-size:27px;line-height:1;color:var(--neon);white-space:nowrap;text-shadow:0 0 14px rgba(69,240,139,.5)}
+.nav-links{display:none;gap:30px;font-weight:600;font-size:15px}
+.nav-links a{text-decoration:none;color:var(--muted)}
+.nav-links a:hover{color:#fff}
+.nav-call{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 16px;border-radius:999px;background:var(--neon);color:#04150C;font-weight:800;font-size:15px;text-decoration:none;white-space:nowrap}
+.nav-call svg{width:17px;height:17px}
+.nav-call .num{display:none}
+@media (min-width:480px){.nav-call .num{display:inline}.nav-call .lbl{display:none}}
+@media (min-width:900px){.nav-links{display:flex}}
+
+/* hero */
+.hero{position:relative;background:var(--bg);overflow:hidden}
+.hero-photo{position:relative;aspect-ratio:1/1.02}
+.hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:42% 58%}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,11,10,.28) 0%,rgba(7,11,10,0) 26%,rgba(7,11,10,0) 56%,rgba(7,11,10,.82) 86%,var(--bg) 100%)}
+.hero-copy{position:relative;margin-top:-92px;padding-bottom:54px}
+.hero h1{font-size:clamp(2.75rem,11.6vw,6.2rem);font-weight:900;font-stretch:122%;text-transform:uppercase;letter-spacing:-.03em;line-height:.93}
+.hero h1 .neon{display:block;text-transform:none;font-size:1.06em;line-height:1.05;margin-top:.02em;padding-bottom:.08em}
+.hero .lede{margin-top:20px;font-size:clamp(1.06rem,2.1vw,1.3rem);line-height:1.5;color:#D4E0DB;max-width:31em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero-cta .btn{flex:1 1 100%}
+.hero-facts{display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:26px;padding:0;list-style:none}
+.hero-facts li{font-size:13.5px;font-weight:600;color:#CFE0D8;border:1px solid var(--line);background:rgba(255,255,255,.04);padding:7px 13px;border-radius:999px}
+@media (min-width:560px){.hero-cta .btn{flex:0 0 auto}}
+@media (min-width:900px){
+  .hero{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);align-items:stretch;min-height:min(760px,calc(100vh - 100px))}
+  .hero-photo{order:2;aspect-ratio:auto;min-height:620px}
+  .hero-photo img{object-position:38% 50%}
+  .hero-photo::after{background:linear-gradient(90deg,var(--bg) 0%,rgba(7,11,10,.35) 16%,rgba(7,11,10,0) 36%),linear-gradient(180deg,rgba(7,11,10,.25) 0%,rgba(7,11,10,0) 25%,rgba(7,11,10,0) 80%,rgba(7,11,10,.5) 100%)}
+  .hero-copy{order:1;margin:0;width:auto;align-self:center;padding:64px 12px 64px max(18px,calc((100vw - 1180px)/2))}
+  .hero h1{font-size:clamp(3.2rem,5.4vw,5rem)}
+}
+
+/* january strip */
+.now{background:linear-gradient(90deg,#0E2B21,#123A2C 50%,#0E2B21);border-block:1px solid rgba(69,240,139,.22)}
+.now .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 28px;padding-block:20px}
+.now p{font-weight:700;font-stretch:110%;font-size:clamp(1.02rem,2.4vw,1.25rem);line-height:1.3;display:flex;align-items:center;gap:12px}
+.pulse{width:11px;height:11px;border-radius:50%;background:var(--neon);box-shadow:0 0 0 0 rgba(69,240,139,.6);animation:pulse 2s infinite;flex:none}
+@keyframes pulse{70%{box-shadow:0 0 0 12px rgba(69,240,139,0)}100%{box-shadow:0 0 0 0 rgba(69,240,139,0)}}
+.now a{font-weight:800;color:var(--neon);text-decoration:none;border-bottom:2px solid rgba(69,240,139,.5);padding-bottom:2px;white-space:nowrap}
+
+/* services */
+.svc-grid{display:grid;gap:16px}
+.svc{position:relative;border-radius:var(--r);overflow:hidden;background:var(--panel);border:1px solid var(--line);display:flex;flex-direction:column}
+.svc figure{margin:0;position:relative;aspect-ratio:16/11;overflow:hidden}
+.svc figure img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.svc:hover figure img{transform:scale(1.04)}
+.svc figure::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,26,23,0) 45%,var(--panel) 100%)}
+.svc .body{padding:4px 24px 28px;position:relative}
+.svc .n{font-weight:800;font-size:12px;letter-spacing:.18em;color:var(--neon)}
+.svc h3{font-size:clamp(1.55rem,3.4vw,2rem);margin-top:8px}
+.svc p{margin-top:12px;color:var(--muted)}
+.svc ul{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.svc li{font-size:13.5px;font-weight:700;padding:6px 12px;border-radius:999px;background:rgba(69,240,139,.1);color:var(--neon);border:1px solid rgba(69,240,139,.25)}
+@media (min-width:760px){
+  .svc-grid{grid-template-columns:repeat(3,1fr);gap:20px}
+  .svc.wide{grid-column:1/-1;flex-direction:row}
+  .svc.wide figure{flex:0 0 58%;aspect-ratio:auto;min-height:420px}
+  .svc.wide figure img{position:absolute;inset:0}
+  .svc.wide figure::after{background:linear-gradient(90deg,rgba(16,26,23,0) 55%,var(--panel) 100%)}
+  .svc.wide .body{padding:40px 40px 40px 16px;align-self:center}
+  .svc:not(.wide) figure{aspect-ratio:4/4.4}
+}
+
+/* builder */
+.build{background:radial-gradient(900px 500px at 85% 0%,rgba(69,240,139,.09),transparent 60%),var(--bg-2);border-block:1px solid var(--line)}
+.build-grid{display:grid;gap:22px;align-items:start}
+.steps{display:grid;gap:14px}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:22px 20px 24px}
+.step h3{font-size:1.2rem;font-stretch:110%;display:flex;align-items:center;gap:12px;letter-spacing:-.01em}
+.step h3 b{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--neon);color:#04150C;font-size:14px;font-weight:900;flex:none}
+.step .hint{color:var(--muted);font-size:14.5px;margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.chip{appearance:none;border:1.5px solid rgba(255,255,255,.18);background:rgba(255,255,255,.03);color:var(--text);border-radius:14px;padding:12px 16px;min-height:50px;font-weight:700;font-size:15.5px;cursor:pointer;display:inline-flex;align-items:center;gap:9px;transition:background .15s, border-color .15s, color .15s, transform .1s}
+.chip:hover{border-color:rgba(69,240,139,.6)}
+.chip:active{transform:scale(.97)}
+.chip::before{content:"";width:16px;height:16px;border-radius:5px;border:2px solid rgba(255,255,255,.35);flex:none;transition:all .15s}
+.chip.radio::before{border-radius:50%}
+.chip[aria-pressed="true"]{background:rgba(69,240,139,.14);border-color:var(--neon);color:#fff}
+.chip[aria-pressed="true"]::before{background:var(--neon);border-color:var(--neon);box-shadow:inset 0 0 0 3px #10221A}
+.ticket{position:relative;background:linear-gradient(180deg,#F4F8F5,#E4EDE8);color:#0B1A14;border-radius:var(--r);padding:26px 22px 24px;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.ticket::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;border-radius:var(--r) var(--r) 0 0;background:linear-gradient(90deg,var(--neon-dim),var(--neon),var(--red))}
+.ticket .t-top{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-bottom:2px dashed rgba(11,26,20,.2);padding-bottom:14px}
+.ticket .t-top strong{font-stretch:118%;font-weight:900;font-size:1.25rem;letter-spacing:-.01em;text-transform:uppercase}
+.ticket .t-top span{font-size:13px;font-weight:700;color:#3C5A4C;white-space:nowrap}
+.t-rows{margin:14px 0 0;padding:0;list-style:none}
+.t-rows li{display:flex;gap:14px;padding:9px 0;border-bottom:1px solid rgba(11,26,20,.1);font-size:15.5px}
+.t-rows li span{flex:0 0 78px;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#4B6A5B;padding-top:3px}
+.t-rows li b{font-weight:700;min-width:0}
+.t-rows li b.empty{font-weight:500;color:#6B8578}
+.ticket form{margin-top:18px;display:grid;gap:10px}
+.ticket label{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#4B6A5B;display:grid;gap:6px}
+.ticket input{width:100%;height:50px;border-radius:12px;border:1.5px solid rgba(11,26,20,.22);background:#fff;padding:0 14px;font-size:16px;font-weight:600;letter-spacing:0;text-transform:none;color:#0B1A14}
+.ticket input:focus{outline:none;border-color:#0F7A45;box-shadow:0 0 0 3px rgba(69,240,139,.4)}
+.ticket .btn{width:100%;margin-top:6px}
+.ticket .btn-dark{background:#0B1A14;color:#fff}
+.ticket .btn-dark:hover{background:#12291F}
+.ticket .or{font-size:14.5px;text-align:center;color:#3C5A4C;margin-top:14px}
+.ticket .or a{font-weight:800;color:#0B1A14}
+.ticket .price{margin-top:14px;font-size:14px;color:#3C5A4C;background:rgba(11,26,20,.06);border-radius:12px;padding:11px 14px}
+@media (min-width:940px){
+  .build-grid{grid-template-columns:1.15fr .85fr;gap:34px}
+  .ticket{position:sticky;top:92px;padding:30px 28px 28px}
+}
+
+/* quote band */
+.band{position:relative;overflow:hidden;min-height:560px;display:flex;align-items:flex-end;isolation:isolate}
+.band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 62%;z-index:-2}
+.band::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(7,11,10,.82) 0%,rgba(7,11,10,.2) 38%,rgba(7,11,10,.35) 60%,rgba(7,11,10,.94) 100%)}
+.band .wrap{padding-block:64px 56px}
+.band blockquote{margin:0;font-weight:800;font-stretch:116%;font-size:clamp(1.7rem,5.2vw,3.3rem);line-height:1.08;letter-spacing:-.02em;max-width:17em;text-wrap:balance}
+.band cite{display:block;margin-top:18px;font-style:normal;font-size:15px;font-weight:600;color:#CFE0D8}
+.band .btn{margin-top:26px}
+@media (min-width:900px){
+  .band{min-height:0;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;background:var(--racing)}
+  .band::before{display:none}
+  .band img{position:relative;inset:auto;z-index:0;order:2;height:620px;object-position:50% 60%}
+  .band .wrap{order:1;width:auto;margin:0;padding:64px 48px 64px max(18px,calc((100vw - 1180px)/2))}
+  .band blockquote{font-size:clamp(2rem,3.3vw,3rem)}
+}
+
+/* gallery */
+.gal{columns:2;column-gap:10px}
+.gal button{appearance:none;display:block;width:100%;padding:0;margin:0 0 10px;border:0;background:var(--panel);border-radius:14px;overflow:hidden;cursor:zoom-in;position:relative;break-inside:avoid}
+.gal img{width:100%;height:auto;transition:transform .5s ease}
+.gal button:hover img{transform:scale(1.04)}
+.gal figcaption,.gal .cap{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;font-size:12.5px;font-weight:700;text-align:left;color:#fff;background:linear-gradient(180deg,transparent,rgba(0,0,0,.78))}
+@media (min-width:760px){.gal{columns:3;column-gap:16px}.gal button{margin-bottom:16px;border-radius:18px}.gal .cap{font-size:14px;padding:34px 16px 13px}}
+@media (min-width:1100px){.gal{columns:4}}
+
+/* why */
+.why{background:var(--bg-2);border-block:1px solid var(--line)}
+.why-grid{display:grid;gap:14px}
+.fact{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:26px 24px}
+.fact .big{font-weight:900;font-stretch:122%;font-size:clamp(2.1rem,6vw,3rem);line-height:1;letter-spacing:-.03em;color:var(--neon)}
+.fact h3{font-size:1.15rem;font-stretch:110%;margin-top:12px;letter-spacing:-.01em}
+.fact p{color:var(--muted);margin-top:8px;font-size:15.5px}
+@media (min-width:760px){.why-grid{grid-template-columns:repeat(3,1fr);gap:20px}}
+
+/* visit */
+.visit-card{position:relative;overflow:hidden;border-radius:28px;border:1px solid rgba(69,240,139,.25);background:radial-gradient(700px 380px at 100% 0%,rgba(69,240,139,.16),transparent 62%),linear-gradient(160deg,#0F2A20,#0B1512);padding:clamp(30px,6vw,64px)}
+.visit-card h2{font-size:clamp(2.2rem,6.4vw,4.2rem);text-transform:uppercase;font-weight:900}
+.visit-card h2 .neon{text-transform:none;display:inline-block;font-size:1.08em;padding:0 .08em .06em 0}
+.visit-card > p{margin-top:18px;color:#CFE0D8;max-width:34em;font-size:1.08rem}
+.visit-rows{display:grid;gap:14px;margin-top:30px}
+.vrow{display:flex;gap:14px;align-items:flex-start}
+.vrow svg{width:22px;height:22px;color:var(--neon);flex:none;margin-top:3px}
+.vrow small{display:block;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.vrow b{font-weight:700;font-size:1.08rem}
+.vrow a{text-decoration-color:rgba(69,240,139,.6);text-underline-offset:4px}
+.visit-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.visit-cta .btn{flex:1 1 100%}
+@media (min-width:620px){.visit-cta .btn{flex:0 0 auto}.visit-rows{grid-template-columns:repeat(2,minmax(0,1fr));max-width:720px}}
+
+/* footer */
+footer{padding:36px 0 110px;color:var(--muted);font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:28px}
+footer a{color:var(--text);text-underline-offset:3px}
+
+/* dialogs */
+dialog{border:0;padding:0;background:transparent;color:inherit;max-width:none;max-height:none}
+dialog::backdrop{background:rgba(3,6,5,.78);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+#sent{width:min(440px,calc(100vw - 32px))}
+#sent .box{background:#F4F8F5;color:#0B1A14;border-radius:24px;padding:30px 26px 26px;box-shadow:0 40px 90px rgba(0,0,0,.6)}
+#sent .tick{width:54px;height:54px;border-radius:50%;background:var(--neon);display:grid;place-items:center;margin-bottom:16px}
+#sent .tick svg{width:28px;height:28px;color:#04150C}
+#sent h3{font-size:1.55rem}
+#sent p{margin-top:10px;color:#35503F;font-size:15.5px}
+#sent .sum{margin-top:14px;background:rgba(11,26,20,.07);border-radius:14px;padding:13px 15px;font-size:15px;font-weight:600;color:#0B1A14}
+#sent .btn{width:100%;margin-top:18px}
+#sent .btn-dark{background:#0B1A14;color:#fff}
+#sent .close-link{display:block;width:100%;margin-top:10px;background:none;border:0;padding:10px;font-weight:700;color:#35503F;cursor:pointer;text-decoration:underline}
+#lightbox{width:100vw;height:100vh;height:100dvh}
+#lightbox .lb{width:100%;height:100%;display:grid;place-items:center;padding:56px 14px 60px;position:relative}
+#lightbox img{max-width:100%;max-height:100%;border-radius:14px;box-shadow:0 30px 80px rgba(0,0,0,.7)}
+#lightbox .x{position:absolute;top:10px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:24px;line-height:1;cursor:pointer}
+#lightbox .lbcap{position:absolute;left:0;right:0;bottom:20px;text-align:center;font-weight:700;font-size:15px;color:#fff}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<script src="/rf-track.js" defer></script>
+<script src="/rf-interest.js" defer></script>
+</head>
+<body>
+
+<div class="ribbon">Free preview built for Diamond Detailn LLC by Revenue Fuel · Not live yet</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Diamond Detailn LLC, back to top">
+      <svg viewBox="0 0 64 64" fill="none" stroke="#45F08B" stroke-linejoin="round" aria-hidden="true"><path d="M19 12h26l11 14-24 27L8 26z" stroke-width="3.6"/><path d="M8 26h48M23 26l9 27 9-27M19 12l4 14 9-14 9 14 4-14" stroke-width="2.2"/></svg>
+      <span>Diamond Detailn</span>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#services">Services</a>
+      <a href="#build">Build a package</a>
+      <a href="#work">Our work</a>
+      <a href="#visit">Find us</a>
+    </nav>
+    <a class="nav-call" href="tel:+16014335713" aria-label="Call Diamond Detailn LLC at (601) 433-5713">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+      <span class="lbl">Call</span><span class="num">(601) 433-5713</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="hero-photo">
+    <picture>
+      <source media="(min-width:900px)" srcset="assets/jaguar-front.jpg">
+      <img src="assets/jaguar-front.jpg" alt="Dark green Jaguar XJS convertible with a deep, glossy finish after a detail by Diamond Detailn LLC" width="1319" height="883" fetchpriority="high">
+    </picture>
+  </div>
+  <div class="hero-copy wrap">
+    <p class="eyebrow">Auto detailing · Ellisville, MS</p>
+    <h1>Shine you can see <span class="neon">yourself in.</span></h1>
+    <p class="lede">Diamond Detailn LLC is a family-run detailing shop offering full details, paint correction, ceramic coatings and custom lighting.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="tel:+16014335713">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+        Call (601) 433-5713
+      </a>
+      <a class="btn btn-ghost" href="#build">Build your package</a>
+    </div>
+    <ul class="hero-facts" aria-label="What we do">
+      <li>Full details</li>
+      <li>Paint correction</li>
+      <li>Ceramic coatings</li>
+      <li>Custom lighting</li>
+    </ul>
+  </div>
+</section>
+
+<div class="now">
+  <div class="wrap">
+    <p><span class="pulse" aria-hidden="true"></span>Now booking ceramic coatings for January</p>
+    <a href="#build">Start your request →</a>
+  </div>
+</div>
+
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">What we do</p>
+      <h2>Four ways we look after your ride.</h2>
+      <p>Daily driver, work truck or weekend classic. Tell us what you drive and what you want done, and we will put together a package that fits.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc wide">
+        <figure><img src="assets/jaguar-rear.jpg" alt="Rear three-quarter view of a dark green Jaguar XJS with a glossy finish" loading="lazy" width="1319" height="883" style="object-position:40% 60%"></figure>
+        <div class="body">
+          <span class="n">01 · BOOKING JANUARY NOW</span>
+          <h3>Ceramic coatings</h3>
+          <p>Protect the investment sitting in your driveway. We have different options and packages, including a 3 year coating, and we coat wheels and windshields too.</p>
+          <ul><li>3 year coating</li><li>Wheels coated</li><li>Windshield coated</li></ul>
+        </div>
+      </article>
+      <article class="svc">
+        <figure><img src="assets/traverse-red-shop.jpg" alt="Red Chevy Traverse shining under the lights in the Diamond Detailn shop bay" loading="lazy" width="563" height="860" style="object-position:50% 52%"></figure>
+        <div class="body">
+          <span class="n">02</span>
+          <h3>Full details</h3>
+          <p>The full treatment for your vehicle, done in our shop in Ellisville. Ask us what is included for yours.</p>
+        </div>
+      </article>
+      <article class="svc">
+        <figure><img src="assets/silverado-black.jpg" alt="Black Chevy Silverado HD with a deep gloss finish" loading="lazy" width="563" height="860" style="object-position:50% 46%"></figure>
+        <div class="body">
+          <span class="n">03</span>
+          <h3>Paint correction</h3>
+          <p>For paint that has lost its depth. Bring it by or call, and we will tell you what your finish needs.</p>
+        </div>
+      </article>
+      <article class="svc">
+        <figure><img src="assets/tahoe-silver-shop.jpg" alt="Silver Chevy Tahoe Z71 in the Diamond Detailn shop" loading="lazy" width="563" height="860" style="object-position:50% 56%"></figure>
+        <div class="body">
+          <span class="n">04</span>
+          <h3>Custom lighting</h3>
+          <p>Want your ride to stand out after dark? We do custom lighting too. Call or stop in and tell us what you have in mind.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec build" id="build">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Build your package</p>
+      <h2>Let's build a package that <span class="neon" style="font-size:1.1em">fits you.</span></h2>
+      <p>Tap what you drive and what you want. Your request fills in as you go.</p>
+    </div>
+    <div class="build-grid">
+      <div class="steps">
+        <div class="step">
+          <h3><b>1</b>What are we working on?</h3>
+          <div class="chips" role="group" aria-label="Vehicle type" data-group="vehicle">
+            <button type="button" class="chip radio" aria-pressed="false" data-v="Car">Car</button>
+            <button type="button" class="chip radio" aria-pressed="false" data-v="Truck">Truck</button>
+            <button type="button" class="chip radio" aria-pressed="false" data-v="SUV">SUV</button>
+            <button type="button" class="chip radio" aria-pressed="false" data-v="Classic">Classic</button>
+            <button type="button" class="chip radio" aria-pressed="false" data-v="Something else">Something else</button>
+          </div>
+        </div>
+        <div class="step">
+          <h3><b>2</b>What do you want done?</h3>
+          <p class="hint">Pick as many as you like.</p>
+          <div class="chips" role="group" aria-label="Services" data-group="services">
+            <button type="button" class="chip" aria-pressed="false" data-v="Full detail">Full detail</button>
+            <button type="button" class="chip" aria-pressed="false" data-v="Paint correction">Paint correction</button>
+            <button type="button" class="chip" aria-pressed="false" data-v="Ceramic coating">Ceramic coating</button>
+            <button type="button" class="chip" aria-pressed="false" data-v="Wheels coated">Wheels coated</button>
+            <button type="button" class="chip" aria-pressed="false" data-v="Windshield coated">Windshield coated</button>
+            <button type="button" class="chip" aria-pressed="false" data-v="Custom lighting">Custom lighting</button>
+          </div>
+        </div>
+        <div class="step">
+          <h3><b>3</b>When works for you?</h3>
+          <div class="chips" role="group" aria-label="Timing" data-group="when">
+            <button type="button" class="chip radio" aria-pressed="false" data-v="January">January</button>
+            <button type="button" class="chip radio" aria-pressed="false" data-v="Later this winter">Later this winter</button>
+            <button type="button" class="chip radio" aria-pressed="false" data-v="Just have questions">Just have questions</button>
+          </div>
+        </div>
+      </div>
+
+      <aside class="ticket" aria-live="polite">
+        <div class="t-top"><strong>Your request</strong><span id="t-count">0 services</span></div>
+        <ul class="t-rows">
+          <li><span>Vehicle</span><b id="t-vehicle" class="empty">Pick one in step 1</b></li>
+          <li><span>Services</span><b id="t-services" class="empty">Pick what you want in step 2</b></li>
+          <li><span>When</span><b id="t-when" class="empty">Pick a time in step 3</b></li>
+        </ul>
+        <p class="price">Pricing depends on the vehicle and the package. Ask about pricing when we talk.</p>
+        <form id="quote" novalidate>
+          <label>Your name<input type="text" name="name" autocomplete="name"></label>
+          <label>Best phone number<input type="tel" name="phone" autocomplete="tel" inputmode="tel"></label>
+          <button class="btn btn-dark" type="submit">Send my request</button>
+        </form>
+        <p class="or">Rather talk? <a href="tel:+16014335713">Call (601) 433-5713</a></p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-label="In their words">
+  <img src="assets/jaguar-hood.jpg" alt="The hood of a green Jaguar XJS polished so deeply it reflects the sky and trees" loading="lazy" width="752" height="860">
+  <div class="wrap">
+    <blockquote>“Let's get you booked to protect those investments. We have different options and packages for everyone!”</blockquote>
+    <cite>Diamond Detailn LLC, on Facebook, December 2026</cite>
+    <a class="btn btn-primary" href="tel:+16014335713">Call to book January</a>
+  </div>
+</section>
+
+<section class="sec" id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Our work</p>
+      <h2>Fresh out of the bay.</h2>
+      <p>Real customer vehicles, photographed by us after the work was done. Tap any photo to see it bigger.</p>
+    </div>
+    <div class="gal" id="gal">
+      <button type="button" data-cap="Jaguar XJS convertible"><img src="assets/jaguar-high.jpg" alt="Dark green Jaguar XJS convertible seen from above, paint reflecting the trees" loading="lazy" width="563" height="860"><span class="cap">Jaguar XJS convertible</span></button>
+      <button type="button" data-cap="Chevy Traverse, in the shop"><img src="assets/traverse-red-shop.jpg" alt="Red Chevy Traverse in the shop bay" loading="lazy" width="563" height="860"><span class="cap">Chevy Traverse, in the shop</span></button>
+      <button type="button" data-cap="Jaguar XJS, front"><img src="assets/jaguar-front.jpg" alt="Front three-quarter view of the green Jaguar XJS" loading="lazy" width="1319" height="883"><span class="cap">Jaguar XJS, front</span></button>
+      <button type="button" data-cap="Silverado HD"><img src="assets/silverado-black.jpg" alt="Black Chevy Silverado HD after a detail" loading="lazy" width="563" height="860"><span class="cap">Silverado HD</span></button>
+      <button type="button" data-cap="Tahoe Z71, in the shop"><img src="assets/tahoe-silver-shop.jpg" alt="Silver Chevy Tahoe Z71 in the shop bay" loading="lazy" width="563" height="860"><span class="cap">Tahoe Z71, in the shop</span></button>
+      <button type="button" data-cap="Jaguar XJS, rear"><img src="assets/jaguar-rear.jpg" alt="Rear three-quarter view of the green Jaguar XJS" loading="lazy" width="1319" height="883"><span class="cap">Jaguar XJS, rear</span></button>
+      <button type="button" data-cap="Silverado High Country"><img src="assets/silverado-grey.jpg" alt="Grey-green Chevy Silverado High Country outside in the sun" loading="lazy" width="565" height="860"><span class="cap">Silverado High Country</span></button>
+      <button type="button" data-cap="That hood, up close"><img src="assets/jaguar-hood.jpg" alt="Jaguar hood reflecting the sky" loading="lazy" width="752" height="860"><span class="cap">That hood, up close</span></button>
+    </div>
+  </div>
+</section>
+
+<section class="sec why">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Why Diamond Detailn</p>
+      <h2>A family shop that people recommend.</h2>
+    </div>
+    <div class="why-grid">
+      <div class="fact">
+        <div class="big">100%</div>
+        <h3>Recommend us on Facebook</h3>
+        <p>Based on 8 reviews on our Facebook Page.</p>
+      </div>
+      <div class="fact">
+        <div class="big">2.7K</div>
+        <h3>Followers on Facebook</h3>
+        <p>Folks who keep up with the rides coming through our shop.</p>
+      </div>
+      <div class="fact">
+        <div class="big">Family</div>
+        <h3>Run, right here in Ellisville</h3>
+        <p>You deal with us directly, at our own shop on Hwy 29 N.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="visit">
+  <div class="wrap">
+    <div class="visit-card">
+      <p class="eyebrow">Find us</p>
+      <h2>Let's get you <span class="neon">booked.</span></h2>
+      <p>Message or call us anytime with any questions you may have. We are booking ceramic coatings for January now.</p>
+      <div class="visit-rows">
+        <div class="vrow">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          <div><small>Call</small><b><a href="tel:+16014335713">(601) 433-5713</a></b></div>
+        </div>
+        <div class="vrow">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+          <div><small>The shop</small><b>1958 Hwy 29 N<br>Ellisville, MS 39443</b></div>
+        </div>
+      </div>
+      <div class="visit-cta">
+        <a class="btn btn-primary" href="tel:+16014335713">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          Call (601) 433-5713
+        </a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=1958+Hwy+29+N+Ellisville+MS+39443" target="_blank" rel="noopener">Get directions</a>
+        <a class="btn btn-ghost" href="#build">Build your package</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Diamond Detailn LLC · Ellisville, MS · <a href="tel:+16014335713">(601) 433-5713</a></span>
+    <a href="https://revenuefuel.ai" target="_blank" rel="noopener">Powered by revenuefuel.ai</a>
+  </div>
+</footer>
+
+<dialog id="sent" aria-labelledby="sent-h">
+  <div class="box">
+    <div class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+    <h3 id="sent-h">This is a preview</h3>
+    <p>Nothing was sent. Once this site is live, your request would go straight to Diamond Detailn LLC:</p>
+    <div class="sum" id="sent-sum"></div>
+    <a class="btn btn-dark" href="tel:+16014335713">Call (601) 433-5713 instead</a>
+    <button type="button" class="close-link" data-close>Close</button>
+  </div>
+</dialog>
+
+<dialog id="lightbox" aria-label="Photo">
+  <div class="lb">
+    <button type="button" class="x" data-close aria-label="Close photo">×</button>
+    <img id="lb-img" src="" alt="">
+    <div class="lbcap" id="lb-cap"></div>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  var state={vehicle:"",services:[],when:""};
+  var order=["Full detail","Paint correction","Ceramic coating","Wheels coated","Windshield coated","Custom lighting"];
+  var el=function(id){return document.getElementById(id)};
+  function set(id,text,empty){var n=el(id);n.textContent=text;n.classList.toggle("empty",!!empty)}
+  function render(){
+    set("t-vehicle",state.vehicle||"Pick one in step 1",!state.vehicle);
+    var s=order.filter(function(x){return state.services.indexOf(x)>-1});
+    set("t-services",s.length?s.join(", "):"Pick what you want in step 2",!s.length);
+    set("t-when",state.when||"Pick a time in step 3",!state.when);
+    el("t-count").textContent=s.length+(s.length===1?" service":" services");
+  }
+  document.querySelectorAll(".chips").forEach(function(group){
+    var key=group.getAttribute("data-group");
+    group.addEventListener("click",function(e){
+      var b=e.target.closest(".chip");if(!b)return;
+      var v=b.getAttribute("data-v");
+      if(key==="services"){
+        var on=b.getAttribute("aria-pressed")!=="true";
+        b.setAttribute("aria-pressed",on?"true":"false");
+        var i=state.services.indexOf(v);
+        if(on&&i<0)state.services.push(v);
+        if(!on&&i>-1)state.services.splice(i,1);
+      }else{
+        var was=b.getAttribute("aria-pressed")==="true";
+        group.querySelectorAll(".chip").forEach(function(c){c.setAttribute("aria-pressed","false")});
+        b.setAttribute("aria-pressed",was?"false":"true");
+        state[key]=was?"":v;
+      }
+      render();
+    });
+  });
+  function summary(){
+    var s=order.filter(function(x){return state.services.indexOf(x)>-1});
+    var parts=[];
+    parts.push(state.vehicle?("Vehicle: "+state.vehicle):"Vehicle: not picked yet");
+    parts.push(s.length?("Services: "+s.join(", ")):"Services: not picked yet");
+    parts.push(state.when?("When: "+state.when):"When: not picked yet");
+    return parts.join(" · ");
+  }
+  var sent=el("sent"),lb=el("lightbox");
+  function open(d){if(d.showModal){d.showModal()}else{d.setAttribute("open","")}}
+  function close(d){if(d.close){d.close()}else{d.removeAttribute("open")}}
+  el("quote").addEventListener("submit",function(e){
+    e.preventDefault();
+    el("sent-sum").textContent=summary();
+    open(sent);
+  });
+  [sent,lb].forEach(function(d){
+    d.addEventListener("click",function(e){
+      if(e.target===d||e.target.closest("[data-close]")||e.target.classList.contains("lb"))close(d);
+    });
+  });
+  el("gal").addEventListener("click",function(e){
+    var b=e.target.closest("button");if(!b)return;
+    var img=b.querySelector("img");
+    el("lb-img").src=img.getAttribute("src");
+    el("lb-img").alt=img.getAttribute("alt");
+    el("lb-cap").textContent=b.getAttribute("data-cap");
+    open(lb);
+  });
+  render();
+})();
+</script>
+</body>
+</html>

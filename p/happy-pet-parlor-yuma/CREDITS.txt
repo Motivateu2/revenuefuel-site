@@ -1,0 +1,14 @@
+All photos are The Happy Pet Parlor's own, saved from their Facebook Page
+(https://www.facebook.com/profile.php?id=61560282301773) on 2026-12-29. No stock images are used.
+
+assets/red-doodle.jpg            their photo (hero + gallery), unedited
+assets/team.jpg                  their photo of four of their groomers with three small dogs, unedited (kept as the original)
+assets/team-wide.jpg             same team photo, cropped (used on the page)
+assets/roadside-sign.jpg         their roadside sign, cropped to remove a neighbouring sign at the left edge
+assets/apricot-poodle.jpg        their photo, unedited
+assets/black-poodle.jpg          their photo, cropped to remove the printed word "After"
+assets/mini-doodle-after.jpg     their photo, unedited (the word "After" is printed on it by them)
+assets/cream-doodle-bandana.jpg  their photo, unedited
+assets/og.jpg                    share image, 1200x630, built from red-doodle.jpg with their name and phone set on it
+Paw mark in the header: drawn inline (SVG) after the black paw print with "HP" on their sign.
+Fonts: Bricolage Grotesque, DM Sans (Google Fonts).

@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Happy Pet Parlor · Pet grooming · Yuma, AZ</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="The Happy Pet Parlor in Yuma, AZ offers pet grooming of all kinds, with walk-in nail trims for $10.">
+<meta property="og:title" content="The Happy Pet Parlor · Pet grooming · Yuma, AZ">
+<meta property="og:description" content="The Happy Pet Parlor in Yuma, AZ offers pet grooming of all kinds, with walk-in nail trims for $10.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/happy-pet-parlor-yuma/">
+<meta property="og:image" content="https://revenuefuel.ai/p/happy-pet-parlor-yuma/assets/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --plum:#2a1140; --purple:#5b2a86; --violet:#7d46b5; --lilac:#eadcf7; --mist:#f7f1fc;
+  --sand:#f6ede1; --gold:#f4b03c; --ink:#1d1424; --muted:#62566e; --white:#fff;
+  --r:22px; --shadow:0 18px 44px -18px rgba(42,17,64,.45);
+  --head:"Bricolage Grotesque",system-ui,sans-serif; --body:"DM Sans",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--sand);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+h1,h2,h3{font-family:var(--head);font-weight:800;line-height:1.02;letter-spacing:-.02em;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+.ribbon{background:var(--ink);color:#e9dff2;font-size:12.5px;text-align:center;padding:8px 14px;letter-spacing:.01em}
+.eyebrow{font-family:var(--body);font-weight:700;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--violet)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--head);font-weight:700;font-size:18px;text-decoration:none;border:0;cursor:pointer;border-radius:999px;padding:16px 26px;min-height:56px;transition:transform .15s ease, box-shadow .15s ease}
+.btn:active{transform:scale(.98)}
+.btn-gold{background:var(--gold);color:var(--plum);box-shadow:0 12px 26px -12px rgba(244,176,60,.9)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1.5px solid rgba(255,255,255,.55);backdrop-filter:blur(6px)}
+.btn-plum{background:var(--purple);color:#fff;box-shadow:0 14px 28px -14px rgba(91,42,134,.9)}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* header */
+.top{position:absolute;left:0;right:0;z-index:5}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:16px;padding-bottom:10px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-family:var(--head);font-weight:800;font-size:18px;letter-spacing:-.01em;text-shadow:0 1px 12px rgba(0,0,0,.45)}
+.brand .paw{width:42px;height:42px;background:#fff;border-radius:50%;display:grid;place-items:center;box-shadow:0 6px 16px rgba(0,0,0,.25)}
+.brand .paw svg{width:28px;height:28px}
+.topcall{color:#fff;font-weight:700;text-decoration:none;font-size:15px;background:rgba(29,20,36,.55);padding:9px 14px;border-radius:999px;backdrop-filter:blur(6px);white-space:nowrap}
+
+/* hero */
+.hero{position:relative;background:var(--plum);color:#fff;overflow:hidden}
+.hero-photo{position:relative;height:540px}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:62% 22%}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(42,17,64,.55) 0%,rgba(42,17,64,0) 22%,rgba(42,17,64,0) 52%,rgba(42,17,64,.96) 100%)}
+.hero-copy{position:relative;margin-top:-150px;padding:0 22px 40px;z-index:2}
+.hero .eyebrow{color:var(--gold)}
+.hero h1{font-size:clamp(46px,13vw,92px);margin:12px 0 16px;line-height:.94}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p.lede{font-size:18.5px;color:#eadff5;max-width:30em}
+.hero-actions{display:flex;flex-direction:column;gap:12px;margin-top:24px}
+.tag{position:absolute;z-index:3;top:120px;right:16px;width:112px;height:112px;border-radius:50%;background:var(--gold);color:var(--plum);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transform:rotate(9deg);box-shadow:0 14px 30px -10px rgba(0,0,0,.55);font-family:var(--head);line-height:1}
+.tag b{font-size:40px;font-weight:800;letter-spacing:-.03em}
+.tag span{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin-top:3px}
+.tag::before{content:"";position:absolute;inset:6px;border:1.5px dashed rgba(42,17,64,.45);border-radius:50%}
+
+/* badges band */
+.band{background:var(--purple);color:#fff}
+.band ul{list-style:none;margin:0;padding:18px 22px;display:grid;grid-template-columns:1fr 1fr;gap:12px 14px;max-width:1160px;margin:0 auto}
+.band li{display:flex;align-items:center;gap:9px;font-weight:700;font-size:14.5px;line-height:1.25}
+.band li svg{width:18px;height:18px;flex:none;color:var(--gold)}
+
+section{padding:68px 0}
+.sec-head{max-width:640px;margin-bottom:30px}
+.sec-head h2{font-size:clamp(34px,8.6vw,58px);margin:10px 0 12px;color:var(--plum)}
+.sec-head p{color:var(--muted);font-size:18px}
+
+/* services */
+.cards{display:grid;gap:14px}
+.card{background:#fff;border-radius:var(--r);padding:24px 22px;box-shadow:0 1px 0 rgba(42,17,64,.06), 0 14px 30px -24px rgba(42,17,64,.5);position:relative;overflow:hidden}
+.card h3{font-size:25px;color:var(--plum);margin-bottom:8px}
+.card p{color:var(--muted);font-size:16px}
+.card .price{display:inline-block;margin-top:14px;font-weight:700;font-size:13.5px;letter-spacing:.03em;background:var(--mist);color:var(--purple);padding:6px 12px;border-radius:999px}
+.card.feature{background:var(--plum);color:#fff}
+.card.feature h3{color:#fff}
+.card.feature p{color:#dccdea}
+.card.feature .price{background:var(--gold);color:var(--plum);font-size:15px;align-self:flex-start}
+.card .ico{width:46px;height:46px;border-radius:14px;background:var(--mist);display:grid;place-items:center;margin-bottom:16px;color:var(--purple)}
+.card.feature .ico{background:rgba(255,255,255,.12);color:var(--gold)}
+.card .ico svg{width:24px;height:24px}
+
+/* walk-in */
+.walk{background:var(--plum);color:#fff;position:relative;overflow:hidden}
+.walk::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(125,70,181,.55),rgba(125,70,181,0) 68%);right:-180px;top:-160px}
+.walk .wrap{position:relative;display:grid;gap:34px}
+.walk .eyebrow{color:var(--gold)}
+.walk h2{font-size:clamp(34px,8.6vw,56px);margin:10px 0 14px}
+.walk p{color:#dccdea;font-size:18px}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:26px 0 14px}
+.day{border-radius:14px;padding:12px 0 10px;text-align:center;background:rgba(255,255,255,.07);border:1.5px solid transparent;font-family:var(--head);font-weight:700;font-size:14px;color:#a998bb}
+.day i{display:block;width:8px;height:8px;border-radius:50%;margin:8px auto 0;background:rgba(255,255,255,.16)}
+.day.on{background:rgba(255,255,255,.14);color:#fff}
+.day.on i{background:var(--gold)}
+.day.today{border-color:var(--gold);box-shadow:0 0 0 4px rgba(244,176,60,.18)}
+.today-line{font-weight:700;color:#fff !important;font-size:17px !important;min-height:1.5em}
+.src{font-size:13.5px !important;color:#a998bb !important;margin-top:10px}
+.signshot{border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff;transform:rotate(-1.6deg);max-width:420px;justify-self:center;width:100%}
+.signshot img{width:100%;aspect-ratio:4/4.4;object-fit:cover;object-position:50% 46%}
+
+/* team */
+.team .wrap{display:grid;gap:28px}
+.teamshot{position:relative;border-radius:28px;overflow:hidden;box-shadow:var(--shadow)}
+.teamshot img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:72% 30%}
+.teamshot figcaption{position:absolute;left:12px;bottom:12px;right:12px;background:rgba(255,255,255,.94);border-radius:16px;padding:11px 15px;font-size:14.5px;font-weight:500;color:var(--plum)}
+figure{margin:0}
+blockquote{margin:0 0 18px;font-family:var(--head);font-weight:700;font-size:clamp(25px,6.4vw,36px);line-height:1.12;color:var(--plum);letter-spacing:-.015em;text-wrap:balance}
+blockquote span{display:block;font-family:var(--body);font-weight:500;font-size:14px;letter-spacing:0;color:var(--muted);margin-top:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chips span{background:#fff;border:1.5px solid var(--lilac);color:var(--purple);font-weight:700;font-size:14px;padding:8px 14px;border-radius:999px}
+
+/* gallery */
+.gallery{background:#fff}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.grid figure{border-radius:18px;overflow:hidden;position:relative;background:var(--lilac)}
+.grid img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4}
+.grid .wide{grid-column:1/-1}
+.grid .wide img{aspect-ratio:4/3.4;object-position:50% 30%}
+
+/* builder */
+.plan{background:linear-gradient(180deg,var(--mist),var(--sand))}
+.builder{display:grid;gap:22px}
+.panel{background:#fff;border-radius:26px;padding:24px 20px;box-shadow:0 20px 46px -30px rgba(42,17,64,.55)}
+.step{font-family:var(--head);font-weight:700;font-size:19px;color:var(--plum);margin:0 0 12px;display:flex;align-items:center;gap:10px}
+.step b{width:28px;height:28px;border-radius:50%;background:var(--purple);color:#fff;display:grid;place-items:center;font-size:14px;flex:none}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:24px}
+.opt{font-family:var(--body);font-weight:700;font-size:15.5px;text-align:left;border:1.5px solid var(--lilac);background:#fff;color:var(--ink);padding:13px 13px;border-radius:15px;cursor:pointer;min-height:58px;line-height:1.2;transition:all .15s}
+.opt small{display:block;font-weight:500;color:var(--muted);font-size:12.5px;margin-top:3px}
+.opt[aria-pressed="true"]{background:var(--purple);border-color:var(--purple);color:#fff;box-shadow:0 10px 20px -12px rgba(91,42,134,.9)}
+.opt[aria-pressed="true"] small{color:#e2d2f1}
+.opts.one{grid-template-columns:1fr}
+.field{width:100%;font:500 17px var(--body);padding:15px 16px;border-radius:15px;border:1.5px solid var(--lilac);background:var(--mist);color:var(--ink);margin-bottom:24px}
+.field:focus,.opt:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.ticket{background:var(--plum);color:#fff;border-radius:26px;padding:26px 22px 24px;position:relative;box-shadow:var(--shadow)}
+.ticket::before{content:"";position:absolute;top:16px;right:20px;width:18px;height:18px;border-radius:50%;background:var(--sand);box-shadow:inset 0 2px 4px rgba(0,0,0,.35)}
+.ticket .eyebrow{color:var(--gold)}
+.ticket h3{font-size:34px;margin:8px 0 16px;word-break:break-word;padding-right:30px}
+.rows{border-top:1px dashed rgba(255,255,255,.28)}
+.row{display:flex;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px dashed rgba(255,255,255,.28);font-size:16px}
+.row span:first-child{font-weight:700}
+.row span:last-child{color:var(--gold);font-weight:700;text-align:right;white-space:nowrap}
+.empty{color:#bfaed0;padding:14px 0;border-bottom:1px dashed rgba(255,255,255,.28);font-size:15.5px}
+.how{margin:14px 0 20px;color:#dccdea;font-size:15.5px}
+.ticket .btn{width:100%}
+.ticket .btn + .btn{margin-top:10px}
+
+/* visit */
+.visit .wrap{display:grid;gap:22px}
+.vcard{background:#fff;border-radius:26px;padding:28px 24px;box-shadow:0 20px 46px -30px rgba(42,17,64,.55)}
+.vcard h2{font-size:clamp(32px,8vw,48px);color:var(--plum);margin:8px 0 18px}
+.vlist{list-style:none;margin:0 0 22px;padding:0}
+.vlist li{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid #f0e8f6;align-items:flex-start}
+.vlist li:last-child{border-bottom:0}
+.vlist svg{width:22px;height:22px;color:var(--purple);flex:none;margin-top:3px}
+.vlist b{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.vlist a{color:var(--purple);font-weight:700}
+.vlist .big{font-family:var(--head);font-weight:800;font-size:27px;color:var(--plum);text-decoration:none;letter-spacing:-.01em}
+.vphoto{border-radius:26px;overflow:hidden;box-shadow:var(--shadow)}
+.vphoto img{width:100%;height:100%;min-height:320px;aspect-ratio:1/1;object-fit:cover;object-position:50% 25%}
+
+footer{background:var(--ink);color:#b9aec6;padding:38px 0 96px;font-size:14.5px}
+footer .wrap{display:grid;gap:14px}
+footer .fname{font-family:var(--head);font-weight:800;color:#fff;font-size:22px}
+footer a{color:#e9dff2}
+
+/* dialog */
+dialog{border:0;border-radius:24px;padding:28px 24px;max-width:min(92vw,400px);box-shadow:0 30px 80px rgba(0,0,0,.45);color:var(--ink)}
+dialog::backdrop{background:rgba(29,20,36,.6);backdrop-filter:blur(3px)}
+dialog h3{font-size:26px;color:var(--plum);margin-bottom:10px}
+dialog p{color:var(--muted);margin-bottom:18px;font-size:16px}
+dialog .btn{width:100%}
+dialog .btn + .btn{margin-top:10px;background:var(--mist);color:var(--purple);box-shadow:none}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease, transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+@media (min-width:860px){
+  body{font-size:18px}
+  .wrap{padding:0 40px}
+  .hero{display:grid;grid-template-columns:1.02fr 1fr;min-height:700px}
+  .hero-photo{order:2;height:auto;min-height:700px}
+  .hero-photo img{position:absolute;inset:0;object-position:50% 20%}
+  .hero-photo::after{background:linear-gradient(90deg,rgba(42,17,64,1) 0%,rgba(42,17,64,0) 26%),linear-gradient(180deg,rgba(42,17,64,.45) 0%,rgba(42,17,64,0) 20%)}
+  .hero-copy{margin:0;padding:130px 30px 70px max(40px,calc((100vw - 1160px)/2 + 40px));align-self:center}
+  .hero h1{font-size:clamp(64px,6.6vw,98px)}
+  .hero p.lede{font-size:21px}
+  .hero-actions{flex-direction:row}
+  .tag{top:auto;bottom:54px;right:54px;width:150px;height:150px}
+  .tag b{font-size:54px}.tag span{font-size:14px}
+  .band ul{grid-template-columns:repeat(4,auto);justify-content:space-between;padding:20px 40px}
+  .band li{font-size:16px}
+  section{padding:104px 0}
+  .cards{grid-template-columns:1.25fr 1fr 1fr;gap:18px}
+  .card.feature{grid-row:span 2;display:flex;flex-direction:column;justify-content:flex-end;padding:34px 30px}
+  .card.feature h3{font-size:40px}
+  .walk .wrap{grid-template-columns:1.2fr .8fr;align-items:center;gap:70px}
+  .team .wrap{grid-template-columns:1fr 1fr;align-items:center;gap:64px}
+  .grid{grid-template-columns:repeat(4,1fr);gap:14px}
+  .grid .wide{grid-column:span 2;grid-row:span 2}
+  .grid .wide img{aspect-ratio:auto;height:100%}
+  .builder{grid-template-columns:1.15fr .85fr;align-items:start;gap:28px}
+  .panel{padding:34px 32px}
+  .ticket{position:sticky;top:24px;padding:32px 30px}
+  .visit .wrap{grid-template-columns:1fr 1fr;align-items:stretch}
+  .vcard{padding:40px 38px}
+  footer{padding-bottom:44px}
+  footer .wrap{grid-template-columns:1fr auto;align-items:end}
+}
+</style>
+<script src="/rf-track.js" defer></script>
+<script src="/rf-interest.js" defer></script>
+</head>
+<body>
+<div class="ribbon">Free preview built for The Happy Pet Parlor by Revenue Fuel · Not live yet</div>
+
+<header class="hero" id="top">
+  <div class="top"><div class="wrap">
+    <a class="brand" href="#top" aria-label="The Happy Pet Parlor">
+      <span class="paw"><svg viewBox="0 0 48 48" aria-hidden="true"><g fill="#111"><ellipse cx="10" cy="19" rx="5" ry="6.6" transform="rotate(-18 10 19)"/><ellipse cx="19.5" cy="10.5" rx="5" ry="6.8" transform="rotate(-6 19.5 10.5)"/><ellipse cx="30" cy="10.8" rx="5" ry="6.8" transform="rotate(8 30 10.8)"/><ellipse cx="39" cy="20" rx="5" ry="6.6" transform="rotate(20 39 20)"/><path d="M24.5 21c7.5 0 14 8 14 14.800 0 5.200-4.300 7.200-8.200 6.200-2.200-.6-3.800-1.300-5.800-1.300s-3.600.7-5.800 1.300c-3.900 1-8.200-1-8.200-6.200C10.500 29 17 21 24.500 21z"/></g><text x="24.500" y="37.500" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="11" fill="#fff">HP</text></svg></span>
+      <span>The Happy Pet Parlor</span>
+    </a>
+    <a class="topcall" href="tel:+19283661060">Call</a>
+  </div></div>
+
+  <div class="hero-photo">
+    <img src="assets/red-doodle.jpg" alt="A freshly groomed red dog smiling on the floor of The Happy Pet Parlor">
+    <div class="tag" aria-label="Ten dollar walk-in nail trims"><b>$10</b><span>nail trim</span></div>
+  </div>
+  <div class="hero-copy">
+    <p class="eyebrow">Pet grooming · Yuma, AZ</p>
+    <h1>We treat your pet like <em>family.</em></h1>
+    <p class="lede">Pet grooming of all kinds on Desert Air Blvd. Walk in for a $10 nail trim, or call and book a spa day for your pup.</p>
+    <div class="hero-actions">
+      <a class="btn btn-gold" href="tel:+19283661060"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.600 10.800a15.100 15.100 0 0 0 6.600 6.600l2.200-2.200a1 1 0 0 1 1-.25c1.100.37 2.300.57 3.600.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.600 21 3 13.400 3 4a1 1 0 0 1 1-1h3.500a1 1 0 0 1 1 1c0 1.300.2 2.500.57 3.600a1 1 0 0 1-.25 1l-2.200 2.200z"/></svg>Call (928) 366-1060</a>
+      <a class="btn btn-ghost" href="#plan">Plan a visit</a>
+    </div>
+  </div>
+</header>
+
+<div class="band"><ul>
+  <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-8-5.300-8-11.200A4.800 4.800 0 0 1 12 6.700a4.800 4.800 0 0 1 8 3.100C20 15.700 12 21 12 21z"/></svg>Family-owned</li>
+  <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-8-5.300-8-11.200A4.800 4.800 0 0 1 12 6.700a4.800 4.800 0 0 1 8 3.100C20 15.700 12 21 12 21z"/></svg>Women-owned</li>
+  <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-8-5.300-8-11.200A4.800 4.800 0 0 1 12 6.700a4.800 4.800 0 0 1 8 3.100C20 15.700 12 21 12 21z"/></svg>Latin-owned</li>
+  <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.500l2.900 6.100 6.600.8-4.900 4.600 1.300 6.600L12 17.300 6.100 20.600l1.300-6.600L2.500 9.400l6.600-.8z"/></svg>100% recommend on Facebook (14 reviews)</li>
+</ul></div>
+
+<main>
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">What we do</p>
+      <h2>Grooming of all kinds, start to fluff.</h2>
+      <p>Quick walk-in nail trim or the whole spa day: tell us what your pet needs and we will take it from there.</p>
+    </div>
+    <div class="cards">
+      <article class="card feature reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.600 7.500 20 18M8.600 16.500 20 6"/></svg></div>
+        <h3>Walk-in nail trims</h3>
+        <p>No appointment needed. Come by on a walk-in morning and we will have those nails done.</p>
+        <span class="price">Just $10</span>
+      </article>
+      <article class="card reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3 3.500 5 6.200 5 9a5 5 0 0 1-10 0c0-2.800 2-5.500 5-9z"/><path d="M5 21h14"/></svg></div>
+        <h3>Grooming</h3>
+        <p>Pet grooming of all kinds, by appointment or as a walk-in grooming appointment.</p>
+        <span class="price">Ask about pricing</span>
+      </article>
+      <article class="card reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.500 2.500M15.500 15.500 18 18M18 6l-2.500 2.500M8.500 15.500 6 18"/></svg></div>
+        <h3>Spa day</h3>
+        <p>A full freshen up for your beloved pup. Call ahead to make an appointment.</p>
+        <span class="price">Ask about pricing</span>
+      </article>
+      <article class="card reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18c1.400 0 2-1 2-2 0-1.600 1-2.500 2.500-2.500H18a3 3 0 0 0 3-3C21 7.500 17 3 12 3z"/><circle cx="7.500" cy="11.500" r="1"/><circle cx="10.500" cy="7.500" r="1"/><circle cx="15" cy="8" r="1"/></svg></div>
+        <h3>Creative color</h3>
+        <p>Feeling bold? Ask us about a splash of creative color for your pup.</p>
+        <span class="price">Ask about pricing</span>
+      </article>
+      <article class="card reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.600 10.800a15.100 15.100 0 0 0 6.600 6.600l2.200-2.200a1 1 0 0 1 1-.25c1.100.37 2.300.57 3.600.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.600 21 3 13.400 3 4a1 1 0 0 1 1-1h3.500a1 1 0 0 1 1 1c0 1.300.2 2.500.57 3.600a1 1 0 0 1-.25 1z"/></svg></div>
+        <h3>Not sure what they need?</h3>
+        <p>Call us and tell us about your pet. We will point you to the right visit.</p>
+        <a class="price" href="tel:+19283661060" style="text-decoration:none">(928) 366-1060</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="walk" id="walkins">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">Walk-ins welcome</p>
+      <h2>No appointment? Come on in.</h2>
+      <p>Walk-ins 8 to 11 AM, Tuesday through Saturday. Nail trims are $10.</p>
+      <div class="days" id="days" aria-label="Walk-in days">
+        <div class="day" data-d="0">Sun<i></i></div>
+        <div class="day" data-d="1">Mon<i></i></div>
+        <div class="day on" data-d="2">Tue<i></i></div>
+        <div class="day on" data-d="3">Wed<i></i></div>
+        <div class="day on" data-d="4">Thu<i></i></div>
+        <div class="day on" data-d="5">Fri<i></i></div>
+        <div class="day on" data-d="6">Sat<i></i></div>
+      </div>
+      <p class="today-line" id="todayLine">Walk-in mornings: Tuesday through Saturday.</p>
+      <p class="src">Walk-in times are from the shop's November Facebook post. For anything else, call (928) 366-1060 to make an appointment.</p>
+    </div>
+    <figure class="signshot reveal">
+      <img src="assets/roadside-sign.jpg" alt="The Happy Pet Parlor roadside sign: $10 nail trim, walk-ins welcome">
+    </figure>
+  </div>
+</section>
+
+<section class="team" id="team">
+  <div class="wrap">
+    <figure class="teamshot reveal">
+      <img src="assets/team-wide.jpg" alt="Four groomers from The Happy Pet Parlor sitting on the shop floor with three small dogs">
+      <figcaption>Four of our groomers on the shop floor, with three small friends.</figcaption>
+    </figure>
+    <div class="reveal">
+      <p class="eyebrow">The people behind the fluff</p>
+      <blockquote>"The Happy Pet Parlor where we treat your pet like family!"<span>From our Facebook Page</span></blockquote>
+      <p style="color:var(--muted)">We are a family-owned grooming shop in Yuma, AZ. When you drop your pet off, these are the hands they are in: on the floor, at eye level, with a lap ready.</p>
+      <div class="chips"><span>#familyownedbusiness</span><span>#yumadoggroomer</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Fresh off the table</p>
+      <h2>Real pups, groomed right here.</h2>
+      <p>Every photo was taken in our shop. No stock dogs, just happy faces.</p>
+    </div>
+    <div class="grid">
+      <figure class="wide reveal"><img src="assets/apricot-poodle.jpg" alt="A fluffy groomed dog sitting on the grooming table with its tongue out"></figure>
+      <figure class="reveal"><img src="assets/mini-doodle-after.jpg" alt="A small cream dog after grooming, wearing a purple bandana" style="object-position:50% 20%"></figure>
+      <figure class="reveal"><img src="assets/black-poodle.jpg" alt="A black dog after grooming, wearing a pumpkin bandana" style="object-position:50% 10%"></figure>
+      <figure class="reveal"><img src="assets/cream-doodle-bandana.jpg" alt="A cream dog on the grooming table in a purple bandana" style="object-position:60% 15%"></figure>
+      <figure class="reveal"><img src="assets/red-doodle.jpg" alt="A red dog relaxing after a groom" style="object-position:70% 20%"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="plan" id="plan">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Plan a visit</p>
+      <h2>Build your pet's visit in three taps.</h2>
+      <p>Pick what they need and we will put it on a visit card you can send over or read out when you call.</p>
+    </div>
+    <div class="builder">
+      <div class="panel reveal">
+        <p class="step"><b>1</b>What does your pet need?</p>
+        <div class="opts" id="svc">
+          <button type="button" class="opt" aria-pressed="false" data-name="Nail trim" data-price="$10">Nail trim<small>$10, walk in</small></button>
+          <button type="button" class="opt" aria-pressed="false" data-name="Grooming" data-price="Ask us">Grooming<small>Ask about pricing</small></button>
+          <button type="button" class="opt" aria-pressed="false" data-name="Spa day" data-price="Ask us">Spa day<small>Ask about pricing</small></button>
+          <button type="button" class="opt" aria-pressed="false" data-name="Creative color" data-price="Ask us">Creative color<small>Ask about pricing</small></button>
+        </div>
+        <p class="step"><b>2</b>What is your pet's name?</p>
+        <input class="field" id="pet" type="text" maxlength="24" autocomplete="off" aria-label="Your pet's name" placeholder="Type their name">
+        <p class="step"><b>3</b>How would you like to come in?</p>
+        <div class="opts one" id="how" style="margin-bottom:0">
+          <button type="button" class="opt" aria-pressed="true" data-how="Walking in: 8 to 11 AM, Tuesday through Saturday.">Walk in<small>8 to 11 AM, Tuesday through Saturday</small></button>
+          <button type="button" class="opt" aria-pressed="false" data-how="Booking an appointment by phone.">Make an appointment<small>Call (928) 366-1060</small></button>
+        </div>
+      </div>
+      <aside class="ticket reveal" aria-live="polite">
+        <p class="eyebrow">Visit card</p>
+        <h3 id="tName">Your pet</h3>
+        <div class="rows" id="tRows"><p class="empty">Tap what your pet needs and it will show up here.</p></div>
+        <p class="how" id="tHow">Walking in: 8 to 11 AM, Tuesday through Saturday.</p>
+        <button type="button" class="btn btn-gold" id="sendBtn">Send this request</button>
+        <a class="btn btn-ghost" href="tel:+19283661060">Call (928) 366-1060</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="vcard reveal">
+      <p class="eyebrow">Find us</p>
+      <h2>Come see us in Yuma.</h2>
+      <ul class="vlist">
+        <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.600 10.800a15.100 15.100 0 0 0 6.600 6.600l2.200-2.200a1 1 0 0 1 1-.25c1.100.37 2.300.57 3.600.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.600 21 3 13.400 3 4a1 1 0 0 1 1-1h3.500a1 1 0 0 1 1 1c0 1.300.2 2.500.57 3.600a1 1 0 0 1-.25 1l-2.200 2.200z"/></svg><div><b>Call for an appointment</b><a class="big" href="tel:+19283661060">(928) 366-1060</a></div></li>
+        <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.200 7 13 7 13s7-7.800 7-13a7 7 0 0 0-7-7zm0 9.500A2.500 2.500 0 1 1 12 6.500a2.500 2.500 0 0 1 0 5z"/></svg><div><b>Address</b>11127 S Desert Air Blvd<br>Yuma, AZ 85365<br><a href="https://www.google.com/maps/search/?api=1&query=11127+S+Desert+Air+Blvd+Yuma+AZ+85365" target="_blank" rel="noopener">Open in Maps</a></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Walk-ins</b>8 to 11 AM, Tuesday through Saturday<br><span style="color:var(--muted);font-size:14.5px">Look for the sign with the paw print.</span></div></li>
+      </ul>
+      <a class="btn btn-plum" href="tel:+19283661060" style="width:100%">Call (928) 366-1060</a>
+    </div>
+    <figure class="vphoto reveal"><img src="assets/cream-doodle-bandana.jpg" alt="A happy cream dog on the grooming table at The Happy Pet Parlor"></figure>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="fname">The Happy Pet Parlor</div>
+      <div>Pet grooming · Yuma, AZ · <a href="tel:+19283661060">(928) 366-1060</a></div>
+    </div>
+    <div><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></div>
+  </div>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dlgT">
+  <h3 id="dlgT">This is a preview</h3>
+  <p id="dlgP">This site is not live yet, so nothing was sent. To set up a real visit today, call The Happy Pet Parlor.</p>
+  <a class="btn btn-gold" href="tel:+19283661060">Call (928) 366-1060</a>
+  <button type="button" class="btn" id="dlgX">Close</button>
+</dialog>
+
+<script>
+(function(){
+  // walk-in days: highlight today in Yuma time
+  try{
+    var wd=new Intl.DateTimeFormat('en-US',{timeZone:'America/Phoenix',weekday:'long'}).format(new Date());
+    var names=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+    var i=names.indexOf(wd);
+    if(i>-1){
+      var el=document.querySelector('.day[data-d="'+i+'"]'); if(el) el.classList.add('today');
+      /* no live 'today' claim: holidays and changed hours would make it wrong */
+    }
+  }catch(e){}
+
+  // visit builder
+  var svc=document.getElementById('svc'), how=document.getElementById('how'), pet=document.getElementById('pet');
+  var tName=document.getElementById('tName'), tRows=document.getElementById('tRows'), tHow=document.getElementById('tHow');
+  function render(){
+    var name=pet.value.trim();
+    tName.textContent=name?name+"'s visit":'Your pet';
+    var picked=[].slice.call(svc.querySelectorAll('[aria-pressed="true"]'));
+    tRows.innerHTML='';
+    if(!picked.length){var p=document.createElement('p');p.className='empty';p.textContent='Tap what your pet needs and it will show up here.';tRows.appendChild(p);}
+    picked.forEach(function(b){
+      var r=document.createElement('div');r.className='row';
+      var a=document.createElement('span');a.textContent=b.dataset.name;
+      var c=document.createElement('span');c.textContent=b.dataset.price;
+      r.appendChild(a);r.appendChild(c);tRows.appendChild(r);
+    });
+    var h=how.querySelector('[aria-pressed="true"]');
+    tHow.textContent=h?h.dataset.how:'';
+  }
+  svc.addEventListener('click',function(e){var b=e.target.closest('.opt');if(!b)return;b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');render();});
+  how.addEventListener('click',function(e){var b=e.target.closest('.opt');if(!b)return;[].forEach.call(how.querySelectorAll('.opt'),function(o){o.setAttribute('aria-pressed',o===b?'true':'false');});render();});
+  pet.addEventListener('input',render);
+
+  var dlg=document.getElementById('dlg');
+  document.getElementById('sendBtn').addEventListener('click',function(){
+    if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','');
+  });
+  document.getElementById('dlgX').addEventListener('click',function(){dlg.close();});
+  dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close();});
+
+  // reveal
+  var els=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion:reduce)').matches){
+    var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(e){io.observe(e);});
+    setTimeout(function(){els.forEach(function(e){e.classList.add('in');});},2500);
+  }else{els.forEach(function(e){e.classList.add('in');});}
+})();
+</script>
+</body>
+</html>

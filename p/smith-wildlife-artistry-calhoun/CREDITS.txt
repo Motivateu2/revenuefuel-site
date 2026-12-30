@@ -1,0 +1,11 @@
+All photos are the studio's own, from smithtaxidermy.net. Cropped and resized only; no retouching. No stock images.
+
+turkey.jpg     http://smithtaxidermy.net/turkeyflying9.jpg
+mallards.jpg   http://smithtaxidermy.net/DrakeMallardsMixed.jpg
+bass.jpg       http://smithtaxidermy.net/LargeMouthBass1.jpg
+whitetail.jpg  http://smithtaxidermy.net/WhitetailDeerPedestal.jpg
+elk.jpg        http://smithtaxidermy.net/_100_2664-1Front.jpg
+rose.jpg       http://smithtaxidermy.net/images/_103_3037-11-1.jpg
+og.jpg         made from turkey.jpg
+
+Drawings: drawn in code for this page. Font: Alegreya Sans (Google Fonts, OFL).

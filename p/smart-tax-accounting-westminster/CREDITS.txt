@@ -1,0 +1,5 @@
+assets/storefront.jpg  the firm's own photo, https://www.ocsmartservices.com/Office_photo_small.jpg (470x470, shown at 424 px or less). Its street number and a neighbour's unit number are painted out.
+assets/logo.png  the firm's own logo, https://www.ocsmartservices.com/images/logo.png
+assets/og.jpg  made from the storefront photo and the page's own drawn sign
+Sign, adding machine, door and windows are drawn in CSS. No stock pictures.
+Fonts: Alegreya SC and Alegreya Sans (Google Fonts, open licence)

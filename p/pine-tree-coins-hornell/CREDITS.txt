@@ -1,0 +1,13 @@
+All photos are Pine Tree Coins' own, from https://www.pinetreecoins.net/ . No stock.
+shop.jpg      wp-content/uploads/2010/06/Car-Photos-135.jpg (contact page)
+case.jpg      wp-content/uploads/2010/06/Car-Photos-148.jpg (home page), cropped to leave out the price guides
+indian.jpg    certified-coins gallery, car-photos-265.jpg (1890)
+lincoln.jpg   certified-coins gallery, car-photos-259.jpg (1909)
+mercury.jpg   certified-coins gallery, car-photos-270.jpg (1916)
+standing.jpg  certified-coins gallery, car-photos-276.jpg (1916)
+walking.jpg   certified-coins gallery, car-photos-272.jpg (1945)
+morgan.jpg    certified-coins gallery, car-photos-279.jpg (1889)
+Coin photos are cropped to the coin; colors not changed.
+og.jpg        made from shop.jpg
+Pine tree shilling and the simplified coin backs: drawn for this page.
+Fonts: Alegreya, Alegreya Sans, IM Fell English SC (Google Fonts).

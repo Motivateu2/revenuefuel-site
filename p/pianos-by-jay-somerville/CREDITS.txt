@@ -1,0 +1,8 @@
+All photos are from the business's own site, bostonpianotuners.com. Cropped, resized and recompressed only. No stock photos.
+assets/new-hammers.jpg    http://bostonpianotuners.com/wp-content/uploads/2023/12/IMG_8299.jpg (post "Hanging new hammers on a long over due piano")
+assets/upright-action.jpg http://bostonpianotuners.com/wp-content/uploads/2023/06/IMG_7487.jpg (post "Breathing new life in this old upright piano")
+assets/wurlitzer.jpg      http://bostonpianotuners.com/wp-content/uploads/2023/06/IMG_7474.jpg (post "New life in old Wurli")
+assets/tuning-pins.jpg    http://bostonpianotuners.com/wp-content/uploads/2024/02/IMG_8494-1.jpg (post "This poor piano")
+assets/og.jpg             made from new-hammers.jpg plus text
+Key, action, hammer and string sketch: drawn for this page (SVG). Sounds: made in the browser, not recordings.
+Fonts: Yanone Kaffeesatz, Figtree (Google Fonts, open licence).

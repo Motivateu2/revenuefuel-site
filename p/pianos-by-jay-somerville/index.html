@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Pianos By Jay · Piano tuning and repair · Somerville, MA</title>
+<meta name="description" content="Piano tuning by ear, repair and restoration from Jay's shop in Somerville, Massachusetts.">
+<meta property="og:title" content="Pianos By Jay · Piano tuning and repair · Somerville, MA">
+<meta property="og:description" content="Piano tuning by ear, repair and restoration from Jay's shop in Somerville, Massachusetts.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/pianos-by-jay-somerville/">
+<meta property="og:image" content="https://revenuefuel.ai/p/pianos-by-jay-somerville/assets/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Yanone+Kaffeesatz:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--green:#12382d;--green2:#0c2a21;--gold:#eeb23f;--red:#b8322a;--ink:#17191a;--soft:#52585a;--white:#fcfcfa;--grey:#ebece7;--line:#d3d6cf;--wood:#d9a866}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font:400 17px/1.55 Figtree,system-ui,sans-serif;color:var(--ink);background:var(--white)}
+img{display:block;width:100%;height:auto}
+h1,h2,h3{font-family:'Yanone Kaffeesatz',Figtree,sans-serif;font-weight:700;line-height:.92;margin:0;text-wrap:balance;letter-spacing:-.005em}
+h2{font-size:clamp(50px,6.4vw,88px)}
+p{margin:0;text-wrap:pretty}
+a{color:inherit}
+button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.ribbon{background:#17191a;color:#f3f3ee;text-align:center;font-size:12.5px;line-height:1.4;padding:8px 14px;text-wrap:balance}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:12px 24px;border-radius:8px;border:2px solid transparent;font-weight:700;font-size:17px;text-decoration:none;cursor:pointer;text-align:center;line-height:1.2}
+.gold{background:var(--gold);color:#1b1504}.gold:hover{background:#f7c462}
+.ghost{border-color:#7fa394;color:#fff;background:transparent}.ghost:hover{border-color:#fff}
+.dark{background:var(--green);color:#fff}.dark:hover{background:var(--green2)}
+.line{border-color:var(--ink);background:transparent}.line:hover{background:var(--ink);color:#fff}
+
+/* hero */
+.hero{background:var(--green);color:#fff}
+.hero :focus-visible,.note :focus-visible{outline-color:var(--gold)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:16px;padding-bottom:10px}
+.brand{font:700 29px/1 'Yanone Kaffeesatz',sans-serif;text-decoration:none}
+.top nav{display:none}
+.town{font-size:14px;color:#c8d8d0}
+.hgrid{padding-bottom:34px}
+h1{font-size:clamp(74px,21.6vw,104px);margin:14px 0 12px}
+.lead{font-size:19px;line-height:1.5;color:#e4ede8;max-width:32em}
+.cta{display:grid;gap:10px;margin:22px 0 26px}
+figure{margin:0}
+.hero figure{margin:0 -20px}
+figcaption{font-size:15px;line-height:1.45;margin-top:10px}
+.hero figcaption{padding:0 20px;color:#c8d8d0}
+.felt{height:9px;background:var(--red)}
+
+/* press a key */
+.act{padding:54px 0 60px}
+.act .intro{margin-top:14px;color:var(--soft);max-width:34em}
+.bench{margin-top:26px}
+.draw{background:var(--grey);border-radius:10px 10px 0 0;padding:6px 6px 0;position:relative}
+.draw svg{display:block;width:100%;height:auto}
+.tag{position:absolute;left:14px;bottom:10px;font-size:13px;color:var(--soft)}
+.said{position:absolute;right:14px;top:10px;font:600 26px/1 'Yanone Kaffeesatz',sans-serif;color:var(--red)}
+.keys{position:relative;display:grid;grid-template-columns:repeat(8,1fr);background:var(--ink);padding:0 3px 3px;gap:2px;border-top:7px solid var(--red);border-radius:0 0 10px 10px;height:190px;touch-action:manipulation;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.k{border:0;padding:0;cursor:pointer;touch-action:manipulation}
+.w{background:#fffef9;border-radius:0 0 5px 5px;display:flex;align-items:flex-end;justify-content:center;padding-bottom:10px;font-weight:600;font-size:15px;color:#5b6062;box-shadow:inset 0 -6px 0 #dfddd2}
+.w.on{box-shadow:inset 0 3px 5px #0004;background:#f3ecd8;padding-bottom:5px}
+.w:focus-visible{outline-offset:-4px}
+.b{position:absolute;top:0;width:max(24px,7.6%);height:60%;background:linear-gradient(90deg,#33373a,#1b1d1f 30%,#1b1d1f 70%,#33373a);border-radius:0 0 4px 4px;transform:translateX(-50%);box-shadow:inset 0 -7px 0 #3f4447,0 2px 3px #0006;z-index:1}
+.b.on{box-shadow:inset 0 -2px 0 #3f4447;height:58.5%}
+.b:focus-visible{outline-color:var(--gold);outline-offset:-3px}
+.ctl{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.ctl button{display:inline-flex;align-items:center;gap:9px;min-height:48px;padding:8px 16px;border:1.5px solid var(--ink);border-radius:8px;background:transparent;font-weight:600;font-size:16px;cursor:pointer}
+.ctl button:hover{background:var(--grey)}
+.ctl svg{width:15px;height:28px;flex:none}
+.ring svg{animation:shake .06s linear 14}
+@keyframes shake{25%{transform:translateX(-1.4px)}75%{transform:translateX(1.4px)}}
+.ctl+p{font-size:15px;color:var(--soft);margin-top:12px}
+.parts{margin-top:30px}
+.parts h3{font-size:32px;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:44px;padding:8px 15px;border-radius:8px;border:1.5px solid var(--line);background:#fff;font-weight:600;font-size:16px;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.say{margin-top:14px;min-height:5em;max-width:33em}
+#cut .g{transition:opacity .2s}
+#cut.pick .g{opacity:.24}
+#cut.pick .g.hit{opacity:1}
+#cut .hot{fill:var(--red)}
+
+/* services */
+.serv{background:var(--grey);padding:58px 0 56px}
+.rows{list-style:none;margin:26px 0 0;padding:0;border-top:2px solid var(--ink)}
+.rows li{padding:22px 0 24px;border-bottom:1px solid #b9beb4}
+.rows h3{font-size:40px}
+.rows p{margin:8px 0 14px;max-width:36em}
+.add{min-height:44px;padding:8px 16px;border-radius:8px;border:1.5px solid var(--ink);background:transparent;font-weight:600;font-size:15.5px;cursor:pointer}
+.add:hover{background:#fff}
+.add[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.makers{margin-top:30px;max-width:52em}
+.makers b{display:block;font:700 30px/1 'Yanone Kaffeesatz',sans-serif;margin-bottom:8px}
+
+/* shop */
+.shop{padding:60px 0 64px}
+.pics{display:grid;gap:34px;margin-top:26px}
+.pics figcaption b{display:block;font:700 28px/1 'Yanone Kaffeesatz',sans-serif;margin-bottom:4px}
+.pics figcaption{color:var(--soft);font-size:16px}.pics b{color:var(--ink)}
+
+/* jay */
+.jay{background:#17191a;color:#fff}
+.jay .quote{padding:56px 20px 0}.jay .txt{padding:10px 20px 58px}
+.jay blockquote{margin:0;font:600 clamp(48px,7vw,92px)/.94 'Yanone Kaffeesatz',sans-serif;color:var(--gold);text-wrap:balance}
+.jay cite{display:block;font:500 15px/1.4 Figtree,sans-serif;color:#c3c7c4;margin-top:12px}
+.jay p{margin-top:18px;color:#e6e8e5;max-width:35em}
+
+/* note */
+.note{background:var(--green);color:#fff;padding:58px 0 64px}
+.note .intro{margin-top:12px;color:#dbe7e1;max-width:33em}
+fieldset{border:0;margin:26px 0 0;padding:0;min-width:0}
+legend,.lab{display:block;padding:0;font-weight:700;margin-bottom:10px}
+.lab{margin:26px 0 8px}.lab i{font-style:normal;font-weight:400;color:#c8d8d0}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{position:relative;cursor:pointer}
+.opts input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.opts span{display:flex;align-items:center;min-height:46px;padding:8px 16px;border:1.5px solid #7fa394;border-radius:8px;font-weight:600;font-size:16px}
+.opts input:checked+span{background:var(--gold);border-color:var(--gold);color:#1b1504}
+.opts input:focus-visible+span{outline:3px solid var(--gold);outline-offset:3px}
+.fld{width:100%;background:#fff;color:var(--ink);border:2px solid #fff;border-radius:8px;padding:12px 14px;font-size:17px}
+textarea.fld{min-height:92px;resize:vertical;display:block}
+.paper{background:#fffef9;color:var(--ink);border-top:7px solid var(--red);border-radius:0 0 8px 8px;padding:24px 22px 26px;margin-top:32px}
+.paper h3{font-size:32px;margin-bottom:12px}
+#out{white-space:pre-wrap;overflow-wrap:anywhere;min-height:7.5em}
+.paper .btns{display:grid;gap:10px;margin-top:20px}
+.paper :focus-visible{outline-color:var(--red)}
+#did{font-size:15px;color:var(--soft);min-height:1.5em;margin-top:10px}
+.reach{margin-top:34px;display:grid;gap:4px}
+.reach a.num{font:700 clamp(58px,6vw,80px)/1 'Yanone Kaffeesatz',sans-serif;color:var(--gold);text-decoration:none;white-space:nowrap}
+.reach a.em{font-size:18px;overflow-wrap:anywhere;padding:8px 0}
+
+footer{background:var(--green2);color:#c8d8d0;padding:26px 0 104px;font-size:15px}
+footer .wrap{display:grid;gap:6px}
+footer a{padding:4px 0;display:inline-block}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#17191a;display:grid;grid-template-columns:1.35fr 1fr;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom))}
+.bar .btn{min-height:48px;padding:8px 10px;font-size:16px}
+dialog{border:0;border-radius:12px;padding:28px 24px 24px;width:min(420px,calc(100vw - 32px));color:var(--ink);border-top:8px solid var(--red)}
+dialog::backdrop{background:#0009}
+dialog h2{font-size:42px}dialog p{margin:12px 0 20px}
+
+@media(min-width:900px){
+ body{font-size:18px}
+ .wrap{padding:0 40px}
+ .bar{display:none}footer{padding-bottom:34px}
+ footer .wrap{grid-template-columns:1fr auto;align-items:center}
+ .top{padding-top:22px;padding-bottom:0}.brand{font-size:36px}
+ .top nav{display:flex;gap:30px;font-weight:600;font-size:16px}.top nav a{text-decoration:none;padding:8px 0}.top nav a:hover{color:var(--gold)}
+ .town{display:none}
+ .hgrid{display:grid;grid-template-columns:1fr 600px;gap:44px;align-items:center;padding-top:62px;padding-bottom:58px}
+ h1{font-size:clamp(130px,14.2vw,196px);line-height:.8;margin:0 0 28px}h1 span{display:block}
+ .lead{font-size:20px}
+ .cta{display:flex;margin:28px 0 0}.cta .btn{white-space:nowrap}
+ .hero figure{margin:0}.hero figcaption{padding:0}.hero img{border-radius:6px}
+ .act{padding:88px 0 92px}
+ .agrid{display:grid;grid-template-columns:660px 1fr;gap:52px;align-items:start}
+ .bench{margin-top:36px}.parts{margin-top:36px}
+ .keys{height:210px}
+ .serv{padding:86px 0 84px}
+ .rows li{display:grid;grid-template-columns:350px 1fr auto;gap:30px;align-items:center;padding:24px 0}
+ .rows h3{font-size:46px}.rows p{margin:0}
+ .shop{padding:88px 0 92px}
+ .pics{grid-template-columns:repeat(3,1fr);gap:30px;align-items:start}.pics img{aspect-ratio:4/3;object-fit:cover;border-radius:6px}
+ .jay .in{max-width:1180px;margin:0 auto;padding:78px 40px;display:grid;grid-template-columns:1.25fr 1fr;gap:72px;align-items:center}
+ .jay .quote,.jay .txt{padding:0}.jay .txt p:first-child{margin-top:0}
+ .note{padding:88px 0 90px}
+ .ngrid{display:grid;grid-template-columns:1fr 460px;gap:64px;align-items:start}
+ .paper{margin-top:34px;padding:28px 30px 30px}
+}
+@media(min-width:900px) and (max-width:1160px){.hgrid{grid-template-columns:1fr 440px}.agrid{grid-template-columns:520px 1fr;gap:36px}.jay .in{gap:44px}.rows li{grid-template-columns:250px 1fr auto}.ngrid{grid-template-columns:1fr 380px;gap:40px}.cta{flex-wrap:wrap}}
+@media(min-width:600px) and (max-width:899px){.hero figure{margin:0}.hero figcaption{padding:0}.hero img{max-width:640px}.pics img{max-width:640px}.bench{max-width:660px}}
+@media(max-width:899px){.agrid{display:flex;flex-direction:column}.bench{display:contents}.ctl{order:1;margin:24px 0 12px}.draw{order:2}.keys{order:3}.parts{order:4;margin-top:24px}.agrid .ctl+p{order:5}.say{min-height:6.4em}.agrid>*,.draw,.keys{max-width:660px;width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+</style>
+<script src="/rf-track.js" defer></script>
+<script src="/rf-interest.js" defer></script>
+</head>
+<body>
+<div class="ribbon">Free preview built for Pianos&nbsp;By&nbsp;Jay by Revenue&nbsp;Fuel · Not live yet</div>
+
+<header class="hero" id="top">
+ <div class="wrap top">
+  <a class="brand" href="#top">Pianos By Jay</a>
+  <span class="town">Somerville, MA</span>
+  <nav aria-label="Page"><a href="#inside">Inside a piano</a><a href="#services">Services</a><a href="#shop">In the shop</a><a href="#jay">About Jay</a><a href="#note">Your piano</a></nav>
+ </div>
+ <div class="wrap hgrid">
+  <div>
+   <h1><span>Tuned</span> <span>by ear.</span></h1>
+   <p class="lead">No tuning machine. Jay brings one tuning fork, a tuning hammer and a trained pair of ears. He tunes, repairs and restores pianos, with a shop in Somerville, Massachusetts.</p>
+   <div class="cta"><a class="btn gold" href="tel:+19782235673">Call 978-223-5673</a><a class="btn ghost" href="#note">Tell Jay about your piano</a></div>
+  </div>
+  <figure><img src="assets/new-hammers.jpg" width="640" height="456" alt="Piano keys and action on a workbench, half the hammers new, with a pile of old hammers beside them"><figcaption>New hammers going in, old ones in a pile.</figcaption></figure>
+ </div>
+</header>
+<div class="felt"></div>
+
+<main>
+<section class="act" id="inside">
+ <div class="wrap">
+  <h2>Press a key. See what it sets off.</h2>
+  <p class="intro">A lot happens between your finger and the sound. This is the part of a piano Jay works on. Each press plays a short note.</p>
+  <div class="agrid">
+   <div class="bench">
+    <div class="draw">
+     <svg id="cut" viewBox="0 0 444 268" role="img" aria-label="Simplified side view of a piano key, action, hammer, damper and string">
+      <g class="g" data-p="board"><path d="M352 118 Q392 108 440 112 L440 120 Q392 116 352 126Z" fill="#c98f4a"/><path d="M394 110 L398 73 H407 L412 111Z" fill="#8a5a2b"/><path class="edge" d="M352 118 Q392 108 440 112" fill="none" stroke="#7b4f22" stroke-width="1"/></g>
+      <g class="g" data-p="pins"><rect x="14" y="84" width="56" height="26" rx="2" fill="#a97842"/><path d="M14 91H70M14 97H70M14 103H70" stroke="#8a5c2c" stroke-width="1"/><rect x="14" y="78" width="56" height="7" fill="#c9a24a"/><rect x="36" y="50" width="9" height="54" rx="2" fill="#6b7074"/><path d="M34 66H47M34 69.5H47M34 73H47" stroke="#2d3133" stroke-width="1.6"/></g>
+      <g class="g" data-p="string"><path id="str" d="M46 70H402" fill="none" stroke="#2d3133" stroke-width="2.2"/><path d="M402 70 L434 76" stroke="#2d3133" stroke-width="2.2"/><circle cx="434" cy="76" r="4" fill="#6b7074"/></g>
+      <g class="g" data-p="action"><g id="whip"><path d="M196 176 H296 V186 H262 L240 194 H222 L212 186 H196Z" fill="#d9a866" stroke="#8a5c2c"/><path d="M202 178 L204 152 H211 L213 178Z" fill="#c98f4a" stroke="#8a5c2c"/><circle cx="207" cy="178" r="3" fill="#b8322a"/></g><path d="M288 172 H304 V204 H296 V190 H288Z" fill="#b98146"/><circle cx="292" cy="181" r="3.4" fill="#6b7074"/><path d="M160 130 H196 V146 H160Z" fill="#b98146"/><path d="M168 146V168" stroke="#6b7074" stroke-width="4"/></g>
+      <g class="g" data-p="hammer action" id="ham"><path d="M189 135.5 L303 102 L305 108 L191.5 143Z" fill="#e3b87a" stroke="#8a5c2c"/><circle cx="209" cy="140" r="6" fill="#b8322a"/><path d="M296 118 L298 96 H306 L308 118Z" fill="#c98f4a" stroke="#8a5c2c"/><path d="M302 71.500 C315 74 318 87 310 99 H294 C286 87 289 74 302 71.500Z" fill="#fffdf4" stroke="#8c8f88" stroke-width="1.200"/><path d="M302 81 C307 85 308 92 306 99 H298 C296 92 297 85 302 81Z" fill="#b8322a"/><circle cx="190" cy="140" r="3.4" fill="#6b7074"/></g>
+      <g class="g" data-p="damper" id="damp"><path d="M345 74V212" stroke="#6b7074" stroke-width="2.4"/><rect x="331" y="42" width="28" height="15" rx="2" fill="#23282a"/><path d="M333 57 H357 L352 68.500 H338Z" fill="#fffdf4" stroke="#8c8f88"/><path d="M333 57H357V60H333Z" fill="#b8322a"/></g>
+      <path d="M8 252H440" stroke="#8a5c2c" stroke-width="5"/><path d="M155 252 L160 236 H170 L175 252Z" fill="#a97842"/><rect x="332" y="243" width="26" height="6" fill="#b8322a"/>
+      <g class="g" data-p="key action" id="key"><rect x="10" y="218" width="346" height="16" rx="1.5" fill="#e3bd84" stroke="#8a5c2c"/><path d="M8 213 H108 V219 H12 V232 H8Z" fill="#fffef9" stroke="#8c8f88"/><path d="M118 218 L124 200 H168 V218Z" fill="#23282a"/><rect x="229" y="194" width="8" height="24" rx="3" fill="#c9a24a"/><circle cx="165" cy="226" r="3.4" fill="#6b7074"/></g>
+     </svg>
+     <span class="said" id="said" aria-hidden="true"></span>
+    </div>
+    <div class="keys" id="keys" role="group" aria-label="Eight white keys and five black keys"></div>
+    <div class="ctl">
+     <button type="button" id="fork"><svg viewBox="0 0 15 28" aria-hidden="true"><path d="M2.500 1V11a5 5 0 0 0 10 0V1M7.500 16V27" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round"/></svg>Strike a tuning fork</button>
+     <button type="button" id="mute">Mute sound</button>
+    </div>
+    <p>The fork gives A440, the pitch Jay tunes to. It's a simplified sketch and a made-up piano sound, not a recording.</p>
+   </div>
+   <div class="parts">
+    <h3>What am I looking at?</h3>
+    <div class="chips" id="chips"></div>
+    <p class="say" id="say" aria-live="polite">Pick a part to find it in the sketch.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="serv" id="services">
+ <div class="wrap">
+  <h2>From one tuning to a complete rebuild</h2>
+  <ul class="rows">
+   <li><h3>Piano tuning</h3><p>All 88 notes, by ear. One string is brought to pitch with the others muted, then its neighbors are tuned to match.</p><button type="button" class="add" data-s="Tuning" aria-pressed="false">Add to my note</button></li>
+   <li><h3>Repair and restoration</h3><p>Old uprights and grands, from repairing the parts that are there to replacing them. Jay looks the piano over first and gives you all of your options.</p><button type="button" class="add" data-s="Repair or restoration" aria-pressed="false">Add to my note</button></li>
+   <li><h3>Rhodes and Wurlitzer</h3><p>Vintage electric pianos are a specialty: getting the action to feel right, tuning the reeds on a Wurlitzer, and sorting out old amps.</p><button type="button" class="add" data-s="Rhodes or Wurlitzer work" aria-pressed="false">Add to my note</button></li>
+   <li><h3>Humidity control</h3><p>A system fitted to the piano, for one that lives on an outside wall, beside a drafty window or near a radiator. You might not need one, and Jay says so.</p><button type="button" class="add" data-s="Humidity control" aria-pressed="false">Add to my note</button></li>
+   <li><h3>Appraisals and evaluations</h3><p>Thinking of fixing up an old upright, or taking one that's almost free? Have it looked at before you put money into it.</p><button type="button" class="add" data-s="An appraisal or evaluation" aria-pressed="false">Add to my note</button></li>
+  </ul>
+  <p class="makers"><b>Makers on Jay's list</b>Steinway, Baldwin, Yamaha, Wurlitzer, Pearl River, Rhodes, Ivers and Pond, Mason and Hamlin, Boston, Hardman, Kawai, Cable Nelson, Samick, Young Chang, Essex, Weber, Falcone, Gulbransen, Petrof, Ritmuller, Stark, Schimmel and more.</p>
+ </div>
+</section>
+
+<section class="shop" id="shop">
+ <div class="wrap">
+  <h2>Pianos Jay has had his hands in</h2>
+  <div class="pics">
+   <figure><img src="assets/upright-action.jpg" width="640" height="400" alt="The full action of an old upright piano clamped on a wooden workbench"><figcaption><b>A family's old upright</b>In the same family for over 100 years. Its action came out and onto the bench.</figcaption></figure>
+   <figure><img src="assets/wurlitzer.jpg" width="570" height="428" alt="A black Wurlitzer electric piano on a workbench, with volume, depth and speed knobs"><figcaption><b>An old Wurlitzer</b>In for a new amplifier in place of the old one.</figcaption></figure>
+   <figure><img src="assets/tuning-pins.jpg" width="640" height="480" alt="A tuning hammer fitted over one of many tuning pins on a piano's gold plate"><figcaption><b>One pin at a time</b>A 1980s Yamaha that had lived in direct sun, in a room looking out over the ocean.</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="jay" id="jay">
+ <div class="in">
+  <div class="quote">
+   <blockquote>“To me the sound of a piano is about the nicest sound on earth.”</blockquote>
+   <cite>Jay, Pianos By Jay</cite>
+  </div>
+  <div class="txt">
+   <p>Jay started out as a drummer. He studied Music Production and Engineering at Berklee College of Music and became an audio engineer, which is where he sharpened his listening.</p>
+   <p>Then he bought his first piano, from a shop in Somerville. The man who sold it to him took him under his wing, and Jay went on to train at the North Bennet Street School in Boston's North End.</p>
+  </div>
+ </div>
+</section>
+
+<section class="note" id="note">
+ <div class="wrap">
+  <h2>Tell Jay about your piano</h2>
+  <p class="intro">Tap what fits and it turns into a short note. Have it handy when you call.</p>
+  <form class="ngrid" id="form" novalidate>
+   <div>
+    <fieldset><legend>What do you have?</legend><div class="opts" id="kinds"></div></fieldset>
+    <fieldset><legend>What would you like to ask about?</legend><div class="opts" id="wants"></div></fieldset>
+    <label class="lab" for="maker">Maker <i>(if you know it)</i></label><input class="fld" id="maker" type="text" maxlength="60" autocomplete="off">
+    <label class="lab" for="about">Anything you've noticed? <i>(optional)</i></label><textarea class="fld" id="about" maxlength="300"></textarea>
+   </div>
+   <div>
+    <div class="paper"><h3>Your note</h3><div id="out" aria-live="polite"></div>
+     <div class="btns"><button type="submit" class="btn dark">Send to Jay</button><button type="button" class="btn line" id="copy">Copy the note</button></div><p id="did" role="status"></p></div>
+    <div class="reach"><span>Or call Jay</span><a class="num" href="tel:+19782235673">978-223-5673</a><a class="em" href="mailto:pianosbyjay@comcast.net">pianosbyjay@comcast.net</a></div>
+   </div>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>Pianos By Jay · Somerville, Massachusetts · bostonpianotuners.com</span><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></div></footer>
+<div class="bar"><a class="btn gold" href="tel:+19782235673">Call 978-223-5673</a><a class="btn ghost" href="#note">Your piano</a></div>
+
+<dialog id="dlg" aria-labelledby="dh"><h2 id="dh">This is a preview</h2><p>Nothing was sent. On the finished site, this button would send your note to Jay.</p><button type="button" class="btn dark" id="dx">Got it</button></dialog>
+
+<script>
+(function(){
+"use strict";
+var $=function(i){return document.getElementById(i)},still=matchMedia('(prefers-reduced-motion:reduce)');
+/* sound: starts only from a press */
+var AC=window.AudioContext||window.webkitAudioContext,ctx=null,out=null,muted=false,live=[];
+function wake(){if(muted||!AC)return Promise.reject();if(!ctx){ctx=new AC();out=ctx.createDynamicsCompressor();var g=ctx.createGain();g.gain.value=.42;out.connect(g);g.connect(ctx.destination)}return ctx.state==='running'?Promise.resolve():ctx.resume()}
+function voice(f,parts,len){
+ var t=ctx.currentTime+.02,bus=ctx.createGain(),os=[];bus.connect(out);
+ parts.forEach(function(p){if(f*p[0]>9000)return;var o=ctx.createOscillator(),g=ctx.createGain();o.frequency.value=f*p[0];g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(p[1],t+.006);g.gain.setTargetAtTime(0,t+.006,len*p[2]);o.connect(g);g.connect(bus);o.start(t);o.stop(t+len*6);os.push(o)});
+ var v={end:function(s){var n=ctx.currentTime;bus.gain.cancelScheduledValues(n);bus.gain.setValueAtTime(bus.gain.value,n);bus.gain.setTargetAtTime(0,n,s||.07);os.forEach(function(o){try{o.stop(n+.7)}catch(e){}});live=live.filter(function(x){return x!==v})}};
+ live.push(v);setTimeout(function(){live=live.filter(function(x){return x!==v})},len*6000);return v}
+var PIANO=[[1,.5,1],[2.001,.3,.7],[3.004,.17,.5],[4.01,.1,.38],[5.02,.06,.28],[6.03,.035,.2],[7.05,.02,.15]];
+
+/* the moving sketch */
+var key=$('key'),whip=$('whip'),ham=$('ham'),damp=$('damp'),str=$('str'),S={k:0,h:0,a:0},T=null,raf=0,last=0;
+function pose(){
+ key.setAttribute('transform','rotate('+(-4*S.k)+' 165 226)');
+ whip.setAttribute('transform','rotate('+(4.6*S.k)+' 292 181)');
+ ham.setAttribute('transform','rotate('+(17.5*(1-S.h))+' 190 140)');
+ damp.setAttribute('transform','translate(0 '+(-10*S.k)+')');
+}
+function wire(t){
+ if(S.a<.03||still.matches){str.setAttribute('d','M46 70H402');str.setAttribute('stroke',S.a>=.03?'#b8322a':'#2d3133');return}
+ var d='M46 70',i,x;for(i=1;i<=40;i++){x=i/40;d+='L'+(46+356*x).toFixed(1)+' '+(70+S.a*(3.4*Math.sin(Math.PI*x)*Math.sin(t*.075)+2.2*Math.sin(3*Math.PI*x)*Math.sin(t*.13))).toFixed(2)}
+ str.setAttribute('d',d);str.setAttribute('stroke','#b8322a')}
+function step(now){
+ var dt=Math.min(40,now-last);last=now;if(!T){raf=0;return}
+ var e=now-T.at;
+ if(T.up===null){S.k=Math.min(1,e/70);if(e<95)S.h=Math.pow(Math.max(0,e)/95,1.6);else{if(!T.hit){T.hit=true;S.a=1}S.h=Math.max(.5,1-(e-95)/170)}S.a*=Math.exp(-dt/1500)}
+ else{S.k=Math.max(0,S.k-dt/130);S.h=Math.max(0,S.h-dt/260);S.a*=Math.exp(-dt/70)}
+ pose();wire(now);
+ if(T.up!==null&&S.k===0&&S.h===0&&S.a<.03){S.a=0;wire(now);T=null;raf=0;return}
+ raf=requestAnimationFrame(step)}
+function strike(){
+ if(still.matches){T={up:null};S.k=1;S.h=1;S.a=1;pose();wire(0);return}
+ T={at:performance.now(),up:null,hit:false};S.h=0;last=T.at;if(!raf)raf=requestAnimationFrame(step)}
+function rest(){if(!T)return;if(still.matches){S.k=S.h=S.a=0;T=null;pose();wire(0);return}T.up=1}
+pose();
+
+/* keys */
+var box=$('keys'),names=['C','C sharp','D','D sharp','E','F','F sharp','G','G sharp','A','A sharp','B','High C'],white=0,newest=null;
+names.forEach(function(n,i){
+ var b=document.createElement('button'),sharp=/sharp/.test(n),f=440*Math.pow(2,(i-9)/12),held=null;
+ b.type='button';b.className='k '+(sharp?'b':'w');b.setAttribute('aria-label',n);
+ if(sharp)b.style.left=(white/8*100)+'%';else{white++;b.textContent=n==='High C'?'C':n}
+ function down(){
+  if(held)return;var me=held={t:Date.now(),v:null,off:false};newest=me;b.classList.add('on');$('said').textContent=n==='A'?'A, 440':n;strike();
+  wake().then(function(){if(muted||(me.off&&Date.now()-me.t>900))return;me.v=voice(f,PIANO,Math.min(1.5,1.1*Math.pow(330/f,.4)));if(me.off)setTimeout(function(){me.v.end()},420)}).catch(function(){})}
+ function up(){
+  var me=held;if(!me)return;held=null;
+  setTimeout(function(){me.off=true;if(!held)b.classList.remove('on');if(me.v)me.v.end();if(newest===me){newest=null;rest()}},Math.max(0,420-(Date.now()-me.t)))}
+ b.addEventListener('pointerdown',function(e){if(e.button)return;down()});
+ ['pointerup','pointerleave','pointercancel','blur'].forEach(function(x){b.addEventListener(x,up)});
+ b.addEventListener('keydown',function(e){if((e.key===' '||e.key==='Enter')){e.preventDefault();if(!e.repeat){b._k=true;down()}}});
+ b.addEventListener('keyup',function(e){if(e.key===' '||e.key==='Enter'){e.preventDefault();up()}});
+ b.addEventListener('click',function(e){if(ctx&&!muted&&ctx.state!=='running')ctx.resume();if(e.detail===0){down();up()}});
+ b.addEventListener('contextmenu',function(e){e.preventDefault()});
+ box.appendChild(b)});
+var fv=null;
+$('fork').addEventListener('click',function(){var b=this;b.classList.remove('ring');void b.offsetWidth;b.classList.add('ring');wake().then(function(){if(muted)return;if(fv)fv.end(.02);fv=voice(440,[[1,.5,1],[6.27,.04,.05]],1.2)}).catch(function(){})});
+$('mute').addEventListener('click',function(){muted=!muted;this.textContent=muted?'Turn sound on':'Mute sound';if(muted)live.slice().forEach(function(v){v.end(.01)})});
+document.addEventListener('visibilitychange',function(){if(document.hidden)live.slice().forEach(function(v){v.end(.02)})});
+
+/* parts */
+var P=[['key','Key','The part you play. The front goes down, the back comes up, and everything else follows from that.'],
+['action','Action','Everything that moves between your finger and the string. It starts at the key and ends when the hammer strikes.'],
+['hammer','Hammer','Wood covered in felt. It flies up, strikes the string and drops back.'],
+['string','Strings','Most treble notes have three strings each, high bass notes typically two, and low bass notes one.'],
+['damper','Damper','A soft pad that keeps the string quiet. It lifts while you hold the key down and settles back when you let go.'],
+['pins','Pin and pin block','Each string is wrapped around a thick metal pin, held in a very dense block of wood.'],
+['board','Soundboard','The wood the strings are stretched across. It makes them louder, like the body of an acoustic guitar.']],cut=$('cut'),sel=null;
+P.forEach(function(p){var b=document.createElement('button');b.type='button';b.textContent=p[1];b.setAttribute('aria-pressed','false');
+ b.addEventListener('click',function(){sel=sel===p[0]?null:p[0];
+  [].forEach.call($('chips').children,function(c){c.setAttribute('aria-pressed',String(c===b&&sel!==null))});
+  cut.classList.toggle('pick',!!sel);
+  [].forEach.call(cut.querySelectorAll('.g'),function(g){g.classList.toggle('hit',!!sel&&g.dataset.p.split(' ').indexOf(sel)>=0)});
+  $('say').textContent=sel?p[2]:'Pick a part to find it in the sketch.'});
+ $('chips').appendChild(b)});
+
+/* the note: shown as plain text, sent nowhere */
+var K=[['Upright','an upright piano'],['Baby grand','a baby grand'],['Grand','a grand piano'],['Rhodes','a Rhodes'],['Wurlitzer','a Wurlitzer electric piano'],['Not sure','a piano, and I\u2019m not sure what kind']],
+ W=[['Tuning','tuning'],['Repair or restoration','repair or restoration'],['Rhodes or Wurlitzer work','Rhodes or Wurlitzer work'],['Humidity control','humidity control'],['An appraisal or evaluation','an appraisal or evaluation']];
+function opt(list,where,type){list.forEach(function(o){var l=document.createElement('label'),i=document.createElement('input'),s=document.createElement('span');i.type=type;i.name=where;i.value=o[0];s.textContent=o[0];l.appendChild(i);l.appendChild(s);$(where).appendChild(l);i.addEventListener('change',write)})}
+opt(K,'kinds','radio');opt(W,'wants','checkbox');
+function list(a){return a.length<2?a.join(''):a.length===2&&!/ or /.test(a.join())?a.join(' and '):a.slice(0,-1).join(', ')+', and '+a[a.length-1]}
+function clean(s){return s.replace(/\s+/g,' ').trim()}
+function text(){
+ var k=document.querySelector('#kinds input:checked'),w=[].map.call(document.querySelectorAll('#wants input:checked'),function(i){return W.filter(function(x){return x[0]===i.value})[0][1]}),m=clean($('maker').value),a=clean($('about').value),r='Hi Jay,\n\n';
+ r+='I have '+(k?K.filter(function(x){return x[0]===k.value})[0][1]:'a piano')+'.';
+ if(m)r+=' The maker is '+m+(/[.!?]$/.test(m)?'':'.');
+ r+=w.length?' I\u2019d like to ask about '+list(w)+'.':' I\u2019d like to talk about it.';
+ if(a)r+='\n\nWhat I\u2019ve noticed: '+a;
+ return r}
+function write(){$('out').textContent=text();$('did').textContent='';
+ [].forEach.call(document.querySelectorAll('.add'),function(b){var on=[].some.call(document.querySelectorAll('#wants input'),function(i){return i.checked&&i.value===b.dataset.s});b.setAttribute('aria-pressed',on);b.textContent=on?'Added to your note':'Add to my note'})}
+$('maker').addEventListener('input',write);$('about').addEventListener('input',write);
+[].forEach.call(document.querySelectorAll('.add'),function(b){b.addEventListener('click',function(){[].forEach.call(document.querySelectorAll('#wants input'),function(i){if(i.value===b.dataset.s)i.checked=!i.checked});write()})});
+write();
+$('copy').addEventListener('click',function(){var t=text(),d=$('did');function ok(){d.textContent='Copied. Nothing has been sent.'}function no(){var r=document.createRange();r.selectNodeContents($('out'));var s=getSelection();s.removeAllRanges();s.addRange(r);d.textContent='The note is selected, ready to copy.'}
+ if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(ok,no);else no()});
+var dlg=$('dlg');
+$('form').addEventListener('submit',function(e){e.preventDefault();if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','')});
+$('dx').addEventListener('click',function(){dlg.close()});
+dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
+})();
+</script>
+</body>
+</html>

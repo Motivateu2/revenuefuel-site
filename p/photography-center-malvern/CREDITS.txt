@@ -1,0 +1,9 @@
+All photos are The Photography Center's own, from https://www.thephotographycenter.com/ (no stock images).
+assets/shop-sign.jpg     crop of Images/50Years_1.jpg (right side: sign and window; anniversary text, partly covered phone number and OPEN light cropped out)
+assets/earlier-sign.jpg  crop of Images/50Years_1.jpg (left side: earlier sign; door with suite number cropped out)
+assets/shop-front.jpg    crop of Images/50Years_1.jpg (right side: sign, window, brick; anniversary text and the partly covered phone number cropped out)
+assets/camera-wall.jpg   crop of Images/Store/Store_CameraCollection.jpg (name plate cropped out)
+assets/logo.png          their Images/Logo.jpg, white background removed
+assets/og.jpg            made from the four files above
+Film canister, box, items and barn picture are drawings (SVG) made for this preview.
+Fonts: Gabarito, Hanken Grotesk (Google Fonts, OFL).

@@ -1,0 +1,6 @@
+All photos are the store's own, from http://www.albertageneralstore.com/ (cropped only, never retouched, shown at or below true size):
+- assets/kettle.jpg, assets/kettle-wide.jpg, and the picture in assets/og.jpg: 20151010_122828__3___1024x576_.jpg (faces cropped out)
+- assets/tubs.jpg: 2017-Quarting.jpg (face cropped out)
+- assets/store.jpg: publishImages/index~~element38.JPG (door, notices and lower window cropped out)
+Drawn kettle, tent, table and tubs: our own drawing. No stock images.
+Fonts: Lilita One, Atkinson Hyperlegible (Google Fonts).

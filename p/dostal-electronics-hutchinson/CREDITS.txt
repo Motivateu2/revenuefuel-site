@@ -1,0 +1,4 @@
+assets/aisle.jpg: one crop, at its true size, of the shop's own showroom photo, http://www.dostalelectronics.com/wp-content/uploads/2010/04/store-inside.jpg (500x225, home page). Cropped only, to leave out a financing sign and brand signs. Not retouched.
+assets/og.jpg: a picture of this preview's own drawn hero.
+All other art (TV, guitar, trumpet, amp, grills, tape, wall): drawn for this page as SVG. No stock photos, no brand logos.
+Fonts: League Spartan and Public Sans, Google Fonts (SIL Open Font License).

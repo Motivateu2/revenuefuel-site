@@ -10,6 +10,7 @@ fish-pair.jpg     crappie_mount_op_409x600.jpg (fish.html)
 fish-leap.jpg     jumping_smallmouth_op_359x600.jpg (fish.html)
 turkey.jpg        StrutonStand.jpg (ShowroomGallery1.html), cropped to the turkey
 logo.jpg          publishImages/index~~element166.jpg (home page banner)
+dale-selchow.jpg  africapic1.jpg (Insidethestudio.html, beside 'Here Dale works on a Kudu and a Gemsbok')
 og.jpg            made from deer-front.jpg and logo.jpg
 No stock images. The deer, pedestal, chair and top view are drawn in code for this page.
 Fonts: Mona Sans, Source Serif 4 (Google Fonts, OFL).

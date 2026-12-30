@@ -7,6 +7,7 @@ assets/tooling-hills.jpg          Tooling page gallery: hills and sun, back of c
 assets/tooling-diamond.jpg        Tooling page gallery: diamond with swirl border (maker's stamp with the old town cropped out)
 assets/tooling-floral-front.jpg   Tooling page gallery: floral front, running W border
 assets/tooling-hearts.jpg         Tooling page gallery: heart basket weave border
+assets/dan-ashley.jpg             About page (aboutbio.html), EditedHigh-21.jpeg, captioned there 'Dan & Ashley'
 assets/og.jpg                     floral-saddle.jpg beside the business name
 The saddle, horns and border patterns are drawn in code.
 Fonts: Grenze, Red Hat Text (Google Fonts, OFL).

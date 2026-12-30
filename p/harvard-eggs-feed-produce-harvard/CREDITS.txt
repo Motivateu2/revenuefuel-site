@@ -1,0 +1,8 @@
+All photos are the store's own, from http://harvardfeedstore.homestead.com/ (fetched Dec 30 2026). Cropped and resized only.
+hives.jpg: Hives_and_Flowers.jpg (beekeeping page)
+og.jpg: same hives photo, with drawn name panel beside it
+chickens.jpg: Cropped_Chicken_Mural.jpg (home page gallery, captioned "One of five murals in the feed store.")
+cows.jpg: Mural_Cows_628x600.jpg; pigs.jpg: Pig_Mural.jpg; sheep.jpg: Bright_Sheep_Mural.jpg (page header)
+farm.jpg: the rainbow photo (home page gallery, captioned "Rainbow over the farm.")
+Bee yard drawing: original SVG made for this preview. No stock images.
+Fonts: Gabarito, Hanken Grotesk (Google Fonts)

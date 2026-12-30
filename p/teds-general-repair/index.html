@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ted's General Repair LLC · Handyman and finish carpentry · Topeka, KS</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Finish carpentry, trim, window and door replacement, floor installation and tile and backsplash installation in Topeka, KS.">
+<meta property="og:title" content="Ted's General Repair LLC · Handyman and finish carpentry · Topeka, KS">
+<meta property="og:description" content="Finish carpentry, trim, window and door replacement, floor installation and tile and backsplash installation in Topeka, KS.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/teds-general-repair/">
+<meta property="og:image" content="https://revenuefuel.ai/p/teds-general-repair/assets/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#16242d; --ink2:#1f323e; --slate:#5d7686; --mist:#dfe6ea;
+  --paper:#f5f0e6; --card:#fffdf8; --line:#e2d9c8;
+  --pine:#f0be50; --pine-d:#c98f1c; --wood:#8a5a2b; --text:#26333b; --muted:#5f6b72;
+  --r:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--text);font:400 17px/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.02;margin:0;text-wrap:balance;letter-spacing:-.02em}
+p{margin:0}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.mono{font:700 12px/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase}
+
+/* ribbon */
+.ribbon{background:#0d171d;color:#cfd9de;font-size:12.5px;line-height:1.35;text-align:center;padding:8px 14px}
+
+/* header */
+.top{position:sticky;top:0;z-index:50;background:rgba(22,36,45,.96);backdrop-filter:blur(8px);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.mark{flex:none;width:40px;height:40px;border-radius:10px;background:var(--pine);color:var(--ink);display:grid;place-items:center;font:800 24px/1 "Bricolage Grotesque",sans-serif;position:relative;overflow:hidden}
+.mark::after{content:"";position:absolute;left:0;right:0;bottom:0;height:7px;background:repeating-linear-gradient(90deg,var(--ink) 0 1.5px,transparent 1.5px 5px)}
+.brand b{font:800 17px/1.05 "Bricolage Grotesque",sans-serif;letter-spacing:-.01em;display:block}
+.brand small{display:block;font-size:11.5px;color:#a9b9c2;letter-spacing:.04em;margin-top:2px}
+.nav{display:none;gap:26px;font-size:15px;font-weight:500}
+.nav a{text-decoration:none;color:#d5dee3}
+.nav a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font:700 16px/1 "Instrument Sans",sans-serif;text-decoration:none;border:0;border-radius:999px;padding:16px 24px;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-pine{background:var(--pine);color:var(--ink);box-shadow:0 6px 0 var(--pine-d)}
+.btn-pine:hover{transform:translateY(2px);box-shadow:0 4px 0 var(--pine-d)}
+.btn-ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.btn-ink{background:var(--ink);color:#fff}
+.btn-ink:hover{background:var(--ink2)}
+.top .btn{padding:11px 16px;font-size:14.5px;box-shadow:none;white-space:nowrap}
+
+/* hero */
+.hero{position:relative;background:var(--ink);color:#fff;overflow:hidden}
+.hero-photo{position:relative}
+.hero-photo img{width:100%;height:118vw;max-height:560px;object-fit:cover;object-position:50% 58%}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,36,45,.28) 0%,rgba(22,36,45,0) 30%,rgba(22,36,45,.55) 68%,var(--ink) 100%)}
+.tagchip{position:absolute;left:20px;top:18px;z-index:2;background:rgba(13,23,29,.78);color:#fff;border-radius:999px;padding:9px 14px;display:flex;align-items:center;gap:8px}
+.tagchip i{width:8px;height:8px;border-radius:50%;background:var(--pine)}
+.hero-copy{position:relative;z-index:2;margin-top:-150px;padding-bottom:44px}
+.eyebrow{color:var(--pine);display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.eyebrow::before{content:"";width:26px;height:3px;background:var(--pine)}
+h1{font-size:clamp(42px,12.2vw,76px);font-weight:800}
+h1 em{font-style:normal;color:var(--pine)}
+.lede{font-size:18px;color:#d6e0e5;margin-top:18px;max-width:34em}
+.cta{display:flex;flex-direction:column;gap:14px;margin-top:26px}
+.cta .btn{width:100%;padding:19px 24px;font-size:17px}
+.where{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px 18px;color:#a9b9c2;font-size:14.5px}
+.where span{display:flex;align-items:center;gap:7px}
+.where svg{width:15px;height:15px;color:var(--pine)}
+
+/* tape measure */
+.tape{height:46px;background:var(--pine);position:relative;overflow:hidden;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.tape::before{content:"";position:absolute;inset:0;background:
+  repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 96px) 0 0/100% 22px no-repeat,
+  repeating-linear-gradient(90deg,var(--ink) 0 1.5px,transparent 1.5px 48px) 0 0/100% 15px no-repeat,
+  repeating-linear-gradient(90deg,var(--ink) 0 1px,transparent 1px 12px) 0 0/100% 8px no-repeat}
+.tape ol{list-style:none;margin:0;padding:0;position:absolute;left:0;bottom:4px;display:flex;white-space:nowrap}
+.tape li{width:96px;flex:none;padding-left:6px;font:700 13px/1 "JetBrains Mono",monospace;color:var(--ink)}
+
+/* sections */
+section{padding:64px 0}
+.kicker{color:var(--pine-d);display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.kicker::before{content:"";width:26px;height:3px;background:var(--pine-d)}
+h2{font-size:clamp(34px,8.6vw,54px);font-weight:800;color:var(--ink)}
+.sub{margin-top:14px;color:var(--muted);max-width:36em}
+
+/* services */
+.svc-grid{display:grid;gap:26px;margin-top:34px}
+.board{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:0 14px 34px -22px rgba(22,36,45,.45)}
+.board-head{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;background:var(--ink);color:#fff}
+.board-head .mono{color:var(--pine)}
+.board-head span:last-child{font-size:13px;color:#a9b9c2}
+.board.out .board-head{background:#e9e1d1;color:var(--ink)}
+.board.out .board-head .mono{color:var(--wood)}
+.board.out .board-head span:last-child{color:var(--muted)}
+.row{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;padding:20px;border-top:1px solid var(--line)}
+.row:first-of-type{border-top:0}
+.row .n{font:700 13px/1 "JetBrains Mono",monospace;color:var(--pine-d);padding-top:7px}
+.row h3{font-size:23px;font-weight:700;color:var(--ink);letter-spacing:-.01em;line-height:1.1}
+.row p{grid-column:2;color:var(--muted);font-size:15.5px;line-height:1.5}
+.justask{margin-top:26px;background:var(--ink);color:#fff;border-radius:var(--r);padding:26px 22px;display:grid;gap:18px;position:relative;overflow:hidden}
+.justask::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:repeating-linear-gradient(180deg,var(--pine) 0 12px,var(--ink) 12px 24px)}
+.justask blockquote{margin:0;padding-left:10px;font:700 23px/1.2 "Bricolage Grotesque",sans-serif;letter-spacing:-.01em;text-wrap:balance}
+.justask cite{display:block;font:500 13.5px/1.4 "Instrument Sans",sans-serif;color:#a9b9c2;margin-top:12px;font-style:normal;letter-spacing:0}
+.justask .btn{justify-self:start;margin-left:10px}
+
+/* work */
+.work{background:var(--ink);color:#fff}
+.work h2{color:#fff}
+.work .kicker{color:var(--pine)}
+.work .kicker::before{background:var(--pine)}
+.work .sub{color:#b9c6cd}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:32px}
+.shot{position:relative;margin:0;border-radius:14px;overflow:hidden;background:#0d171d}
+.shot img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4}
+.shot.wide{grid-column:1/-1}
+.shot.wide img{aspect-ratio:10/7}
+.shot.big{grid-column:1/-1}
+.shot.big img{aspect-ratio:4/5}
+.shot figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 12px 11px;background:linear-gradient(180deg,transparent,rgba(9,16,21,.9));font-size:13.5px;line-height:1.3;font-weight:600}
+.shot figcaption small{display:block;font:700 10.5px/1 "JetBrains Mono",monospace;letter-spacing:.14em;color:var(--pine);margin-bottom:6px;text-transform:uppercase}
+.posts{display:grid;gap:14px;margin-top:36px}
+.post{border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:20px;background:rgba(255,255,255,.04)}
+.post p{font:500 18px/1.35 "Bricolage Grotesque",sans-serif;color:#fff}
+.post span{display:block;margin-top:12px;font-size:13px;color:#93a5af}
+.posts-title{margin-top:52px;color:var(--pine)}
+
+/* job list builder */
+.build-grid{display:grid;gap:26px;margin-top:32px}
+.picker{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px 20px}
+.picker h3{font-size:20px;font-weight:700;color:var(--ink);margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chip{font:600 15px/1 "Instrument Sans",sans-serif;border:2px solid var(--line);background:#fff;color:var(--text);border-radius:999px;padding:12px 15px;cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:all .15s}
+.chip::before{content:"+";font:700 16px/1 "JetBrains Mono",monospace;color:var(--pine-d)}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip[aria-pressed="true"]::before{content:"✓";color:var(--pine)}
+.picker label{display:block;font-weight:600;font-size:14.5px;color:var(--ink);margin:20px 0 7px}
+.picker input,.picker textarea{width:100%;font:400 16px/1.4 "Instrument Sans",sans-serif;color:var(--text);background:#fff;border:2px solid var(--line);border-radius:12px;padding:13px 14px}
+.picker input:focus,.picker textarea:focus,.chip:focus-visible,.btn:focus-visible{outline:3px solid var(--pine);outline-offset:2px}
+.picker textarea{min-height:92px;resize:vertical}
+.two{display:grid;gap:0 14px}
+.ticket{background:#fff;border-radius:6px 6px var(--r) var(--r);box-shadow:0 20px 44px -24px rgba(22,36,45,.55);position:relative;align-self:start;border:1px solid var(--line)}
+.ticket::before{content:"";display:block;height:14px;background:var(--pine);border-radius:6px 6px 0 0;background-image:repeating-linear-gradient(90deg,var(--ink) 0 1.5px,transparent 1.5px 10px);background-size:100% 7px;background-repeat:no-repeat}
+.ticket-in{padding:20px}
+.ticket .mono{color:var(--pine-d)}
+.ticket h3{font-size:26px;font-weight:800;color:var(--ink);margin-top:8px}
+.tlist{list-style:none;margin:16px 0 0;padding:0;border-top:2px dashed var(--line)}
+.tlist li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px dashed var(--line);font-weight:600;color:var(--ink);font-size:15.5px}
+.tlist li span{font:700 12px/1.6 "JetBrains Mono",monospace;color:var(--pine-d)}
+.tlist li.empty{font-weight:400;color:var(--muted)}
+.tnote{margin-top:12px;font-size:14.5px;color:var(--muted);white-space:pre-wrap;overflow-wrap:anywhere}
+.ticket .btn{width:100%;margin-top:16px}
+.ticket .or{text-align:center;font-size:14px;color:var(--muted);margin-top:14px}
+.ticket .or a{font-weight:700;color:var(--ink)}
+
+/* about */
+.about{background:#ebe3d3}
+.about-grid{display:grid;gap:30px;align-items:center}
+.about-photo{position:relative;max-width:420px}
+.about-photo img{border-radius:var(--r);width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 48%;box-shadow:0 22px 44px -26px rgba(22,36,45,.7)}
+.about-photo span{position:absolute;right:-8px;bottom:18px;max-width:90%;line-height:1.3;background:var(--pine);color:var(--ink);padding:10px 14px;border-radius:10px;font:700 12px/1 "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;box-shadow:0 4px 0 var(--pine-d)}
+.about p+p{margin-top:14px}
+.about .body{color:var(--text);margin-top:16px}
+.steps{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:12px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.steps li::before{content:counter(s);width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--pine);display:grid;place-items:center;font:700 15px/1 "JetBrains Mono",monospace}
+.steps b{display:block;color:var(--ink);font-size:16.5px}
+.steps span{font-size:15px;color:var(--muted);line-height:1.45;display:block}
+
+/* contact */
+.contact{background:var(--ink);color:#fff;padding-bottom:72px}
+.contact h2{color:#fff;font-size:clamp(38px,10vw,64px)}
+.contact h2 a{color:var(--pine);text-decoration:none;white-space:nowrap}
+.contact .kicker{color:var(--pine)}
+.contact .kicker::before{background:var(--pine)}
+.facts{display:grid;gap:12px;margin-top:30px}
+.fact{border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:18px 20px}
+.fact .mono{color:#93a5af;font-size:11px}
+.fact b{display:block;font:700 21px/1.2 "Bricolage Grotesque",sans-serif;margin-top:9px}
+.fact a{text-decoration:none}
+.fact a:hover{color:var(--pine)}
+.contact .cta{max-width:420px}
+
+footer{background:#0d171d;color:#93a5af;font-size:14px;padding:26px 0 90px}
+footer .wrap{display:flex;flex-direction:column;gap:8px}
+footer b{color:#fff;font-family:"Bricolage Grotesque",sans-serif;font-size:16px}
+footer a{color:#cfd9de}
+
+/* dialog */
+dialog#pv{border:0;border-radius:18px;padding:0;width:min(420px,calc(100vw - 32px));box-shadow:0 24px 70px rgba(0,0,0,.5);color:var(--text)}
+dialog#pv::backdrop{background:rgba(13,23,29,.66)}
+.pv-in{padding:28px 24px 24px}
+.pv-in h3{font-size:25px;font-weight:800;color:var(--ink)}
+.pv-in p{margin-top:12px;color:var(--muted);font-size:16px}
+.pv-in .btn{width:100%;margin-top:18px}
+.pv-close{background:none;border:0;width:100%;margin-top:10px;padding:10px;font:600 15px "Instrument Sans",sans-serif;color:var(--muted);cursor:pointer}
+
+@media (max-width:719px){.gal .shot:last-child{grid-column:1/-1}.gal .shot:last-child img{aspect-ratio:1/1}.gal .shot:nth-child(3){grid-column:1/-1}.gal .shot:nth-child(3) img{aspect-ratio:4/5}}
+@media (min-width:720px){
+  .gal{grid-template-columns:repeat(3,1fr);gap:16px}
+  .shot.wide{grid-column:span 2}
+  .shot.wide img{aspect-ratio:auto;height:100%}
+  .shot.big{grid-column:auto}
+  .shot.big img{aspect-ratio:3/4}
+  .posts{grid-template-columns:repeat(3,1fr)}
+  .facts{grid-template-columns:repeat(3,1fr)}
+  .two{grid-template-columns:1fr 1fr}
+  .cta{flex-direction:row}
+  .cta .btn{width:auto}
+  .steps{grid-template-columns:repeat(3,1fr)}
+  .steps li{grid-template-columns:1fr}
+  .justask{grid-template-columns:1fr auto;align-items:center;padding:30px 34px}
+}
+@media (min-width:980px){
+  body{font-size:18px}
+  .nav{display:flex}
+  .brand b{font-size:19px}
+  section{padding:96px 0}
+  .hero .wrap{display:grid;grid-template-columns:1.12fr .88fr;gap:64px;align-items:center;padding:72px 0 84px}
+  .hero-photo{order:2;justify-self:end;width:100%;max-width:440px}
+  .hero-photo img{height:auto;max-height:none;aspect-ratio:690/880;border-radius:22px;box-shadow:0 40px 80px -30px rgba(0,0,0,.8)}
+  .hero-photo::after{display:none}
+  .hero-photo::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:2px solid var(--pine);border-radius:22px}
+  .hero-photo img{position:relative}
+  .tagchip{left:-22px;top:28px}
+  .hero-copy{margin-top:0;padding-bottom:0}
+  h1{font-size:74px}
+  .lede{font-size:20px}
+  .svc-grid{grid-template-columns:1.1fr .9fr;align-items:start}
+  .build-grid{grid-template-columns:1.15fr .85fr}
+  .ticket{position:sticky;top:96px}
+  .about-grid{grid-template-columns:.8fr 1.2fr;gap:64px}
+  .about-photo img{aspect-ratio:4/5}
+  .gal{gap:20px}
+  .shot figcaption{font-size:15px;padding:44px 16px 14px}
+}
+@media (max-width:979px){
+  .hero .wrap.h{width:100%}
+  .hero-copy{padding-inline:20px}
+}
+</style>
+<script src="/rf-track.js" defer></script>
+<script src="/rf-interest.js" defer></script>
+</head>
+<body>
+
+<div class="ribbon">Free preview built for Ted's General Repair LLC by Revenue Fuel · Not live yet</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#home" aria-label="Ted's General Repair LLC">
+      <span class="mark" aria-hidden="true">T</span>
+      <span><b>Ted's General Repair LLC</b><small>Topeka, KS</small></span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#services">Services</a><a href="#work">Recent work</a><a href="#joblist">Job list</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-pine" href="tel:7858069350">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      Call
+    </a>
+  </div>
+</header>
+
+<main id="home">
+<div class="hero">
+  <div class="wrap h">
+    <div class="hero-photo">
+      <span class="tagchip mono"><i></i>Ted's work · new kitchen tile</span>
+      <img src="assets/tile-floor.jpg" alt="New grey tile floor installed in a kitchen by Ted's General Repair" width="690" height="926">
+    </div>
+    <div class="hero-copy">
+      <div class="eyebrow mono">Handyman · Finish carpentry</div>
+      <h1>Floors, tile, trim, windows and doors. <em>Handled.</em></h1>
+      <p class="lede">Ted's General Repair LLC does finish carpentry and handyman home services in Topeka, KS. Not sure it's on the list? Just ask.</p>
+      <div class="cta">
+        <a class="btn btn-pine" href="tel:7858069350">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call (785) 806-9350
+        </a>
+        <a class="btn btn-ghost" href="#joblist">Build your job list</a>
+      </div>
+      <div class="where">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Topeka, KS</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Home repairs and updates</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tape" aria-hidden="true"><ol><li>1</li><li>2</li><li>3</li><li>4</li><li>5</li><li>6</li><li>7</li><li>8</li><li>9</li><li>10</li><li>11</li><li>12</li><li>13</li><li>14</li><li>15</li><li>16</li><li>17</li><li>18</li><li>19</li><li>20</li><li>21</li><li>22</li><li>23</li><li>24</li><li>25</li><li>26</li><li>27</li></ol></div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="kicker mono">What Ted does</div>
+    <h2>The inside jobs you've been putting off.</h2>
+    <p class="sub">Cold months are a good time to get the indoor list done. Here is the work Ted takes on, inside the house and out.</p>
+
+    <div class="svc-grid">
+      <div class="board">
+        <div class="board-head"><span class="mono">Inside the house</span><span>Good for winter</span></div>
+        <div class="row"><span class="n">01</span><h3>Floor installation</h3><p>New floors put down, like the kitchen tile in the photo above.</p></div>
+        <div class="row"><span class="n">02</span><h3>Tile and backsplash installation</h3><p>Tile floors and kitchen backsplashes, set and finished.</p></div>
+        <div class="row"><span class="n">03</span><h3>Window and door replacement</h3><p>Old units out, new ones in and trimmed out.</p></div>
+        <div class="row"><span class="n">04</span><h3>Finish carpentry and trim</h3><p>The trim and detail work that makes a room look finished.</p></div>
+      </div>
+      <div class="board out">
+        <div class="board-head"><span class="mono">Outside and repairs</span><span>Also on the list</span></div>
+        <div class="row"><span class="n">05</span><h3>Wood rot and termite damage repair</h3><p>Damaged wood taken out and rebuilt.</p></div>
+        <div class="row"><span class="n">06</span><h3>Siding replacement</h3><p>Including old cedar swapped for new LP siding.</p></div>
+        <div class="row"><span class="n">07</span><h3>Handrails</h3><p>Sturdy rails where a little support helps.</p></div>
+        <div class="row"><span class="n">08</span><h3>Steps, landings and small decks</h3><p>A solid way in and out of the house.</p></div>
+      </div>
+    </div>
+
+    <div class="justask">
+      <blockquote>“…and many more handyman home services just ask!”
+        <cite>From the Ted's General Repair LLC Facebook Page</cite>
+      </blockquote>
+      <a class="btn btn-pine" href="tel:7858069350">Ask Ted</a>
+    </div>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="wrap">
+    <div class="kicker mono">Recent work</div>
+    <h2>Real jobs, straight from Ted's camera.</h2>
+    <p class="sub">Every photo here is a job by Ted's General Repair LLC.</p>
+
+    <div class="gal">
+      <figure class="shot"><img src="assets/window-inside.jpg" alt="New window trimmed out, seen from inside a garage" loading="lazy" width="690" height="926" style="object-position:50% 35%"><figcaption><small>Window</small>New window, trimmed out inside</figcaption></figure>
+      <figure class="shot"><img src="assets/window-outside.jpg" alt="Replacement window set in lap siding, seen from outside" loading="lazy" width="690" height="926" style="object-position:50% 20%"><figcaption><small>Window</small>Replacement window from outside</figcaption></figure>
+      <figure class="shot"><img src="assets/tile-floor.jpg" alt="New grey tile floor in a kitchen" loading="lazy" width="690" height="926" style="object-position:50% 60%"><figcaption><small>Tile</small>New kitchen tile floor</figcaption></figure>
+      <figure class="shot wide"><img src="assets/landing-step.jpg" alt="New wood door landing and step at a blue house" loading="lazy" width="1234" height="866" style="object-position:50% 60%"><figcaption><small>Landing</small>New door landing and step</figcaption></figure>
+      <figure class="shot"><img src="assets/handrail.jpg" alt="New wood handrail beside a front walk" loading="lazy" width="690" height="790" style="object-position:60% 60%"><figcaption><small>Handrail</small>New handrail on a front walk</figcaption></figure>
+    </div>
+
+    <div class="posts-title mono">In Ted's words</div>
+    <div class="posts" style="margin-top:16px">
+      <div class="post"><p>“Handrail install for a customer needing some support to her trash cans.”</p><span>Posted on the Facebook Page</span></div>
+      <div class="post"><p>“Taking off the old cedar and replacing with new LP siding.”</p><span>Posted on the Facebook Page</span></div>
+      <div class="post"><p>“Wood rot/ termite damage repaired and a fresh new deck gave this house a necessary upgrade!”</p><span>Posted on the Facebook Page</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="joblist">
+  <div class="wrap">
+    <div class="kicker mono">Start here</div>
+    <h2>Build your job list for Ted.</h2>
+    <p class="sub">Tap everything you need done. Got more than one thing? Put it all on the list.</p>
+
+    <form class="build-grid" id="jobform" novalidate>
+      <div class="picker">
+        <h3>What needs doing?</h3>
+        <div class="chips" id="chips">
+          <button type="button" class="chip" aria-pressed="false">Floor installation</button>
+          <button type="button" class="chip" aria-pressed="false">Tile or backsplash</button>
+          <button type="button" class="chip" aria-pressed="false">Window replacement</button>
+          <button type="button" class="chip" aria-pressed="false">Door replacement</button>
+          <button type="button" class="chip" aria-pressed="false">Trim and finish carpentry</button>
+          <button type="button" class="chip" aria-pressed="false">Wood rot repair</button>
+          <button type="button" class="chip" aria-pressed="false">Siding</button>
+          <button type="button" class="chip" aria-pressed="false">Handrail</button>
+          <button type="button" class="chip" aria-pressed="false">Steps or landing</button>
+          <button type="button" class="chip" aria-pressed="false">Something else</button>
+        </div>
+        <label for="note">Anything Ted should know?</label>
+        <textarea id="note" placeholder="Which room, how many windows, what's wrong…"></textarea>
+        <div class="two">
+          <div><label for="nm">Your name</label><input id="nm" autocomplete="name"></div>
+          <div><label for="ph">Your phone</label><input id="ph" type="tel" autocomplete="tel" inputmode="tel"></div>
+        </div>
+      </div>
+
+      <div class="ticket" aria-live="polite">
+        <div class="ticket-in">
+          <div class="mono">Job list · Topeka, KS</div>
+          <h3 id="tcount">Nothing picked yet</h3>
+          <ul class="tlist" id="tlist"><li class="empty">Tap a job to add it.</li></ul>
+          <p class="tnote" id="tnote"></p>
+          <button class="btn btn-ink" type="submit">Send my list to Ted</button>
+          <p class="or">or call <a href="tel:7858069350">(785) 806-9350</a> and read it off</p>
+        </div>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="about">
+  <div class="wrap about-grid">
+    <div class="about-photo">
+      <img src="assets/bathroom.jpg" alt="Bathroom Ted updated with new vanity lights and mirrors" loading="lazy" width="690" height="926">
+      <span>New vanity lights and mirrors</span>
+    </div>
+    <div>
+      <div class="kicker mono">About</div>
+      <h2>The name on the work is Ted's.</h2>
+      <div class="body">
+        <p>Behind Ted's General Repair LLC is Ted, a carpenter in Topeka. The work runs from finish carpentry and trim to windows, doors, floors and tile, plus the repairs a house needs along the way.</p>
+        <p>If your job is not listed here, call and ask. That is how Ted puts it himself: many more handyman home services, just ask.</p>
+      </div>
+      <ol class="steps">
+        <li><div><b>Call or send your list</b><span>Tell Ted what needs doing.</span></div></li>
+        <li><div><b>Talk it through</b><span>Go over the job and ask about pricing.</span></div></li>
+        <li><div><b>Get it done</b><span>Cross it off the list for good.</span></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="kicker mono">Contact</div>
+    <h2>Got a job? Call Ted at <a href="tel:7858069350">(785) 806-9350</a></h2>
+    <div class="cta">
+      <a class="btn btn-pine" href="tel:7858069350">Call now</a>
+      <a class="btn btn-ghost" href="#joblist">Build your job list</a>
+    </div>
+    <div class="facts">
+      <div class="fact"><span class="mono">Phone</span><b><a href="tel:7858069350">(785) 806-9350</a></b></div>
+      <div class="fact"><span class="mono">Based in</span><b>Topeka, KS</b></div>
+      <div class="fact"><span class="mono">Facebook</span><b><a href="https://www.facebook.com/profile.php?id=61581897173979" target="_blank" rel="noopener">Find us on Facebook</a></b></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>Ted's General Repair LLC</b>
+    <span>Handyman and finish carpentry · Topeka, KS · <a href="tel:7858069350">(785) 806-9350</a></span>
+    <span><a href="https://revenuefuel.ai" target="_blank" rel="noopener">Powered by revenuefuel.ai</a></span>
+  </div>
+</footer>
+
+<dialog id="pv" aria-labelledby="pvh">
+  <div class="pv-in">
+    <h3 id="pvh">This is a preview</h3>
+    <p>Nothing was sent. Once this site is live, your job list goes straight to Ted. For now, the fastest way to reach him is a phone call.</p>
+    <a class="btn btn-pine" href="tel:7858069350">Call (785) 806-9350</a>
+    <button class="pv-close" type="button" id="pvx">Close</button>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  var chips=[].slice.call(document.querySelectorAll('#chips .chip')),
+      list=document.getElementById('tlist'),count=document.getElementById('tcount'),
+      note=document.getElementById('note'),tnote=document.getElementById('tnote'),
+      dlg=document.getElementById('pv');
+  function draw(){
+    var on=chips.filter(function(c){return c.getAttribute('aria-pressed')==='true'});
+    list.innerHTML='';
+    if(!on.length){
+      var e=document.createElement('li');e.className='empty';e.textContent='Tap a job to add it.';list.appendChild(e);
+      count.textContent='Nothing picked yet';
+    }else{
+      on.forEach(function(c,i){
+        var li=document.createElement('li'),s=document.createElement('span');
+        li.textContent=c.textContent;s.textContent=(i<9?'0':'')+(i+1);li.appendChild(s);list.appendChild(li);
+      });
+      count.textContent=on.length===1?'1 job for Ted':on.length+' jobs for Ted';
+    }
+    tnote.textContent=note.value.trim()?'Note: '+note.value.trim():'';
+  }
+  chips.forEach(function(c){c.addEventListener('click',function(){
+    c.setAttribute('aria-pressed',c.getAttribute('aria-pressed')==='true'?'false':'true');draw();
+  })});
+  note.addEventListener('input',draw);
+  document.getElementById('jobform').addEventListener('submit',function(e){
+    e.preventDefault();
+    if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','');
+  });
+  document.getElementById('pvx').addEventListener('click',function(){dlg.close()});
+  dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
+})();
+</script>
+</body>
+</html>

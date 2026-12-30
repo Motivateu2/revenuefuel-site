@@ -1,0 +1,20 @@
+Image credits: Versatile Junk Removal Service LLC preview
+
+All photos are the business's own, saved from its Facebook Page
+(https://www.facebook.com/p/Versatile-Junk-Removal-Service-LLC-61571447696345/) on 2026-12-30.
+No stock photos are used anywhere on the page.
+
+assets/truck-and-trailer.jpg     their photo: silver pickup with black dump trailer (hero, gallery)
+assets/trailer-loaded-bags.jpg   their photo: trailer and wheelbarrow loaded with bags (services)
+assets/trailer-brush-load.jpg    their photo: trailer with brush and pallets (gallery)
+assets/trailer-empty.jpg         their photo: trailer with ramp down (gallery)
+assets/junk-along-building.jpg   their photo: junk and headboards along a metal building (gallery)
+assets/junk-pile-shed.jpg        their photo: pile by a shed (gallery)
+assets/yard-cleared.jpg          their photo: cleared yard beside a house (gallery)
+assets/junk-pile-drive.jpg       their photo junk-by-container.jpg, cropped to remove the blue container
+                                 (another company's sticker and phone) and the parked pickup (gallery)
+assets/hiram-vasquez.jpg         picture of Hiram Vasquez cropped from the photo of their printed flyer (owner card)
+assets/og.jpg                    1200x630 share image made from truck-and-trailer.jpg with the business name set on it
+
+Drawn in code (not photos): the "V" mark in the header and favicon, the trailer load gauge, the three small icons.
+Fonts: Archivo and Figtree (Google Fonts, SIL Open Font License).

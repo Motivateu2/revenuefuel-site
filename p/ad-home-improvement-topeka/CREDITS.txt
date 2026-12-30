@@ -1,0 +1,16 @@
+A&D Home Improvement, LLC preview: image credits
+
+All photos are the business's own, saved from its Facebook Page (https://www.facebook.com/adhitopeka/) on 2026-12-30.
+Local source folder: ~/revenue-fuel/website-ads/desk/photos/ad-home-improvement-topeka/
+
+assets/fireplace-builtin.jpg       their photo: built-in fireplace, mantel and shelves (hero, anatomy figure, gallery)
+assets/tile-shower.jpg             their photo: subway tile tub/shower surround (gallery)
+assets/arched-doorway-kitchen.jpg  their photo: arched opening looking into a kitchen (gallery)
+assets/porch-column.jpg            their photo: decorative porch column (gallery)
+assets/screen-porch-stairs.jpg     their photo: deck rebuilt as a screen porch, stairs with cable railing (gallery)
+assets/pavilion-roof.jpg           their photo: timber pavilion roof from underneath (gallery)
+assets/dan-on-rafters.jpg          their photo: owner Dan Webb framing a porch roof (Meet Dan section)
+assets/og.jpg                      made from fireplace-builtin.jpg with the business name, town and phone set on it (1200x630)
+
+No stock photos are used. The house mark in the header is a simple drawn SVG in the spirit of their navy "A&D" house-outline logo; it is not their logo file.
+Fonts: Archivo, Instrument Sans, IBM Plex Mono (Google Fonts).

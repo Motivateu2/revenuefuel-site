@@ -1,0 +1,19 @@
+Kalamazoo Hauling and Junk Removal LLC preview: image credits
+
+All photos are the business's own, saved from its Facebook Page
+(https://www.facebook.com/people/Kalamazoo-Hauling-and-Junk-Removal-LLC/61573923423086)
+on 2026-12-30. No stock photos are used anywhere on the page.
+
+assets/truck-trailer-fall.jpg        their photo (hero, og image)
+assets/dump-trailer-side.jpg         their photo (trailer rental panel, gallery)
+assets/truck-trailer-barn.jpg        their photo (gallery)
+assets/trailer-loaded-furniture.jpg  their photo, cropped to remove a beer-brand box and a retailer box at the left (full-service panel, gallery)
+assets/curb-pile-sofa.jpg            their photo (what we haul, gallery)
+assets/pickup-bed-load.jpg           their photo (gallery)
+assets/trailer-load-close.jpg        their photo (what we haul, gallery)
+assets/bins-before.jpg               their photo (before/after slider, matched pair)
+assets/bins-after.jpg                their photo (before/after slider, matched pair)
+assets/og.jpg                        made from truck-trailer-fall.jpg with the business name set on it (1200x630)
+
+Nav mark and favicon: simple drawn trailer shape in the Page's red, white and blue on black; not their logo file.
+Fonts: Big Shoulders Display, Manrope (Google Fonts, Open Font License).

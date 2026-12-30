@@ -1,0 +1,14 @@
+Ted's General Repair LLC preview: image credits
+
+REAL (all from the Ted's General Repair LLC Facebook Page, facebook.com/profile.php?id=61581897173979, saved 2026-12-30). Ted's own job photos; confirm use with Ted before launch:
+  assets/tile-floor.jpg      New grey tile floor in a kitchen (hero, gallery)          from tile-floor-kitchen.jpg, 690px
+  assets/bathroom.jpg        Bathroom with new vanity lights and oval mirrors (About)   from bathroom-vanity-lights.jpg, 690px
+  assets/window-inside.jpg   New window trimmed out, seen from inside a garage (gallery) from window-inside.jpg, 690px
+  assets/window-outside.jpg  Replacement window in lap siding (gallery)                from window-outside.jpg, 690px
+  assets/landing-step.jpg    New door landing and step at a blue house (gallery)        from door-landing-step.jpg, 1234px
+  assets/handrail.jpg        New handrail on a front walk (gallery)                     from handrail-walk.jpg, bottom cropped off to remove the branded power tools
+  assets/og.jpg              1200x630 share image: tile-floor photo plus the business name, set in Arial Black
+
+NOT USED: new-build-porch-frame.jpg (the house wrap shows a big-box store's name and a house number).
+
+STOCK: none. No logo exists on the Page; the "T" mark in the header is drawn in CSS.

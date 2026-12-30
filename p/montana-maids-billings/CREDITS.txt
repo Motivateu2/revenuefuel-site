@@ -1,0 +1,18 @@
+Image credits: Montana Maids: Cleaning and Home Services preview
+
+Every photo on this page is the business's own, saved from its Facebook Page
+(https://www.facebook.com/p/Montana-Maids-Cleaning-and-Home-Services-61576420142520/) on 2026-12-30.
+No stock photography is used anywhere on the page.
+
+assets/kitchen-white.jpg        their photo: kitchen, white cabinets, butcher-block counters (hero + gallery)
+assets/kitchen-fridge.jpg       their photo: kitchen with stainless fridge (gallery)
+assets/bathroom-tub.jpg         their photo: bathroom with vanity, mirror and tub (gallery)
+assets/vanity-floor.jpg         their photo: vanity with black faucet, shining floor (desktop hero card + gallery)
+assets/living-area-floor.jpg    their photo: empty living area, dark floor (gallery)
+assets/living-room.jpg          their photo, 422px: furnished living room (gallery, shown small)
+assets/open-kitchen-island.jpg  their photo, 422px: open kitchen with island (gallery, shown small)
+assets/event-hall-floor.jpg     their photo, 422px: brick event hall, polished concrete floor (gallery + business section, shown small)
+assets/og.jpg                   share image, 1200x630: built from kitchen-white.jpg with the business name set in type
+
+The house icon in the header is a simple line drawing made for this preview, echoing the pale pink line-drawn house in their logo. It is not their logo file.
+Fonts: Schibsted Grotesk, Figtree, Caveat (Google Fonts, open licence).

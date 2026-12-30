@@ -1,0 +1,14 @@
+Apple Engraving and Framing preview: image credits
+All photos are the shop's own samples, linked and shown on appleengraving.com. No stock, no catalog pictures.
+- logo.png: site header (webdocs/photos/AE3c.jpg address on the home page), beige background removed.
+- leather-bag.jpg, red-leather.jpg, flask.jpg: https://appleengraving.com/webdocs/Leather_sample.cfm and https://appleengraving.com/webdocs/EngravedSamples.cfm (red-leather cropped to drop the caption box in the picture)
+- stone.jpg: https://appleengraving.com/webdocs/engraving%20on%20a%20stone.cfm
+- ring.jpg (cropped closer): https://appleengraving.com/webdocs/Ring.cfm
+- knife.jpg: https://appleengraving.com/webdocs/Engraved%20Steel.cfm
+- watch.jpg (cropped): https://appleengraving.com/webdocs/Engraved_watch.cfm
+- hand-tool.jpg: https://appleengraving.com/webdocs/hand-engraving.cfm
+- chinese-plate.jpg (cropped above the frame maker's logo), russian-keyboard.jpg: https://appleengraving.com/webdocs/Language_Sample.cfm
+- frame-top.jpg (top edge only, cropped above the names on the certificate): https://appleengraving.com/webdocs/CustomFramingSample.cfm
+- og.jpg: made from the logo and the leather bag photo.
+The metal plate, leather, glass and frame in the letter sketcher are drawn in code.
+Fonts (Google Fonts, open licences): Archivo, Besley, Pinyon Script, Poiret One, Tinos.

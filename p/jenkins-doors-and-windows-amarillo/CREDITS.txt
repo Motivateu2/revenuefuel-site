@@ -1,0 +1,5 @@
+All photos: Jenkins Doors and Windows' own site, http://www.jenkinsdoorsandwindows.com/ , cropped and recompressed only, never shown above true size.
+hung-door-unit = images/gallery/product_unstained_door | showroom-doors = product_many_doors (left part) | showroom-wall = product_show_wall (middle) | house-front = full_front_house | dark-entry = dark_doorway | bay-windows = brick_window (top) | arched-transom = light_doorway (top) | storefront = images/storefront6
+logo.png = images/logo_wht_blk.gif, edges cropped. og.jpg = made from logo and hung-door-unit.
+Doorway sketch, icons, brick and glass block patterns: drawn in code. No stock images.
+Fonts: Alegreya Sans, Asap (Google Fonts, OFL).

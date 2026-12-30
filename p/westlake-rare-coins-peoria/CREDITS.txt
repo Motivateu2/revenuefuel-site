@@ -1,0 +1,10 @@
+All photos are the shop's own, from westlakerarecoins.com (fetched Dec 30 2026). Cropped and resized only. No stock images.
+assets/peoria-notes.jpg   http://westlakerarecoins.squarespace.com/storage/peorianote7.jpg (Currency page)
+assets/bushnell-note.jpg  http://westlakerarecoins.squarespace.com/storage/DSCN0387.JPG (Currency page)
+assets/dollars.jpg        http://westlakerarecoins.squarespace.com/storage/DSCN0166.JPG (We Are Buying page)
+assets/buffalo.jpg        http://westlakerarecoins.squarespace.com/storage/buff1.jpg (Coins page)
+assets/dime.jpg           http://westlakerarecoins.squarespace.com/storage/merc1.jpg (Coins page)
+assets/ancient.jpg        http://www.westlakerarecoins.com/storage/IMG_E7006.JPG (home page)
+assets/shop-sign.jpg      http://www.westlakerarecoins.com/storage/wlrc%20front.JPG (home page), cropped above the door
+assets/og.jpg             made from the shop front photo
+Fonts: Sofia Sans and Sofia Sans Extra Condensed (Google Fonts, OFL)

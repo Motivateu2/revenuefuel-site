@@ -1,0 +1,7 @@
+Catamount Accounting & Tax Services preview: image credits
+No stock images used.
+- assets/rob.jpg: Robert W. Sinkewicz, from https://catamountaccounting.com/staff.html (img/RobertSinkewiczCPACGMA.gif, 420x630). Never shown wider than 260px.
+- assets/mark.png: the mountain lion circle cropped from the firm's logo, https://catamountaccounting.com/img/logo495x150.gif. Shown at 48 to 56px.
+- assets/og.jpg: built from rob.jpg and mark.png.
+- Folder, paper sheets and paper clip: drawn in code for this page.
+Fonts: Schibsted Grotesk, Atkinson Hyperlegible (Google Fonts, OFL).

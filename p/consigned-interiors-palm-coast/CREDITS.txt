@@ -1,0 +1,12 @@
+All photos and the logo are from https://consignedinteriors.com/ (the shop's own website), cropped and resized. No stock images.
+living.webp   images/IMG_0997.jpeg
+wicker.webp   images/IMG_1006.jpeg
+seahorse.webp images/IMG_1006.jpeg (detail)
+chest.webp    images/IMG_1005.jpeg
+chair.webp    images/IMG_1011.jpeg
+dining.webp   images/IMG_1001.jpeg
+bar.webp      images/IMG_1009.jpeg
+cabinet.webp  images/1443983095805_241349.jpg
+logo.png      images/logo_design_2.jpg
+og.jpg        made from IMG_0997.jpeg with lettering added
+Font: Archivo (Google Fonts, open licence)

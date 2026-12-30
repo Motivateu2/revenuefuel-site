@@ -1,0 +1,4 @@
+All photos are the shop's own, from http://hasidicclothing.com/
+hats.jpg = images/slider/img03.jpg; coats.jpg and og.jpg = images/slider/img02.jpg; shirts.jpg = images/slider/img04.jpg
+wall.png = the top row of pixels of images/slider/img03.jpg, stretched to carry the wall upward
+Fonts: Libre Caslon Text, Figtree (Google Fonts). No stock images.

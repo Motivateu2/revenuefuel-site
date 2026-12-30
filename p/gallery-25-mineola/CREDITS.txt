@@ -1,0 +1,11 @@
+All pictures are from the shop's own site, http://www.artgallery25.com/custom_framing.php, resized. No stock images.
+tickets.webp  images/Harvey.gif (lower part only: no name, no number)
+coat.webp     images/chef_jacket.gif (a person's name stitched on the coat is blurred)
+cards.webp    images/site4.gif
+shirt.webp    images/t-shirts.gif
+music.webp    images/the_nearnest.gif
+costume.webp  images/shadow_box_ballet.gif (cropped to leave out photos of the dancer)
+corner.webp   images/picture_frame.gif (corner of the frame only)
+logo.png      images/banner.png (signature only)
+og.jpg        made from the_nearnest.gif with lettering added
+Fonts: Barlow and Barlow Condensed (Google Fonts, open licence)

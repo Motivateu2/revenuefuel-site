@@ -1,0 +1,14 @@
+All photos are the shop's own, from its live site hanksupholstery.com (read Dec 30 2026). Cropped and resized only.
+assets/bench.jpg       https://www.hanksupholstery.com/uploads/pg/front_seat.jpg (gallery: Cars, Boats, Motorcycles)
+assets/boat.jpg        https://static.secure.website/wscfus/6752851/uploads/P6282173.jpg (About and motorcycle pages, gallery)
+assets/jeep.jpg        https://static.secure.website/wscfus/6752851/uploads/P5112984.jpg (home page)
+assets/headliner.jpg   https://www.hanksupholstery.com/uploads/pg/rear_hl.jpg (gallery)
+assets/roadster.jpg    https://www.hanksupholstery.com/uploads/pg/t_bucket_overhead.jpg (gallery, tight crop)
+assets/top-yellow.jpg  https://static.secure.website/wscfus/6752851/8728630/img-1108.jpeg (Convertible Tops page)
+assets/seat-black.jpg, seat-white.jpg, seat-long.jpg, seat-red.jpg   https://static.secure.website/wscfus/6752851/ 8728613/15.jpg, 8728617/19.jpg, 8728615/17.jpg, 8728621/23.jpg (Custom Motorcycle Seats page)
+assets/stools.jpg      https://static.secure.website/wscfus/6752851/8728611/13.jpg (Residential and Commercial Furniture page)
+assets/rattan.jpg      https://www.hanksupholstery.com/uploads/pg/raton_couch.jpg (same page)
+assets/logo.jpg        https://static.secure.website/wscfus/6752851/uploads/Logo.png (cropped)
+assets/og.jpg          front_seat.jpg and plain text
+Car and boat drawings, stitched seams: original inline SVG, sketches. No stock images.
+Font: Archivo (Google Fonts, OFL).

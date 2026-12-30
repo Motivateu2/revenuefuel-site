@@ -1,0 +1,11 @@
+All photos are the shop's own, from http://www.deppelerwoodshop.com/images/ (480x360 originals, camera date April 6 2009). Not retouched.
+logs.jpg = 015.JPG
+sawmill.jpg = 013.JPG
+air-drying.jpg = 007.JPG
+solar-kiln.jpg = 010.JPG
+lumber-shed.jpg = 005.JPG
+hickory-stack.jpg = 006.JPG, plain crop of the left 100 pixels
+og.jpg = the log photo beside a drawing from this page
+Log, saw and boards: drawn in code for this page.
+Fonts: Radio Canada Big, Radio Canada, Caveat Brush (Google Fonts, open licence).
+No stock photos.

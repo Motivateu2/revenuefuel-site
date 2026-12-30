@@ -1,0 +1,15 @@
+All photos are Trophy Ridge Taxidermy's own, copied Dec 30 2026 from http://www.trophyridgetaxidermy.com/ (cropped and resized only, nothing retouched, none shown larger than its true size).
+deer-front.jpg    Deer.2_op_497x800.jpg (gallery.html, Game Heads)
+deer-left.jpg     030_401x600.jpg (gallery.html)
+deer-right.jpg    P1030320_op_450x600.jpg (gallery.html)
+deer-pedestal.jpg 031_401x600.jpg (gallery.html)
+deer-post.jpg     IMG_0645.JPG (gallery.html)
+three-heads.jpg   IMG_0648.JPG (home page and gallery.html)
+deer-wall.jpg     P1030639_op_450x600.jpg (gallery.html)
+fish-pair.jpg     crappie_mount_op_409x600.jpg (fish.html)
+fish-leap.jpg     jumping_smallmouth_op_359x600.jpg (fish.html)
+turkey.jpg        StrutonStand.jpg (ShowroomGallery1.html), cropped to the turkey
+logo.jpg          publishImages/index~~element166.jpg (home page banner)
+og.jpg            made from deer-front.jpg and logo.jpg
+No stock images. The deer, pedestal, chair and top view are drawn in code for this page.
+Fonts: Mona Sans, Source Serif 4 (Google Fonts, OFL).

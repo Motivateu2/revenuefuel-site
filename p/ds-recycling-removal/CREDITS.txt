@@ -1,0 +1,17 @@
+D&S Recycling & Removal LLC preview: image credits
+
+All photos are the business's own, saved from its Facebook Page
+(https://www.facebook.com/p/DS-Recycling-Removal-LLC-100083574272397/) on 2026-12-30.
+No stock photos are used anywhere on this page.
+
+assets/hero.jpg      their photo "loaded-trailer-scrapyard" (trailer of appliances and scrap at the scrap yard), unedited
+assets/yard.jpg      their photo "scrapyard-crane-truck" (red Suburban and trailer at the scrap yard), unedited
+assets/flatbed.jpg   their photo "flatbed-and-trailer-loaded", unedited
+assets/tow.jpg       their photo "car-on-trailer", cropped tight to the car and trailer so no other
+                     business's sign shows; the small maker badge on the car's grille is softened
+assets/shed.jpg      their photo "shed-cleared", unedited
+assets/basement.jpg  their photo "basement-cleared", unedited
+assets/family.jpg    their photo "ds-family-christmas" (Dec 25 2026 post), used once, small, captioned "From the D&S family"
+assets/og.jpg        share image, 1200x630, made from hero.jpg with the business name set on it
+
+Icons: inline SVG drawn for this page. Fonts: Big Shoulders Display, Instrument Sans, JetBrains Mono (Google Fonts, OFL).

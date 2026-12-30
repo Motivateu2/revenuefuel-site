@@ -1,0 +1,15 @@
+Red's Refrigeration & A/C Inc. preview: image credits
+
+All photos are the business's own, saved from its Facebook Page
+(https://www.facebook.com/p/Reds-Refrigeration-AC-Inc-61573617435960/) on 2026-12-30.
+Local copies: ~/revenue-fuel/website-ads/desk/photos/reds-refrigeration-ac/
+
+assets/hero.jpg            van-fleet.jpg (three service vans). Original size, not upscaled.
+assets/van-lettering.jpg   van-lettering.jpg (van side lettering).
+assets/deck-install.jpg    deck-install-vacuum-pump.jpg (new condenser on a deck, mid-install).
+assets/condenser-new.jpg   condenser-american-standard.jpg (new American Standard Silver Series unit).
+assets/condenser-old.jpg   condenser-on-pad.jpg (older unit; shown as "Is it time?", not as finished work).
+assets/og.jpg              1200x630 share image made from van-fleet.jpg with the business name set on it.
+
+No stock images are used. Icons are inline SVG drawn for this page.
+Fonts: Archivo and Inter (ampersand only), Google Fonts, SIL Open Font License.

@@ -1,0 +1,8 @@
+All photos and the logo are from the business's own live site, read Dec 30 2026. Cropped only; nothing recoloured, cut out or enlarged past true size.
+assets/bench.jpg    https://www.sundancesigncompany.com/images/portfolio/signs/signs-8.jpg (800x600; bottom strip cropped off because the sign mentions free estimates)
+assets/bay.jpg      https://www.sundancesigncompany.com/images/wraps-1.jpg (210x171; bottom cropped off to leave out the licence plate)
+assets/printer.jpg  https://www.sundancesigncompany.com/images/banners-2.jpg (210x155; right side cropped off to leave out the maker's logo)
+assets/logo.png     https://www.sundancesigncompany.com/images/logo.png (empty margin trimmed)
+assets/og.jpg       made from bench.jpg and type
+The tool, the vinyl rolls, the peeled corners and the three material drawings are drawn in code. No stock photos.
+Fonts: Encode Sans, Encode Sans Expanded, Encode Sans Condensed, Pacifico (Google Fonts, open licence).

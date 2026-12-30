@@ -1,0 +1,6 @@
+All photos: Computer Corner's own, from https://www.computercornerstore.com/images/slides/ (cropped and resized only)
+awning.webp, front.webp: 1.jpg (cropped above the doors so no street number shows)
+wall.webp: 6.jpg   computers.webp: 4.jpg   floor.webp: 5.jpg   parts.webp: 7.jpg
+og.jpg: awning and cable wall photos with the page headline
+Cable and plug drawings: drawn for this page. No stock photos.
+Fonts: Oxanium, Atkinson Hyperlegible Next (Google Fonts, OFL)

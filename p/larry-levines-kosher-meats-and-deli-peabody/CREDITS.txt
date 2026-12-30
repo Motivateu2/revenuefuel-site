@@ -1,0 +1,10 @@
+All photos are from the shop's own website, http://www.levineskoshermkt.com/ (cropped only, never retouched, shown at or below true size):
+- assets/platter.jpg: images/meatplatter.jpg
+- assets/knishes.jpg: images/knishes.jpg
+- assets/kugel.jpg: images/kugel.jpg
+- assets/sandwich.jpg: images/sandwich.jpg (drink can and framed paper cropped out)
+- assets/wraps.jpg: admin/wp-content/uploads/2014/05/wraps.jpg (home page slideshow)
+- assets/star-tray.jpg: images/star2.jpg (full service catering page)
+- assets/og.jpg: platter, wraps and knishes as above
+Drawn table, platter, bowls and dishes: our own drawing. No stock images added.
+Fonts: Bowlby One, Instrument Sans (Google Fonts).

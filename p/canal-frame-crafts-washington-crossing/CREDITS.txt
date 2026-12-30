@@ -1,0 +1,8 @@
+All photos are the shop's own, from https://www.canalframe.com/ (read Dec 29 2026). No stock photos.
+assets/shop.webp         pix/Front_2017.jpg (directions.asp), cropped from the untouched original so the post with the street number is outside the picture; nothing painted or retouched
+assets/sign.webp         pix/StoreSign.jpg (directions.asp), cropped to the sign face (the street number is outside the crop)
+assets/corners.webp      pix/FramingPix/framing_2.jpg (framing.asp)
+assets/debbie-crow.webp  pix/DCrowInStore_1.JPG (about.asp, labelled "Debbie Crow")
+assets/og.jpg            made from Front_2017.jpg and framing_2.jpg, cropped the same way, nothing painted out
+Corner drawings (frames, mats, fillet, needlework, photograph, diploma) and the sign-style border: drawn for this page.
+Fonts: Overlock, Source Sans 3 (Google Fonts, open licence).

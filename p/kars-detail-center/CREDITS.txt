@@ -1,0 +1,16 @@
+KARS Detail Center preview: image credits
+
+All photos are the business's own, saved from its Facebook Page
+(https://www.facebook.com/KARSDetailCenter) on 2026-12-29. No stock images are used.
+
+assets/gtx-hood.jpg          Blue 1967 Plymouth GTX, hood and grille (their photo; top cropped)
+assets/gtx-side.jpg          Same GTX, side view (their photo; top cropped)
+assets/gtx-rear-quarter.jpg  Same GTX, rear quarter (their photo; Facebook viewer arrows cropped off the edges)
+assets/traverse-exterior.jpg Black Chevy Traverse exterior (their photo; edges cropped)
+assets/traverse-seats.jpg    Traverse interior, seats and carpet (their photo; edges cropped)
+assets/traverse-door.jpg     Traverse door panel (their photo)
+assets/silverado-taped.jpg   Black Chevy Silverado masked for polishing (their photo; licence plate blurred, top cropped)
+assets/scratch-removal.jpg   Taped panel during light scratch removal, posted Dec 13 2026 (their photo)
+assets/og.jpg                Share image made from gtx-side.jpg with the business name set on it
+
+Fonts: Archivo and Instrument Sans (Google Fonts, Open Font License).

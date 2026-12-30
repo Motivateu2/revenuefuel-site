@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revive &amp; Shine Mobile Detailing · Mobile auto detailing · Clarksville, TN</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Revive &amp; Shine brings exterior washes, waxing, paint correction and interior cleaning right to your doorstep in Clarksville, TN.">
+<meta property="og:title" content="Revive &amp; Shine Mobile Detailing · Mobile auto detailing · Clarksville, TN">
+<meta property="og:description" content="Veteran owned and operated mobile detailing that brings exterior washes, waxing, paint correction and interior cleaning right to your doorstep.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/revive-and-shine-clarksville/">
+<meta property="og:image" content="https://revenuefuel.ai/p/revive-and-shine-clarksville/assets/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;1,700;1,800;1,900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#070707; --ink:#0e0e0e; --panel:#151515; --line:#2a2a2a;
+  --orange:#ff7a00; --orange2:#ff9a2e; --white:#fff; --mute:#b9b4ad; --paper:#f6f2ec;
+  --disp:"Barlow Condensed","Arial Narrow",sans-serif; --body:"Barlow",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--black);color:var(--white);font-family:var(--body);font-size:17px;line-height:1.55;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--disp);font-style:italic;font-weight:900;text-transform:uppercase;line-height:.92;letter-spacing:.005em;text-wrap:balance}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 22px}
+.o{color:var(--orange)}
+
+/* ribbon + header */
+.ribbon{background:var(--orange);color:#140900;font-size:12.5px;font-weight:600;text-align:center;padding:7px 14px;line-height:1.35}
+header{position:sticky;top:0;z-index:40;background:rgba(7,7,7,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;height:66px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;min-width:0}
+.brand img{width:88px;height:46px;object-fit:cover;object-position:50% 40%;border-radius:8px;border:1px solid #333;flex:none}
+.brand span{font-family:var(--disp);font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);line-height:1.2}
+.callbtn{display:inline-flex;align-items:center;gap:8px;background:var(--orange);color:#140900;font-weight:700;font-size:15px;text-decoration:none;padding:11px 16px;border-radius:999px;white-space:nowrap;flex:none}
+.callbtn svg{width:16px;height:16px}
+.callbtn .num{display:none}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:var(--black)}
+.hero-photo{position:relative;height:108vw;max-height:520px}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:74% 55%}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,7,7,.15) 0%,rgba(7,7,7,0) 30%,rgba(7,7,7,.55) 68%,var(--black) 100%)}
+.hero-copy{position:relative;margin-top:-150px;padding-bottom:44px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--disp);font-weight:700;font-size:13.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--orange2);white-space:nowrap}
+.eyebrow::before{content:"";width:26px;height:3px;background:var(--orange);transform:skewX(-20deg)}
+h1{font-size:clamp(52px,15.5vw,104px);margin:14px 0 18px}
+h1 .stroke{position:relative;display:inline-block;color:var(--orange)}
+h1 .stroke svg{position:absolute;left:-2%;bottom:-.12em;width:104%;height:.2em}
+.lede{font-size:18px;color:#e9e5df;max-width:560px}
+.actions{display:flex;flex-direction:column;gap:12px;margin-top:26px;max-width:440px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;font-family:var(--body);font-weight:700;font-size:17px;text-decoration:none;border-radius:14px;padding:17px 20px;border:0;cursor:pointer;transition:transform .15s}
+.btn:active{transform:scale(.98)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn.primary{background:var(--orange);color:#140900;box-shadow:0 14px 34px -12px rgba(255,122,0,.75)}
+.btn.ghost{background:transparent;color:#fff;border:1.5px solid #4a4a4a}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.tags li{list-style:none;font-size:13.5px;font-weight:600;border:1px solid #3a3a3a;background:rgba(255,255,255,.04);padding:7px 12px;border-radius:999px;display:flex;align-items:center;gap:7px}
+.tags li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--orange)}
+
+/* winter band */
+.winter{background:var(--orange);color:#140900;position:relative;overflow:hidden}
+.winter .wrap{padding-top:40px;padding-bottom:42px;position:relative}
+.winter .k{font-family:var(--disp);font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:14px}
+.winter h2{font-size:clamp(38px,10.5vw,64px);margin:8px 0 12px}
+.winter p{font-size:17.5px;font-weight:500;max-width:620px}
+.winter a{display:inline-flex;margin-top:18px;background:#0b0b0b;color:#fff;font-weight:700;text-decoration:none;padding:14px 20px;border-radius:12px}
+.flake{position:absolute;right:-40px;top:-30px;width:230px;height:230px;opacity:.16}
+
+/* sections */
+section{padding:64px 0}
+.kicker{font-family:var(--disp);font-weight:700;letter-spacing:.22em;text-transform:uppercase;font-size:14px;color:var(--orange2)}
+.h2{font-size:clamp(40px,11.5vw,76px);margin:10px 0 14px}
+.sub{color:var(--mute);max-width:600px}
+
+/* services */
+.svc{display:grid;gap:16px;margin-top:30px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.card figure{position:relative;aspect-ratio:16/10;overflow:hidden}
+.card figure img{width:100%;height:100%;object-fit:cover}
+.card figcaption{position:absolute;left:12px;bottom:12px;background:rgba(0,0,0,.72);font-size:12.5px;font-weight:600;padding:5px 10px;border-radius:999px}
+.card .no{position:absolute;right:14px;top:10px;font-family:var(--disp);font-style:italic;font-weight:900;font-size:44px;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.7)}
+.card .in{padding:20px 20px 22px}
+.card h3{font-size:32px;margin-bottom:8px}
+.card p{color:#cfcac3;font-size:16px}
+.card button{margin-top:14px;background:none;border:0;color:var(--orange2);font:700 15.5px var(--body);cursor:pointer;padding:6px 0;display:inline-flex;gap:8px;align-items:center}
+
+/* steps */
+.steps{background:var(--paper);color:#141210}
+.steps .kicker{color:#c25a00}
+.steps .sub{color:#57514a}
+.steplist{display:grid;gap:14px;margin-top:28px;counter-reset:s}
+.steplist li{list-style:none;counter-increment:s;background:#fff;border-radius:18px;padding:22px 20px 22px 78px;position:relative;box-shadow:0 10px 30px -18px rgba(0,0,0,.35)}
+.steplist li::before{content:counter(s);position:absolute;left:18px;top:16px;width:44px;height:44px;border-radius:12px;background:#0b0b0b;color:var(--orange);font-family:var(--disp);font-style:italic;font-weight:900;font-size:30px;display:grid;place-items:center}
+.steplist b{font-family:var(--disp);font-style:italic;font-weight:800;text-transform:uppercase;font-size:25px;line-height:1;display:block;margin-bottom:5px}
+.steplist span{color:#4d4741;font-size:16px}
+
+/* builder */
+.build{background:radial-gradient(900px 500px at 90% 0%,rgba(255,122,0,.16),transparent 60%),var(--ink)}
+.bgrid{display:grid;gap:22px;margin-top:30px}
+.pick{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:22px 18px}
+.pick fieldset{border:0;margin-bottom:22px}
+.pick legend{font-family:var(--disp);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:14px;color:var(--mute);margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{cursor:pointer}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips span{display:inline-flex;align-items:center;gap:8px;border:1.5px solid #3d3d3d;border-radius:12px;padding:11px 14px;font-weight:600;font-size:15.5px;transition:.15s}
+.chips input:checked+span{background:var(--orange);border-color:var(--orange);color:#140900}
+.chips input:focus-visible+span{outline:2px solid #fff;outline-offset:2px}
+.chips.multi span::before{content:"+";font-weight:700}
+.chips.multi input:checked+span::before{content:"✓"}
+.fields{display:grid;gap:10px}
+.fields input,.fields textarea{width:100%;background:#0b0b0b;border:1.5px solid #3d3d3d;border-radius:12px;color:#fff;font:500 16px var(--body);padding:14px}
+.fields input:focus,.fields textarea:focus{outline:0;border-color:var(--orange)}
+.fields ::placeholder{color:#8a857e}
+.ticket{background:var(--paper);color:#141210;border-radius:22px;padding:24px 20px 22px;position:relative;align-self:start}
+.ticket::before{content:"";position:absolute;left:0;right:0;top:0;height:10px;border-radius:22px 22px 0 0;background:repeating-linear-gradient(-55deg,var(--orange) 0 14px,#0b0b0b 14px 28px)}
+.ticket h3{font-size:30px;margin:8px 0 2px}
+.ticket small{color:#6a635b;font-weight:600}
+.ticket dl{margin:16px 0;border-top:1.5px dashed #c9c1b6}
+.ticket dl div{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1.5px dashed #c9c1b6;font-size:15.5px}
+.ticket dt{color:#6a635b;font-weight:600;flex:none}
+.ticket dd{font-weight:700;text-align:right}
+.ticket .price{font-size:14.5px;color:#57514a;margin-bottom:14px}
+.ticket .btn{width:100%}
+.ticket .alt{display:block;text-align:center;margin-top:12px;font-weight:700;color:#141210}
+
+/* work */
+.latest{display:grid;gap:10px;margin-top:28px}
+.latest .big{aspect-ratio:4/3;border-radius:18px;overflow:hidden}
+.latest .pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.latest .pair div{aspect-ratio:4/5;border-radius:18px;overflow:hidden}
+.latest img,.more img{width:100%;height:100%;object-fit:cover}
+.quote{margin-top:18px;border-left:4px solid var(--orange);padding:4px 0 4px 16px}
+.quote p{font-size:20px;font-weight:600;line-height:1.35}
+.quote cite{display:block;margin-top:6px;font-style:normal;font-size:14px;color:var(--mute)}
+.more{display:grid;gap:10px;margin-top:34px}
+.more figure{position:relative;aspect-ratio:3/2;border-radius:18px;overflow:hidden}
+.more figcaption{position:absolute;left:12px;bottom:12px;background:rgba(0,0,0,.72);font-size:13px;font-weight:600;padding:5px 11px;border-radius:999px}
+
+/* area */
+.area{background:var(--ink);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.agrid{display:grid;gap:26px;margin-top:10px;align-items:center}
+.towns{display:grid;gap:10px;margin-top:22px}
+.towns li{list-style:none;display:flex;align-items:center;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-weight:700;font-size:17px}
+.towns li i{width:11px;height:11px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 5px rgba(255,122,0,.2);flex:none}
+.towns li small{margin-left:auto;color:var(--mute);font-weight:500;font-size:13.5px;text-align:right}
+.map{background:#0a0a0a;border:1px solid var(--line);border-radius:22px;padding:10px}
+.map svg{width:100%;height:auto;display:block}
+.route{stroke-dasharray:6 9;animation:dash 14s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-300}}
+.pulse{transform-origin:center;transform-box:fill-box;animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{from{transform:scale(.4);opacity:.8}to{transform:scale(2.2);opacity:0}}
+
+/* about */
+.about .ab{display:grid;gap:26px;align-items:center}
+.about .logo{border-radius:20px;overflow:hidden;border:1px solid var(--line)}
+.about blockquote{font-size:19px;line-height:1.5;color:#ece8e2;margin-top:16px}
+.about blockquote + cite{display:block;margin-top:10px;font-style:normal;font-size:14px;color:var(--mute)}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.facts div{border:1px solid var(--line);border-radius:14px;padding:14px}
+.facts b{font-family:var(--disp);font-style:italic;font-weight:900;text-transform:uppercase;font-size:27px;line-height:1;color:var(--orange);display:block}
+.facts span{font-size:14px;color:var(--mute)}
+
+/* final */
+.final{background:var(--orange);color:#140900;text-align:center;padding:60px 0}
+.final h2{font-size:clamp(44px,12.5vw,84px)}
+.final p{font-weight:500;font-size:18px;margin:12px auto 24px;max-width:480px}
+.final .btn{background:#0b0b0b;color:#fff;max-width:420px;margin:0 auto;font-size:20px}
+footer{padding:30px 0 96px;text-align:center;color:var(--mute);font-size:14px}
+footer b{color:#fff;font-family:var(--disp);font-style:italic;font-weight:800;text-transform:uppercase;font-size:22px;display:block;margin-bottom:4px}
+footer .cred{margin-top:16px;font-size:13px}
+footer .cred a{color:var(--mute)}
+
+/* dialog */
+dialog{border:0;border-radius:22px;padding:0;max-width:min(92vw,420px);width:100%;background:#fff;color:#141210;margin:auto}
+dialog::backdrop{background:rgba(0,0,0,.72)}
+.dlg{padding:28px 24px 24px;text-align:center}
+.dlg h3{font-size:34px;margin-bottom:10px}
+.dlg p{color:#4d4741;font-size:16px;margin-bottom:18px}
+.dlg .btn{width:100%}
+.dlg button.x{background:none;border:0;margin-top:12px;font:600 15px var(--body);color:#6a635b;cursor:pointer;padding:8px}
+
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.route,.pulse{animation:none}html{scroll-behavior:auto}}
+
+@media (min-width:560px){
+  .callbtn .num{display:inline}.callbtn .lbl{display:none}
+  .svc{grid-template-columns:1fr 1fr}
+  .more{grid-template-columns:repeat(3,1fr)}
+  .actions{flex-direction:row;max-width:none}.actions .btn{padding:17px 26px}
+}
+@media (min-width:900px){
+  body{font-size:18px}
+  .wrap{padding:0 40px}
+  section{padding:96px 0}
+  .brand img{width:104px;height:52px}.bar{height:76px}
+  .hero{min-height:calc(100vh - 110px);display:flex;align-items:center}
+  .hero-photo{position:absolute;inset:0;height:auto;max-height:none}
+  .hero-photo img{object-position:60% 50%}
+  .hero-photo::after{background:linear-gradient(90deg,var(--black) 0%,rgba(7,7,7,.88) 34%,rgba(7,7,7,.25) 66%,rgba(7,7,7,.05) 100%),linear-gradient(0deg,rgba(7,7,7,.7),transparent 30%)}
+  .hero-copy{margin-top:0;padding:70px 40px;max-width:1160px}
+  .hero-copy>*{max-width:640px}
+  h1{font-size:clamp(84px,8.2vw,124px)}
+  .lede{font-size:21px}
+  .svc{grid-template-columns:repeat(4,1fr)}
+  .card h3{font-size:30px}
+  .steplist{grid-template-columns:repeat(3,1fr)}
+  .steplist li{padding:78px 24px 26px}
+  .bgrid{grid-template-columns:1.25fr .9fr}
+  .pick{padding:30px}
+  .ticket{position:sticky;top:100px;padding:32px 28px 28px}
+  .latest{grid-template-columns:1.5fr 1fr}
+  .latest .big{aspect-ratio:auto;height:100%}
+  .agrid{grid-template-columns:1fr 1.1fr;gap:56px}
+  .about .ab{grid-template-columns:1fr 1.1fr;gap:56px}
+  .winter .wrap{padding-top:56px;padding-bottom:58px}
+  .flake{width:340px;height:340px;right:40px;top:-50px}
+  footer{padding-bottom:40px}
+}
+</style>
+<script src="/rf-track.js" defer></script>
+<script src="/rf-interest.js" defer></script>
+</head>
+<body>
+<div class="ribbon">Free preview built for Revive &amp; Shine Mobile Detailing by Revenue Fuel · Not live yet</div>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Revive &amp; Shine Mobile Detailing">
+      <img src="assets/logo.jpg" alt="Revive &amp; Shine Mobile Detailing logo">
+      <span>Clarksville,<br>Tennessee</span>
+    </a>
+    <a class="callbtn" href="tel:+19313420907">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+      <span class="lbl">Call</span><span class="num">(931) 342-0907</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="hero-photo"><img src="assets/mercedes-suv.jpg" alt="Black Mercedes SUV detailed by Revive &amp; Shine, parked on wet pavement"></div>
+  <div class="wrap hero-copy">
+    <div class="eyebrow">Mobile auto detailing · Clarksville, TN</div>
+    <h1>The detail comes to <span class="stroke">your door.<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M2 13 C40 4 90 16 140 9 S250 5 298 11 L296 16 C240 11 190 18 140 14 S50 17 4 18Z" fill="#fff"/></svg></span></h1>
+    <p class="lede">Revive &amp; Shine Mobile Detailing brings exterior washes, waxing, paint correction and interior cleaning right to your doorstep.</p>
+    <div class="actions">
+      <a class="btn primary" href="tel:+19313420907">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+        Call (931) 342-0907</a>
+      <a class="btn ghost" href="#build">Build my detail request</a>
+    </div>
+    <ul class="tags">
+      <li>Veteran owned &amp; operated</li>
+      <li>Fully mobile</li>
+      <li>Est. 2021</li>
+    </ul>
+  </div>
+</div>
+
+<div class="winter">
+  <svg class="flake" viewBox="0 0 100 100" fill="none" stroke="#140900" stroke-width="5" stroke-linecap="round" aria-hidden="true"><path d="M50 5v90M11 27.5l78 45M11 72.5l78-45M50 20l-9-9M50 20l9-9M50 80l-9 9M50 80l9 9M24 35l-12 3M24 35l-3-12M76 65l12-3M76 65l3 12M24 65l-12-3M24 65l-3 12M76 35l12 3M76 35l3-12"/></svg>
+  <div class="wrap">
+    <div class="k">Right now · Winter in Middle Tennessee</div>
+    <h2>Road salt doesn't wait for spring.</h2>
+    <p>Salt, slush and road grime sit on paint and get tracked inside all winter. Get an exterior wash, a coat of wax and the interior cleaned out without leaving home. You stay inside where it's warm.</p>
+    <a href="#build">Book a winter clean-up</a>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="kicker">What we do</div>
+    <h2 class="h2">Four services. <span class="o">Zero trips</span> to a shop.</h2>
+    <p class="sub">Book one or stack them. Tap a service to add it to your request.</p>
+    <div class="svc">
+      <article class="card rv">
+        <figure><img src="assets/lexus-white.jpg" alt="White Lexus being washed by Revive &amp; Shine" style="object-position:50% 45%"><span class="no">01</span><figcaption>White Lexus, mid-wash</figcaption></figure>
+        <div class="in"><h3>Exterior washes</h3><p>A proper exterior wash at your place, not a pass through the tunnel. Timely when the roads are salted.</p><button type="button" data-add="Exterior wash">Add to my request →</button></div>
+      </article>
+      <article class="card rv">
+        <figure><img src="assets/range-rover.jpg" alt="Black Range Rover detailed by Revive &amp; Shine" style="object-position:55% 30%"><span class="no">02</span><figcaption>Black Range Rover</figcaption></figure>
+        <div class="in"><h3>Waxing</h3><p>A coat of wax over clean paint for gloss and a layer between your finish and the weather.</p><button type="button" data-add="Waxing">Add to my request →</button></div>
+      </article>
+      <article class="card rv">
+        <figure><img src="assets/mercedes-suv.jpg" alt="Black Mercedes SUV detailed by Revive &amp; Shine" style="object-position:80% 60%"><span class="no">03</span><figcaption>Black Mercedes GLC</figcaption></figure>
+        <div class="in"><h3>Paint correction</h3><p>For paint that looks dull, hazy or swirled. Tell us what you're seeing and we'll tell you what it needs.</p><button type="button" data-add="Paint correction">Add to my request →</button></div>
+      </article>
+      <article class="card rv">
+        <figure><img src="assets/focus-rear-seat.jpg" alt="Clean rear seat of a Ford Focus after interior cleaning by Revive &amp; Shine" style="object-position:50% 55%"><span class="no">04</span><figcaption>Ford Focus rear seat</figcaption></figure>
+        <div class="in"><h3>Interior cleaning</h3><p>Seats, dash and the spots you stopped looking at. The part of the car you actually live in.</p><button type="button" data-add="Interior cleaning">Add to my request →</button></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="steps">
+  <div class="wrap">
+    <div class="kicker">How it works</div>
+    <h2 class="h2">You don't go anywhere.</h2>
+    <p class="sub">Fully mobile means the whole job happens where your car already is.</p>
+    <ol class="steplist">
+      <li class="rv"><b>Tell us about the car</b><span>Call, or build a request below: what you drive, what it needs, and what town you're in.</span></li>
+      <li class="rv"><b>We come to you</b><span>Revive &amp; Shine shows up at your doorstep with the detail. No drop-off, no waiting room.</span></li>
+      <li class="rv"><b>Walk out to a clean car</b><span>Go on with your day. Your car is done in your own driveway.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="build" id="build">
+  <div class="wrap">
+    <div class="kicker">Build your detail</div>
+    <h2 class="h2">Pick it. <span class="o">We'll bring it.</span></h2>
+    <p class="sub">Three taps and your request is written for you.</p>
+    <form class="bgrid" id="quote" novalidate>
+      <div class="pick">
+        <fieldset>
+          <legend>1 · What do you drive?</legend>
+          <div class="chips" id="veh">
+            <label><input type="radio" name="veh" value="Car" checked><span>Car</span></label>
+            <label><input type="radio" name="veh" value="SUV"><span>SUV</span></label>
+            <label><input type="radio" name="veh" value="Truck"><span>Truck</span></label>
+            <label><input type="radio" name="veh" value="Van"><span>Van</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>2 · What does it need?</legend>
+          <div class="chips multi" id="svc">
+            <label><input type="checkbox" value="Exterior wash" checked><span>Exterior wash</span></label>
+            <label><input type="checkbox" value="Waxing"><span>Waxing</span></label>
+            <label><input type="checkbox" value="Paint correction"><span>Paint correction</span></label>
+            <label><input type="checkbox" value="Interior cleaning"><span>Interior cleaning</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>3 · Where's the car?</legend>
+          <div class="chips" id="town">
+            <label><input type="radio" name="town" value="Clarksville, TN" checked><span>Clarksville</span></label>
+            <label><input type="radio" name="town" value="Nashville, TN"><span>Nashville</span></label>
+            <label><input type="radio" name="town" value="Hopkinsville, KY"><span>Hopkinsville</span></label>
+            <label><input type="radio" name="town" value="Somewhere else (ask us)"><span>Somewhere else</span></label>
+          </div>
+        </fieldset>
+        <fieldset style="margin-bottom:0">
+          <legend>Your details</legend>
+          <div class="fields">
+            <input type="text" name="name" placeholder="Your name" autocomplete="name">
+            <input type="tel" name="phone" placeholder="Best phone number" autocomplete="tel">
+            <input type="text" name="car" placeholder="Year, make and model">
+          </div>
+        </fieldset>
+      </div>
+      <aside class="ticket" aria-live="polite">
+        <small>Revive &amp; Shine Mobile Detailing</small>
+        <h3>Your request</h3>
+        <dl>
+          <div><dt>Vehicle</dt><dd id="t-veh">Car</dd></div>
+          <div><dt>Services</dt><dd id="t-svc">Exterior wash</dd></div>
+          <div><dt>Where</dt><dd id="t-town">Clarksville, TN</dd></div>
+          <div><dt>We come to you</dt><dd>Yes, always</dd></div>
+        </dl>
+        <p class="price">Pricing depends on the vehicle and its condition. Ask about pricing when we talk.</p>
+        <button class="btn primary" type="submit">Send my request</button>
+        <a class="alt" href="tel:+19313420907">or call (931) 342-0907</a>
+      </aside>
+    </form>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <div class="kicker">Latest job · December 20 · Dickson, TN</div>
+    <h2 class="h2">Inside <span class="o">and</span> out, on a Sunday.</h2>
+    <div class="latest">
+      <div class="big rv"><img src="assets/focus-side.jpg" alt="Grey Ford Focus after a detail by Revive &amp; Shine in Dickson, TN" style="object-position:45% 35%"></div>
+      <div class="pair">
+        <div class="rv"><img src="assets/focus-dash.jpg" alt="Clean dash and steering wheel of the Ford Focus" style="object-position:60% 45%"></div>
+        <div class="rv"><img src="assets/focus-rear-seat.jpg" alt="Clean rear seats of the Ford Focus"></div>
+      </div>
+    </div>
+    <div class="quote"><p>“Sunday fun day car we did in Dickson TN today.”</p><cite>Revive &amp; Shine on Facebook, December 20</cite></div>
+
+    <div class="more">
+      <figure class="rv"><img src="assets/range-rover.jpg" alt="Black Range Rover detailed by Revive &amp; Shine" style="object-position:50% 25%"><figcaption>Range Rover</figcaption></figure>
+      <figure class="rv"><img src="assets/mercedes-suv.jpg" alt="Black Mercedes GLC detailed by Revive &amp; Shine" style="object-position:60% 45%"><figcaption>Mercedes GLC</figcaption></figure>
+      <figure class="rv"><img src="assets/lexus-white.jpg" alt="White Lexus mid-wash" style="object-position:50% 50%"><figcaption>Lexus</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="area" id="area">
+  <div class="wrap agrid">
+    <div>
+      <div class="kicker">Where we roll</div>
+      <h2 class="h2">Based in Clarksville. <span class="o">On the road</span> to you.</h2>
+      <p class="sub">The areas listed on our page, plus where the last job took us. Not sure if you're in range? Call and ask.</p>
+      <ul class="towns">
+        <li><i></i>Clarksville, TN <small>Home base</small></li>
+        <li><i></i>Nashville, TN</li>
+        <li><i></i>Hopkinsville, KY</li>
+        <li><i></i>Dickson, TN <small>Last job, Dec 20</small></li>
+      </ul>
+    </div>
+    <div class="map rv" aria-hidden="true">
+      <svg viewBox="0 0 400 330">
+        <defs><pattern id="g" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#1c1c1c" stroke-width="1"/></pattern></defs>
+        <rect width="400" height="330" rx="14" fill="url(#g)"/>
+        <path d="M0 78 H400" stroke="#3a3a3a" stroke-width="1.5" stroke-dasharray="3 6"/>
+        <text x="12" y="68" fill="#6f6a63" font-family="Barlow Condensed,sans-serif" font-weight="700" font-size="13" letter-spacing="3">KENTUCKY</text>
+        <text x="12" y="98" fill="#6f6a63" font-family="Barlow Condensed,sans-serif" font-weight="700" font-size="13" letter-spacing="3">TENNESSEE</text>
+        <g fill="none" stroke="#ff7a00" stroke-width="3" stroke-linecap="round" class="route">
+          <path d="M170 118 Q150 80 128 42"/>
+          <path d="M170 118 Q250 170 318 226"/>
+          <path d="M170 118 Q140 200 118 274"/>
+        </g>
+        <circle cx="170" cy="118" r="14" fill="#ff7a00" class="pulse"/>
+        <circle cx="170" cy="118" r="11" fill="#ff7a00" stroke="#fff" stroke-width="3"/>
+        <g fill="#fff" stroke="#ff7a00" stroke-width="3"><circle cx="128" cy="42" r="7"/><circle cx="318" cy="226" r="7"/><circle cx="118" cy="274" r="7"/></g>
+        <g fill="#fff" font-family="Barlow Condensed,sans-serif" font-style="italic" font-weight="800">
+          <text x="192" y="116" font-size="27">CLARKSVILLE</text>
+          <text x="144" y="40" font-size="19">HOPKINSVILLE</text>
+          <text x="236" y="258" font-size="19">NASHVILLE</text>
+          <text x="134" y="296" font-size="19">DICKSON</text>
+        </g>
+        <text x="150" y="123" text-anchor="end" fill="#ff9a2e" font-family="Barlow,sans-serif" font-weight="600" font-size="13">Home base</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap ab">
+    <div class="logo rv"><img src="assets/logo.jpg" alt="Revive &amp; Shine Mobile Detailing, Est 2021"></div>
+    <div>
+      <div class="kicker">Who's pulling up</div>
+      <h2 class="h2">Veteran owned. <span class="o">Veteran operated.</span></h2>
+      <blockquote>“We are a veteran owned and veteran operated business! Revive &amp; Shine offers fully mobile auto detailing, bringing professional services like exterior washes, waxing, paint correction, and interior cleaning right to your doorstep.”</blockquote>
+      <cite>From the Revive &amp; Shine Facebook page</cite>
+      <div class="facts">
+        <div><b>Est. 2021</b><span>Right there on the logo</span></div>
+        <div><b>100% mobile</b><span>Every job done at your place</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="final">
+  <div class="wrap">
+    <h2>Book today for quality.</h2>
+    <p>One call and your car gets detailed where it's parked.</p>
+    <a class="btn" href="tel:+19313420907">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+      (931) 342-0907</a>
+  </div>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>Revive &amp; Shine Mobile Detailing</b>
+    Clarksville, TN · <a href="tel:+19313420907">(931) 342-0907</a><br>
+    Veteran owned and operated · Est. 2021
+    <div class="cred"><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></div>
+  </div>
+</footer>
+
+<dialog id="dlg">
+  <div class="dlg">
+    <h3>This is a preview</h3>
+    <p id="dlg-msg">Nothing was sent. Once this site is live, your request goes straight to Revive &amp; Shine. To book today, call them.</p>
+    <a class="btn primary" href="tel:+19313420907">Call (931) 342-0907</a>
+    <button class="x" type="button" id="dlg-x">Close</button>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  var f=document.getElementById('quote'),d=document.getElementById('dlg');
+  function upd(){
+    var v=f.querySelector('input[name=veh]:checked'),t=f.querySelector('input[name=town]:checked');
+    var s=[].map.call(f.querySelectorAll('#svc input:checked'),function(i){return i.value});
+    document.getElementById('t-veh').textContent=v?v.value:'';
+    document.getElementById('t-town').textContent=t?t.value:'';
+    document.getElementById('t-svc').textContent=s.length?s.join(' + '):'Pick at least one';
+  }
+  f.addEventListener('change',upd);upd();
+  [].forEach.call(document.querySelectorAll('[data-add]'),function(b){
+    b.addEventListener('click',function(){
+      var i=f.querySelector('#svc input[value="'+b.getAttribute('data-add')+'"]');
+      if(i){i.checked=true;upd();}
+      document.getElementById('build').scrollIntoView();
+    });
+  });
+  f.addEventListener('submit',function(e){e.preventDefault();if(d.showModal)d.showModal();else d.setAttribute('open','');});
+  document.getElementById('dlg-x').addEventListener('click',function(){d.close();});
+  d.addEventListener('click',function(e){if(e.target===d)d.close();});
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion:reduce)').matches){
+    var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{rootMargin:'0px 0px -8% 0px'});
+    [].forEach.call(els,function(el){io.observe(el);});
+  }else{[].forEach.call(els,function(el){el.classList.add('in');});}
+})();
+</script>
+</body>
+</html>

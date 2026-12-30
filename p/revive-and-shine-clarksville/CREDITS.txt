@@ -1,0 +1,16 @@
+Revive & Shine Mobile Detailing preview: image credits
+
+All photos are the business's own, saved from its Facebook Page
+(https://www.facebook.com/anthonywallsmobiledetailing) on 2026-12-29.
+
+assets/mercedes-suv.jpg     their photo: black Mercedes GLC on wet pavement (hero, services, gallery)
+assets/range-rover.jpg      their photo: black Range Rover (services, gallery)
+assets/lexus-white.jpg      their photo: white Lexus mid-wash (Facebook carousel arrows cropped off the edges)
+assets/focus-side.jpg       their photo: grey Ford Focus, posted Dec 20 2026, Dickson TN
+assets/focus-dash.jpg       their photo: same Ford Focus, dash
+assets/focus-rear-seat.jpg  their photo: same Ford Focus, rear seat
+assets/logo.jpg             their logo (Facebook), viewer arrow cropped off the right edge
+assets/og.jpg               made from their Range Rover photo with their name set on it
+
+No stock photos used. The snowflake, phone icons and area diagram are drawn in SVG.
+Fonts: Barlow Condensed and Barlow (Google Fonts, Open Font License).

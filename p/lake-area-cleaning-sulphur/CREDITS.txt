@@ -1,0 +1,11 @@
+All photos are the business's own, saved from the Lake Area Cleaning Services Facebook Page (https://www.facebook.com/LakeAreaCleaningServices/) on 2026-12-29. No stock images are used.
+
+assets/apartment-kitchen.jpg          their photo: new-construction apartment clean, kitchen (hero + gallery)
+assets/apartment-bathroom.jpg         their photo: new-construction apartment clean, bathroom (gallery)
+assets/commercial-build-exterior.jpg  their photo: new commercial building cleaned post-construction, exterior (gallery)
+assets/commercial-build-interior.jpg  their photo: same building, interior (gallery)
+assets/owners-couple.jpg              their photo: the couple who appear across the Page, unnamed (about section)
+assets/og.jpg                         share image, 1200x630, composed from apartment-kitchen.jpg with the business name set in type
+
+Not used: apartment-laundry-nook.jpg, living-room-vacuum.jpg.
+Icons and the sparkle mark are inline SVG drawn for this page. Fonts: Schibsted Grotesk, Instrument Sans, Instrument Serif (Google Fonts).

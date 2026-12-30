@@ -1,0 +1,5 @@
+All photos: Pool Doctor's own site, https://www.clermontpooldoctor.com/ (the larger 900x675 versions its home page photos link to). Cropped and saved again only, never enlarged or retouched.
+aisle.jpg = teaserbox_891805306.jpg (cropped below the supplier signs) | wall.jpg = teaserbox_891805302.jpg (the painted wall with their name only; people, boxes and brand names cropped off)
+og.jpg = aisle photo plus stripes drawn in code.
+Pool, pump, bucket, clipboard and stripes: drawn in code; stripe colours follow the painted wall behind their counter. No stock images.
+Fonts: Paytone One, Hanken Grotesk (Google Fonts, OFL).

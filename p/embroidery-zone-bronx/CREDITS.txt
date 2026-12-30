@@ -1,0 +1,6 @@
+assets/logo.png           the shop's own logo, http://www.bxembzone.com/logo.jpg, resized only
+assets/thread-wall.jpg    the shop's own photo, http://www.bxembzone.com/files/QuickSiteImages/Inside100.JPG, cropped only (date stamp and posters with people left out)
+assets/shirt-shelves.jpg  the shop's own photo, http://www.bxembzone.com/files/QuickSiteImages/Inside110.JPG, cropped only (date stamp and a towel with a name left out)
+assets/og.jpg             picture of this preview's own page
+Rack, garments, caps, stars, towel, bib and blankets: drawn in code for this preview. No stock images.
+Fonts: Asap and Asap Condensed (Google Fonts, open licence).

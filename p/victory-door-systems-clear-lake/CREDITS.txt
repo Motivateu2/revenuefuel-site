@@ -1,0 +1,5 @@
+All photos: Victory Door Systems' own site, https://www.victorydoor.biz/ , cropped and resized down only, never shown above true size, never retouched.
+cedar-doors = "res 3 door.jpg" (home page) | dock-door = "commerical door.jpg" (home page, cropped below a dock equipment maker's mark) | truck = images/truck.jpg (About page) | logo = Logo.jpg
+og.jpg = made from the logo and the page's own drawing.
+Garage, door, opener and parts: drawn in code. No stock images.
+Fonts: Lexend, Be Vietnam Pro (Google Fonts, OFL).

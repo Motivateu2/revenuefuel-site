@@ -1,0 +1,12 @@
+All photos are High Quality Saddles' own, from http://www.highqualitysaddles.com/ (home page and Tooling page galleries). Cropped and resized only; no retouching, recolouring or blending. No stock photos.
+assets/floral-saddle.jpg          home page gallery: Rancher Wade, full floral, running W border
+assets/basket-saddle.jpg          home page gallery: Rancher Wade, full basket weave, barbed wire border, saddlebags
+assets/tooling-basket.jpg         Tooling page gallery: full basket weave, barbed wire with channels border
+assets/tooling-floral-cantle.jpg  Tooling page gallery: full floral, back of cantle (horn wrap with a small mark cropped out)
+assets/tooling-hills.jpg          Tooling page gallery: hills and sun, back of cantle, running W border
+assets/tooling-diamond.jpg        Tooling page gallery: diamond with swirl border (maker's stamp with the old town cropped out)
+assets/tooling-floral-front.jpg   Tooling page gallery: floral front, running W border
+assets/tooling-hearts.jpg         Tooling page gallery: heart basket weave border
+assets/og.jpg                     floral-saddle.jpg beside the business name
+The saddle, horns and border patterns are drawn in code.
+Fonts: Grenze, Red Hat Text (Google Fonts, OFL).

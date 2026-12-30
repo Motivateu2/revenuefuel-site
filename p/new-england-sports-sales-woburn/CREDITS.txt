@@ -1,0 +1,7 @@
+All photos and the logo are from newenglandhockeybags.com, cropped only, not retouched. No stock images.
+assets/yellow-royal-bag.jpg       images/gallery41.jpg, whole picture
+assets/black-canvas-red-strap.jpg images/gallery40.jpg, corner crop (canvas, strap, grommets); school logo and lettering outside the crop
+assets/purple-top-zipper.jpg      images/gallery42.jpg, top crop (straps, grip, zipper); letter outside the crop
+assets/logo.jpg                   images/toplogo.jpg, crop of their own round logo
+assets/og.jpg                     picture of this page's own drawing
+Bag drawings: made in code for this page. Fonts: Sofia Sans and Sofia Sans Extra Condensed (Google Fonts, OFL).

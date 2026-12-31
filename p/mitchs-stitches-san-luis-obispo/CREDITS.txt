@@ -1,0 +1,11 @@
+Every photo is from the shop's own live site, read Dec 31 2026. Cropped only; nothing enlarged, cut out or recolored, and none is shown wider than its own file.
+assets/interior.jpg    https://mitchsstitches.com/sitebuilder/images/DSCN1364web-390x284-354x254.jpg (as is)
+assets/sidecar.jpg     https://mitchsstitches.com/images/side_car_2.jpg (top part only, so no maker's emblem shows)
+assets/boat-wood.jpg   https://mitchsstitches.com/images/boat_seat22.jpg (as is)
+assets/boat-done.jpg   https://mitchsstitches.com/images/boat_seat_4.jpg (as is)
+assets/top-tan.jpg     https://mitchsstitches.com/images/t_bird2.jpg (as is)
+assets/top-white.jpg   https://mitchsstitches.com/sitebuilder/images/jerry2-429x230.jpg (as is)
+assets/mitch-joyce.jpg https://mitchsstitches.com/images/mitchjoyceweb-157x1752.jpg (dark frame cropped off)
+assets/seat.jpg, og.jpg made from the page's own drawing
+The seat is drawn in code. No stock photos.
+Fonts: Rubik, Asap (Google Fonts, open licence).

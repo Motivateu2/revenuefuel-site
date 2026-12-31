@@ -1,0 +1,7 @@
+Photos, all the shop's own, from https://www.coinsandstamps.com/storephotos.html (cropped and resized only):
+- assets/storefront.jpg: foreigncoins/ForeignCoinPhotos2016/001_Index_Page_Photos/S1000272.JPG (cropped above the door so the house number and parked cars are out)
+- assets/sorter.jpg: siteImages/photo_24.jpg
+- assets/coins.jpg: siteImages/photo_12.jpg
+assets/og.jpg is a picture of the preview page itself.
+The two stamps, the gauge, the trays and the watermarks are original drawings. Quilloway is an invented country.
+No stock pictures. Fonts: Sansita and Public Sans, Google Fonts.

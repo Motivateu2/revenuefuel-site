@@ -1,0 +1,7 @@
+All photos are Schneider Taxidermy's own, read Dec 31 2026, shown whole and at or below their original size (re-saved as JPEG only):
+assets/elk.jpg             http://www.schneidertaxidermy.com/db_Elk.jpg (380x440, North American Shoulder Mounts page)
+assets/bighorn.jpg         http://www.schneidertaxidermy.com/db_Bighorn.jpg (380x573, North American Shoulder Mounts page)
+assets/mountain-goats.jpg  http://www.schneidertaxidermy.com/db_Mtn-Goats.jpg (375x564, Lifesize & Custom Mounts page)
+assets/elk-drawing.webp    Original drawing made for this preview (code-drawn). Not a photo, not from any other source.
+assets/og.jpg              Share image made from elk.jpg.
+No stock images. Fonts: Proza Libre and Hind (Google Fonts, open licence).

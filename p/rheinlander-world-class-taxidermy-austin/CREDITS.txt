@@ -1,0 +1,11 @@
+All photos are from the studio's own gallery at rwctaxidermy.com. Cropped only. No stock images.
+assets/mountain-lion-walking.jpg      Picture5.jpg (North-American.html)
+assets/mountain-lion-crouching.jpg    Picture5.jpg (North-American.html)
+assets/wild-sheep.jpg                 Picture9.jpg (North-American.html)
+assets/aoudad.jpg                     Picture9.jpg (North-American.html)
+assets/sheep-running.jpg              Picture9.jpg (North-American.html)
+assets/oryx.jpg                       Picture17.jpg (Photo-Gallery.html)
+assets/springbok.jpg                  Picture17.jpg (Photo-Gallery.html)
+assets/og.jpg                         our own drawing, from this page
+The mountain lion eye and face are drawn in code for this page. They are not photos and not the studio's work.
+Fonts: Grenze and Albert Sans (Google Fonts, open licence).

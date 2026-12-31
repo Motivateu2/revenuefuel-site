@@ -1,0 +1,6 @@
+assets/logo.png    the shop's own logo, https://impresspdx.com/wp-content/themes/impress-printing/images/logo.png, white margin cropped only
+assets/paper.jpg   the shop's own photo, https://impresspdx.com/wp-content/uploads/2012/09/paper.png, same size (610 x 300), file type changed only
+assets/shop.jpg    the shop's own photo, https://impresspdx.com/wp-content/themes/impress-printing/images/impress-door.jpg, same size (250 x 200)
+assets/og.jpg      picture of this preview's own page
+The folding sheet, fold icons and trim drawings are drawn in code for this preview. No stock images.
+Fonts: League Spartan and Hanken Grotesk (Google Fonts, open licence).

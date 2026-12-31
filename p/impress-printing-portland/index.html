@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Impress Printing · Print shop · Portland, OR</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Impress Printing is a locally owned, full-service print shop in Portland, Oregon. Offset, digital, large format and vinyl.">
+<meta property="og:title" content="Impress Printing · Print shop · Portland, OR">
+<meta property="og:description" content="Fold a sheet with your thumb and see which panel ends up on the front, then call or email us about printing it.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/impress-printing-portland/">
+<meta property="og:image" content="https://revenuefuel.ai/p/impress-printing-portland/assets/og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23ed037c'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=League+Spartan:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#d3006b;--deep:#a80055;--dot:#ed037c;--ink:#343133;--soft:#5d585b;--sheet:#fff;--shade:#efedee;--line:#d9d5d7;--gold:#f3b933;--sky:#8fcaeb}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:84px}
+body{margin:0;background:var(--sheet);color:var(--ink);font:400 18px/1.5 "Hanken Grotesk",system-ui,sans-serif}
+h1,h2,h3{font-family:"League Spartan","Hanken Grotesk",system-ui,sans-serif;font-weight:800;line-height:.98;letter-spacing:-.025em;margin:0;text-wrap:balance}
+h2{font-size:clamp(36px,5vw,58px)}
+p{margin:0;text-wrap:pretty}
+a{color:inherit;text-underline-offset:3px}
+img,svg,canvas{display:block;max-width:100%}
+button,input{font:inherit;color:inherit}
+.in{width:min(1160px,calc(100% - 40px));margin:0 auto}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.ribbon{background:var(--ink);color:#fff;text-align:center;font-size:13px;line-height:1.35;padding:8px 14px;text-wrap:balance}
+.top{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.top .in{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 0}
+.top img{width:clamp(116px,40vw,166px);height:auto}
+.call{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:8px 16px;background:var(--ink);color:#fff;font-weight:700;text-decoration:none;white-space:nowrap}
+.call:hover{background:#000}
+
+/* the folding table */
+.table{background:var(--pink);color:#fff;padding:34px 0 44px;overflow:hidden}
+.table :focus-visible{outline-color:#fff}
+.table h1{font-size:clamp(47px,13.4vw,60px)}
+.table .say{margin-top:14px;font-size:18px;max-width:34em}
+.kinds{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:22px 0 0;padding:0;border:0;min-width:0}
+.kinds legend,.pick legend{padding:0;font-weight:700;font-size:16px;margin-bottom:8px}
+.kinds label,.pick label,.what label{position:relative;cursor:pointer}
+.kinds input,.pick input,.what input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.kinds span{display:grid;justify-items:center;align-content:center;height:100%;text-align:center;gap:5px;padding:10px 2px 8px;border:1.5px solid rgba(255,255,255,.6);font-weight:600;font-size:clamp(13px,3.85vw,15px);line-height:1.1;letter-spacing:-.01em}
+.kinds svg{width:46px;height:26px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.kinds input:checked+span{background:#fff;color:var(--ink);border-color:#fff}
+.kinds input:focus-visible+span,.pick input:focus-visible+span,.what input:focus-visible+span{outline:3px solid var(--ink);outline-offset:2px}
+.stage{position:relative;margin:0 calc(50% - 50vw) 0;height:326px;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+.stage.on{cursor:grabbing}
+.stage canvas{width:100%;height:100%}
+.grip{position:absolute;left:0;top:0;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;pointer-events:none;box-shadow:0 4px 12px rgba(60,0,30,.4);transition:opacity .2s}
+.grip svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.grip.off{opacity:0}
+.tell{min-height:138px;font-size:18px}
+.tell b{display:block;font-size:20px;line-height:1.25;margin-bottom:3px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 20px;border:0;background:#fff;color:var(--ink);font-weight:700;text-decoration:none;text-align:center;cursor:pointer}
+.btn:hover{background:#ffe9f4}
+.btn.line{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.btn.line:hover{background:rgba(0,0,0,.1)}
+.btn.dk{background:var(--ink);color:#fff}.btn.dk:hover{background:#000}
+.acts .btn{flex:1 1 auto}
+.pick{border:0;margin:22px 0 0;padding:0;min-width:0}
+.pick #pick{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pick p{font-size:15px;margin-bottom:5px}
+.pick .row{display:flex;gap:6px}.pick .row label{flex:1}
+.pick span{display:grid;place-items:center;min-height:48px;border:1.5px solid rgba(255,255,255,.6);font-weight:700}
+.pick input:checked+span,.pick .also{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.fine{font-size:15px;margin-top:12px}
+
+/* the note */
+.note{background:var(--deep);color:#fff;padding:44px 0 50px}
+.note :focus-visible{outline-color:#fff}
+.note h2{margin-bottom:10px}
+.what{border:0;padding:0;margin:22px 0 0;min-width:0}
+.what legend,.fld>span{font-weight:700;padding:0;margin-bottom:8px;display:block}
+.what div{display:flex;flex-wrap:wrap;gap:8px}
+.what span{display:block;padding:11px 15px;border:1.5px solid rgba(255,255,255,.6);font-weight:600;line-height:1.3}
+.what input:checked+span{background:#fff;color:var(--ink);border-color:#fff}
+.fld{display:block;margin-top:18px}
+.fld input{width:100%;min-height:52px;border:0;background:#fff;color:var(--ink);padding:10px 14px;font-size:18px}
+.slip{background:#fff;color:var(--ink);margin-top:28px;padding:24px 22px 22px;position:relative}
+.slip pre{font:500 18px/1.5 "Hanken Grotesk",system-ui,sans-serif;white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 18px}
+.slip .acts .btn.line{color:var(--ink)}
+.slip h3{font-size:24px;margin-bottom:12px}
+.slip :focus-visible{outline-color:var(--dot)}
+.slip .fine{color:var(--soft)}
+
+/* real paper */
+.paper{padding:0 0 56px}
+.paper img{width:100%;max-width:610px;height:auto;margin:0 auto}
+.paper .txt{padding-top:30px}
+.paper .txt>p{margin-top:14px;font-size:20px}
+.two{margin:26px 0 0;display:grid;gap:20px}
+.two dt{font:800 27px/1 "League Spartan",sans-serif;letter-spacing:-.02em;color:var(--pink)}
+.two dd{margin:4px 0 0}
+
+/* services: one long sheet, folded back and forth */
+.sheet{background:var(--ink);padding:56px 0 64px;color:#fff}
+.zig{margin-top:30px;display:grid;color:var(--ink);filter:drop-shadow(0 14px 18px rgba(0,0,0,.35))}
+.zig section{background:linear-gradient(#fff,#fff 55%,#ece8ea);padding:30px 34px 34px;clip-path:polygon(0 0,100% 0,calc(100% - 14px) 100%,14px 100%)}
+.zig section:nth-child(even){background:linear-gradient(#cfc9cc,#e9e5e7 45%,#f1eef0);clip-path:polygon(14px 0,calc(100% - 14px) 0,100% 100%,0 100%)}
+.zig h3{font-size:29px}
+.zig ul{list-style:none;margin:14px 0 0;padding:0}
+.zig li{padding:7px 0;border-top:1px solid rgba(52,49,51,.2);font-weight:500}
+
+/* files */
+.files{padding:60px 0 64px;background:var(--shade)}
+.files .lead{margin-top:14px;font-size:20px;max-width:36em}
+.trim{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:30px 0 0}
+.trim figure{margin:0}
+.trim figcaption{margin-top:10px;font-size:16px;line-height:1.4}
+.trim figcaption b{display:block;text-wrap:balance;font-size:18px}
+.trim svg{width:100%;height:auto;background:#fff}
+.must{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:14px}
+.must li{padding-left:26px;position:relative}
+.must li::before{content:"";position:absolute;left:0;top:.42em;width:13px;height:13px;border-radius:50%;background:var(--dot)}
+.files .acts{margin-top:28px}
+
+/* the shop */
+.shop{background:var(--pink);color:#fff;padding:60px 0 66px}
+.shop :focus-visible{outline-color:#fff}
+.shop img{width:250px;height:200px;border:8px solid #fff;box-sizing:content-box}
+.shop .big{display:inline-block;font:800 clamp(43px,12.4vw,92px)/1 "League Spartan",sans-serif;letter-spacing:-.03em;text-decoration:none;margin:18px 0 10px;white-space:nowrap}
+.shop .big:hover{text-decoration:underline;text-decoration-thickness:4px}
+.shop p+p{margin-top:12px}
+.shop .grid{display:grid;gap:34px}
+.shop figure{margin:0}
+.shop figcaption{font-size:16px;margin-top:10px}
+footer{background:var(--ink);color:#fff;padding:26px 0 96px;font-size:16px}
+footer .in{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:space-between}
+
+@media(min-width:900px){
+ .table{padding:46px 0 54px}
+ .table .in{display:grid;grid-template-columns:430px 1fr;column-gap:40px;align-content:start}
+ .table .in>*{grid-column:1}
+ .table h1{font-size:66px}
+ .stage{grid-column:2!important;grid-row:1/4;margin:0 calc(-1*max(0px,(100vw - 1160px)/2)) 0 -30px;height:auto;min-height:620px}
+ .stage canvas{position:absolute;inset:0}
+ .under{margin-top:20px}
+ .tell{min-height:86px;max-width:36em}
+ .acts .btn{flex:0 0 auto}
+ .note .in{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+ .slip{margin:0;padding:34px 34px 30px}
+ .paper{padding:70px 0}
+ .paper .wrap{width:min(1160px,calc(100% - 40px));margin:0 auto;display:grid;grid-template-columns:minmax(0,560px) 1fr;gap:56px;align-items:center}
+ .paper .txt{padding:0;width:auto;margin:0}
+ .zig{grid-template-columns:repeat(4,1fr)}
+ .zig section,.zig section:nth-child(even){clip-path:none;padding:34px 26px 44px;transform-origin:0 0}
+ .zig section{background:linear-gradient(90deg,#fff,#fff 60%,#ebe7e9);transform:skewY(2deg)}
+ .zig section:nth-child(even){background:linear-gradient(90deg,#cbc5c8,#e8e4e6 40%,#f3f0f2);transform:skewY(-2deg);transform-origin:100% 0}
+ .files .cols{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+ .trim{margin:0}
+ .shop .grid{grid-template-columns:1fr auto;align-items:end}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+<script src="/rf-track.js" defer></script>
+<script src="/rf-interest.js" defer></script>
+</head>
+<body>
+<div class="ribbon">Free preview built for Impress Printing by Revenue Fuel · Not live yet</div>
+<header class="top"><div class="in"><img src="assets/logo.png" width="237" height="72" alt="Impress, creative print and design services"><a class="call" href="tel:+15032818666">503-281-8666</a></div></header>
+
+<main>
+<section class="table" aria-labelledby="h">
+ <div class="in">
+  <div>
+   <h1 id="h">Fold it before we print&nbsp;it.</h1>
+   <p class="say">Impress is a locally owned, full-service print shop in Portland, Oregon. Tap a panel to put your cover there, fold the sheet, and see where it lands.</p>
+  </div>
+  <fieldset class="kinds" id="kinds"><legend>Try a fold</legend>
+   <label><input type="radio" name="k" value="tri" checked><span><svg viewBox="0 0 46 26" aria-hidden="true"><path d="M40 21H8a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4h30M40 21a4 4 0 0 0 0-8H12"/></svg>Tri-fold</span></label>
+   <label><input type="radio" name="k" value="z"><span><svg viewBox="0 0 46 26" aria-hidden="true"><path d="M6 22h34L6 13l34-9H8"/></svg>Z-fold</span></label>
+   <label><input type="radio" name="k" value="gate"><span><svg viewBox="0 0 46 26" aria-hidden="true"><path d="M20 6H8a4 4 0 0 0-4 4v6a4 4 0 0 0 4 4h30a4 4 0 0 0 4-4v-6a4 4 0 0 0-4-4H26"/></svg>Gate fold</span></label>
+   <label><input type="radio" name="k" value="book"><span><svg viewBox="0 0 46 26" aria-hidden="true"><path d="M41 4H11a9 9 0 0 0 0 18h30M41 10H12a3 3 0 0 0 0 6h29"/></svg>Booklet</span></label>
+  </fieldset>
+  <div class="stage" id="stage"><canvas id="cv" role="img" aria-label="A drawn sheet of paper"></canvas><div class="grip off" id="grip" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 12H4M10 6l-6 6 6 6"/></svg></div></div>
+  <div class="under">
+   <div class="tell" id="tell" role="status"></div>
+   <div class="acts"><button class="btn" id="next" type="button">Fold it</button><button class="btn line" id="turn" type="button">Turn it over</button></div>
+   <fieldset class="pick"><legend>Your cover is on panel</legend><div id="pick"></div></fieldset>
+   <p class="fine">This is a drawn sketch to help you work out what you want, not a list of what we offer. Ask us if your fold will work for your job, and for exact panel sizes before you lay out your file.</p>
+  </div>
+ </div>
+</section>
+
+<section class="note" aria-labelledby="nh">
+ <div class="in">
+  <div>
+   <h2 id="nh">Now tell us what it is.</h2>
+   <p>The fold you tried is already on the note. Add the rest, then call or email it to us.</p>
+   <fieldset class="what" id="what"><legend>What are we printing?</legend><div>
+    <label><input type="radio" name="w" value="Brochure" checked><span>Brochure</span></label>
+    <label><input type="radio" name="w" value="Newsletter"><span>Newsletter</span></label>
+    <label><input type="radio" name="w" value="Flyer"><span>Flyer</span></label>
+    <label><input type="radio" name="w" value="Booklet"><span>Booklet</span></label>
+    <label><input type="radio" name="w" value="Catalog"><span>Catalog</span></label>
+    <label><input type="radio" name="w" value="Not sure yet"><span>Not sure yet</span></label>
+   </div></fieldset>
+   <label class="fld"><span>About how many?</span><input id="qty" type="text" inputmode="numeric" maxlength="20" autocomplete="off"></label>
+   <label class="fld"><span>Anything else we should know?</span><input id="more" type="text" maxlength="160" autocomplete="off"></label>
+  </div>
+  <div class="slip">
+   <h3>Your note</h3>
+   <pre id="out"></pre>
+   <div class="acts"><a class="btn dk" href="tel:+15032818666">Call 503-281-8666</a><a class="btn line" id="mail" href="mailto:sales@impresspdx.com">Email this note</a><button class="btn line" id="copy" type="button">Copy</button></div>
+   <p class="fine" id="said" role="status">Nothing is sent from this page. The email button opens your own mail app.</p>
+  </div>
+ </div>
+</section>
+
+<section class="paper"><div class="wrap">
+ <img src="assets/paper.jpg" width="610" height="300" alt="Stacks of thick cards printed with pink, gold and blue zigzags, the color running over their cut edges">
+ <div class="txt in">
+  <h2>Then comes the real&nbsp;paper.</h2>
+  <p>We carry a large selection, including recycled papers with 30% to 100% post-consumer content.</p>
+  <dl class="two">
+   <div><dt>Offset</dt><dd>For custom inks, Pantone colors, varnishes, heavy papers, foil or high volumes.</dd></div>
+   <div><dt>Digital</dt><dd>For short runs in color.</dd></div>
+  </dl>
+ </div>
+</div></section>
+
+<section class="sheet"><div class="in">
+ <h2>From a business card to a vehicle&nbsp;wrap.</h2>
+ <div class="zig">
+  <section><h3>Marketing</h3><ul><li>Brochures and flyers</li><li>Newsletters</li><li>Postcards and mailing services</li><li>Rack cards</li><li>Folders</li><li>Stickers and labels</li><li>Large format posters and banners</li><li>Window and wall graphics</li></ul></section>
+  <section><h3>Stationery</h3><ul><li>Business cards</li><li>Networking cards</li><li>Letterhead</li><li>Envelopes</li><li>Forms</li></ul></section>
+  <section><h3>Vinyl</h3><ul><li>Window clings and wall graphics</li><li>Signage, stickers and decals</li><li>Vehicle wraps</li><li>Weatherproof vinyl</li><li>Installation available</li></ul></section>
+  <section><h3>Projects and design</h3><ul><li>Booklets</li><li>Catalogs</li><li>Data and mail merge</li><li>Graphic design and layout</li><li>Logo design</li></ul></section>
+ </div>
+</div></section>
+
+<section class="files"><div class="in cols">
+ <div>
+  <h2>Send a file that trims&nbsp;clean.</h2>
+  <p class="lead">If color runs to the edge, carry it past the edge. We print on a larger sheet and cut it down to size.</p>
+  <ul class="must">
+   <li>Add 1/8 inch of extra picture on every side. A 4 by 6 inch postcard goes in at 4.25 by 6.25.</li>
+   <li>Keep your words about 1/4 inch inside the finished edge.</li>
+   <li>We prefer press-ready PDFs. We take most Adobe and Microsoft Office files too.</li>
+   <li>Use CMYK color, and pictures at 300 DPI.</li>
+  </ul>
+  <div class="acts"><a class="btn dk" href="https://impresspdx.com/upload-file/" target="_blank" rel="noopener">Upload a file</a><a class="btn line" href="https://impresspdx.com/request-an-estimate/" target="_blank" rel="noopener">Request an estimate</a></div>
+  <p class="fine">Both buttons open our own site, impresspdx.com, in a new tab. The upload page is for a project you already have with us.</p>
+ </div>
+ <div class="trim">
+  <figure><svg viewBox="0 0 200 270" role="img" aria-label="Drawing: zigzag color runs past the dashed cut line on every side"><g id="zz"></g></svg><figcaption><b>Color runs past the cut</b>A cut that lands a hair off still shows color right to the edge.</figcaption></figure>
+  <figure><svg viewBox="0 0 200 270" role="img" aria-label="Drawing: color stops at the edge, so a cut a little off leaves a white strip"><g id="zw"></g></svg><figcaption><b>Color stops at the cut</b>The same cut leaves a thin white strip.</figcaption></figure>
+ </div>
+</div></section>
+
+<section class="shop"><div class="in grid">
+ <div>
+  <h2>We make printing&nbsp;easy.</h2>
+  <a class="big" href="tel:+15032818666">503-281-8666</a>
+  <p>Ask for a quote or place an order by phone or email: <a href="mailto:sales@impresspdx.com">sales@impresspdx.com</a></p>
+  <p>Our in-house designers can help you get from an idea to a finished file. Please call before you come by, and we will tell you when we are open.</p>
+  <p>See samples of our work <a href="https://instagram.com/impresspdx" target="_blank" rel="noopener">on Instagram</a>, or find us <a href="https://www.facebook.com/ImpressUSA" target="_blank" rel="noopener">on Facebook</a>.</p>
+ </div>
+ <figure><img src="assets/shop.jpg" width="250" height="200" alt="Our shop front: wide open doors, a bright white room, and the Impress name on the back wall"><figcaption>Our shop in Portland</figcaption></figure>
+</div></section>
+</main>
+<footer><div class="in"><span>Impress Printing · Portland, Oregon</span><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></div></footer>
+
+<script>
+(function(){
+"use strict";
+var $=function(i){return document.getElementById(i)},still=matchMedia("(prefers-reduced-motion:reduce)").matches,PI=Math.PI;
+/* ---- the four folds. Sizes in inches. Top side reads left to right; the underside is what you see after turning the sheet over. ---- */
+var W=11,H=8.5,T=.022,G=.085,REST=.2;
+var KINDS={
+ tri:{name:"tri-fold",w:[3.725,3.725,3.55],anchor:1,rest:[1,1],gap:[2,1],max:[PI*.972,PI*.992],
+  steps:[{c:1,mov:[2],to:-1,say:"Fold the right panel in"},{c:0,mov:[0],to:1,say:"Fold the left panel over"}],order:true,
+  top:["A","B","C"],under:["D","E","F"],front:["F"],back:"E",
+  end:"Panel F is the front and E is the back. D is the flap people meet first when they open it.",
+  tip:"The panel that tucks in is cut a touch narrower, so the piece closes flat."},
+ z:{name:"Z-fold",w:[3.667,3.667,3.666],anchor:0,rest:[1,-1.7],gap:[1,1],max:[PI*.992,-PI*.965],
+  steps:[{c:0,mov:[1,2],to:-1,say:"Fold two panels over to the left"},{c:1,mov:[2],to:1,say:"Fold the last panel back"}],order:true,
+  top:["A","B","C"],under:["D","E","F"],front:["C"],back:"F",
+  end:"Panel C is the front and F is the back. They sit on opposite sides of the sheet.",
+  tip:"All three panels are the same width, so it pulls open in one go."},
+ gate:{name:"gate fold",w:[2.72,5.56,2.72],anchor:1,rest:[1,1],gap:[1,1],max:[PI*.975,PI*.975],
+  steps:[{c:0,mov:[0],to:1,say:"Close the left door"},{c:1,mov:[2],to:-1,say:"Close the right door"}],order:false,
+  top:["A","B","C"],under:["D","E","F"],front:["D","F"],back:"E",
+  end:"D and F meet in the middle to make the front. E is the back.",
+  tip:"One cover runs across both doors, so its two halves sit at opposite ends of the flat sheet."},
+ book:{name:"booklet",w:[5.5,5.5],anchor:1,rest:[1],gap:[3],max:[PI*.975],inner:true,
+  steps:[{c:0,mov:[0],to:1,say:"Fold it down the middle"}],order:true,
+  top:["A","B"],under:["C","D"],front:["D"],back:"C",
+  end:"Panel D is the front and C is the back. They print side by side on the outside sheet.",
+  tip:"Sheets nest inside each other and are stapled on the fold, so pages come in fours."}
+};
+var K,kind="tri",p=[0,0],flip=0,vel=[0,0],cover="A",sheets=[],box,touched=false;
+
+/* ---- paper as a curve seen from its end: flat panels joined by small round creases ---- */
+function curve(w,anchor,ang,gaps,bow,lift,ref){
+ var n=w.length,cw=[],i,s=0,pts=[{x:0,z:0,a:0,s:0,k:0}],a=0,x=0,z=0,start=null;
+ for(i=0;i<n-1;i++)cw[i]=PI*gaps[i]*G/2*(.3+.7*Math.abs(ang[i])/PI);
+ function run(L,turn,m,k){var ds=L/m,da=turn/m;for(var j=0;j<m;j++){a+=da/2;x+=ds*Math.cos(a);z+=ds*Math.sin(a);a+=da/2;s+=ds;pts.push({x:x,z:z,a:a,s:s,k:k})}}
+ for(i=0;i<n;i++){
+  if(i===anchor)start={x:x,z:z,a:a,s:s};
+  run(w[i]-(i?cw[i-1]/2:0)-(i<n-1?cw[i]/2:0),i===anchor?0:bow[i]||0,i===anchor?2:7,i);
+  if(i<n-1)run(cw[i],ang[i],9,i+.5);
+ }
+ var c=Math.cos(-start.a),q=Math.sin(-start.a),ox=ref==null?start.s:ref;
+ pts.forEach(function(o){var X=o.x-start.x,Z=o.z-start.z;o.x=X*c-Z*q+ox;o.z=X*q+Z*c+lift;o.a-=start.a});
+ pts.ref=ox;return pts;
+}
+function shape(){
+ var i,ang=[],bow=[];
+ for(i=0;i<K.w.length-1;i++){var r=K.rest[i]*REST;ang[i]=r+(K.max[i]-r)*p[i]}
+ K.steps.forEach(function(st){var v=Math.max(-1,Math.min(1,vel[st.c]*.16)),b=-v*.55*Math.sin(PI*p[st.c])*Math.sign(K.max[st.c]);st.mov.forEach(function(m){bow[m]=b})});
+ sheets=[];
+ var outer=curve(K.w,K.anchor,ang,K.gap,bow,0);sheets.push(outer);
+ if(K.inner)sheets.push(curve(K.w,K.anchor,ang,[1],bow,G,outer.ref));
+ var x0=1e9,x1=-1e9,z0=1e9,z1=-1e9;
+ function ext(){x0=z0=1e9;x1=z1=-1e9;sheets.forEach(function(S){S.forEach(function(o){x0=Math.min(x0,o.x);x1=Math.max(x1,o.x);z0=Math.min(z0,o.z);z1=Math.max(z1,o.z)})})}
+ ext();var cx=(x0+x1)/2,cz=(z0+z1)/2,f=flip*PI,c=Math.cos(f),q=Math.sin(f);
+ sheets.forEach(function(S){S.forEach(function(o){var X=o.x-cx,Z=o.z-cz;o.x=X*c+Z*q;o.z=-X*q+Z*c;o.a-=f})});
+ ext();cx=(x0+x1)/2;sheets.forEach(function(S){S.forEach(function(o){o.x-=cx;o.z+=T/2-z0})});
+ box={x0:x0-cx,x1:x1-cx,z1:z1-z0+T};
+}
+
+/* ---- soft light: how much lamp and how much pink table each strip of paper can see ---- */
+var B=60,DB=2*PI/B,LAMP=[],LN=0,UP=PI*.62;
+for(var b=0;b<B;b++){var ph=(b+.5)*DB;LAMP[b]=Math.sin(ph)>0?.62+1.5*Math.pow(Math.max(0,Math.cos(ph-UP)),5):0;LN+=LAMP[b]*Math.max(0,Math.sin(ph))}
+var bin=new Float32Array(B);
+function see(x,z,nx,nz){
+ bin.fill(0);
+ sheets.forEach(function(S){for(var i=0;i<S.length-1;i++){
+  var a0=Math.atan2(S[i].z-z,S[i].x-x),d=Math.atan2(S[i+1].z-z,S[i+1].x-x)-a0;
+  if(d>PI)d-=2*PI;if(d<-PI)d+=2*PI;var lo=d<0?a0+d:a0,hi=d<0?a0:a0+d;
+  while(lo<0){lo+=2*PI;hi+=2*PI}
+  for(var j=Math.floor(lo/DB);j<=Math.floor(hi/DB);j++){var cov=(Math.min(hi,(j+1)*DB)-Math.max(lo,j*DB))/DB;if(cov>0)bin[j%B]=Math.min(1,bin[j%B]+cov)}
+ }});
+ var lamp=0,table=0,near=0;
+ for(var j=0;j<B;j++){var t=(j+.5)*DB,cs=Math.cos(t)*nx+Math.sin(t)*nz;if(cs<=0)continue;var op=1-bin[j];
+  if(Math.sin(t)>0)lamp+=LAMP[j]*cs*op;else table+=cs*op;near+=cs*bin[j]}
+ return[lamp/LN,table*DB/2,near*DB/2];
+}
+
+/* ---- printed faces ---- */
+var TW=1600,TH=1236,faces=[],FONT='"League Spartan","Hanken Grotesk",sans-serif';
+function zig(c,x,y,w,h,step,amp,cols){c.save();c.beginPath();c.rect(x,y,w,h);c.clip();var per=amp*2,n=0;
+ for(var yy=y-amp-step;yy<y+h+amp;yy+=step){c.fillStyle=cols[n++%cols.length];c.beginPath();var up=true;c.moveTo(x-per,yy);
+  for(var xx=x-per;xx<=x+w+per;xx+=amp){c.lineTo(xx,yy+(up?amp*.7:0));up=!up}
+  for(;xx>=x-per-amp;xx-=amp){c.lineTo(xx,yy+step+.01+(up?amp*.7:0));up=!up}c.closePath();c.fill()}c.restore()}
+function lines(c,x,y,w,n,col){c.fillStyle=col||"#c9c4c7";for(var i=0;i<n;i++)c.fillRect(x,y+i*.27,w*(i===n-1?.6:i%3===1?.94:1),.085)}
+function badge(c,x,y,l,dark){c.fillStyle=dark?"#343133":"#ed037c";c.beginPath();c.arc(x+.75,y+.75,.42,0,7);c.fill();c.fillStyle="#fff";c.font="800 .62px "+FONT;c.textAlign="center";c.textBaseline="alphabetic";c.fillText(l,x+.75,y+.75+.215)}
+function big(c,t,x,y,size){c.save();c.translate(x,y);c.scale(.01,.01);c.font="800 "+size*100+"px "+FONT;c.fillText(t,0,0);c.restore()}
+var PINKS=["#ee4f93","#fff","#f79fc4","#fff"],GOLDS=["#f3b933","#fff","#f7d078","#fff"],SKIES=["#8fcaeb","#fff","#bfe0f3","#fff"];
+function inside(c,x,w,l,v){
+ var m=.4,iw=w-2*m;c.fillStyle="#fff";c.fillRect(x,0,w,H);
+ if(v===0){zig(c,x+m,5.5,iw,2.55,.3,.42,SKIES);c.fillStyle="#343133";c.fillRect(x+m,1.75,iw*.86,.3);c.fillRect(x+m,2.2,iw*.6,.3);lines(c,x+m,2.95,iw,8)}
+ if(v===1){zig(c,x+m,1.5,iw,2.2,.3,.42,GOLDS);lines(c,x+m,4.1,iw,6);c.fillStyle="#343133";c.fillRect(x+m,6,iw*.5,.24);lines(c,x+m,6.5,iw,6)}
+ if(v===2){for(var i=0;i<3;i++){zig(c,x+m,1.5+i*2.25,iw*.42,1.85,.26,.34,[PINKS,SKIES,GOLDS][i]);lines(c,x+m+iw*.5,1.62+i*2.25,iw*.5,6)}}
+ if(v===3){c.fillStyle="#e9f4fb";c.fillRect(x,0,w,H);c.fillStyle="#343133";c.fillRect(x+m,1.75,iw*.7,.3);lines(c,x+m,2.5,iw,9,"#b4c6d1");zig(c,x+m,5.4,iw,2.65,.3,.42,SKIES)}
+ if(v===4){c.fillStyle="#fdf3dc";c.fillRect(x,0,w,H);c.fillStyle="#343133";c.fillRect(x+m,5.7,iw*.55,.24);lines(c,x+m,6.2,iw*.8,4,"#cfc09b");c.fillStyle="#ed037c";c.beginPath();c.arc(x+w/2,3.5,.5,0,7);c.fill()}
+ if(v===5){c.fillStyle="#fdeaf3";c.fillRect(x,0,w,H);zig(c,x+m,1.5,iw,2.9,.3,.42,PINKS);c.fillStyle="#343133";c.fillRect(x+m,4.8,iw*.75,.3);lines(c,x+m,5.5,iw,9,"#d9bfcc")}
+ badge(c,x,0,l);
+}
+function coverArt(c,x,w,l,half){
+ var full=half?w*2:w,ox=half===2?x-w:x,r=Math.min(full*.36,1.75),cx=ox+full/2;
+ c.save();c.beginPath();c.rect(x,0,w,H);c.clip();
+ zig(c,ox,0,full,H,.62,full/6,["#f3b933","#fff","#f7d078","#fff"]);
+ c.fillStyle="#ed037c";c.beginPath();c.arc(cx,4.3,r,0,7);c.fill();c.fillStyle="#fff";c.textAlign="center";
+ big(c,"Your",cx,4.3-r*.03,r*.56);big(c,"cover",cx,4.3+r*.45,r*.56);c.restore();badge(c,x,0,l,true);
+}
+function face(side,sheet){
+ var cv=document.createElement("canvas");cv.width=TW;cv.height=TH;var c=cv.getContext("2d");c.scale(TW/W,TH/H);
+ var ws=K.w.slice(),ls=side?K.under:K.top;if(side)ws.reverse();
+ var hidden=K.inner&&(side?sheet===1:sheet===0),x=0;
+ ws.forEach(function(w,i){
+  if(hidden){inside(c,x,w,"",i+(side?0:1));c.fillStyle="#fff";c.fillRect(x+.2,.2,1.2,1.15)}
+  else if(isCover(ls[i]))coverArt(c,x,w,ls[i],kind==="gate"&&side&&i!==1?(i===0?2:1):0);
+  else inside(c,x,w,ls[i],(K.inner?[[0,1],[4,3]][side]:[[0,1,2],[3,4,5]][side])[i]);
+  if(i){c.strokeStyle="rgba(52,49,51,.28)";c.lineWidth=.022;c.setLineDash([.13,.11]);c.beginPath();c.moveTo(x,0);c.lineTo(x,H);c.stroke();c.setLineDash([])}
+  x+=w});
+ return cv;
+}
+function isCover(l){return l===cover||(kind==="gate"&&(cover==="D"||cover==="F")&&(l==="D"||l==="F"))}
+
+/* ---- drawing ---- */
+var cv=$("cv"),stage=$("stage"),gl=null,prog,loc,buf,tex=[],vw=0,vh=0,dpr=1;
+var EL=58*PI/180,YAW=-6*PI/180,D=30,
+ R=[Math.cos(YAW),Math.sin(YAW),0],F=[-Math.sin(YAW)*Math.cos(EL),Math.cos(YAW)*Math.cos(EL),-Math.sin(EL)],U=[-Math.sin(YAW)*Math.sin(EL),Math.cos(YAW)*Math.sin(EL),Math.cos(EL)],
+ EYE=[-D*F[0],-D*F[1],-D*F[2]],view={};
+function cam(x,y,z){var a=x-EYE[0],q=y-EYE[1],c=z-EYE[2];return[R[0]*a+R[1]*q+R[2]*c,U[0]*a+U[1]*q+U[2]*c,F[0]*a+F[1]*q+F[2]*c]}
+function px(x,y,z){var c=cam(x,y,z);return[(1+view.sx*c[0]/c[2]+view.ox)*vw/2,(1-view.sy*c[1]/c[2]-view.oy)*vh/2]}
+function fit(){
+ var a=1e9,b=-1e9,c=1e9,d=-1e9;
+ sheets.forEach(function(S){S.forEach(function(o,i){if(i%3&&i!==S.length-1)return;[-H/2,H/2].forEach(function(y){var v=cam(o.x,y,o.z),X=v[0]/v[2],Y=v[1]/v[2];a=Math.min(a,X);b=Math.max(b,X);c=Math.min(c,Y);d=Math.max(d,Y)})})});
+ var pw=vw-(vw<700?34:110),phh=vh-(vw<700?46:80),S=Math.min(pw/(b-a),phh/(d-c),Math.min(pw,phh*1.5)*D/W*1.22);
+ view.sx=2*S/vw;view.sy=2*S/vh;view.ox=-(a+b)/2*view.sx;view.oy=-(c+d)/2*view.sy;
+}
+var VS="#version 300 es\nin vec3 p;in vec4 q;in vec2 m;uniform vec3 R,U,F,E;uniform vec4 V;out vec4 v;out vec2 k;void main(){vec3 d=p-E;float w=dot(d,F);gl_Position=vec4(V.x*dot(d,R)+V.z*w,V.y*dot(d,U)+V.w*w,(56.*w-768.)/40.,w);v=q;k=m;}";
+var FS="#version 300 es\nprecision highp float;in vec4 v;in vec2 k;uniform sampler2D t;out vec4 o;void main(){"+
+ "if(k.x>1.5){float a=v.z*smoothstep(0.,v.w,v.x)*smoothstep(0.,v.w,v.y);o=vec4(vec3(.2,0.,.1)*a,a);return;}"+
+ "vec3 c=k.x>.5?vec3(.93,.92,.925):texture(t,v.xy).rgb;float g=fract(sin(dot(floor(v.xy*vec2(700.,540.)),vec2(12.99,78.23)))*43758.5)-.5;"+
+ "vec3 l=vec3(v.z)*vec3(1.,.995,.985)+v.w*vec3(.80,.26,.52)+k.y*vec3(.30,.27,.29);l=1.-exp(-l*2.35);l/=.9046;o=vec4(min(c*l*(1.+g*.018),1.),1.);}";
+function init(){
+ gl=cv.getContext("webgl2",{alpha:true,antialias:true,premultipliedAlpha:true});if(!gl)return false;
+ function sh(t,s){var x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);return x}
+ prog=gl.createProgram();gl.attachShader(prog,sh(gl.VERTEX_SHADER,VS));gl.attachShader(prog,sh(gl.FRAGMENT_SHADER,FS));gl.linkProgram(prog);
+ if(!gl.getProgramParameter(prog,gl.LINK_STATUS))return false;
+ gl.useProgram(prog);loc={};["R","U","F","E","V"].forEach(function(n){loc[n]=gl.getUniformLocation(prog,n)});
+ buf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buf);
+ [["p",3,0],["q",4,12],["m",2,28]].forEach(function(a){var l=gl.getAttribLocation(prog,a[0]);gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,a[1],gl.FLOAT,false,36,a[2])});
+ gl.uniform3fv(loc.R,R);gl.uniform3fv(loc.U,U);gl.uniform3fv(loc.F,F);gl.uniform3fv(loc.E,EYE);
+ gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);gl.clearColor(0,0,0,0);tex=[];return true;
+}
+function print(){
+ faces=[];for(var s=0;s<(K.inner?2:1);s++)faces.push([face(0,s),face(1,s)]);
+ if(!gl)return;var an=gl.getExtension("EXT_texture_filter_anisotropic");
+ tex.forEach(function(q){q.forEach(function(t){gl.deleteTexture(t)})});
+ tex=faces.map(function(q){return q.map(function(c){var t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,c);gl.generateMipmap(gl.TEXTURE_2D);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+  if(an)gl.texParameterf(gl.TEXTURE_2D,an.TEXTURE_MAX_ANISOTROPY_EXT,8);return t})});
+}
+function size(){var r=stage.getBoundingClientRect();vw=r.width;vh=r.height;dpr=Math.min(window.devicePixelRatio||1,3);cv.width=Math.round(vw*dpr);cv.height=Math.round(vh*dpr);draw()}
+function draw(){
+ if(!vw)return;shape();fit();
+ if(!gl){flat2d();return}
+ var v=[],parts=[],h=H/2;
+ function quad(a,b,c,d){v.push.apply(v,a);v.push.apply(v,b);v.push.apply(v,c);v.push.apply(v,c);v.push.apply(v,b);v.push.apply(v,d)}
+ /* shadow on the table */
+ var n0=0,x0=box.x0-6,x1=box.x1+8,N=110,prev=null,soft=.35+.5*Math.min(box.z1,3),y0=-h-soft*.75,y1=h+soft*.35,LY=y1-y0;
+ for(var i=0;i<=N;i++){var x=x0+(x1-x0)*i/N,l=see(x,.001,0,1),al=Math.min(.74,.8*(1-l[0]))*Math.min(1,i/26,(N-i)/30),
+  A=[x,y0,0,0,LY,al,soft,2,0],Bt=[x,y1,0,LY,0,al,soft,2,0];if(prev)quad(prev[0],prev[1],A,Bt);prev=[A,Bt]}
+ parts.push([null,0,v.length/9]);
+ sheets.forEach(function(S,si){
+  [0,1].forEach(function(side){
+   var st=v.length/9,pr=null;
+   S.forEach(function(o){var g=side?-1:1,nx=-Math.sin(o.a)*g,nz=Math.cos(o.a)*g,X=o.x+nx*T/2,Z=o.z+nz*T/2,l=see(o.x+nx*(T/2+.012),o.z+nz*(T/2+.012),nx,nz),u=side?1-o.s/W:o.s/W;
+    var a=[X,h,Z,u,0,l[0],l[1],0,l[2]],c=[X,-h,Z,u,1,l[0],l[1],0,l[2]];if(pr)quad(pr[0],pr[1],a,c);pr=[a,c]});
+   parts.push([tex[si]&&tex[si][side],st,v.length/9-st]);
+  });
+  /* cut edges */
+  var st=v.length/9,was=null;
+  S.forEach(function(o,i){var nx=-Math.sin(o.a)*T/2,nz=Math.cos(o.a)*T/2,e=[.74,.05,1,.1];
+   function m(g,y){return[o.x+nx*g,y,o.z+nz*g,o.s,y].concat(e)}
+   var now=[[m(1,-h),m(-1,-h)],[m(1,h),m(-1,h)]];
+   if(was)[0,1].forEach(function(j){quad(was[j][0],was[j][1],now[j][0],now[j][1])});was=now;
+   if(i===0||i===S.length-1)quad(m(1,h),m(1,-h),m(-1,h),m(-1,-h))});
+  parts.push([null,st,v.length/9-st]);
+ });
+ gl.viewport(0,0,cv.width,cv.height);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+ gl.uniform4f(loc.V,view.sx,view.sy,view.ox,view.oy);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(v),gl.DYNAMIC_DRAW);
+ parts.forEach(function(q,i){if(i===0)gl.disable(gl.DEPTH_TEST);else gl.enable(gl.DEPTH_TEST);if(q[0])gl.bindTexture(gl.TEXTURE_2D,q[0]);gl.drawArrays(gl.TRIANGLES,q[1],q[2])});
+ grip();
+}
+/* no WebGL: show the flat sheet, or the finished front, as a plain picture */
+function flat2d(){
+ var c=cv.getContext("2d");if(!c)return;c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,cv.width,cv.height);
+ var done=allDone(),w=W,x=0,img=faces[K.inner?1:0][0];
+ if(done){img=kind==="z"?faces[0][0]:faces[0][1];if(kind==="gate"){img=faces[0][1]}else{w=K.w[K.w.length-1];x=W-w}}
+ if(!done&&flip>.5)img=faces[0][1];
+ var s=Math.min(cv.width*.9/w,cv.height*.88/H);if(done&&kind==="gate"){var d=2.72;c.drawImage(img,0,0,TW*d/W,TH,cv.width/2-d*s,(cv.height-H*s)/2,d*s,H*s);c.drawImage(img,TW*(W-d)/W,0,TW*d/W,TH,cv.width/2,(cv.height-H*s)/2,d*s,H*s)}
+ else c.drawImage(img,TW*x/W,0,TW*w/W,TH,(cv.width-w*s)/2,(cv.height-H*s)/2,w*s,H*s);
+ $("grip").classList.add("off");
+}
+function pick(ex,ey){
+ var X=((ex/vw*2-1)-view.ox)/view.sx,Y=((1-ey/vh*2)-view.oy)/view.sy,d=[0,1,2].map(function(i){return F[i]+X*R[i]+Y*U[i]}),best=null;
+ sheets.forEach(function(S,si){for(var i=0;i<S.length-1;i++){var a=S[i],b=S[i+1],ux=b.x-a.x,uz=b.z-a.z,det=d[0]*-uz+ux*d[2];if(Math.abs(det)<1e-9)continue;
+  var rx=a.x-EYE[0],rz=a.z-EYE[2],t=(rx*-uz+ux*rz)/det,l=(d[0]*rz-d[2]*rx)/det;if(l<0||l>1||t<0||(best&&t>best.t))continue;
+  var y=EYE[1]+t*d[1];if(Math.abs(y)>H/2)continue;
+  best={t:t,sheet:si,side:(d[0]*-Math.sin(a.a)+d[2]*Math.cos(a.a))<0?0:1,s:a.s+l*(b.s-a.s)}}});
+ if(!best)return null;var x=0;for(var i=0;i<K.w.length;i++){x+=K.w[i];if(best.s<=x||i===K.w.length-1){best.panel=i;break}}
+ var hid=K.inner&&(best.side?best.sheet===1:best.sheet===0);best.letter=hid?null:best.side?K.under[K.w.length-1-best.panel]:K.top[best.panel];return best;
+}
+
+/* ---- moving ---- */
+var raf=0,job=null,lastT=0,gripAt=null;
+function loop(t){
+ raf=0;var dt=Math.min(.05,(t-lastT)/1000||.016);lastT=t;
+ if(job){job.t+=dt;var q=Math.min(1,job.t/job.d),e=q<.5?4*q*q*q:1-Math.pow(-2*q+2,3)/2,val=job.from+(job.to-job.from)*e;
+  if(job.key==="f")flip=val;else{vel[job.key]=(val-p[job.key])/dt;p[job.key]=val}
+  if(q>=1){if(job.key!=="f"){p[job.key]=job.to;vel[job.key]=0}else flip=job.to;var nx=job.next;job=null;nx&&nx()}
+ }else if(!drag||!drag.live)vel=[0,0];
+ draw();if(job)ask();
+}
+function ask(){if(!raf){raf=requestAnimationFrame(loop)}}
+function go(list,done){
+ if(!list.length){job=null;done&&done();ask();return}
+ var a=list[0],from=a[0]==="f"?flip:p[a[0]],to=a[1],rest=function(){go(list.slice(1),done)};
+ if(Math.abs(from-to)<.0005||still){if(a[0]==="f")flip=to;else{p[a[0]]=to;vel[a[0]]=0}job=null;rest();return}
+ lastT=performance.now();job={key:a[0],from:from,to:to,t:0,d:a[0]==="f"?.9:.25+.75*Math.abs(to-from),next:rest};ask();
+}
+function shut(st){return p[st.c]>.5}
+function allDone(){return K.steps.every(shut)}
+function nextStep(){return K.steps.filter(function(s){return !shut(s)})[0]}
+function where(l){
+ if(K.front.indexOf(l)>-1)return"front";if(l===K.back)return"back";
+ if(kind==="tri"&&l==="D")return"flap";if(kind==="book")return"mid";return"in";
+}
+function tell(msg){
+ var b=document.createElement("b"),s=document.createElement("span"),n=nextStep(),t=$("tell"),h,x;
+ if(msg){h=msg;x=n?n.say+"."+drags(n):""}
+ else if(n){h=n.say+"."+(K.steps.some(shut)?"":drags(n));x="Your cover is on panel "+cover+(isCover("D")&&isCover("F")?", across both doors":K.under.indexOf(cover)>-1?", on the underside":"")+". Is that the front? Fold it and find out."}
+ else{var w=where(cover);h=w==="front"?"Your cover is on the front.":w==="back"?"Your cover is on the back.":w==="flap"?"Your cover is on the flap that tucks inside.":w==="mid"?"Your cover is inside, on the middle pages.":"Your cover is hidden inside.";x=K.end+" "+K.tip}
+ b.textContent=h;s.textContent=x;t.textContent="";t.append(b,s);
+ $("next").textContent=n?n.say:w!=="front"?"Put the cover on the front":"Open it out";
+ $("turn").textContent=n?"Turn it over":w!=="front"?"Open it out":"See the back";
+ if(!n&&w==="front"&&flip>.5)$("turn").textContent="See the front";
+ cv.setAttribute("aria-label","Drawn "+K.name+" sheet. "+(n?"Next: "+n.say+".":"Folded. ")+(n?"":h+" "+K.end)+(flip>.5?" Turned over.":""));
+ note();
+}
+function drags(n){return!gl?"":" Drag it "+(n.to<0?"left":"right")+", or use the button."}
+function settle(){tell()}
+function grip(){
+ var g=$("grip"),n=nextStep();if(job||!n||flip>.02||allDone()){g.classList.add("off");gripAt=null;return}
+ var S=sheets[sheets.length-1],m=n.mov,o=m[m.length-1]===K.w.length-1&&n.to<0||(kind==="z"&&n.c===1)?S[S.length-1]:S[0],q=px(o.x,-1.2,o.z);
+ gripAt=[q[0]+n.to*14,q[1]];g.classList.remove("off");g.style.transform="translate("+gripAt[0]+"px,"+q[1]+"px)";g.firstElementChild.style.transform=n.to<0?"":"scaleX(-1)";
+}
+function setCover(l){cover=l;print();chips();settle();ask()}
+function openAll(done){var l=[];if(flip)l.push(["f",0]);K.steps.slice().reverse().forEach(function(s){l.push([s.c,0])});go(l,done)}
+$("next").onclick=function(){
+ touched=true;var n=nextStep();
+ if(n){var l=[];if(flip)l.push(["f",0]);l.push([n.c,1]);go(l,settle)}
+ else if(where(cover)!=="front"){var f=function(){setCover(K.front[0])};flip?go([["f",0]],f):f()}
+ else openAll(settle);
+};
+$("turn").onclick=function(){
+ touched=true;if(allDone()&&where(cover)!=="front"){openAll(settle);return}
+ go([["f",flip>.5?0:1]],settle);
+};
+/* thumb */
+var drag=null;
+stage.addEventListener("pointerdown",function(e){if(e.button||drag)return;var r=stage.getBoundingClientRect();var h=gl?pick(e.clientX-r.left,e.clientY-r.top):null,n=nextStep();
+ if(n&&gripAt&&Math.hypot(e.clientX-r.left-gripAt[0],e.clientY-r.top-gripAt[1])<34)h={panel:n.mov[n.mov.length-1],letter:h&&h.letter};
+ if(!h)return;drag={id:e.pointerId,x:e.clientX,y:e.clientY,h:h,live:false,t:performance.now()}});
+stage.addEventListener("pointermove",function(e){
+ if(!drag||e.pointerId!==drag.id)return;var dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+ if(!drag.live){
+  if(Math.abs(dx)<9||Math.abs(dx)<Math.abs(dy)*1.1){if(Math.abs(dy)>14)drag=null;return}
+  touched=true;var dir=dx<0?-1:1,k=drag.h.panel,ahead=K.steps.filter(function(s){return !shut(s)}),shutS=K.steps.filter(shut),st=null,open=false;
+  if(flip>.02){drag=null;if(!job)go([["f",0]],settle);return}
+  if(job){job=null}
+  var cand=K.order?ahead.slice(0,1):ahead;
+  st=cand.filter(function(s){return s.to===dir&&s.mov.indexOf(k)>-1})[0];
+  if(!st){var o=(K.order?shutS.slice(-1):shutS).filter(function(s){return s.to===-dir&&s.mov.indexOf(k)>-1})[0];if(o){st=o;open=true}}
+  if(!st){var late=ahead.filter(function(s){return cand.indexOf(s)<0&&s.to===dir&&s.mov.indexOf(k)>-1})[0];if(late){drag=null;tell("The other side goes first.");ask();return}}
+  if(!st)st=cand.filter(function(s){return s.to===dir})[0];
+  if(!st){st=(K.order?shutS.slice(-1):shutS).filter(function(s){return s.to===-dir})[0]}
+  if(!st){drag=null;return}
+  drag.live=true;drag.st=st;drag.p0=p[st.c];drag.x0=e.clientX;drag.span=Math.max(120,st.mov.reduce(function(a,m){return a+K.w[m]},0)*view.sx*vw/2/D*1.55);
+  drag.v=0;try{stage.setPointerCapture(e.pointerId)}catch(_){}stage.classList.add("on");
+ }
+ var q=Math.max(0,Math.min(1,drag.p0+(e.clientX-drag.x0)*drag.st.to/drag.span)),now=performance.now(),dt=Math.max(.008,(now-drag.t)/1000),c=drag.st.c;
+ drag.v=drag.v*.7+(q-p[c])/dt*.3;vel[c]=still?0:drag.v;drag.t=now;p[c]=q;ask();e.preventDefault();
+});
+function lift(e){
+ if(!drag||e.pointerId!==drag.id)return;var d=drag;drag=null;stage.classList.remove("on");
+ if(!d.live){if(e.type==="pointerup"&&Math.abs(e.clientX-d.x)<9&&Math.abs(e.clientY-d.y)<9&&d.h.letter&&!job){touched=true;setCover(d.h.letter)}return}
+ var c=d.st.c,to=p[c]+Math.max(-.3,Math.min(.3,d.v*.18))>.45?1:0;if(e.type==="pointercancel")to=p[c]>.5?1:0;go([[c,to]],settle);
+}
+stage.addEventListener("pointerup",lift);stage.addEventListener("pointercancel",lift);
+cv.addEventListener("webglcontextlost",function(e){e.preventDefault()});
+cv.addEventListener("webglcontextrestored",function(){if(init()){print();size()}});
+
+/* ---- pickers ---- */
+function chips(){
+ var box=$("pick");
+ if(box.dataset.k!==kind){box.textContent="";box.dataset.k=kind;
+  [["Top side",K.top],["Underside",K.under]].forEach(function(g){var d=document.createElement("div"),h=document.createElement("p"),w=document.createElement("div");h.textContent=g[0];w.className="row";d.append(h,w);box.append(d);
+   g[1].forEach(function(l){var a=document.createElement("label"),i=document.createElement("input"),s=document.createElement("span");i.type="radio";i.name="c";i.value=l;i.setAttribute("aria-label","Panel "+l+", "+g[0].toLowerCase());s.textContent=l;a.append(i,s);w.append(a);i.onchange=function(){touched=true;setCover(l)}})})}
+ box.querySelectorAll("input").forEach(function(i){i.checked=i.value===cover;i.nextSibling.className=isCover(i.value)&&!i.checked?"also":""});
+}
+function setKind(k){job=null;drag=null;kind=k;K=KINDS[k];p=[0,0];vel=[0,0];flip=0;cover="A";print();chips();settle();
+ if(!setKind.own){var w=k==="book"?"Booklet":"Brochure";document.querySelector('#what input[value="'+w+'"]').checked=true;note()}size()}
+$("kinds").addEventListener("change",function(e){touched=true;setKind(e.target.value)});
+
+/* ---- the note: plain text, sent by nobody but you ---- */
+function note(){
+ var w=document.querySelector("#what input:checked").value,q=$("qty").value.trim(),m=$("more").value.trim(),
+ t="Hi Impress,\nI would like to ask about a print job.\n\nPiece: "+w+"\nFold I have in mind: "+K.name+(allDone()&&where(cover)==="front"?"\nFront cover: panel"+(kind==="gate"?"s D and F":" "+cover)+" of the flat sheet":"")+"\nHow many: "+(q||"not sure yet")+(m?"\nAlso: "+m:"");
+ $("out").textContent=t;$("mail").href="mailto:sales@impresspdx.com?subject="+encodeURIComponent("Print job: "+w)+"&body="+encodeURIComponent(t.replace(/\n/g,"\r\n"));
+}
+$("what").addEventListener("change",function(){setKind.own=true;note()});$("qty").oninput=note;$("more").oninput=note;
+$("copy").onclick=function(){var t=$("out").textContent,ok=function(){$("said").textContent="Copied. Paste it wherever you like."},no=function(){var r=document.createRange();r.selectNodeContents($("out"));var s=getSelection();s.removeAllRanges();s.addRange(r);$("said").textContent="The note is selected. Copy it from here."};
+ if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(ok,no);else no()};
+
+/* ---- trim drawings ---- */
+(function(){
+ function z(x,y,w,h,id){var o='<clipPath id="'+id+'"><rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'"/></clipPath><g clip-path="url(#'+id+')"><rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="#fff"/>';
+  for(var i=0,yy=y-30;yy<y+h+10;yy+=13,i++){var d="";for(var k=0;k<=12;k++)d+=(k?"L":"M")+(k*20-20)+" "+(yy+(k%2?14:0));o+='<path d="'+d+'" fill="none" stroke="'+(i%2?"#f79fc4":"#ee4f93")+'" stroke-width="7"/>'}return o+"</g>"}
+ function marks(x,y,w,h){var o="";[[x,y,-1,-1],[x+w,y,1,-1],[x,y+h,-1,1],[x+w,y+h,1,1]].forEach(function(c){o+='<path d="M'+(c[0]+c[2]*13)+" "+c[1]+"h"+c[2]*11+"M"+c[0]+" "+(c[1]+c[3]*13)+"v"+c[3]*11+'" stroke="#343133" stroke-width="1.5"/>'});return o}
+ var cut=function(x,y){return'<rect x="'+x+'" y="'+y+'" width="136" height="204" fill="none" stroke="#343133" stroke-width="2.5" stroke-dasharray="7 5"/>'};
+ $("zz").innerHTML=z(23,24,154,222,"ca")+marks(32,33,136,204)+cut(36,36);
+ $("zw").innerHTML=z(32,33,136,204,"cb")+marks(32,33,136,204)+cut(37,37);
+})();
+
+if(!init())gl=null;
+window.addEventListener("resize",size);
+setKind("tri");
+if(document.fonts&&document.fonts.load)document.fonts.load('800 40px "League Spartan"').then(function(){print();ask()});
+/* one small lift of the right-hand panel, so it reads as something to fold */
+if(!still&&gl)setTimeout(function(){if(!touched&&!job&&kind==="tri")go([[1,.17],[1,0]],settle)},1100);
+})();
+</script>
+</body>
+</html>

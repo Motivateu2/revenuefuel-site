@@ -1,0 +1,13 @@
+All photos are from the business's own live site, read Dec 31 2026. Cropped and resized only; nothing recoloured, cut out or enlarged past true size.
+assets/middletown.jpg   http://www.liptaksigns.com/midd.jpg (home page)
+assets/apex.jpg         http://www.liptaksigns.com/apex.jpg (home page)
+assets/town-hall.jpg    http://www.liptaksigns.com/publishImages/index~~element82.png (home page; lower part of the hedge cropped off)
+assets/clements.jpg     http://www.liptaksigns.com/publishImages/index~~element76.JPG (home page)
+assets/liptak-gold.jpg  http://www.liptaksigns.com/publishImages/index~~element66.JPG (home page banner; cropped to the words Liptak Signs, which leaves out a founding year and a "quality" line)
+assets/landing.jpg      http://www.liptaksigns.com/publishImages/gallery~~element523.JPG (gallery)
+assets/sandy-point.jpg  http://www.liptaksigns.com/publishImages/gallery~~element536.JPG (gallery; top strip cropped)
+assets/sea-breeze.jpg   http://www.liptaksigns.com/sea_breeze.jpg (gallery; cropped above the vacancy board)
+assets/bills.jpg        http://www.liptaksigns.com/bill_salesss.jpg (gallery)
+assets/og.jpg           made from this page's own drawing and type
+The boards, letters, gold leaf, brush and carvings are drawn in code. No stock photos.
+Fonts: Ysabeau, Ysabeau SC, Vollkorn SC, Oleo Script (Google Fonts, open licence).

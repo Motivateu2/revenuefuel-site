@@ -1,0 +1,7 @@
+All photos are from the business's own live site, read Dec 30 2026. Cropped only; nothing recolored, cut out or enlarged. No stock photos.
+assets/yellow-front.jpg  http://www.goddardwarrior.net/10shop1.jpg (whole picture)
+assets/yellow-side.jpg   http://www.goddardwarrior.net/10shop3.jpg (cropped to leave out car numbers, a name and bottles)
+assets/blue-nose.jpg     http://www.goddardwarrior.net/10shop2.jpg (cropped to leave out car numbers and sponsor names)
+assets/build-table.jpg   http://www.goddardwarrior.net/aboutus_new3.jpg (cropped to leave out a car number and banner)
+assets/og.jpg            made from yellow-front.jpg and this page's type
+The frame sketch is drawn in code. Fonts: Anybody, Hanken Grotesk (Google Fonts, open licence).

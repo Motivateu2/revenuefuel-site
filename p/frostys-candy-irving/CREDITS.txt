@@ -1,0 +1,11 @@
+All photos come from the shop's own site, http://www.frostyscandy.com/ (fetched Dec 31 2026). Cropped and resized only.
+assets/peanut.jpg    images/peanutbrittle16oz_2x.jpg (peanut-brittle.html)
+assets/pecan.jpg     images/pecanbrittle16oz_2x.jpg (pecan-brittle.html)
+assets/cashew.jpg    images/cashewbrittle16oz_2x.jpg (cashew-brittle.html)
+assets/jalapeno.jpg  images/jalapeñopeanut16oz_2x.jpg (jalapeño-peanut-brittle.html)
+assets/toffee.jpg    images/englishtoffee6oz_2x.jpg (english-toffee.html)
+assets/logo.png      images/frosty logo_2x.png (every page)
+assets/og.jpg        made from the photos above
+The ghost pepper tile is a drawing in code (their ghost pepper photo is their peanut photo mirrored with peppers added, so it is not used).
+The slab, brittle, bucket, bag and tin in "Crack the slab" are drawn in code. No stock images.
+Fonts: Passion One, Instrument Sans (Google Fonts, open licence).

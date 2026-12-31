@@ -1,0 +1,10 @@
+All photos are from the business's own live site, read Dec 31 2026. Cropped only; nothing recoloured, cut out or shown larger than true size.
+assets/wildcats.jpg, wildcats-phone.jpg  https://www.signprofargo.com/gallery/interior/478.jpg (their caption: Bookstore Routed Wall Lettering; cropped to the lettering, which leaves out the goods and brands below)
+assets/router.jpg    https://www.signprofargo.com/images/facility1.jpg
+assets/counter.jpg   https://www.signprofargo.com/images/SP%202024%20-%20Office.jpg
+assets/waiting.jpg   https://www.signprofargo.com/images/SP%202024%20-%20Waiting.jpg
+assets/building.jpg  https://www.signprofargo.com/images/Sign%20Pro%20Building.png (cropped so the door with the street number is left out)
+assets/jeff.jpg, justin.jpg, mona.jpg, mike.jpg, luke.jpg, tyler.jpg  staff portraits on https://www.signprofargo.com/about.htm
+assets/og.jpg        made from this page's own drawing and type
+The router, boards, chips, rack and size plan are drawn in code. No stock photos.
+Fonts: Changa, Hind, Alfa Slab One, Varela Round, Lily Script One (Google Fonts, open licence). None taken from the business's site.

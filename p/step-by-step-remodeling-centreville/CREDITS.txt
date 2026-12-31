@@ -1,0 +1,14 @@
+All photos and the logo are the business's own, from http://www.stepbystepremodeling.net (images/gallery/ and images/common/). Cropped and re-saved only; camera and location data removed. No stock.
+
+tub-and-glass-shower.jpg     gallery/1.jpg
+herringbone-vanity.jpg       gallery/14.jpg
+two-shower-heads.jpg         gallery/18.jpg
+dark-kitchen.jpg             gallery/24.jpg (cropped above the sofa, 640x376)
+gray-double-vanity.jpg       gallery/4.jpg (cropped at the door edge)
+sliding-glass-shower.jpg     gallery/22.jpg (cropped at the door)
+black-and-white-floor.jpg    gallery/10.jpg (cropped below the open front door)
+framed-niches.jpg            gallery/20.jpg
+logo.png                     images/common/logo.png (empty bottom edge trimmed)
+og.jpg                       made from the logo and gallery/1, 14 and 18
+Bathroom drawing: made for this preview.
+Fonts: League Spartan, Commissioner (Google Fonts, OFL)

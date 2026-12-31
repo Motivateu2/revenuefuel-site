@@ -1,0 +1,6 @@
+Every photo is the studio's own, from tapestryrestoration.com (folder /resources/). Cropped and recompressed only; nothing retouched, nothing enlarged. No stock photos.
+detail-before.jpg, detail-during.jpg, detail-after.jpg   _wsb_273x968_work.jpg (one strip of three on 6.html, their captions: "A detail of a tapestry prior to repairs", "Same detail during repairs", "Same detail after repairs"); the printed frame and captions cropped off
+textile-before.jpg, textile-after.jpg   _wsb_514x323_before.JPG and _wsb_511x327_after.JPG (4.html)
+studio.jpg   _wsb_504x346_Pracownia3.JPG (index.html); printed frame cropped off
+og.jpg, the woven bird, the hanks of wool and the fading border: drawn for this page by its own code.
+Fonts: Grenze and Karla (Google Fonts, open licence).

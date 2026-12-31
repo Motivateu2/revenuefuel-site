@@ -1,0 +1,11 @@
+All photos are the shop's own, from https://www.gregsrefinishing.com/beforeafter.htm (image files in /images/). Cropped and resized only; none shown larger than the original.
+chest-before.jpg = chestbefore.jpg, left half only (the right door carries a team bumper sticker)
+chest-after.jpg = chestafter.jpg, right half only
+desk-before.jpg = white20desk.jpg / desk-after.jpg = deskredone.jpg
+buffet-before.jpg = buffetbefore.JPG / buffet-after.jpg = buffetdone.JPG
+carving-before.jpg = whitemantel2.JPG / carving-after.jpg = mantelfinished.jpg
+rocker.jpg = antique_after.jpg, top cropped off (a snapshot with a face was pinned on the wall)
+og.jpg = the drawing from this page
+Drawer, scraper, shavings and the eight-step board: drawn in code for this page.
+Fonts: Darker Grotesque, Hanken Grotesk (Google Fonts, open licence).
+No stock photos.

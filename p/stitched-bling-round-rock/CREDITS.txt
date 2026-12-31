@@ -1,0 +1,8 @@
+assets/logo.jpg       the shop's logo, http://www.stitchedbling.com/ (header)
+assets/apron.jpg      the shop's photo, publishImages/index~~element71.JPG, uncropped
+assets/totes.jpg      the shop's photo, publishImages/index~~element82.jpg, uncropped
+assets/machines.jpg   the shop's photo, publishImages/index~~element69.JPG, cropped to leave out a screen showing a person
+assets/shelf.jpg      the shop's photo, publishImages/index~~element80.jpeg, cropped to the plush animals and blankets (leaves out names, prices and signs)
+assets/og.jpg         picture of this preview's own drawing
+Apron, tote, blanket, tag and all stitching: drawn in code for this preview. No stock images. Photos are cropped only.
+Fonts: Sansita, Hanken Grotesk, and letter outlines from Rouge Script and Rokkitt (Google Fonts, SIL Open Font License).

@@ -1,0 +1,10 @@
+All photos are from the business's own live site, read Dec 30 2026. Cropped and resized only; nothing recoloured, cut out or enlarged.
+assets/stripe.jpg     http://www.sabalsigns.com/project_images/big_boat_stripe.jpg (titled "Yacht Stripe"; right edge cropped off to leave out a registration number on the bow, bottom cropped off to leave out a parked car)
+assets/steel.jpg      http://www.sabalsigns.com/project_images/independence_day_stainless_steel.jpg (titled "Stainless Steel Lettering"; bottom cropped off to leave out the home port)
+assets/wrap.jpg       http://www.sabalsigns.com/project_images/boat_wrap.jpg (titled "Boat Wrap"; right side cropped off to leave out another boat's registration)
+assets/sanctuary.jpg  http://www.sabalsigns.com/project_images/sanctuary_blastedwoodgrain.jpg (titled "The Sanctuary", in Blasted Wood Grain)
+assets/shell.jpg      http://www.sabalsigns.com/project_images/beachcomber.jpg (titled "Beachcomber", in 3D Signs; bottom cropped off to leave out a street number)
+assets/mangrove.jpg   http://www.sabalsigns.com/project_images/mangrove_overlook.jpg (titled "Mangrove Overlook", in 3D Signs; left side cropped off to leave out a truck)
+assets/og.jpg         made from the page's own drawing and type
+The boat, dock, shoreline, water and lettering are drawn in code. No stock photos.
+Fonts: Saira, Albert Sans, Lobster, EB Garamond, Great Vibes, Kaushan Script, Cinzel, Michroma (Google Fonts, open licence). None were taken from the business's site.

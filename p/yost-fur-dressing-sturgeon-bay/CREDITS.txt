@@ -1,0 +1,10 @@
+All photos are the tannery's own, from yostfurdressing.com, saved at their original size with no retouching. No stock images.
+furs.jpg       http://www.yostfurdressing.com/furs_Cropped.JPG (home page)
+deer.jpg       http://www.yostfurdressing.com/deer_Cropped.JPG (home page)
+leather.jpg    http://www.yostfurdressing.com/buckskin_cropped.JPG (home page)
+crocodile.jpg  http://www.yostfurdressing.com/crocodile_cropped.JPG (home page)
+snake.jpg      http://www.yostfurdressing.com/anaconda.JPG (home page)
+logo.png       http://www.yostfurdressing.com/YOST_LOGO1.jpg (their logo; compression haze around the letters removed)
+og.jpg         drawn in code for this page
+
+Drawn pelts and leather: drawn in code for this page. Fonts: Gabarito, Instrument Sans (Google Fonts, OFL).

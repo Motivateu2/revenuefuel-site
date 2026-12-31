@@ -1,0 +1,9 @@
+assets/logo.png                the shop's own logo, https://comzoneny.com/images/logo_icon/ComZone-logo.gif, same size, file type changed only
+assets/raised-seal.jpg         the shop's own gallery photo, https://comzoneny.com/images/Gallery/MicheleDavid_dt1.jpg, cropped only (event date left out)
+assets/glossy-raised.jpg       the shop's own gallery photo, https://comzoneny.com/images/Gallery/saveTheDate_dt1.jpg, unaltered
+assets/matte-raised.jpg        the shop's own gallery photo, https://comzoneny.com/images/Gallery/Wijono_Bas_dt1.jpg, cropped only (road shield left out)
+assets/die-cut-enclosure.jpg   the shop's own finishing photo, https://comzoneny.com/images/Finishing_Services/dieCutPetal_med.jpg, unaltered
+assets/cutting-dies.jpg        the shop's own finishing photo, https://comzoneny.com/images/Finishing_Services/dieCut_heartCloseUp_small.jpg, cropped only (handwriting on the board left out)
+assets/og.jpg                  picture of this preview's own page
+The lit card, the side views and the binding drawings are drawn in code for this preview. No stock images.
+Fonts: Sofia Sans, Sofia Sans Semi Condensed and Libre Caslon Text (Google Fonts, open licence).

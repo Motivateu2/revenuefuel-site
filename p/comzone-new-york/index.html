@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ComZone · Printing and binding · New York, NY</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="ComZone is a New York City print shop for letterpress, foil stamping, raised printing, die cutting and binding.">
+<meta property="og:title" content="ComZone · Printing and binding · New York, NY">
+<meta property="og:description" content="Type a few words, tilt the card under the lamp, and see letterpress, foil and raised ink for yourself.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/comzone-new-york/">
+<meta property="og:image" content="https://revenuefuel.ai/p/comzone-new-york/assets/og.jpg">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@700&family=Sofia+Sans+Semi+Condensed:wght@700;800&family=Sofia+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--desk:#17493c;--desk2:#0f352b;--sheet:#f4f6f3;--white:#fff;--ink:#16211d;--soft:#4c5b55;--edge:#ef2a6e;--line:#cdd6d0;--mint:#dbe8e0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--sheet);color:var(--ink);font:400 18px/1.5 "Sofia Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Sofia Sans Semi Condensed","Sofia Sans",system-ui,sans-serif;font-weight:800;line-height:1.02;margin:0;text-wrap:balance;letter-spacing:-.012em}
+p{margin:0}a{color:inherit}
+img,canvas,svg{display:block;max-width:100%}
+button,input{font:inherit;color:inherit}
+.in{width:min(1180px,calc(100% - 40px));margin:0 auto}
+:focus-visible{outline:3px solid var(--edge);outline-offset:3px}
+.ribbon{background:var(--ink);color:#fff;text-align:center;font-size:13px;line-height:1.35;padding:8px 14px;text-wrap:balance}
+/* a sheet with a painted edge: the page's one recurring device */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 22px;border:0;background:#fff;color:var(--ink);font-weight:700;font-size:18px;text-decoration:none;cursor:pointer;box-shadow:0 5px 0 var(--edge);transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translateY(2px);box-shadow:0 3px 0 var(--edge)}
+.btn:active{transform:translateY(5px);box-shadow:0 0 0 var(--edge)}
+.btn.dk{background:var(--desk);color:#fff}
+
+/* the desk */
+.desk{background:var(--desk);color:#fff;position:relative;overflow:hidden}
+.desk::before{content:"";position:absolute;inset:0;background:radial-gradient(90% 75% at 18% 22%,rgba(255,241,206,.30),rgba(255,241,206,.09) 45%,rgba(8,30,24,.38) 100%);pointer-events:none}
+.desk>*{position:relative}
+.top{display:flex;align-items:center;gap:12px;padding:16px 0}
+.top img{width:52px;height:52px}
+.brand{font-weight:700;line-height:1.15;font-size:19px;text-decoration:none}
+.brand small{display:block;font-weight:400;font-size:15px;color:#d5e4dc}
+.top nav{margin-left:auto;display:flex;gap:26px;align-items:center}
+.top nav a{text-decoration:none;font-weight:500}.top nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.top nav a.btn{font-weight:700}.top nav a.btn:hover{text-decoration:none}
+h1{font-size:clamp(66px,13.4vw,190px);line-height:.86;color:#f1f6f2;text-shadow:-2px -2px 1px rgba(4,20,15,.8),1px 2px 0 rgba(255,248,222,.3);letter-spacing:-.022em}
+.lede{font-size:clamp(19px,1.7vw,22px);line-height:1.42;max-width:33em}
+.hero{padding:22px 0 70px}
+.tool{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:20px 56px;margin-top:14px;align-items:start}
+.stage{position:relative;padding:44px 26px 34px;perspective:1500px;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+.stage:active{cursor:grabbing}
+#card{width:100%;aspect-ratio:7/5;height:auto;background:#f3f1ea;will-change:transform;outline:1px solid transparent}
+.drop{position:absolute;inset:66px 26px 28px;background:rgba(3,18,13,.62);filter:blur(16px)}
+.note1{font-size:15px;color:#d5e4dc;padding:6px 14px 0}
+.tilt{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:0 14px}
+.tilt button{min-height:46px;padding:6px 14px;border:1.5px solid rgba(255,255,255,.6);background:transparent;color:#fff;font-weight:700;font-size:16px;cursor:pointer}
+.tilt button:hover{background:rgba(255,255,255,.14)}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:46px;background:transparent;margin:0;cursor:pointer;touch-action:pan-y}
+input[type=range]::-webkit-slider-runnable-track{height:4px;background:rgba(255,255,255,.55)}
+input[type=range]::-moz-range-track{height:4px;background:rgba(255,255,255,.55)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:44px;height:30px;margin-top:-13px;background:#fff;border:0;box-shadow:0 4px 0 var(--edge);transform:none}
+input[type=range]::-moz-range-thumb{width:44px;height:28px;background:#fff;border:0;border-radius:0;box-shadow:0 4px 0 var(--edge)}
+.see{min-height:3em;padding:12px 14px 0;font-size:18px;max-width:40em}
+.ctl label.t,.ctl legend{display:block;font-weight:700;font-size:17px;padding:0;margin:0 0 8px}
+.ctl label.t span{font-weight:400;font-size:15px;color:#d5e4dc;margin-left:6px}
+.ctl fieldset{border:0;padding:0;margin:20px 0 0;min-width:0}
+.ctl input[type=text]{width:100%;height:54px;border:0;background:#fff;color:var(--ink);font-size:20px;padding:0 14px;border-radius:0}
+.fin{display:grid;grid-template-columns:1fr 1fr;gap:14px 10px}
+.fin label{position:relative;cursor:pointer;display:block;text-align:center;font-size:15px;font-weight:700;line-height:1.2}
+.fin canvas{width:100%;height:78px;object-fit:cover;background:#f3f1ea;margin-bottom:9px}
+.fin input,.chips input,.binds input{position:absolute;opacity:0;width:100%;height:100%;inset:0;margin:0;cursor:pointer}
+.fin input:checked+canvas{box-shadow:0 6px 0 var(--edge)}
+.fin input:focus-visible+canvas,.chips input:focus-visible+span,.binds input:focus-visible+span{outline:3px solid #fff;outline-offset:3px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative;cursor:pointer}
+.chips span{display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 12px;border:1.5px solid rgba(255,255,255,.55);font-weight:500;font-size:16px}
+.chips i{width:18px;height:18px;border-radius:50%;border:1.5px solid #fff;flex:none}
+.chips input:checked+span{background:#fff;color:var(--ink);border-color:#fff;font-weight:700}
+.chips input:checked+span i{border-color:rgba(0,0,0,.25)}
+
+section{padding:84px 0}
+h2{font-size:clamp(38px,5vw,64px)}
+.sub{font-size:20px;max-width:36em;margin-top:14px;color:var(--soft)}
+
+/* from the side */
+.side ol{list-style:none;margin:36px 0 0;padding:0;border-top:2px solid var(--ink)}
+.side li{display:grid;grid-template-columns:190px minmax(0,1fr) 340px;gap:34px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+.side h3{font-size:28px}
+.side svg{width:100%;height:auto}
+.side p{font-size:17px}
+.side button{border:0;background:none;padding:8px 0;font-weight:700;text-decoration:underline;text-decoration-color:var(--edge);text-decoration-thickness:3px;text-underline-offset:6px;cursor:pointer;min-height:44px}
+
+/* binding */
+.bind{background:var(--mint)}
+.bg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:64px;align-items:center;margin-top:34px}
+.binds{display:grid;border-top:2px solid var(--ink)}
+.binds label{position:relative;cursor:pointer;border-bottom:1px solid #a9beb3}
+.binds span{display:flex;justify-content:space-between;align-items:center;min-height:50px;font-weight:500;font-size:19px;padding:4px 0;transition:padding .15s}
+.binds input:checked+span{background:var(--desk);color:#fff;padding:4px 16px;font-weight:700}
+.binds input:focus-visible+span{outline-color:var(--edge)}
+.bd svg{width:100%;height:auto}
+.bd p{font-size:18px;margin-top:6px;min-height:4.5em}
+.bind .chips{margin-top:12px;min-height:44px}
+.bind .chips span{border-color:var(--desk)}
+.bind .chips i{border-color:rgba(0,0,0,.35)}
+.bind .chips input:checked+span{background:var(--desk);color:#fff}
+.bind .chips input:focus-visible+span{outline-color:var(--edge)}
+
+/* the note */
+.take{background:var(--desk);color:#fff}
+.take .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:64px;align-items:center}
+.take .sub{color:#e3eee8}
+.slip{background:#fff;color:var(--ink);padding:30px 30px 28px;box-shadow:0 10px 0 var(--edge)}
+.slip pre{margin:0;font:500 19px/1.55 "Sofia Sans",system-ui,sans-serif;white-space:pre-wrap;overflow-wrap:anywhere}
+.acts{display:flex;flex-wrap:wrap;gap:16px 14px;margin-top:34px}
+.ok{min-height:1.5em;margin-top:14px;font-size:16px}
+
+/* real pieces */
+.pcs{display:grid;grid-template-columns:repeat(12,1fr);gap:40px 28px;margin-top:40px;align-items:end}
+figure{margin:0}figcaption{font-size:16px;line-height:1.4;margin-top:10px;color:var(--soft);max-width:26em}
+figcaption b{color:var(--ink);display:block;font-size:18px}
+.f1{grid-column:1/7}.f2{grid-column:7/12}.f3{grid-column:1/5}.f4{grid-column:5/9}.f6{grid-column:9/13}
+.f3,.f4,.f6{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:end}.f3 figcaption,.f4 figcaption,.f6 figcaption{margin:0}
+.f1 img{width:540px}.f2 img{width:400px}.f3 img,.f4 img{width:150px}.f6 img{width:217px}
+.pcs img{height:auto}
+
+.also{background:#fff}
+.run{font:700 clamp(27px,3.5vw,44px)/1.24 "Sofia Sans Semi Condensed","Sofia Sans",sans-serif;letter-spacing:-.008em;margin-top:26px;max-width:26em}
+.run span{white-space:nowrap}.run span:not(:last-child)::after{content:"/";color:var(--edge);margin:0 .34em 0 .38em;font-weight:700}
+.files{display:grid;grid-template-columns:1fr 1fr;gap:20px 64px;margin-top:54px;padding-top:28px;border-top:2px solid var(--ink)}
+.files h3{font-size:28px;margin-bottom:8px}.files p{max-width:32em}
+
+.end{background:var(--desk2);color:#fff;padding:78px 0 40px}
+.end h2{max-width:12em}
+.big{display:inline-block;font:800 clamp(40px,13.2vw,138px)/1 "Sofia Sans Semi Condensed","Sofia Sans",sans-serif;letter-spacing:-.02em;text-decoration:none;margin:20px 0 16px;border-bottom:8px solid var(--edge);white-space:nowrap}
+.end p{font-size:20px}
+.end p a{text-underline-offset:5px}
+footer{margin-top:60px;padding-top:20px;border-top:1px solid rgba(255,255,255,.25);display:flex;flex-wrap:wrap;gap:8px 28px;font-size:16px;color:#d5e4dc}
+footer span{margin-right:auto}
+.bar{display:none}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+@media(max-width:1000px){
+ .tool{grid-template-columns:1fr}
+ .top nav a:not(.btn){display:none}
+ .side li{grid-template-columns:1fr 1fr;gap:12px 28px}.side li svg{grid-column:1/-1;grid-row:1}
+ .bg,.take .in{grid-template-columns:1fr;gap:34px}
+}
+@media(max-width:640px){
+ body{font-size:17px}
+ .in{width:calc(100% - 36px)}
+ .top{padding:12px 0}.top img{width:44px;height:44px}.top .btn{font-size:16px;padding:8px 14px;min-height:46px}
+ .brand small{font-size:14px}
+ .hero{padding:16px 0 54px}
+ h1{font-size:min(20.6vw,96px)}
+ .stage{padding:26px 10px 28px;margin:0 -4px}.drop{inset:46px 12px 22px}
+ .tilt{padding:0;gap:10px}.tilt button{padding:6px 12px}
+ .see{padding:10px 0 0;min-height:3.6em}.note1{padding:2px 0 0}
+ section{padding:60px 0}
+ .side li{grid-template-columns:1fr;gap:8px}.side li svg{margin-bottom:4px}
+ .pcs{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 18px;align-items:start}
+ .f1,.f2,.f6{grid-column:1/-1}.f3,.f4{grid-column:auto;display:block}.f3 figcaption,.f4 figcaption{margin-top:10px}.f6{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .chips{gap:7px}.chips span{padding:6px 10px}
+ .bg{gap:20px}.bd{display:contents}#bdraw{order:1}.bd p{order:2;min-height:6em;margin:0}.binds{order:3;grid-template-columns:1fr 1fr;column-gap:16px}.bind .chips{order:4;margin:0}
+ .binds span{font-size:17px;line-height:1.2}.binds input:checked+span{padding:4px 10px}
+ .files{grid-template-columns:1fr}
+ .slip{padding:24px 20px}
+ .acts .btn{flex:1 1 100%}
+ .bind .chips:empty{display:none}
+ .bar{display:flex;position:fixed;left:14px;bottom:14px;z-index:40;min-height:48px;padding:8px 18px;font-size:17px;box-shadow:0 5px 0 var(--edge),0 10px 24px rgba(0,0,0,.35);opacity:0;visibility:hidden;transition:opacity .2s}
+ .bar.on{opacity:1;visibility:visible}
+ .end{padding-bottom:96px}
+}
+@media(max-width:350px){.brand small{display:none}.tilt button{padding:6px 8px;font-size:15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+<script src="/rf-track.js" defer></script>
+<script src="/rf-interest.js" defer></script>
+</head>
+<body>
+<div class="ribbon">Free preview built for ComZone by Revenue Fuel · Not live yet</div>
+
+<div class="desk">
+ <div class="in">
+  <header class="top">
+   <img src="assets/logo.png" width="52" height="52" alt="">
+   <a class="brand" href="#top">ComZone<small>Printing and binding, NYC</small></a>
+   <nav aria-label="Main"><a href="#side">Finishes</a><a href="#bind">Binding</a><a href="#pieces">Our pieces</a><a href="#also">What we print</a><a class="btn" href="tel:+12126456428"><span class="vh">Call </span>212-645-6428</a></nav>
+  </header>
+  <main class="hero" id="top">
+   <h1>Feel the press.</h1>
+   <div class="tool">
+    <div>
+     <div class="stage" id="stage"><div class="drop" id="drop"></div><canvas id="card" width="840" height="600" role="img" aria-label="A drawn card under a lamp"></canvas></div>
+     <div class="tilt"><button type="button" id="tl">To the lamp</button><input type="range" id="tilt" min="-34" max="34" step="1" value="16" aria-label="Tilt the card"><button type="button" id="ta">Away</button></div>
+     <p class="see" id="see" aria-live="polite"></p>
+     <p class="note1">A drawn sketch, not a proof. Colors and depth on real paper will differ.</p>
+    </div>
+    <div class="ctl">
+     <p class="lede">We’re a print shop near Union Square in New York City. Type a few words, tilt the card, and see what ink, pressure, foil and heat each do to paper.</p>
+     <div style="margin-top:22px"><label class="t" for="words">Your words <span>up to 36 characters</span></label><input type="text" id="words" maxlength="36" value="Thank you" autocomplete="off" spellcheck="false"></div>
+     <fieldset><legend>Finish</legend><div class="fin" id="fin"></div></fieldset>
+     <fieldset id="colf"><legend id="coll">Ink</legend><div class="chips" id="cols"></div></fieldset>
+     <fieldset><legend>Edge</legend><div class="chips" id="edges"></div></fieldset>
+    </div>
+   </div>
+  </main>
+ </div>
+</div>
+
+<section class="side" id="side"><div class="in">
+ <h2>The same line, seen from the side</h2>
+ <p class="sub">Slice through the card and each finish gives itself away. The paper is drawn far thicker than life so you can see it.</p>
+ <ol id="cuts"></ol>
+</div></section>
+
+<section class="bind" id="bind"><div class="in">
+ <h2>More pages? Pick a binding</h2>
+ <p class="sub">Reports, booklets, catalogs and manuals. Choose one and it goes on your note.</p>
+ <div class="bg">
+  <div class="bd"><div id="bdraw"></div><p id="btext" aria-live="polite"></p><div class="chips" id="bcols" role="group" aria-label="Binding color"></div></div>
+  <div class="binds" id="binds" role="radiogroup" aria-label="Binding"></div>
+ </div>
+</div></section>
+
+<section class="take" id="note"><div class="in">
+ <div><h2>Your card so far</h2><p class="sub">Read it to us over the phone, or put it in an email and add how many you need and when. We’ll take it from there.</p></div>
+ <div><div class="slip"><pre id="slip"></pre></div>
+ <div class="acts"><a class="btn" href="tel:+12126456428">Call 212-645-6428</a><a class="btn" id="mail" href="mailto:mail@comzoneny.com">Put it in an email</a><button class="btn" type="button" id="copy">Copy</button></div>
+ <p class="ok" id="ok" role="status"></p></div>
+</div></section>
+
+<section id="pieces"><div class="in">
+ <h2>Now the real thing</h2>
+ <p class="sub">Close-ups of pieces from our own gallery and finishing work.</p>
+ <div class="pcs">
+  <figure class="f1"><img src="assets/raised-seal.jpg" width="540" height="178" alt="Red wedding invitation with a round black seal printed in raised ink"><figcaption><b>Raised ink on red metallic stock</b>Glossy thermography on a wedding invitation.</figcaption></figure>
+  <figure class="f2"><img src="assets/die-cut-enclosure.jpg" width="400" height="266" alt="White die-cut enclosure with petal flaps, tied with brown ribbon"><figcaption><b>Die-cut petal enclosure</b>Folds shut around an invitation.</figcaption></figure>
+  <figure class="f3"><img src="assets/glossy-raised.jpg" width="150" height="170" alt="The word DATE in glossy raised black ink"><figcaption><b>Glossy raised ink</b>Look for the light along each letter.</figcaption></figure>
+  <figure class="f4"><img src="assets/matte-raised.jpg" width="150" height="142" alt="Part of a map design printed in matte raised ink"><figcaption><b>Matte raised ink</b>Same method, no shine.</figcaption></figure>
+  <figure class="f6"><img src="assets/cutting-dies.jpg" width="217" height="110" alt="Curved metal cutting blades set in a wooden board"><figcaption><b>A cutting die</b>Thin metal blades set in a board.</figcaption></figure>
+ </div>
+</div></section>
+
+<section class="also" id="also"><div class="in">
+ <h2>We print plenty besides cards</h2>
+ <p class="run"><span>Invitations</span> <span>Announcements</span> <span>Business cards</span> <span>Postcards</span> <span>Brochures</span> <span>Booklets</span> <span>Catalogs</span> <span>Letterhead</span> <span>Envelopes</span> <span>Note pads</span> <span>Posters</span> <span>Labels and decals</span> <span>Custom cut vinyl</span> <span>Custom tabs</span> <span>White ink</span> <span>T&#8209;shirts</span> <span>Mugs</span> <span>Buttons</span></p>
+ <div class="files">
+  <div><h3>Have a file?</h3><p>Email it or bring it in. We take all the major file formats, and print offset, digital or letterpress.</p></div>
+  <div><h3>Want a shape cut?</h3><p>Send a PDF with the outline of the shape at its exact size. We make the die to match and cut it for you.</p></div>
+ </div>
+</div></section>
+
+<div class="end"><div class="in">
+ <h2>Bring us your words.</h2>
+ <a class="big" href="tel:+12126456428">212-645-6428</a>
+ <p>Union Square area, New York City. Call for hours.</p>
+ <p style="margin-top:6px"><a href="mailto:mail@comzoneny.com">mail@comzoneny.com</a></p>
+ <footer><span>ComZone, New York, NY</span><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></footer>
+</div></div>
+<a class="btn bar" id="bar" href="tel:+12126456428">Call the shop</a>
+
+<script>
+(function(){
+"use strict";
+var $=function(s){return document.querySelector(s)},still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+var FIN={
+ flat:{n:"Flat ink",s:"flat ink"},
+ press:{n:"Letterpress",s:"letterpress, pressed in"},
+ foil:{n:"Foil",s:"foil stamping"},
+ thermo:{n:"Raised ink",s:"thermography (raised ink)"}};
+var INK={black:["Black",[30,30,33]],red:["Red",[176,30,36]],blue:["Blue",[24,72,140]],green:["Green",[22,98,70]]};
+var FOIL={gold:["Gold",[222,166,72]],white:["White",[250,250,250]]};
+var EDGE={plain:["Plain",null,"plain"],pink:["Pink edge",[239,42,110],"colored pink"],yellow:["Yellow edge",[244,184,28],"colored yellow"],round:["Round corners",null,"plain, with round corners"],duplex:["Two layers",null,"two layers of stock joined as one"]};
+var S={fin:"press",ink:"red",foil:"gold",gloss:"glossy",edge:"pink",bind:"none",bcol:{},tilt:16,words:"Thank you"};
+var PAPER=[246,244,238];
+
+/* ---------- a small relief renderer: letters become a height map, one lamp lights it ---------- */
+function rnd(seed){return function(){seed=(seed*1664525+1013904223)>>>0;return seed/4294967296}}
+function blur(src,w,h,r){ // two box passes each way
+ r=Math.max(1,Math.round(r));var a=src,b=new Float32Array(w*h),k=1/(2*r+1),p,x,y,i,s;
+ for(p=0;p<2;p++){
+  for(y=0;y<h;y++){i=y*w;s=a[i]*(r+1);for(x=1;x<=r;x++)s+=a[i+Math.min(x,w-1)];
+   for(x=0;x<w;x++){b[i+x]=s*k;s+=a[i+Math.min(x+r+1,w-1)]-a[i+Math.max(x-r,0)]}}
+  var c=new Float32Array(w*h);
+  for(x=0;x<w;x++){s=b[x]*(r+1);for(y=1;y<=r;y++)s+=b[Math.min(y,h-1)*w+x];
+   for(y=0;y<h;y++){c[y*w+x]=s*k;s+=b[Math.min(y+r+1,h-1)*w+x]-b[Math.max(y-r,0)*w+x]}}
+  a=c}
+ return a}
+function Relief(cv,w,h){this.cv=cv;cv.width=w;cv.height=h;this.w=w;this.h=h;this.x=cv.getContext("2d");this.img=this.x.createImageData(w,h);
+ var g=rnd(7),n=new Float32Array(w*h),i;for(i=0;i<n.length;i++)n[i]=g()-.5;
+ var f=blur(n,w,h,1),c=blur(n,w,h,Math.max(2,w/260));this.tooth=new Float32Array(w*h);for(i=0;i<n.length;i++)this.tooth[i]=f[i]*1.25+c[i]*2.1}
+Relief.prototype.mask=function(draw){var c=document.createElement("canvas");c.width=this.w;c.height=this.h;var x=c.getContext("2d",{willReadFrequently:true});this.fs=draw(x,this.w,this.h)||this.w/6;
+ var d=x.getImageData(0,0,this.w,this.h).data,m=this.m=new Float32Array(this.w*this.h);for(var i=0;i<m.length;i++)m[i]=d[i*4+3]/255};
+Relief.prototype.shape=function(fin){var w=this.w,h=this.h,m=this.m,q=w/840,t=this.tooth,n=w*h,H=new Float32Array(n),i,x,y;this.fin=fin;
+ var a,b,r=Math.max(1.6,Math.min(6,this.fs*.034));
+ if(fin==="flat")for(i=0;i<n;i++)H[i]=t[i]*(1-.25*m[i]);
+ if(fin==="press"){a=blur(m,w,h,1.5*q);for(i=0;i<n;i++)H[i]=t[i]*(1-.6*m[i])-5.4*q*a[i];this.soft=a;this.rise=-5.4*q}
+ if(fin==="foil"){a=blur(m,w,h,1.2*q);for(i=0;i<n;i++)H[i]=t[i]*(1-.8*m[i])-2*q*a[i];this.soft=a;this.rise=-2*q}
+ if(fin==="thermo"){a=blur(m,w,h,1.2*q);b=blur(m,w,h,r);for(i=0;i<n;i++)H[i]=t[i]*(1-.72*m[i])+(1.8*a[i]+m[i]*8.5*b[i])*q;this.soft=a;this.rise=3.6*q}
+ var X=this.nx=new Float32Array(n),Y=this.ny=new Float32Array(n),Z=this.nz=new Float32Array(n);
+ for(y=0;y<h;y++)for(x=0;x<w;x++){i=y*w+x;
+  var gx=(H[x<w-1?i+1:i]-H[x?i-1:i])/2,gy=(H[y<h-1?i+w:i]-H[y?i-w:i])/2,k=1/Math.sqrt(1+gx*gx+gy*gy);X[i]=-gx*k;Y[i]=-gy*k;Z[i]=k}};
+Relief.prototype.light=function(deg,col,matte){var w=this.w,h=this.h,t=deg*Math.PI/180,c=Math.cos(t),s=Math.sin(t),fin=this.fin,D=this.img.data,m=this.m,so=this.soft||m;
+ /* lamp up and to the left of the desk, eye straight above; both turned into the card's own frame */
+ var lx=-.95*c-1.02*s,lz=-.95*s+1.02*c,ly=-.78,ex=-2.6*s,ez=2.6*c,X=this.nx,Y=this.ny,Z=this.nz,d0=Math.sqrt(lx*lx+ly*ly+lz*lz);
+ var rel=fin==="flat"?0:this.rise,ab=Math.abs(rel),ox=Math.round(Math.max(-26,Math.min(26,lx/lz*ab*.8))),oy=Math.round(Math.max(-26,Math.min(26,ly/lz*ab*.8)));
+ var white=fin==="foil"&&col[0]>240,cr=col[0],cg=col[1],cb=col[2];
+ for(var y=0,i=0;y<h;y++){var py=(y-h/2)/w;for(var x=0;x<w;x++,i++){
+  var px=(x-w/2)/w,ax=lx-px,ay=ly-py,k=1/Math.sqrt(ax*ax+ay*ay+lz*lz);ax*=k;ay*=k;var az=lz*k,f=d0*k;
+  var nx=X[i],ny=Y[i],nz=Z[i],df=nx*ax+ny*ay+nz*az;if(df<0)df=0;
+  var M=m[i],sh=0;
+  if(rel){var qx=x+ox,qy=y+oy,o=(qx<0||qy<0||qx>=w||qy>=h)?0:so[qy*w+qx];sh=rel>0?o*(1-so[i]):(1-o)*so[i]}
+  var li=.44+.74*df*f*(1-.72*sh),r=PAPER[0]*li,g=PAPER[1]*li,b=PAPER[2]*li;
+  if(M>0.004){
+   var vx=ex-px,vy=-py,vk=1/Math.sqrt(vx*vx+vy*vy+ez*ez),R=0,G=0,B=0;vx*=vk;vy*=vk;var vz=ez*vk;
+   if(fin==="foil"){var nv=2*(nx*vx+ny*vy+nz*vz),rx=nv*nx-vx,ry=nv*ny-vy,rz=nv*nz-vz,rl=rx*ax+ry*ay+rz*az;if(rl<0)rl=0;
+    var l2=rl*rl,l4=l2*l2,hot=l4*l4*rl,room=.4+.42*Math.max(0,Math.min(1,.45-ry*.9-rx*.55)),e;
+    if(white){e=.86*li+.13*room+.35*hot;R=cr*e;G=cg*e;B=cb*e}
+    else{e=room+1.15*hot-.12*sh;R=cr*e+80*hot;G=cg*e+84*hot;B=cb*e+105*hot}}
+   else{R=cr*li;G=cg*li;B=cb*li;
+    if(fin==="thermo"){var hx=ax+vx,hy=ay+vy,hz=az+vz,hk=1/Math.sqrt(hx*hx+hy*hy+hz*hz),nh=(nx*hx+ny*hy+nz*hz)*hk;if(nh<0)nh=0;
+     var p2=nh*nh,p4=p2*p2,p8=p4*p4,p16=p8*p8,sp=matte?26*p8:30*p8+250*p16*p16*p16;R+=sp;G+=sp;B+=sp}
+    else{var sv=7*df;R+=sv;G+=sv;B+=sv}}
+   r+=(R-r)*M;g+=(G-g)*M;b+=(B-b)*M}
+  var j=i*4;D[j]=r;D[j+1]=g;D[j+2]=b;D[j+3]=255}}
+ this.x.putImageData(this.img,0,0)};
+
+/* ---------- the card ---------- */
+var FACE='"Libre Caslon Text",Georgia,serif';
+function fit(x,text,mw,mh,max){var ws=text.split(/\s+/).filter(Boolean),fs,ls,ok,cutup=false;
+ for(fs=max;fs>9;fs-=Math.max(1,fs*.04)){if(fs<mw*.045&&!cutup){cutup=true;fs=max;ws=ws.reduce(function(a,w){var g=Array.from(w),n=g.length>12?Math.ceil(g.length/Math.ceil(g.length/12)):99;while(g.length)a.push(g.splice(0,n).join(""));return a},[])}
+  x.font="700 "+fs+"px "+FACE;ls=[];ok=true;var cur="";
+  for(var i=0;i<ws.length;i++){var n=cur?cur+" "+ws[i]:ws[i];if(x.measureText(n).width<=mw)cur=n;else{if(!cur||x.measureText(ws[i]).width>mw){ok=false;break}ls.push(cur);cur=ws[i]}}
+  if(!ok)continue;ls.push(cur);if(ls.length<=3&&ls.length*fs*1.14<=mh)return{fs:fs,ls:ls};}
+ return{fs:fs,ls:[ws.join(" ")]}}
+function drawCard(x,w,h){var u=w/100,i;x.fillStyle=x.strokeStyle="#000";
+ /* plain double rule with notched corners */
+ function notch(p,r,l){x.lineWidth=l;x.beginPath();x.moveTo(p+r,p);x.lineTo(w-p-r,p);x.arc(w-p,p,r,Math.PI,Math.PI/2,true);x.lineTo(w-p,h-p-r);x.arc(w-p,h-p,r,-Math.PI/2,Math.PI,true);x.lineTo(p+r,h-p);x.arc(p,h-p,r,0,-Math.PI/2,true);x.lineTo(p,p+r);x.arc(p,p,r,Math.PI/2,0,true);x.closePath();x.stroke()}
+ notch(6*u,4.4*u,1.05*u);notch(8.3*u,4.4*u,.42*u);
+ var o=fit(x,S.words,w-30*u,h-27*u,19*u),lh=o.fs*1.14;x.font="700 "+o.fs+"px "+FACE;x.textAlign="center";x.textBaseline="alphabetic";
+ var y0=h/2-(o.ls.length-1)*lh/2;var mt=x.measureText("Hx");y0+=(mt.actualBoundingBoxAscent||o.fs*.7)/2;
+ for(i=0;i<o.ls.length;i++)x.fillText(o.ls[i],w/2,y0+i*lh);return o.fs}
+var cv=$("#card"),main,cardW=0;
+function size(){var c=cv.clientWidth||600,w=Math.max(520,Math.min(1000,Math.round(c*Math.min(devicePixelRatio||1,2))));if(w===cardW)return false;cardW=w;main=new Relief(cv,w,Math.round(w*5/7));return true}
+function col(){return S.fin==="foil"?FOIL[S.foil][1]:INK[S.ink][1]}
+function css(c){return"rgb("+c.join(",")+")"}
+function pose(){var t=S.tilt,r=t*Math.PI/180,sx=-Math.sin(r)*13,e=EDGE[S.edge],sh=[],i,n=7;
+ for(i=1;i<=n;i++){var c=e[1]?css(e[1]):S.edge==="duplex"?(i<=n/2?"#e9e6dc":css([32,84,140])):"#d3cfc2";sh.push((sx*i/n).toFixed(1)+"px "+(7*i/n).toFixed(1)+"px 0 "+c)}
+ cv.style.transform="rotateX(5deg) rotateY("+t+"deg)";cv.style.boxShadow=sh.join(",");cv.style.borderRadius=S.edge==="round"?"3.6%/5%":"0";
+ var d=$("#drop");d.style.transform="translate("+(14+t*.35)+"px,20px) scaleX("+Math.cos(r).toFixed(3)+")"}
+var dirty=0;function ask(k){if(!dirty)requestAnimationFrame(paint);dirty=Math.max(dirty,k)}
+function paint(){var k=dirty;dirty=0;if(k>2)main.mask(drawCard);if(k>1)main.shape(S.fin);main.light(S.tilt,col(),S.gloss==="matte");pose()}
+function say(){var t=S.tilt,z=t<-10?0:t<11?1:2,L={
+ flat:["Flat ink sits level with the paper. Turn the card and nothing moves but the light.","Flat ink sits level with the paper. Turn the card and nothing moves but the light.","Even at a low angle, flat ink throws no shadow."],
+ press:["Facing the lamp, the shadows inside the letters shrink.","The letters are pressed into the paper, and the ink lies at the bottom.","At a low angle, shadow fills the side of each letter nearest the lamp."],
+ foil:S.foil==="white"?["White foil on a white card. The shine sets it apart, not the color.","White foil on a white card. The shine sets it apart, not the color.","Away from the lamp the white foil goes quiet."]:["Facing the lamp, the foil flares.","Foil acts like a mirror. It goes from dark to bright as you turn it.","Turned away, the foil mirrors the dark room and goes deep gold."],
+ thermo:S.gloss==="matte"?["The ink stands up from the paper but doesn’t shine.","The ink stands up from the paper but doesn’t shine.","At a low angle the raised ink throws a small shadow."]:["The ink stands up from the paper and shines.","Heat turns the ink into a raised, glossy bead. The light runs along each letter.","Keep turning. The bright line slides along the edge of each letter."]};
+ var s=L[S.fin][z],el=$("#see");if(el.textContent!==s)el.textContent=s;
+ var a=Math.abs(t);$("#tilt").setAttribute("aria-valuetext",a?a+" degrees "+(t<0?"toward":"away from")+" the lamp":"Level");
+ cv.setAttribute("aria-label","A drawn card reading “"+S.words+"”, "+FIN[S.fin].s+". "+s)}
+function setTilt(v){S.tilt=Math.max(-34,Math.min(34,Math.round(v)));$("#tilt").value=S.tilt;say();ask(1)}
+
+/* controls */
+function radio(name,v,on,label,extra){var l=document.createElement("label"),i=document.createElement("input");i.type="radio";i.name=name;i.value=v;i.checked=on;l.appendChild(i);if(extra)l.appendChild(extra);var s=document.createElement("span");s.append(label);l.appendChild(s);return l}
+function dot(c){var i=document.createElement("i");i.style.background=c;return i}
+var sw={};
+Object.keys(FIN).forEach(function(k){var c=document.createElement("canvas");c.setAttribute("aria-hidden","true");var l=radio("fin",k,k===S.fin,FIN[k].n,c);$("#fin").appendChild(l);sw[k]=c});
+function swatches(){Object.keys(sw).forEach(function(k){var r=new Relief(sw[k],300,130);r.mask(function(x,w,h){x.font="700 88px "+FACE;x.textAlign="center";x.fillText("Ag",w/2,82);return 88});r.shape(k);r.light(k==="foil"?-14:18,k==="foil"?FOIL.gold[1]:INK.red[1])})}
+function colors(){var box=$("#cols"),leg=$("#coll");box.textContent="";
+ var set=S.fin==="foil"?FOIL:INK,cur=S.fin==="foil"?S.foil:S.ink;leg.textContent=S.fin==="foil"?"Foil":"Ink";
+ Object.keys(set).forEach(function(k){var l=radio("col",k,k===cur,set[k][0]);l.lastChild.prepend(dot(css(set[k][1])));box.appendChild(l)});
+ if(S.fin==="thermo")["glossy","matte"].forEach(function(k){box.appendChild(radio("gloss",k,k===S.gloss,k==="glossy"?"Glossy":"Matte"))})}
+Object.keys(EDGE).forEach(function(k){$("#edges").appendChild(radio("edge",k,k===S.edge,EDGE[k][0]))});
+function pick(k){S.fin=k;colors();say();ask(2);note()}
+$("#fin").addEventListener("change",function(e){halt();pick(e.target.value)});
+$("#cols").addEventListener("change",function(e){var v=e.target.value;if(e.target.name==="gloss")S.gloss=v;else if(S.fin==="foil")S.foil=v;else S.ink=v;say();ask(1);note()});
+$("#edges").addEventListener("change",function(e){S.edge=e.target.value;pose();note()});
+$("#words").addEventListener("input",function(){var v=this.value.replace(/[\ud800-\udbff](?![\udc00-\udfff])|(^|[^\ud800-\udbff])[\udc00-\udfff]/g,"$1").replace(/\s+/g," ").trim();S.words=v||"Thank you";S.blank=!v;halt();say();ask(3);note()});
+$("#tilt").addEventListener("input",function(){halt();setTilt(+this.value)});
+$("#tl").addEventListener("click",function(){halt();setTilt(S.tilt-6)});
+$("#ta").addEventListener("click",function(){halt();setTilt(S.tilt+6)});
+var st=$("#stage"),from=null;
+st.addEventListener("pointerdown",function(e){if(e.button)return;halt();from={x:e.clientX,t:S.tilt};try{st.setPointerCapture(e.pointerId)}catch(_){}});
+st.addEventListener("pointermove",function(e){if(from)setTilt(from.t+(e.clientX-from.x)*.2)});
+["pointerup","pointercancel","lostpointercapture"].forEach(function(n){st.addEventListener(n,function(){from=null})});
+/* one slow turn on arrival, dropped the moment anyone touches a control */
+var run=0;function halt(){run=0}
+function intro(){if(still)return;run=1;var t0=performance.now();(function go(n){if(!run)return;var p=Math.min(1,(n-t0)/2600),e=p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2;S.tilt=Math.round(-26+42*e);$("#tilt").value=S.tilt;ask(1);if(p<1)requestAnimationFrame(go);else{run=0;say()}})(t0)}
+
+/* ---------- from the side ---------- */
+var CUT={
+ flat:["Flat ink","Offset or digital. A thin film of ink lies on the surface, so your thumb finds nothing.",0],
+ press:["Letterpress","An inked plate is pressed into the sheet. The paper goes down and the ink goes down with it. Thick cotton stock suits it well.",1],
+ foil:["Foil stamping","Heat and pressure bond a thin film to the paper. We’ve stamped in gold, and in white on a white card.",3],
+ thermo:["Raised ink","Also called thermography. Powder sticks to the wet ink, then heat melts it into a raised layer. Glossy or matte.",4]};
+function cut(k){var sp=[[90,70],[205,46],[300,96],[446,60]],top="M0 50",ink="",u=k==="press"?17:k==="foil"?6:0;
+ sp.forEach(function(a){var x=a[0],z=x+a[1];if(u){var e=4;top+=" L"+(x-e)+" 50 L"+x+" "+(50+u)+" L"+z+" "+(50+u)+" L"+(z+e)+" 50"}
+  if(k==="flat")ink+='<rect x="'+x+'" y="46" width="'+a[1]+'" height="4" fill="#b01e24"/>';
+  if(k==="press")ink+='<rect x="'+x+'" y="63" width="'+a[1]+'" height="4.5" fill="#b01e24"/>';
+  if(k==="foil")ink+='<rect x="'+x+'" y="52" width="'+a[1]+'" height="4.5" fill="#d6a43e"/><rect x="'+(x+8)+'" y="52" width="'+Math.round(a[1]*.35)+'" height="1.8" fill="#fff3c4"/>';
+  if(k==="thermo")ink+='<path d="M'+x+' 50C'+x+' 28 '+(x+12)+' 27 '+(x+a[1]/2)+' 27S'+z+' 28 '+z+' 50Z" fill="#b01e24"/><path d="M'+(x+9)+' 37Q'+(x+14)+' 31 '+(x+a[1]*.46)+' 31" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".85"/>'});
+ top+=" L600 50 L600 118";
+ return'<svg viewBox="0 0 600 126" role="img" aria-label="Sliced card: '+CUT[k][0]+'"><path d="'+top+' L0 118Z" fill="#cfdcd4"/><path d="'+top.replace(" L600 118","")+'" fill="none" stroke="#17493c" stroke-width="2"/>'+ink+"</svg>"}
+Object.keys(CUT).forEach(function(k){var li=document.createElement("li");li.innerHTML="<div><h3>"+CUT[k][0]+'</h3><button type="button" aria-label="Put '+CUT[k][0].toLowerCase()+' on my card">Put it on my card</button></div>'+cut(k)+"<p>"+CUT[k][1]+"</p>";
+ li.querySelector("button").addEventListener("click",function(){halt();var r=document.querySelector('#fin input[value="'+k+'"]');r.checked=true;pick(k);$("#stage").scrollIntoView({behavior:still?"auto":"smooth",block:"center"});r.focus({preventScroll:true})});$("#cuts").appendChild(li)});
+
+/* ---------- bindings ---------- */
+var C={white:"#fafafa",silver:"#aeb6ba",red:"#c22630",blue:"#25549a",black:"#1d1f22",clear:"rgba(215,232,236,.75)"};
+var BIND={
+ none:["None, it’s a card","Cards, invitations and flyers don’t need one. Folded pieces get a scored crease first, so the paper doesn’t crack along the fold."],
+ wire:["Wire","A metal wire runs through a row of punched holes. Covers in vinyl, clear or frosted plastic, or black illustration board.",["white","silver","red","blue","black"]],
+ coil:["Spiral coil","One continuous plastic coil, threaded through round holes. Same choice of covers as wire.",["white","clear","red","blue","black"]],
+ comb:["Comb","A plastic comb curls through the punched edge and holds the pages.",["white","blue","black"]],
+ strip:["Strip","A flat plastic strip clamps the pages along one side. It’s also known as Velo.",["white","blue","black"]],
+ perfect:["Perfect binding","Pages are glued together at the spine with flexible hot-melt glue, like a paperback."],
+ hard:["Hard cover","A rigid cover around the pages, with a soft-touch laminate on the printed cover."],
+ saddle:["Saddle stitching","Folded sheets, stapled through the spine. Good for booklets, catalogs and manuals."]};
+function bdraw(k){var c=C[S.bcol[k]||(BIND[k][2]||[])[0]]||"#fafafa",o="",y,i,pg="";
+ for(i=5;i>0;i--)pg+='<path d="M'+(124+i*3)+" "+(36+i*3)+"h270v300h-270z\" fill=\"#fff\" stroke=\"#9fb3a8\"/>";
+ var cover='<rect x="124" y="36" width="270" height="300" fill="#17493c"/><rect x="176" y="92" width="166" height="8" fill="#fff"/><rect x="176" y="112" width="104" height="8" fill="#fff" opacity=".7"/><rect x="176" y="280" width="60" height="8" fill="#ef2a6e"/>';
+ if(k==="none"){o='<path d="M96 206 L300 170 L420 236 L214 280Z" fill="#c2d2c9"/><path d="M96 200 L300 164 L420 230 L214 274Z" fill="#fff" stroke="#9fb3a8"/><path d="M96 200 L214 274 L420 230 L420 238 L214 282 L96 208Z" fill="#ef2a6e"/><path d="M96 200 L300 164 L300 40 L96 76Z" fill="#fdfefd" stroke="#9fb3a8"/><path d="M96 200L300 164" stroke="#7f978a" stroke-width="2"/><path d="M140 130L256 110M156 150L240 135" stroke="#17493c" stroke-width="6"/>'}
+ if(k==="wire"){for(y=52;y<326;y+=22){o+='<rect x="132" y="'+(y-4)+'" width="9" height="11" fill="#fff"/><path d="M137 '+y+'C120 '+(y-9)+" 98 "+(y-9)+" 98 "+(y+2)+"S120 "+(y+11)+" 126 "+(y+9)+"M137 "+(y+4)+"C120 "+(y-4)+" 103 "+(y-4)+" 103 "+(y+4)+'" fill="none" stroke="#5a6a62" stroke-width="4.6"/><path d="M137 '+y+'C120 '+(y-9)+" 98 "+(y-9)+" 98 "+(y+2)+"S120 "+(y+11)+" 126 "+(y+9)+"M137 "+(y+4)+"C120 "+(y-4)+" 103 "+(y-4)+" 103 "+(y+4)+'" fill="none" stroke="'+c+'" stroke-width="3"/>'}}
+ if(k==="coil"){for(y=50;y<328;y+=17){o+='<circle cx="137" cy="'+y+'" r="4.5" fill="#fff"/><path d="M137 '+y+"C118 "+(y-8)+" 96 "+(y-3)+" 98 "+(y+6)+"S114 "+(y+16)+" 124 "+(y+14)+'" fill="none" stroke="#5a6a62" stroke-width="7" stroke-linecap="round"/><path d="M137 '+y+"C118 "+(y-8)+" 96 "+(y-3)+" 98 "+(y+6)+"S114 "+(y+16)+" 124 "+(y+14)+'" fill="none" stroke="'+(k==="coil"&&c.indexOf("rgba")===0?"#dcebee":c)+'" stroke-width="5" stroke-linecap="round"/>'}}
+ if(k==="comb"){o='<rect x="100" y="36" width="24" height="300" rx="9" fill="'+c+'" stroke="#5a6a62" stroke-width="1.5"/><rect x="106" y="42" width="4" height="288" rx="2" fill="#fff" opacity=".45"/>';for(y=48;y<324;y+=20)o+='<rect x="136" y="'+(y-1)+'" width="7" height="13" fill="#0b2a22"/><path d="M118 '+y+"h20v11h-20z\" fill=\""+c+'" stroke="#5a6a62" stroke-width="1"/>'}
+ if(k==="strip"){o='<rect x="124" y="36" width="24" height="300" fill="'+c+'" stroke="#5a6a62" stroke-width="1.5"/>';for(y=50;y<330;y+=26.8)o+='<circle cx="136" cy="'+y+'" r="3.6" fill="none" stroke="#7d8c84" stroke-width="1.6"/>'}
+ if(k==="perfect"){o='<path d="M124 36L92 22V318L124 336Z" fill="#0f352b"/><path d="M124 36L92 22H366L394 36Z" fill="#fff" stroke="#9fb3a8"/><path d="M110 28H378M101 24.500H371" stroke="#c3d0c8"/><rect x="104" y="120" width="8" height="130" fill="#fff" opacity=".85" transform="skewY(26)" style="transform-origin:108px 180px"/>';pg=""}
+ if(k==="hard"){cover='<rect x="118" y="28" width="284" height="316" rx="3" fill="#17493c"/><path d="M142 28V344" stroke="#0b2a22" stroke-width="5"/><path d="M146 28V344" stroke="#3d7665" stroke-width="2"/><rect x="186" y="92" width="166" height="8" fill="#fff"/><rect x="186" y="112" width="104" height="8" fill="#fff" opacity=".7"/><rect x="186" y="284" width="60" height="8" fill="#ef2a6e"/>';o='<path d="M118 28L80 10V324L118 344Z" fill="#0f352b"/><path d="M88 15H366L394 28H120Z" fill="#fff" stroke="#9fb3a8"/><path d="M96 19H374M104 23H384" stroke="#c3d0c8"/><path d="M80 10H360L364 13H86Z" fill="#17493c"/>';pg=""}
+ if(k==="saddle"){o='<path d="M124 36Q112 186 124 336" fill="#0f352b"/><path d="M121 104v44M121 226v44" stroke="#5a6a62" stroke-width="7" stroke-linecap="round"/><path d="M121 104v44M121 226v44" stroke="#dfe5e6" stroke-width="4" stroke-linecap="round"/>'}
+ $("#bdraw").innerHTML='<svg viewBox="60 0 380 366" role="img" aria-label="Drawing: '+BIND[k][0].replace(/’/g,"&rsquo;")+'">'+(k==="none"?o:pg+cover+o)+"</svg>"}
+function bpick(k){S.bind=k;$("#btext").textContent=BIND[k][1];var b=$("#bcols");b.textContent="";(BIND[k][2]||[]).forEach(function(c,i){var l=radio("bcol",c,(S.bcol[k]||BIND[k][2][0])===c,c[0].toUpperCase()+c.slice(1));l.lastChild.prepend(dot(C[c]));b.appendChild(l)});bdraw(k);note()}
+Object.keys(BIND).forEach(function(k){$("#binds").appendChild(radio("bind",k,k==="none",BIND[k][0]))});
+$("#binds").addEventListener("change",function(e){bpick(e.target.value)});
+$("#bcols").addEventListener("change",function(e){S.bcol[S.bind]=e.target.value;bdraw(S.bind);note()});
+
+/* ---------- the note ---------- */
+function text(){var f=FIN[S.fin].s;
+ if(S.fin==="foil")f=S.foil+" foil stamping";else if(S.fin==="thermo")f+=", "+S.gloss+", "+S.ink;else f+=", "+S.ink+" ink";
+ var b=S.bind==="none"?"":"\nBinding: "+BIND[S.bind][0].toLowerCase()+(BIND[S.bind][2]?", "+(S.bcol[S.bind]||BIND[S.bind][2][0]):"");
+ return"Hi ComZone, I’d like to ask about some printing.\n\nWords: "+(S.blank?"still to come":"“"+S.words+"”")+"\nFinish: "+f+"\nEdge: "+EDGE[S.edge][2]+b}
+function note(){var t=text();$("#slip").textContent=t;$("#mail").href="mailto:mail@comzoneny.com?subject="+encodeURIComponent("A printing question")+"&body="+encodeURIComponent((t+"\nHow many: \nNeeded by: ").replace(/\n/g,"\r\n"));$("#ok").textContent=""}
+$("#copy").addEventListener("click",function(){var t=text(),ok=$("#ok");function done(){ok.textContent="Copied. Paste it wherever you like."}
+ function old(){var a=document.createElement("textarea");a.value=t;a.style.position="fixed";a.style.opacity="0";document.body.appendChild(a);a.select();var g=false;try{g=document.execCommand("copy")}catch(_){}a.remove();$("#copy").focus();g?done():ok.textContent="Copying didn’t work here. Press and hold the note to select it."}
+ if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(done,old);else old()});
+
+/* start */
+size();colors();say();bpick("none");ask(3);swatches();
+if(document.fonts&&document.fonts.load)document.fonts.load('700 80px "Libre Caslon Text"').then(function(){ask(3);swatches();intro()},intro);else intro();
+var rz;addEventListener("resize",function(){clearTimeout(rz);rz=setTimeout(function(){if(size())ask(3)},150)});
+if("IntersectionObserver"in window){var seen={};var io=new IntersectionObserver(function(es){es.forEach(function(e){seen[e.target.className||e.target.id]=e.isIntersecting});$("#bar").classList.toggle("on",!Object.keys(seen).some(function(k){return seen[k]}))});[$(".desk"),$("#note"),$(".end")].forEach(function(n){io.observe(n)})}
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+All photos and the logo are from the business's own live site, read Dec 31 2026. Never shown larger than their own size; nothing recolored, cut out or enlarged.
+assets/logo.jpg      http://www.kirbancustoms.com/publishImages/~master~master~~master51.jpg (as is)
+assets/cockpit.jpg   http://www.kirbancustoms.com/publishImages/~master~master~~master75.jpg (as is)
+assets/gauges.jpg    http://www.kirbancustoms.com/publishImages/~master~master~~master78.jpg (as is)
+assets/engines.jpg   http://www.kirbancustoms.com/publishImages/~master~master~~master65.jpg (as is)
+assets/dockside.jpg  http://www.kirbancustoms.com/publishImages/~master~master~~master85.jpg (left edge cropped off to leave out a person)
+assets/og.jpg        made from the page's own drawing, type and their logo
+The boat, shop and dock in the first screen are drawn in code. No stock photos.
+Fonts: Kanit, Instrument Sans (Google Fonts, open licence).

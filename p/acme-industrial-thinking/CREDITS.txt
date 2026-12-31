@@ -1,0 +1,14 @@
+All photos are from the business's own live site (www.acmeindustrialthinking.com), read Dec 31 2026. Cropped and resized only; nothing recolored, cut out or enlarged past true size.
+Base address: https://www.acmeindustrialthinking.com/uploads/3/4/6/8/34688246/
+assets/organic.jpg   3382711_orig.jpg (Art & Sculpture page, "Engineered Organic")
+assets/neon-h.jpg    harpers3h_orig.jpg (Art & Sculpture page; bottom cropped off, which leaves out the goods below the art)
+assets/ship.jpg      vigil1_orig.jpg (Props & Models page; cropped above the printed name on the base)
+assets/gate.jpg      editor/m-egate.jpg (Furniture & Architectural page), shown at 105 px, its true size
+assets/poppy.jpg     p-p_orig.jpg (home page and Art Signs page)
+assets/amari.jpg     amari-final-exterior_orig.jpg (home page and Art Signs page)
+assets/atelier.jpg   20261103-063800_orig.jpg (same pages; only the inside wall sign, so the door with the client's phone and street number is left out)
+assets/bob-jen.jpg   104852.jpg (Contact / About Us page, beside "Bob & Jen Rhea"), shown at 250 px, its true size
+assets/logo.jpg      4011104.jpg (Contact / About Us page header), shown at half size
+assets/og.jpg        made from this page's own first screen
+The bench, stand and all the odds and ends are drawn in code. No stock photos.
+Fonts: Anybody, Hanken Grotesk (Google Fonts, open license). None were taken from the business's site.

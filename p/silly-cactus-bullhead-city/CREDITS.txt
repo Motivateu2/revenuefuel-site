@@ -1,0 +1,9 @@
+assets/logo.png       the shop's own logo, https://sillycactus.com/sclogogif.gif, saved as PNG only
+assets/plate.jpg      the shop's own photo, https://sillycactus.com/plate_2.jpg, cropped only
+assets/hat.jpg        the shop's own photo, https://sillycactus.com/bhchattan.jpg, cropped only
+assets/flamingo.jpg   the shop's own photo, https://sillycactus.com/golftwlflam.jpg, cropped only
+assets/dance.jpg      the shop's own photo, https://sillycactus.com/dance_screen.jpg, cropped only (maker's neck label left out)
+assets/towel.jpg      the shop's own photo, https://sillycactus.com/twlset.jpg, cropped only
+assets/og.jpg         picture of this preview's own page
+Mug, turntable, desert, roadrunners, prickly pear and the other goods: drawn in code for this preview. No stock images.
+Fonts: Londrina Solid and Rethink Sans (Google Fonts, open licence).

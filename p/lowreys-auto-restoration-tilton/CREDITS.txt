@@ -1,0 +1,11 @@
+All photos are from the business's own live site, read Dec 31 2026. Never shown larger than their own size; nothing recolored, cut out or enlarged.
+assets/stock-height.jpg      https://www.lowreysautorestoration.com/shoptour/chopbefore.jpg (as is)
+assets/roof-stretched.jpg    https://www.lowreysautorestoration.com/shoptour/chop3.jpg (as is)
+assets/chop-complete.jpg     https://www.lowreysautorestoration.com/shoptour/chopafter1.jpg (as is)
+assets/hood-louvers.jpg      https://www.lowreysautorestoration.com/shoptour/hoodlouver.jpg (as is)
+assets/imperial-fenders.jpg  first photo of https://www.lowreysautorestoration.com/intheshop/31imperial/ (as is, from the scout's saved copy)
+assets/imperial-body.jpg     24th photo of the same gallery (as is, from the scout's saved copy)
+assets/jim-lowrey.jpg        https://www.lowreysautorestoration.com/shoptour/jim.jpg (cropped to leave out an oil company sign)
+assets/og.jpg                made from the page's own drawing and type
+The coupe is drawn in code. No stock photos.
+Fonts: Roboto Flex, Overpass (Google Fonts, open licence).

@@ -1,0 +1,12 @@
+All photos come from the bakery's own site, https://www.southerncharmbakery.com/ (fetched Dec 31 2026). Cropped and resized only.
+The two cakes were already cut out from their backgrounds on the bakery's site; nothing was cut out, whitened or recoloured here.
+Files sit under https://files.secure.website/wscfus/10773213/
+assets/wedding.webp     32241721/img-0398-removebg-preview.png (Wedding Cakes tile, home page)
+assets/chocolate.webp   32741482/germanchoc1124-removebg-preview.png (basic_cakes and custom_cakes pages)
+assets/cheesecake.jpg   32275540/img-8632.jpg (Much More tile, home page)
+assets/tart.jpg         32275468/cherrytart-w750-o.jpg (much_more page)
+assets/bread.jpg        32274323/img-1273.jpg (Breads tile, home page)
+assets/pizza.jpg        33593762/img-6776.jpeg (lunch page)
+assets/og.jpg           made from wedding.webp and this page
+The cake, turntable, piping bag, buttercream and piped borders are drawn in code. No stock images.
+Fonts: Sansita Swashed, Hanken Grotesk (Google Fonts, open licence).

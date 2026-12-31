@@ -1,0 +1,8 @@
+assets/dr-vermeulen-treatment-room.jpg : his own photo, https://vermeulendds.com/images/VerMeulen1.jpg (260x372, unchanged; never shown larger)
+assets/dr-vermeulen.jpg : his own portrait, https://vermeulendds.com/images/VerMeulen2.jpg (260x372, unchanged; never shown larger)
+assets/office-building.jpg : his own photo, https://vermeulendds.com/images/contact1.jpg (429x277, cropped to 429x137 above the sign, so no number or firm name shows)
+assets/logo.png : his logo, https://vermeulendds.com/images/logoBG1.png (cropped; the separate tagline above it left out)
+assets/og.jpg : made from this page
+Archways, floor and daylight: drawn for this preview (canvas)
+Fonts: Ysabeau, Reddit Sans (Google Fonts, OFL)
+No stock photos.

@@ -1,0 +1,13 @@
+All photos come from the business's own site, walls-kuhn.com. Cropped and resized only; none recolored or shown larger than the copy we downloaded.
+vanity.jpg = "Textile Inspired Vanity" (furniture-finishes page); town and wording from the home page caption of the same picture
+faux-door.jpg, faux-beams.jpg = two parts of one picture, "Faux Bois matched to Perfection" (furniture-finishes page)
+distressed.jpg = "Elegantly Distressed" (furniture-finishes page)
+strie-stencil.jpg = "Strie' and Stencil" (wall and ceiling page)
+porch-floor.jpg = "Aged and Hand Painted porch floor, Camden, Maine" (home page)
+mural.jpg = "16' x 31' Mural showing History of Rockport Harbor" (murals page); cropped above two people standing in front of it
+plaster.jpg = "Red Maple and White Pine Raised Plaster Bookcase Panels, Noblesboro, Maine" (home page); cropped to leave out framed pictures and a desk
+og.jpg = vanity photo with text
+Door, finishes, tools and stencil: drawn in code for this page.
+Fonts: Faculty Glyphic, Albert Sans (Google Fonts, open licence).
+No stock photos.
+Vanity photo: looks professionally shot (Nikon D800E). Neither the saved pages nor the file details name a photographer.

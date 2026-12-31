@@ -1,0 +1,11 @@
+All photos are the shop's own, from https://www.custom-enclosures.net/s/cc_images/ . Cropped or made smaller only, never enlarged or retouched.
+raptor-front.jpg: cache_4232029996.jpg (800x600, Install Pics page), whole picture
+raptor-side.jpg: cache_4232029998.jpg (Install Pics), cropped to leave out a dealer sign
+underseat-letters.jpg: cache_4231691549.jpg (Install Pics), cropped to leave out a banner
+underseat-round.jpg: cache_4231691551.jpg (Install Pics), cropped to leave out a brand sign
+two-twelves.jpg: cache_4232344375.jpg (Install Pics), cropped
+kick-panel.jpg: cache_4231850838.jpg (Classic Cars, '69 Chevy), cropped to leave out a data plate
+scott-d.jpg: the photo beside his name on the About Us page (teaserbox_4231692056), cropped
+og.jpg: the Raptor photo with the page headline
+The speaker box, woofers, seats and car opening are drawn for this page in code. No stock photos, no brand logos added (small maker marks can be seen on the speakers themselves).
+Fonts: Big Shoulders Display and Schibsted Grotesk, Google Fonts (SIL Open Font License).

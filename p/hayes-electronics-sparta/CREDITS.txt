@@ -1,0 +1,12 @@
+All photos and the logo are the shop's own, from www.hayeselectronics.net, cropped and resized only. No stock.
+assets/bench.webp     <- /images/3.jpg (every page)
+assets/tests.webp     <- /images/1.jpg (Shop page), left edge with a TV cropped off
+assets/turntable.webp <- /images/Photo6a.jpg (Shop page)
+assets/blue.webp      <- /images/slide2.jpg (home page)
+assets/silver.webp    <- /images/slide4.jpg (home page)
+assets/green.webp     <- /images/slide7.jpg (home page), shop card at the bottom cropped off
+assets/deck.webp      <- /images/slide9.jpg (home page), shop card at the bottom cropped off
+assets/logo.webp      <- /images/12aa.jpg (every page), name part only
+assets/og.jpg         <- this page's own heading and drawing
+The receiver is drawn in code for this page. It is a made-up model with no maker's name.
+Fonts: Blinker and Figtree (Google Fonts, Open Font License).

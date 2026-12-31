@@ -1,0 +1,8 @@
+turkey-side.jpg: http://www.michigan-taxidermist.com/images/_006-michigan-taxidermist-turkey.jpg (cropped; show ribbon cut off)
+turkey-front.jpg: http://www.michigan-taxidermist.com/images/_005-michigan-taxidermist-turkey.jpg (cropped to one mount; ribbons and person cut off)
+turkey-flying.jpg: http://www.michigan-taxidermist.com/images/_004-michigan-taxidermist-turkey%20flying.jpg (cropped)
+deer.jpg: http://www.michigan-taxidermist.com/images/_003-michigan-taxidermist-deer.jpg
+salmon.jpg: http://www.michigan-taxidermist.com/images/_031-michigan-taxidermist-salmon.jpg (cropped)
+bob.jpg: http://www.michigan-taxidermist.com/_InstructorBobNielsen.jpg (cropped above his name tag; the same photo carries his name in the gallery, picture 007)
+No stock photos. The turkey, base, limb and bagged tail are drawn in code. og.jpg is that drawing.
+Fonts: Archivo and Atkinson Hyperlegible Next (Google Fonts).

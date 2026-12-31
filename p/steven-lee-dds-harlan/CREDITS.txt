@@ -1,0 +1,5 @@
+assets/dr-steven-lee.jpg : Dr. Lee's own portrait, https://www.stevenleedds.com/images/18.jpg (400x532, black edge cropped off the top, no other change)
+assets/og.jpg : drawn for this preview
+Teeth drawing and route sketch: drawn for this preview (inline SVG)
+Fonts: Kumbh Sans, Radio Canada (Google Fonts, OFL)
+No stock photos.

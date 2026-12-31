@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elkhart Pinball · Pinball machine repair in Elkhart, Indiana</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Elkhart Pinball repairs pinball machines at its own shop in Elkhart, Indiana, by appointment only.">
+<meta property="og:title" content="Elkhart Pinball · Pinball machine repair · Elkhart, IN">
+<meta property="og:description" content="Pinball machines repaired at our own shop in Elkhart, Indiana, by appointment only.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://revenuefuel.ai/p/elkhart-pinball-elkhart/">
+<meta property="og:image" content="https://revenuefuel.ai/p/elkhart-pinball-elkhart/assets/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700;800&family=Bowlby+One&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#17161c;--tang:#ff7124;--tang2:#ec5c10;--lemon:#ffd43a;--sky:#c3e4f3;--pale:#eef6fa;--white:#fff;--soft:#4a4954;--head:"Bowlby One","Arial Black",sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--pale);color:var(--ink);font:400 17px/1.55 "Albert Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0}a{color:inherit}img{display:block;max-width:100%;height:auto}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+.ribbon{background:var(--ink);color:#fff;text-align:center;font-size:13px;line-height:1.4;padding:9px 16px;text-wrap:balance}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}
+.dark :focus-visible{outline-color:var(--lemon)}
+button{font:inherit;color:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 22px;border:2px solid var(--ink);border-radius:999px;background:var(--ink);color:#fff;font-weight:700;text-decoration:none;cursor:pointer;touch-action:manipulation}
+.btn.alt{background:transparent;color:var(--ink)}
+.btn.hot{background:var(--lemon);color:var(--ink)}
+.dark .btn.alt{border-color:#fff;color:#fff}
+
+/* first screen: the front of a cabinet, stencil shapes and all */
+.cab{background:var(--tang);position:relative;overflow:hidden}
+.cab:before,.cab:after{content:"";position:absolute;pointer-events:none}
+.cab:before{inset:0;background:var(--lemon);clip-path:polygon(0 0,34% 0,0 17%)}
+.cab:after{inset:0;background:var(--tang2);clip-path:polygon(100% 28%,100% 74%,46% 100%,0 100%,0 92%)}
+.cab .w{position:relative;z-index:1;padding-top:20px;padding-bottom:44px}
+.name{font-weight:800;font-size:18px;line-height:1.2}.name span{display:block;font-weight:500;font-size:15px}
+h1{font-size:clamp(40px,11.4vw,48px);margin:26px 0 14px}
+.lead{font-size:18px;font-weight:500;max-width:30em}
+.reels{display:inline-block;margin:20px 0 0;text-decoration:none;background:var(--ink);color:#fff;border-radius:14px;padding:10px 12px 12px;max-width:100%}
+.reels b{display:block;font-size:14px;font-weight:700;margin:0 0 8px 2px}
+.rw{display:flex;gap:3px;align-items:center}
+.rw i{display:block;width:27px;height:42px;overflow:hidden;border-radius:4px;background:linear-gradient(#bdbbb4,#fff 28%,#fff 70%,#b5b3ab);font:800 27px/42px "Albert Sans",sans-serif;color:var(--ink);text-align:center}
+.rw i.g{width:7px;background:none}
+.rw u{display:block;text-decoration:none;transform:translateY(0)}
+.rw u.go{transition:transform 1.5s cubic-bezier(.2,.75,.2,1)}
+.rw u span{display:block;height:42px}
+
+.game{margin-top:30px}
+.say{max-width:420px;margin:0 auto;min-height:76px;display:flex;flex-direction:column;justify-content:flex-end;font-weight:600;font-size:17px;line-height:1.4;padding-bottom:12px}
+.say small{font-size:14px;font-weight:700}
+.stage{position:relative;max-width:420px;margin:0 auto;background:var(--ink);padding:9px;border-radius:26px 26px 14px 14px}
+.bed{position:relative;overflow:hidden;border-radius:18px 18px 6px 6px;aspect-ratio:400/560;background:var(--ink)}
+canvas{display:block;width:100%;height:100%}
+.glass{position:absolute;inset:0;pointer-events:none;background:linear-gradient(112deg,transparent 22%,rgba(255,255,255,.2) 22.2%,rgba(255,255,255,.08) 33%,transparent 33.2%,transparent 38%,rgba(255,255,255,.13) 38.2%,rgba(255,255,255,.05) 42%,transparent 42.2%);border-bottom:7px solid #cfd6da;transition:transform .65s cubic-bezier(.5,0,.3,1)}
+.up .glass{transform:translateY(-101%)}
+.parts{position:absolute;inset:0;visibility:hidden}
+.up .parts{visibility:visible}
+.parts button{position:absolute;transform:translate(-50%,-50%);border:3px dashed var(--ink);background:rgba(255,255,255,.22);border-radius:16px;padding:0;cursor:pointer;touch-action:manipulation}
+.parts button.no{border-style:solid;opacity:.35}
+.parts button.hint{border:6px solid var(--ink);background:rgba(255,255,255,.55)}
+.parts :focus-visible{outline-color:var(--tang2)}
+.ctl{max-width:420px;margin:12px auto 0}
+.thumbs{display:grid;grid-template-columns:1fr 92px 1fr;gap:10px}
+.thumbs button{height:80px;border:0;border-radius:18px;background:var(--ink);color:#fff;font-weight:700;font-size:15px;cursor:pointer;touch-action:pan-y;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+.thumbs button:active,.thumbs button.dn{background:#3b3946}
+.thumbs .go{background:var(--lemon);color:var(--ink);border-radius:999px;font-weight:800}
+.thumbs .go:active{background:#ffe27a}
+.thumbs .go[aria-disabled=true]{background:rgba(23,22,28,.2)}
+.thumbs svg{display:block;margin:0 auto 5px}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.row .btn{flex:1 1 auto;min-height:50px;padding:10px 16px;font-size:16px}
+.lnk{background:none;border:0;padding:12px 2px;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer;font-size:15px}
+.tiny{font-size:14px;line-height:1.45;font-weight:500;margin-top:4px}
+.keys{display:none}
+.fix{background:#fff;border-radius:18px;padding:18px;margin-top:12px}
+.fix h2{font-size:21px;margin-bottom:12px}.fix h2:focus{outline:0}
+.fix p{font-size:16px;line-height:1.45;margin:12px 0 14px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.duo figure{margin:0}.duo svg{display:block;width:100%;height:auto;background:var(--sky);border-radius:10px}
+.duo figcaption{font-size:14px;font-weight:700;margin-top:5px}
+[hidden]{display:none!important}
+.seg{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.seg button{flex:1 1 0;white-space:nowrap;min-height:48px;padding:8px 4px;border:2px solid var(--ink);border-radius:12px;background:transparent;font-weight:700;font-size:14.5px;cursor:pointer;touch-action:manipulation}
+.seg button[aria-pressed=true]{background:var(--ink);color:#fff}
+
+/* rotisserie */
+.dark{background:var(--ink);color:#fff}
+.rot{padding:64px 0 60px}
+.rot h2{font-size:clamp(32px,8.6vw,46px);margin-bottom:22px}
+.rot figure{margin:0 0 22px;max-width:700px}
+.rot img{border-radius:6px;width:100%}
+figcaption{font-size:14.5px;line-height:1.45;margin-top:9px;color:var(--soft)}
+.dark figcaption{color:#c9c8d1}
+.rot p{max-width:34em}.rot p+p{margin-top:14px}
+
+/* apron cards */
+.cards{padding:64px 0 20px}
+.cards h2{font-size:clamp(30px,8vw,42px);margin-bottom:24px}
+.card{background:#fff;border:2px solid var(--ink);border-radius:4px;padding:22px 20px 24px}
+.card+.card{margin-top:16px}
+.card h3{font-size:23px;margin-bottom:10px;color:var(--ink)}
+.card p+p{margin-top:12px}
+.card a{font-weight:700;text-underline-offset:3px}
+.card.r{border-top:14px solid var(--tang)}.card.c{border-top:14px solid var(--lemon)}.card.b{border-top:14px solid #58b2d6}
+.card figure{margin:18px 0 0;max-width:400px}.card img{border-radius:4px}
+.pics{display:grid;gap:26px;margin:34px 0 0}
+.pics figure{margin:0}.pics img{border-radius:6px}
+.fit{padding:50px 0 64px}
+.fit h2{font-size:clamp(27px,7.2vw,38px);margin-bottom:12px}
+.lists{display:grid;gap:26px;margin-top:24px}
+.lists h3{font-family:inherit;font-weight:800;font-size:18px;margin-bottom:8px}
+.lists ul{list-style:none;margin:0;padding:0}
+.lists li{padding:9px 0;border-top:1px solid #b9cdd7;line-height:1.4}
+
+/* note */
+.note{background:var(--lemon);padding:62px 0 66px}
+.note h2{font-size:clamp(32px,8.6vw,46px);margin-bottom:12px}
+fieldset{border:0;padding:0;margin:26px 0 0;min-width:0}
+legend,.lab{font-weight:800;font-size:18px;padding:0;margin-bottom:10px;display:block}
+.ch{display:flex;flex-wrap:wrap;gap:8px}
+.ch label{position:relative;cursor:pointer}
+.ch input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.ch span{display:flex;align-items:center;min-height:48px;padding:8px 16px;border:2px solid var(--ink);border-radius:12px;font-weight:600;line-height:1.25}
+.ch input:checked+span{background:var(--ink);color:#fff}
+.ch input:focus-visible+span{outline:3px solid var(--ink);outline-offset:3px}
+input[type=text]{width:100%;min-height:52px;font:inherit;padding:10px 14px;border:2px solid var(--ink);border-radius:12px;background:#fff;color:var(--ink)}
+.slip{background:#fff;border:2px solid var(--ink);border-radius:4px;padding:22px 20px;margin-top:32px}
+.slip h3{font-size:22px;margin-bottom:12px}
+#out{white-space:pre-wrap;overflow-wrap:anywhere;font-size:17px;line-height:1.55;min-height:6.3em}
+.slip .row{margin-top:18px}
+#said{min-height:1.5em;font-weight:700;font-size:15px;margin-top:10px}
+
+.come{padding:64px 0 70px}
+.come h2{font-size:clamp(32px,8.6vw,46px);margin-bottom:16px}
+.come p{max-width:32em}.come p+p{margin-top:12px}
+.come figure{margin:26px 0 0;max-width:400px}.come img{border-radius:6px}
+.mail{font-weight:700;overflow-wrap:anywhere;text-underline-offset:3px}
+footer{background:var(--ink);color:#fff;padding:32px 0 104px;font-size:15px}
+footer p+p{margin-top:8px}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--ink);padding:9px 14px calc(9px + env(safe-area-inset-bottom));transition:transform .25s,visibility .25s}
+.bar .btn{width:100%;background:var(--tang);color:var(--ink);border-color:var(--tang);min-height:50px}
+.bar.off{transform:translateY(110%);visibility:hidden}
+body.play .rfi-pill{visibility:hidden}
+dialog{border:0;border-radius:16px;padding:26px 22px;max-width:min(420px,calc(100vw - 32px));color:var(--ink)}
+dialog::backdrop{background:rgba(23,22,28,.6)}
+dialog h2{font-size:24px;margin-bottom:10px}dialog .btn{margin-top:18px}
+
+@media(min-width:900px){
+ body{font-size:18px}.bar{display:none}footer{padding-bottom:40px}
+ .cab .w{display:grid;grid-template-columns:1fr 400px;column-gap:72px;padding-top:30px;padding-bottom:56px}
+ .cab:before{clip-path:polygon(0 0,30% 0,0 52%)}.cab:after{clip-path:polygon(100% 36%,100% 100%,40% 100%)}
+ h1{font-size:74px;margin:110px 0 22px}.lead{font-size:21px}
+ .game{margin-top:0;grid-column:2;grid-row:1}.say{min-height:58px}
+ .stage,.ctl,.say{max-width:400px}
+ .keys{display:block}
+ .rot .w{display:grid;grid-template-columns:minmax(0,700px) 1fr;gap:0 48px;align-items:end}
+ .rot h2{grid-column:1/-1;margin-bottom:32px}.rot figure{margin:0}
+ .set{display:grid;grid-template-columns:1.15fr 1fr;gap:18px;align-items:stretch}
+ .set .r{grid-row:1/3}.card+.card{margin-top:0}.card{padding:28px 28px 30px}
+ .pics{grid-template-columns:400px 400px;gap:18px;align-items:start}.pics img{width:400px;height:214px;object-fit:cover}
+ .lists{grid-template-columns:1.2fr 1fr;gap:60px}
+ .note .w{display:grid;grid-template-columns:1fr 430px;gap:0 64px;align-items:start}
+ .note .top{grid-column:1/-1}.slip{margin-top:26px;position:sticky;top:24px}
+ .come .w{display:grid;grid-template-columns:1fr 400px;gap:64px;align-items:center}.come figure{margin:0}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script src="/rf-track.js" defer></script>
+<script src="/rf-interest.js" defer></script>
+</head>
+<body>
+<div class="ribbon">Free preview built for Elkhart Pinball by Revenue Fuel · Not live yet</div>
+
+<header class="cab"><div class="w">
+ <div>
+  <p class="name">Elkhart Pinball <span>Elkhart, Indiana</span></p>
+  <h1>Is it the coil or the rubber?</h1>
+  <p class="lead">Bring us the machine and we’ll find out. We repair coin-operated pinball machines at our own shop in Elkhart, from older score-reel games to ones that run on circuit boards. By appointment only.</p>
+  <a class="reels" id="reels" href="tel:+15742989800" aria-label="Call the shop, 574-298-9800"><b>Call the shop</b><span class="rw" id="rw" aria-hidden="true"></span></a>
+ </div>
+ <div class="game" id="game">
+  <div class="say"><small id="cnt">Fault 1 of 3</small><span id="msg" role="status">One part on this table is tired. Launch a ball, try both flippers and see if you can feel it.</span></div>
+  <div class="stage" id="stage"><div class="bed">
+   <canvas id="cv" width="400" height="560" role="img" aria-label="A drawn pinball table with two flippers, three bumpers set around an elk’s antlers, and two rubber rings."></canvas>
+   <div class="glass"></div>
+   <div class="parts" id="parts" role="group" aria-label="Parts under the glass"></div>
+  </div></div>
+  <div class="ctl" id="ctl">
+   <div class="thumbs" id="thumbs">
+    <button type="button" id="bl"><svg width="38" height="18" viewBox="0 0 38 18" aria-hidden="true"><path d="M5 5 32 13" stroke="#ffd43a" stroke-width="7" stroke-linecap="round"/></svg>Left flipper</button>
+    <button type="button" id="bg" class="go">Launch</button>
+    <button type="button" id="br"><svg width="38" height="18" viewBox="0 0 38 18" aria-hidden="true"><path d="M33 5 6 13" stroke="#ffd43a" stroke-width="7" stroke-linecap="round"/></svg>Right flipper</button>
+   </div>
+   <div class="row" id="acts"><button type="button" class="btn alt" id="lift">Lift the glass</button><button type="button" class="btn alt" id="snd">Turn sound on</button></div>
+   <div id="stillbox" hidden><div class="seg" id="sf" role="group" aria-label="Which fault"></div><div class="seg" id="ss" role="group" aria-label="Tired or fixed"><button type="button" data-s="0" aria-pressed="true">Tired part</button><button type="button" data-s="1" aria-pressed="false">After the repair</button></div></div>
+   <div id="fix" class="fix" hidden><h2 id="fh" tabindex="-1"></h2><div class="duo" id="duo"></div><p id="ft"></p><button type="button" class="btn" id="back">Put the glass back</button></div>
+   <button type="button" class="lnk" id="mode">Show it as a still picture</button>
+   <p class="tiny">A sketch we drew, not a real game.<span class="keys">On a keyboard, the left and right arrows work the flippers. After that, the space bar launches.</span></p>
+  </div>
+ </div>
+</div></header>
+
+<main>
+<section class="rot dark"><div class="w">
+ <h2>Built to be played in mid-air.</h2>
+ <figure><img src="assets/rotisserie.jpg" width="700" height="505" loading="lazy" alt="A full playfield held out in the open on a stand beside its empty cabinet, with the display still lit and the wiring exposed."><figcaption>A playfield out of its cabinet, still wired up and lit.</figcaption></figure>
+ <div><p>John Freel owns and runs the shop. He designed and built this rotisserie, the stand holding the playfield.</p><p>He made it to turn a playfield all the way over and lock it in place. That way he could run the test programs, make a repair and even play the game while it was still on the stand.</p></div>
+</div></section>
+
+<section class="cards"><div class="w">
+ <h2>What we do here</h2>
+ <div class="set">
+  <article class="card r"><h3>Repair</h3><p>Most of our work is fixing coin-operated pinball machines for the public. We work on electro-mechanical games, the older ones with score reels, and on solid state games, which run on circuit boards.</p><p>We repair circuit boards here too, and we have factory board testers in the shop for it.</p><figure><img src="assets/bench.jpg" width="400" height="264" loading="lazy" alt="A row of board testers wired up along a bench of drawers."><figcaption>Board testers on the bench.</figcaption></figure></article>
+  <article class="card c"><h3>Recondition</h3><p>We strip the top of the playfield, run the parts through a large ultrasonic cleaner, then clean and polish the bare playfield. It goes back together with new rubber and new bulbs, and gets tested.</p></article>
+  <article class="card b"><h3>Buy, sell and trade</h3><p>We buy, sell and trade pinball machines, “dead or alive.”</p><p><a href="http://elkhartpinball.com/sale.htm" target="_blank" rel="noopener">See what’s on our sale page today</a></p></article>
+ </div>
+ <div class="pics">
+  <figure><img src="assets/lineup.jpg" width="400" height="214" loading="lazy" alt="Two rows of pinball machines facing each other across a gray floor."><figcaption>Inside the shop, with machines down both walls.</figcaption></figure>
+  <figure><img src="assets/drawers.jpg" width="380" height="440" loading="lazy" alt="Tall black cabinets full of small labeled parts drawers."><figcaption>Parts, by the drawer.</figcaption></figure>
+ </div>
+</div></section>
+
+<section class="fit"><div class="w">
+ <h2>Before you load it up</h2>
+ <p>Tell us the maker and the name of the game when you call. If you’re not sure it’s one we work on, ask before you make the drive.</p>
+ <div class="lists">
+  <div><h3>Factory board testers in the shop</h3><ul><li>Bally</li><li>Williams</li><li>Gottlieb System 3</li><li>Early Stern</li><li>Sega and Stern</li><li>Alvin G</li></ul></div>
+  <div><h3>Good to know</h3><ul><li>We repair coin-operated machines, both electro-mechanical and solid state.</li><li>Repairs are done at the shop only, not in homes or businesses.</li><li>The shop is open by appointment only.</li></ul></div>
+ </div>
+</div></section>
+
+<section class="note" id="note"><div class="w">
+ <div class="top"><h2>What’s yours doing?</h2><p>Answer what you can. You’ll have a short note to read out on the phone or put in an email.</p></div>
+ <form id="nf" autocomplete="off">
+  <fieldset style="margin-top:22px"><legend>Does it power on?</legend><div class="ch"><label><input type="radio" name="p" value="It powers on."><span>Yes</span></label><label><input type="radio" name="p" value="It doesn’t power on."><span>No</span></label><label><input type="radio" name="p" value="It powers on some of the time."><span>Sometimes</span></label></div></fieldset>
+  <fieldset><legend>What does it do?</legend><div class="ch">
+   <label><input type="checkbox" name="d" value="a flipper is weak or stuck"><span>Weak or stuck flipper</span></label>
+   <label><input type="checkbox" name="d" value="a bumper doesn’t kick"><span>Bumper doesn’t kick</span></label>
+   <label><input type="checkbox" name="d" value="the rubber looks worn"><span>Rubber looks worn</span></label>
+   <label><input type="checkbox" name="d" value="some lights are out"><span>Lights are out</span></label>
+   <label><input type="checkbox" name="d" value="the score doesn’t count right"><span>Score doesn’t count right</span></label>
+   <label><input type="checkbox" name="d" value="it blows a fuse"><span>Blows a fuse</span></label>
+   <label><input type="checkbox" name="d" value="something else, which I’ll explain"><span>Something else</span></label></div></fieldset>
+  <fieldset><legend>Is it older or newer?</legend><div class="ch"><label><input type="radio" name="a" value="It’s an older one with score reels."><span>Older, with score reels</span></label><label><input type="radio" name="a" value="It’s a newer one with a display."><span>Newer, with a display</span></label><label><input type="radio" name="a" value="I’m not sure how old it is."><span>Not sure</span></label></div></fieldset>
+  <fieldset><label class="lab" for="gm">Maker and name, if you know them</label><input type="text" id="gm" maxlength="70"></fieldset>
+  <fieldset><legend>Can you bring it to the shop?</legend><div class="ch"><label><input type="radio" name="b" value="I can bring it to your shop."><span>Yes</span></label><label><input type="radio" name="b" value="I still need to work out how to get it to your shop."><span>Working on it</span></label></div><p style="margin-top:10px;font-size:16px">We do repairs at the shop only, not in homes.</p></fieldset>
+ </form>
+ <div class="slip"><h3>Your note</h3><div id="out" aria-live="polite"></div>
+  <div class="row"><a class="btn" href="tel:+15742989800">Call 574-298-9800</a><a class="btn alt" id="em" href="mailto:sales@elkhartpinball.com">Open in my email</a><button type="button" class="btn alt" id="cp">Copy the note</button></div>
+  <p id="said" role="status"></p><p class="tiny">Nothing is sent from this page.</p></div>
+</div></section>
+
+<section class="come"><div class="w">
+ <div><h2>Set a time first.</h2><p>The shop is open by appointment only, so call or write before you make the drive. We work with people across northern Indiana and southern Michigan.</p><p>Phone: <a class="mail" href="tel:+15742989800">574-298-9800</a><br>Email: <a class="mail" href="mailto:sales@elkhartpinball.com">sales@elkhartpinball.com</a></p></div>
+ <div><figure><img src="assets/van.jpg" width="400" height="250" loading="lazy" alt="The white Elkhart Pinball van, with a photo of rows of pinball machines on its side."><figcaption>Our van.</figcaption></figure></div>
+</div></section>
+</main>
+
+<footer><div class="w"><p><strong>Elkhart Pinball</strong> · Elkhart, Indiana</p><p>By appointment only · <a href="tel:+15742989800">574-298-9800</a></p><p><a href="https://revenuefuel.ai">Powered by revenuefuel.ai</a></p></div></footer>
+<div class="bar off" id="bar"><a class="btn" href="tel:+15742989800">Call 574-298-9800</a></div>
+<dialog id="dlg" aria-labelledby="dt"><h2 id="dt">Nothing was sent</h2><p>This is a preview of a site that isn’t live yet. Your note is still on the page, so you can copy it, open it in your email or read it out on a call.</p><button class="btn" type="button" id="dx">Back to the note</button></dialog>
+
+<script id="sim">
+/* The table: 400 x 560 units, one ball, fixed 1/960 s steps so it behaves the same on a slow phone and a fast one. */
+function Table(fault){
+ var R=9,G=390,DT=1/960,S=[],i,T={R:R,DT:DT,fault:fault||'',hits:[],ev:null,c:0};
+ function seg(a,b,c,d,r,e,id){S.push({a:a,b:b,c:c,d:d,r:r,e:e,id:id||''})}
+ var px=386,py=150;for(i=1;i<=28;i++){var t=Math.PI*i/28,x=200+186*Math.cos(t),y=150-134*Math.sin(t);seg(px,py,x,y,2,.3);px=x;py=y}
+ seg(14,150,14,580,2,.35);seg(386,150,386,560,2,.35);seg(354,176,354,560,3,.35);seg(352,404,259,466,3,.25);seg(14,404,107,466,3,.25);
+ var sl=[[50,325],[50,382],[90,408]];
+ function ring(p,id){for(var k=0;k<3;k++){var q=p[(k+1)%3];seg(p[k][0],p[k][1],q[0],q[1],5,.86,id)}}
+ ring(sl,'ringL');ring(sl.map(function(p){return[366-p[0],p[1]]}),'ringR');
+ T.sling=sl;T.posts=[[133,92],[233,92]];T.posts.forEach(function(p){seg(p[0],p[1],p[0],p[1],6,.7,'post')});
+ T.gate={a:354,b:176,c:386,d:128,r:2,e:.3,id:''};
+ T.bump=[{x:100,y:216,id:'bumpL'},{x:183,y:150,id:'bumpC'},{x:266,y:216,id:'bumpR'}];
+ T.flip={L:{x:113,y:478,s:1},R:{x:253,y:478,s:-1}};
+ ['L','R'].forEach(function(k){var f=T.flip[k];f.len=58;f.a=.49;f.w=0;f.on=false;f.id='flip'+k});
+ T.reset=function(){T.ball={x:370,y:530,vx:0,vy:0};T.live=false;T.inlane=true;T.out=false;T.still=0;T.t=0;T.hits=[]};
+ T.launch=function(v){T.reset();T.ball.vy=-v;T.live=true};
+ T.press=function(k,on){T.flip[k].on=on};
+ function hit(id,v){if(v>25)T.hits.push({id:id,v:v,x:T.ball.x,y:T.ball.y,t:T.t});if(v>25&&T.ev)T.ev(id,v)}
+ function cap(s,b){var dx=s.c-s.a,dy=s.d-s.b,l=dx*dx+dy*dy,u=l?((b.x-s.a)*dx+(b.y-s.b)*dy)/l:0;u=u<0?0:u>1?1:u;
+  var nx=b.x-s.a-dx*u,ny=b.y-s.b-dy*u,m=R+s.r,q=nx*nx+ny*ny;if(q>=m*m||q===0)return;q=Math.sqrt(q);nx/=q;ny/=q;b.x+=nx*(m-q);b.y+=ny*(m-q);
+  var v=b.vx*nx+b.vy*ny;if(v<0){var e=s.e;if(T.fault==='ring'&&s.id==='ringL'&&v<-30){e=.04;var tx=-ny,ty=nx,vt=b.vx*tx+b.vy*ty;b.vx-=tx*vt*.45;b.vy-=ty*vt*.45;v=b.vx*nx+b.vy*ny}
+   if(-v<30)e=0;b.vx-=(1+e)*v*nx;b.vy-=(1+e)*v*ny;if(s.id)hit(s.id,-v)}}
+ T.step=function(){var k,f,b=T.ball,n;T.t+=DT;T.c+=DT;
+  for(k in T.flip){f=T.flip[k];var weak=T.fault==='flip'&&k==='L',up=weak?.02:-.52,go=f.on?up:.49,sp=f.on?(weak?3.6:15):(weak?4:9),d=go-f.a;
+   if(Math.abs(d)<=sp*DT){f.a=go;f.w=0}else{f.w=d>0?sp:-sp;f.a+=f.w*DT}}
+  if(!T.live)return;
+  b.vy+=G*DT;var sp2=Math.hypot(b.vx,b.vy);if(sp2>980){b.vx*=980/sp2;b.vy*=980/sp2}
+  b.vx*=1-.05*DT;b.vy*=1-.05*DT;b.x+=b.vx*DT;b.y+=b.vy*DT;
+  for(n=0;n<S.length;n++)cap(S[n],b);
+  if(T.inlane){if(b.x<336&&b.y<200)T.inlane=false;else if(b.y>530){b.y=530;if(b.vy>0){b.vy=0;T.live=false}}}else cap(T.gate,b);
+  for(n=0;n<3;n++){var p=T.bump[n],nx=b.x-p.x,ny=b.y-p.y,q=Math.hypot(nx,ny),m=R+22;if(q<m&&q>0){nx/=q;ny/=q;b.x=p.x+nx*m;b.y=p.y+ny*m;var v=b.vx*nx+b.vy*ny;
+   if(v<0){var dead=T.fault==='bump'&&p.id==='bumpC',o=dead?-v*.12:Math.max(430,-v*.8);b.vx+=(o-v)*nx;b.vy+=(o-v)*ny;hit(dead?'dead':p.id,Math.max(-v,dead?0:60))}}}
+  for(k in T.flip){f=T.flip[k];var ca=Math.cos(f.a)*f.s,sa=Math.sin(f.a),u=(b.x-f.x)*ca+(b.y-f.y)*sa;u=u<0?0:u>f.len?f.len:u;var cx=f.x+ca*u,cy=f.y+sa*u,rr=9.5-3.5*u/f.len,ox=b.x-cx,oy=b.y-cy,h=Math.hypot(ox,oy);
+   if(h<R+rr&&h>0){ox/=h;oy/=h;b.x=cx+ox*(R+rr);b.y=cy+oy*(R+rr);var w=f.w*f.s,wx=-w*(cy-f.y),wy=w*(cx-f.x),rv=(b.vx-wx)*ox+(b.vy-wy)*oy;
+    if(rv<0){var e=f.w?.12:(-rv<40?0:.4);b.vx-=(1+e)*rv*ox;b.vy-=(1+e)*rv*oy;hit(f.w?'shot'+k:f.id,-rv)}}}
+  if(b.y>585){T.live=false;T.out=true}
+  if(Math.hypot(b.vx,b.vy)<9&&(b.y<440||!T.flip.L.on&&!T.flip.R.on)){T.still+=DT;if(T.still>.9){b.vx+=b.x<183?70:-70;b.vy-=90;T.still=0}}else T.still=0};
+ T.segs=S;T.reset();return T}
+</script>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},mq=matchMedia('(prefers-reduced-motion:reduce)'),INK='#17161c',TG='#ff7124',TG2='#d94f08',LE='#ffd43a',SKY='#c3e4f3',TAU=Math.PI*2;
+/* phone number on score reels */
+(function(){var h='';'574-298-9800'.split('').forEach(function(c){if(c==='-'){h+='<i class="g"></i>';return}var s='';for(var k=0;k<=+c;k++)s+='<span>'+k+'</span>';h+='<i><u data-n="'+c+'" style="transform:translateY('+(-42*c)+'px)">'+s+'</u></i>'});$('rw').innerHTML=h;
+ if(!mq.matches){var u=[].slice.call($('rw').querySelectorAll('u'));u.forEach(function(e){e.style.transform='translateY(0)'});requestAnimationFrame(function(){requestAnimationFrame(function(){u.forEach(function(e,i){e.className='go';e.style.transitionDelay=i*60+'ms';e.style.transform='translateY('+(-42*e.dataset.n)+'px)'})})})}})();
+
+var F=[
+ {k:'flip',part:'flipL',v:800,name:'Weak flipper',felt:'Feel that? One flipper hardly moves. Lift the glass and tap the tired part.',ok:'There’s the snap. Same ball, and now it goes up the table.',
+  h:'It was inside the coil.',t:'The sleeve in the coil was worn and dirty, so the plunger dragged and the flipper lost its power. A new sleeve and a clean plunger let it snap up again.'},
+ {k:'bump',part:'bumpC',v:660,name:'Dead bumper',felt:'Did you see it? The ball touched a bumper and nothing kicked. Lift the glass and tap it.',ok:'Now it kicks. Same ball, same spot.',
+  h:'The bumper never got the message.',t:'The ball pushes down the bumper’s skirt, and that closes a small switch underneath. This switch wasn’t closing, so the coil never fired. Cleaned and set, it kicks.'},
+ {k:'ring',part:'ringL',v:700,name:'Worn rubber',felt:'Not much bounce there. Lift the glass and tap the tired part.',ok:'That’s the bounce. The ball jumps off it again.',
+  h:'This time it was the rubber.',t:'Old, dirty rubber loses its bounce, so the ball lands on it and drops. A fresh ring sends the ball back into play.'}];
+var P=[['flipL','Left flipper',140,490,72,62],['flipR','Right flipper',226,490,72,62],['bumpL','Left bumper',100,216,62,62],['bumpC','Top bumper',183,150,62,62],['bumpR','Right bumper',266,216,62,62],['ringL','Left rubber ring',66,368,62,104],['ringR','Right rubber ring',300,368,62,104]];
+var good={flipL:'Left flipper: snaps right up.',flipR:'Right flipper: snaps right up.',bumpL:'Left bumper: kicks fine.',bumpC:'Top bumper: kicks fine.',bumpR:'Right bumper: kicks fine.',ringL:'Left ring: plenty of bounce.',ringR:'Right ring: plenty of bounce.'};
+var n=0,T=Table('flip'),st='play',felt=false,fixed=false,done=false,miss=0,lit={},flash={},score=0,word=0,vis=true,raf=0,last=0,acc=0,jump={},still=false,trail=null,sFix=0,lost=0;
+var cv=$('cv'),cx=cv.getContext('2d'),bg=document.createElement('canvas'),D=1;
+
+/* ---------- drawing ---------- */
+function mir(c,f){f(c);c.save();c.translate(366,0);c.scale(-1,1);f(c);c.restore()}
+function field(c){c.beginPath();c.moveTo(14,580);c.lineTo(14,150);c.ellipse(200,150,186,134,0,Math.PI,TAU);c.lineTo(386,580);c.closePath()}
+function paint(){var c=bg.getContext('2d'),i;c.setTransform(D,0,0,D,0,0);c.fillStyle=INK;c.fillRect(0,0,400,560);c.save();field(c);c.clip();
+ c.fillStyle=SKY;c.fillRect(0,0,400,560);
+ c.save();c.beginPath();c.arc(183,150,158,0,TAU);c.clip();c.fillStyle='#fff3bf';c.fillRect(0,-20,400,340);c.fillStyle=LE;for(i=0;i<16;i++){c.beginPath();c.moveTo(183,150);c.arc(183,150,170,i*TAU/16,(i+.5)*TAU/16);c.closePath();c.fill()}c.restore();
+ mir(c,function(c){c.fillStyle='#8fcde6';c.beginPath();c.moveTo(14,300);c.lineTo(120,420);c.lineTo(183,560);c.lineTo(14,560);c.closePath();c.fill();c.fillStyle=TG;c.beginPath();c.moveTo(14,404);c.lineTo(107,466);c.lineTo(165,560);c.lineTo(14,560);c.closePath();c.fill()});
+ /* antlers hold the bumpers */
+ c.lineCap='round';c.lineJoin='round';
+ mir(c,function(c){c.strokeStyle=INK;c.lineWidth=11;c.beginPath();c.moveTo(171,276);c.bezierCurveTo(158,240,122,270,100,216);c.bezierCurveTo(88,188,56,182,44,146);c.stroke();c.lineWidth=8;
+  c.beginPath();c.moveTo(147,254);c.bezierCurveTo(152,232,140,216,146,192);c.moveTo(122,250);c.bezierCurveTo(104,262,82,262,60,284);c.moveTo(82,190);c.bezierCurveTo(84,166,96,154,92,128);c.moveTo(62,172);c.bezierCurveTo(46,184,38,196,32,214);c.stroke()});
+ mir(c,function(c){c.fillStyle=TG2;c.beginPath();c.moveTo(157,284);c.quadraticCurveTo(128,264,112,280);c.quadraticCurveTo(128,304,160,304);c.closePath();c.fill()});
+ c.fillStyle=TG;c.beginPath();c.moveTo(183,262);c.lineTo(212,278);c.lineTo(204,336);c.quadraticCurveTo(202,378,183,386);c.quadraticCurveTo(164,378,162,336);c.lineTo(154,278);c.closePath();c.fill();
+ c.fillStyle=TG2;c.beginPath();c.moveTo(183,262);c.lineTo(212,278);c.lineTo(204,336);c.quadraticCurveTo(202,378,183,386);c.closePath();c.fill();
+ c.fillStyle=INK;c.beginPath();c.ellipse(183,376,13,9,0,0,TAU);c.fill();mir(c,function(c){c.beginPath();c.moveTo(161,316);c.quadraticCurveTo(169,308,177,320);c.quadraticCurveTo(167,325,161,316);c.fill()});
+ /* lane */
+ c.fillStyle='#e9f4f9';c.fillRect(354,176,32,390);c.fillStyle=LE;[230,290,350,410].forEach(function(y){c.beginPath();c.moveTo(370,y);c.lineTo(380,y+20);c.lineTo(360,y+20);c.closePath();c.fill()});
+ c.restore();
+ /* rails */
+ c.strokeStyle='#8d979d';c.lineWidth=5;field(c);c.stroke();c.strokeStyle='#dfe6ea';c.lineWidth=2;field(c);c.stroke();
+ c.lineCap='round';[[354,176,354,560],[352,404,259,466],[14,404,107,466]].forEach(function(s){c.strokeStyle=INK;c.lineWidth=8;c.beginPath();c.moveTo(s[0],s[1]);c.lineTo(s[2],s[3]);c.stroke();c.strokeStyle='#e8eef1';c.lineWidth=3.5;c.stroke()});
+ T.posts.forEach(function(p){c.fillStyle=INK;c.beginPath();c.arc(p[0],p[1],7.5,0,TAU);c.fill();c.fillStyle='#fff';c.beginPath();c.arc(p[0],p[1],5,0,TAU);c.fill();c.fillStyle=TG;c.beginPath();c.arc(p[0],p[1],2.3,0,TAU);c.fill()})}
+function heart(c,x,y,s){c.beginPath();c.moveTo(x,y+s);c.bezierCurveTo(x-s*1.7,y-s*.2,x-s*.9,y-s*1.4,x,y-s*.45);c.bezierCurveTo(x+s*.9,y-s*1.4,x+s*1.7,y-s*.2,x,y+s);c.closePath()}
+function ringDraw(c,p,tired,on){var g=[(p[0][0]+p[1][0]+p[2][0])/3,(p[0][1]+p[1][1]+p[2][1])/3];
+ c.lineJoin='round';c.beginPath();if(tired){c.moveTo(p[0][0],p[0][1]);c.lineTo(p[1][0],p[1][1]);c.quadraticCurveTo((p[1][0]+p[2][0])/2,(p[1][1]+p[2][1])/2+5,p[2][0],p[2][1]);c.quadraticCurveTo((p[0][0]+p[2][0])/2-7,(p[0][1]+p[2][1])/2+6,p[0][0],p[0][1])}else{c.moveTo(p[0][0],p[0][1]);c.lineTo(p[1][0],p[1][1]);c.lineTo(p[2][0],p[2][1]);c.closePath()}
+ c.strokeStyle=INK;c.lineWidth=12;c.stroke();c.strokeStyle=tired?'#a59c8c':on?LE:'#fff';c.lineWidth=8;c.stroke();if(tired){c.strokeStyle='#5d564a';c.lineWidth=8;c.setLineDash([1.6,13]);c.stroke();c.setLineDash([])}
+ c.beginPath();p.forEach(function(q,i){var x=q[0]+(g[0]-q[0])*.2,y=q[1]+(g[1]-q[1])*.2;i?c.lineTo(x,y):c.moveTo(x,y)});c.closePath();c.fillStyle=TG;c.fill();c.fillStyle=INK;p.forEach(function(q){c.beginPath();c.arc(q[0],q[1],2.6,0,TAU);c.fill()})}
+function flipDraw(c,f,j){var a=f.a;if(j)a=.49-1.01*j;c.save();c.translate(f.x,f.y);c.scale(f.s,1);c.rotate(a);function b(r1,r2){c.beginPath();c.arc(0,0,r1,Math.PI/2,Math.PI*1.5);c.lineTo(f.len,-r2);c.arc(f.len,0,r2,-Math.PI/2,Math.PI/2);c.closePath()}
+ c.fillStyle=INK;b(11,7.5);c.fill();c.fillStyle=TG;b(9.4,6);c.fill();c.fillStyle='#fff';b(6,3);c.fill();c.fillStyle=INK;c.beginPath();c.arc(0,0,2.8,0,TAU);c.fill();c.restore()}
+function bumpDraw(c,b,on,j){c.fillStyle=INK;c.beginPath();c.arc(b.x,b.y,23,0,TAU);c.fill();c.fillStyle='#fff';c.beginPath();c.arc(b.x,b.y,21,0,TAU);c.fill();c.strokeStyle='#9aa5ab';c.lineWidth=3;c.beginPath();c.arc(b.x,b.y,on||j?17.2:19,0,TAU);c.stroke();
+ c.fillStyle=on?'#fff':TG;c.beginPath();for(var i=0;i<=48;i++){var t=i*TAU/48,r=14.2+1.8*Math.cos(t*8);c.lineTo(b.x+r*Math.cos(t),b.y+r*Math.sin(t))}c.closePath();c.fill();c.strokeStyle=INK;c.lineWidth=1.6;c.stroke();c.fillStyle=on?TG:LE;heart(c,b.x,b.y+.5,7);c.fill()}
+function ballDraw(c,x,y,al){c.globalAlpha=al||1;var g=c.createRadialGradient(x-3,y-3.5,1,x,y,9);g.addColorStop(0,'#fff');g.addColorStop(.35,'#c9d1d6');g.addColorStop(1,'#59636b');c.fillStyle=g;c.beginPath();c.arc(x,y,9,0,TAU);c.fill();c.strokeStyle=INK;c.lineWidth=1.8;c.stroke();c.globalAlpha=1}
+var LT='ELKHART';
+function draw(){var c=cx,i,now=T.c,fl=T.fault;c.setTransform(1,0,0,1,0,0);c.drawImage(bg,0,0);c.setTransform(D,0,0,D,0,0);
+ c.fillStyle=lit.h>now?'#fff':LE;heart(c,183,291,10);c.fill();
+ c.textAlign='center';c.textBaseline='middle';c.font='800 11px "Albert Sans",sans-serif';for(i=0;i<7;i++){var x=183+(i-3)*20.5,y=417+Math.pow(i-3,2)*-1.6+12,on=i<word;c.fillStyle=INK;c.beginPath();c.arc(x,y,9.2,0,TAU);c.fill();c.fillStyle=on?LE:'#fff';c.beginPath();c.arc(x,y,7.8,0,TAU);c.fill();c.fillStyle=INK;c.fillText(LT[i],x,y+.7)}
+ ringDraw(c,T.sling,fl==='ring',lit.ringL>now);ringDraw(c,T.sling.map(function(p){return[366-p[0],p[1]]}),false,lit.ringR>now);
+ T.bump.forEach(function(b){bumpDraw(c,b,lit[b.id]>now,jump[b.id])});
+ /* plunger */
+ var py=T.inlane?T.ball.y:530;if(!T.live)py=530;py=Math.max(py,518);c.strokeStyle='#59636b';c.lineWidth=2.4;c.beginPath();for(i=0;i<=10;i++)c.lineTo(370+(i%2?6:-6),py+13+i*(560-py-13)/10);c.stroke();c.fillStyle=INK;c.fillRect(361,py+9,18,4.5);
+ if(trail){c.fillStyle=INK;trail.p.forEach(function(q,i){if(i%2)return;c.globalAlpha=.35+.65*i/trail.p.length;c.beginPath();c.arc(q[0],q[1],3.1,0,TAU);c.fill()});c.globalAlpha=1;var h=trail.p[trail.p.length-1];ballDraw(c,trail.p[0][0],trail.p[0][1],.45);ballDraw(c,h[0],h[1])}
+ else if(!T.out)ballDraw(c,T.ball.x,T.ball.y);
+ flipDraw(c,trail?Object.assign({},T.flip.L,{a:trail.a}):T.flip.L,jump.flipL);flipDraw(c,T.flip.R,jump.flipR);
+ /* apron */
+ c.fillStyle=INK;c.beginPath();c.moveTo(9,497);c.lineTo(120,532);c.lineTo(246,532);c.lineTo(351,498);c.lineTo(351,562);c.lineTo(9,562);c.closePath();c.fill();
+ var s=('0000'+score).slice(-5);for(i=0;i<5;i++){var sx=147+i*15;c.fillStyle='#f7f5ee';c.fillRect(sx,535,13,15.5);c.fillStyle=INK;c.font='800 13px "Albert Sans",sans-serif';c.fillText(s[i],sx+6.5,543.2)}}
+function size(){var w=cv.clientWidth||360,d=Math.min(2,window.devicePixelRatio||1),k=Math.max(1,Math.round(w*d)/400);if(k===D&&cv.width===Math.round(400*k)&&bg.width===cv.width)return;D=k;cv.width=bg.width=Math.round(400*k);cv.height=bg.height=Math.round(560*k);paint();draw()}
+
+/* ---------- sound, off until asked ---------- */
+var ac=null,out=null,on=false;
+function tone(f,d,g,type,f2){if(!on||!ac)return;var t=ac.currentTime,o=ac.createOscillator(),a=ac.createGain();o.type=type||'sine';o.frequency.setValueAtTime(f,t);if(f2)o.frequency.exponentialRampToValueAtTime(f2,t+d);a.gain.setValueAtTime(.0001,t);a.gain.exponentialRampToValueAtTime(g,t+.006);a.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(a);a.connect(out);o.start(t);o.stop(t+d+.02)}
+$('snd').onclick=function(){on=!on;if(on&&!ac){var A=window.AudioContext||window.webkitAudioContext;if(!A){on=false;return}ac=new A();var c=ac.createDynamicsCompressor();out=ac.createGain();out.gain.value=1.2;out.connect(c);c.connect(ac.destination)}if(ac){on?ac.resume():ac.suspend()}this.textContent=on?'Turn sound off':'Turn sound on';if(on)tone(784,.5,.12)};
+
+/* ---------- play ---------- */
+function say(t){$('msg').textContent=t}
+function feel(){if(felt||fixed)return;felt=true;setTimeout(function(){if(st==='play'&&!fixed){say(F[n].felt);$('lift').className='btn hot'}},650)}
+function well(){if(!fixed||done)return;done=true;say(n<2?F[n].ok:'That’s the bounce. Find the one tired part, fix it, and the game plays right.');var b=$('lift');b.className='btn hot';b.textContent=n<2?'Try another fault':'Tell us about yours'}
+function hook(){T.ev=function(id,v){var t=T.c;
+ if(id.slice(0,4)==='bump'){lit[id]=t+.13;lit.h=t+.18;score+=100;word=word>=7?1:word+1;tone({bumpL:659,bumpC:784,bumpR:988}[id],.55,.13)}
+ else if(id==='dead'){tone(120,.09,.1,'triangle',70);feel()}
+ else if(id.slice(0,4)==='ring'){if(T.fault==='ring'&&id==='ringL'){tone(95,.12,.16,'triangle',55);feel()}else{lit[id]=t+.09;score+=10;tone(320,.07,.07,'triangle',420)}}
+ else if(id.slice(0,4)==='shot')tone(210,.05,.07,'triangle',150);else if(v>120)tone(900,.03,.02);
+ if(fixed&&id===({flip:'shotL',bump:'bumpC',ring:'ringL'})[F[n].k]&&(F[n].k!=='flip'||v>150))well()}}
+function load(k){T=Table(k);lit={};hook();T.press('L',false);T.press('R',false)}
+function busy(){return T.live||T.flip.L.w||T.flip.R.w||lit.h>T.c||lit.ringL>T.c||lit.ringR>T.c||T.flip.L.on!==(T.flip.L.a<.48)||T.flip.R.on!==(T.flip.R.a<.48)}
+function loop(t){raf=0;if(st!=='play'||!vis||document.hidden)return;var d=last?Math.min(.05,(t-last)/1000):0;last=t;acc+=d*.94;while(acc>=T.DT){T.step();acc-=T.DT}
+ if(T.out){T.reset();$('bg').setAttribute('aria-disabled','false');if(!felt&&!fixed&&++lost>1){say('Balls get away. Lift the glass and we’ll help you find the tired part.');$('lift').className='btn hot'}else if(!felt&&!fixed)say(n===0?'Once more. Launch, then try the left and right flippers.':'Once more. Launch, and watch where the ball first lands.')}
+ if(!T.live)$('bg').setAttribute('aria-disabled','false');
+ draw();if(busy())kick();else last=0}
+function kick(){if(!raf&&!still)raf=requestAnimationFrame(loop)}
+function launch(){if(st!=='play'||T.live||still)return;var v=F[n].v;if(done)v=[620,650,660,670,690,700,780][Math.random()*7|0]+Math.random()*4;T.launch(v);T.fault=fixed?'':F[n].k;last=0;$('bg').setAttribute('aria-disabled','true');tone(180,.12,.09,'triangle',420);kick()}
+function flip(k,d){if(still||st!=='play'&&d)return;$(k==='L'?'bl':'br').classList.toggle('dn',d);if(T.flip[k].on===d)return;T.press(k,d);if(d){var weak=T.fault==='flip'&&k==='L';tone(weak?90:140,weak?.09:.06,weak?.08:.14,'triangle',60);if(weak)feel()}kick()}
+[['bl','L'],['br','R']].forEach(function(z){var b=$(z[0]),k=z[1];b.addEventListener('pointerdown',function(e){if(e.button)return;flip(k,true)});['pointerup','pointercancel','pointerleave'].forEach(function(v){b.addEventListener(v,function(){flip(k,false)})});b.addEventListener('contextmenu',function(e){e.preventDefault()});
+ b.addEventListener('keydown',function(e){if(e.key===' '||e.key==='Enter'){e.preventDefault();e.stopPropagation();flip(k,true)}});b.addEventListener('keyup',function(e){if(e.key===' '||e.key==='Enter'){e.stopPropagation();flip(k,false)}});b.addEventListener('blur',function(){flip(k,false)});
+ b.addEventListener('click',function(e){if(e.detail===0&&!T.flip[k].on){flip(k,true);setTimeout(function(){flip(k,false)},200)}})});
+$('bg').addEventListener('pointerdown',function(e){if(!e.button&&e.pointerType==='mouse')launch()});$('bg').onclick=launch;
+var near=false;
+function typing(){var a=document.activeElement;return a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)||$('dlg').open||document.querySelector('dialog[open]')}
+addEventListener('keydown',function(e){if(e.metaKey||e.ctrlKey||e.altKey||!vis||still||typing())return;if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();near=true;flip(e.key==='ArrowLeft'?'L':'R',true)}
+ else if(e.key===' '&&st==='play'){var a=document.activeElement;if(a===$('bg')||near&&(!a||a===document.body)){e.preventDefault();if(!e.repeat)launch()}}});
+addEventListener('keyup',function(e){if(e.key==='ArrowLeft')flip('L',false);if(e.key==='ArrowRight')flip('R',false);if(e.key===' '&&document.activeElement===$('bg'))e.preventDefault()});
+addEventListener('blur',function(){flip('L',false);flip('R',false)});
+
+/* ---------- glass up: find the tired part ---------- */
+P.forEach(function(p){var b=document.createElement('button');b.type='button';b.dataset.p=p[0];b.setAttribute('aria-label',p[1]);b.style.cssText='left:'+p[2]/4+'%;top:'+p[3]/5.6+'%;width:'+p[4]/4+'%;height:'+p[5]/5.6+'%'+(p[0].slice(0,4)==='bump'?';border-radius:50%':'');b.onclick=function(){pick(p[0],b)};$('parts').appendChild(b)});
+function wiggle(id){if(mq.matches)return;var t0=performance.now();(function f(t){var q=(t-t0)/320;jump[id]=q>=1?0:Math.sin(Math.max(0,q)*Math.PI);draw();if(q<1)requestAnimationFrame(f)})(t0)}
+function pick(id,b){if(id!==F[n].part){miss++;b.className='no';wiggle(id);say(good[id]+(miss>1?' Try the one with the bold ring.':' Try another.'));if(miss>1)$('parts').querySelector('[data-p='+F[n].part+']').className='hint';return}
+ st='fixed';fixed=true;T.fault='';wiggle(id);$('parts').style.visibility='hidden';say('That’s the one. Here’s what was wrong with it.');show(F[n]);$('thumbs').hidden=$('acts').hidden=true;$('fh').focus({preventScroll:true});var r=$('fix').getBoundingClientRect();if(r.bottom>innerHeight)scrollBy({top:Math.min(r.bottom-innerHeight+16,r.top-90),behavior:mq.matches?'auto':'smooth'})}
+$('lift').onclick=function(){if(fixed){if(n<2){n++;fresh();$('bg').focus({preventScroll:true})}else{$('note').scrollIntoView();var c=document.querySelector('#nf input');c.focus({preventScroll:true})}return}
+ if(st==='play'){T.reset();T.press('L',false);T.press('R',false);T.flip.L.a=T.flip.R.a=.49;T.flip.L.w=T.flip.R.w=0;$('bl').classList.remove('dn');$('br').classList.remove('dn');st='open';miss=0;draw();$('stage').classList.add('up');$('parts').style.visibility='';[].forEach.call($('parts').children,function(b){b.className=''});$('thumbs').hidden=true;$('snd').hidden=true;$('lift').className='btn alt';$('lift').textContent='Put the glass back';say('The glass is up. Tap the part you think is tired.');$('parts').firstChild.focus({preventScroll:true})}
+ else shut(false)};
+function shut(f){st='play';$('stage').classList.remove('up');$('parts').style.visibility='';$('fix').hidden=true;$('thumbs').hidden=$('acts').hidden=$('snd').hidden=false;$('lift').className='btn alt';$('lift').textContent='Lift the glass';load(f?'':F[n].k);draw();$('bg').setAttribute('aria-disabled','false');
+ if(f){$('lift').textContent='Try another fault';if(n>1)$('lift').textContent='Tell us about yours';say(F[n].k==='flip'?'Launch the same ball, then use the left flipper.':'Launch the same ball and watch that part.')}else say('Launch again and see what feels off.')}
+$('back').onclick=function(){shut(true);$('bg').focus({preventScroll:true});var r=$('game').getBoundingClientRect(),s=$('stage').getBoundingClientRect();if(s.top<0||$('ctl').getBoundingClientRect().top+100>innerHeight)scrollBy({top:r.top-8,behavior:mq.matches?'auto':'smooth'})};
+function fresh(){lost=0;felt=fixed=done=false;st='play';word=0;score=0;load(F[n].k);$('cnt').textContent='Fault '+(n+1)+' of 3';$('lift').className='btn alt';$('lift').textContent='Lift the glass';say(n===1?'New fault, new ball. Launch it and watch where it lands first.':'Last one. Launch it and watch the ball bounce.');draw()}
+
+/* what was wrong, drawn */
+function pic(k,ok){var L='stroke="#17161c" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"',s='<svg viewBox="0 0 150 120" aria-hidden="true">';
+ if(k==='flip'){var x=ok?0:16;s+='<rect x="34" y="34" width="78" height="16" fill="#ff7124" '+L+'/><rect x="34" y="70" width="78" height="16" fill="#ff7124" '+L+'/><path d="M45 34v16M56 34v16M67 34v16M78 34v16M89 34v16M100 34v16M45 70v16M56 70v16M67 70v16M78 70v16M89 70v16M100 70v16" stroke="#a83c04" stroke-width="2"/><path d="M28 51.5h92M28 68.5h92" stroke="'+(ok?'#fff':'#8b8069')+'" stroke-width="4.5"/>'+(ok?'':'<path d="M42 50l3 3M61 52l4-2M80 50l3 3M52 69l4-2M72 67l3 3M94 69l4-2" stroke="#3b352a" stroke-width="2.6"/>')+'<rect x="22" y="48" width="14" height="24" fill="#59636b" '+L+'/>'+(ok?'<rect x="37" y="54.5" width="96" height="11" fill="#dfe6ea" '+L+'/>':'<path d="M133 55H63l-3-3h-6v16h6l3-3h70z" fill="#a9a79c" '+L+'/>')+'<circle cx="137" cy="60" r="6" fill="#fff" '+L+'/>'}
+ if(k==='bump'){var d=ok?6:0;s+='<path d="M8 66h48M94 66h48" stroke="#17161c" stroke-width="7"/><rect x="46" y="14" width="58" height="14" rx="7" fill="#ff7124" '+L+'/><path d="M56 28h38v24H56z" fill="#fff" '+L+'/><g transform="rotate('+(ok?7:4)+' 75 58)"><path d="M32 56q43-12 86 0l-4 4q-39-8-78 0z" fill="#ffd43a" '+L+'/><path d="M75 55v'+(ok?33:30)+'" '+L+' stroke-width="4"/></g><circle cx="'+(ok?121:121)+'" cy="50" r="10" fill="#c9d1d6" '+L+'/><path d="M50 '+(ok?93:90)+'h50" '+L+'/><path d="M50 '+(ok?97:105)+'h50" '+L+'/><circle cx="96" cy="'+(ok?95:93)+'" r="3.4" fill="'+(ok?'#ffd43a':'#8b8069')+'"/>'+(ok?'<path d="M108 88l7-5M110 96h9M108 103l7 5" stroke="#d94f08" stroke-width="3" stroke-linecap="round"/>':'<circle cx="96" cy="102.500" r="3.4" fill="#8b8069"/>')}
+ if(k==='ring'){s+='<path d="'+(ok?'M38 78H112':'M38 78Q75 93 112 78')+'" stroke="#17161c" stroke-width="17" stroke-linecap="round" fill="none"/><path d="'+(ok?'M38 78H112':'M38 78Q75 93 112 78')+'" stroke="'+(ok?'#fff':'#a59c8c')+'" stroke-width="12" stroke-linecap="round" fill="none"/>'+(ok?'':'<path d="M54 78l3 9M72 80l-2 11M88 80l3 9M102 74l2 9" stroke="#4d463a" stroke-width="2.4"/>')+'<circle cx="38" cy="78" r="4.500" fill="#ff7124" '+L+'/><circle cx="112" cy="78" r="4.500" fill="#ff7124" '+L+'/>'+(ok?'<path d="M44 26L73 58L100 20" fill="none" stroke="#17161c" stroke-width="3" stroke-dasharray="1 7" stroke-linecap="round"/><circle cx="103" cy="17" r="10" fill="#c9d1d6" '+L+'/>':'<path d="M44 26L70 62" fill="none" stroke="#17161c" stroke-width="3" stroke-dasharray="1 7" stroke-linecap="round"/><circle cx="76" cy="67" r="10" fill="#c9d1d6" '+L+'/>')}
+ return s+'</svg>'}
+var cap={flip:['Worn sleeve, plunger drags','New sleeve, slides freely'],bump:['Switch stays open','Switch closes'],ring:['Tired ring, no bounce','Fresh ring, full bounce']};
+function show(f){$('fh').textContent=f.h;$('ft').textContent=f.t;$('duo').innerHTML='<figure>'+pic(f.k,0)+'<figcaption>'+cap[f.k][0]+'</figcaption></figure><figure>'+pic(f.k,1)+'<figcaption>'+cap[f.k][1]+'</figcaption></figure>';$('fix').hidden=false}
+
+/* ---------- still picture: the same shot worked out ahead and drawn as a trail ---------- */
+var SV=[[800,0],[665,1],[700,0]];
+function path(i,ok){var f=F[i],t=Table(ok?'':f.k),p=[],pr=0,k=0,t0=-1,tail=i===0?1.25:1.5;t.launch(SV[i][0]);var past=[];
+ while(t.live&&t.t<9){if(i===0&&!pr&&t.t>1.2&&t.ball.y>440&&t.ball.x>158){t.press('L',true);pr=t.t;t0=t.t}if(pr&&t.t>pr+.6)t.press('L',false);t.step();if(t0<0&&i&&t.hits.some(function(h){return h.id===f.part||h.id==='dead'}))t0=t.t;if(k++%22===0)past.push([t.ball.x,t.ball.y,t.t]);if(t0>0&&t.t>t0+tail)break}
+ return past.filter(function(q){return q[2]>t0-(i?.42:.55)})}
+var si=0;
+function stills(){load(sFix?'':F[si].k);trail={p:path(si,sFix),a:si===0?(sFix?-.52:.02):.49};word=0;score=0;draw();show(F[si]);$('back').hidden=true;[].forEach.call($('sf').children,function(b,i){b.setAttribute('aria-pressed',i===si)});[].forEach.call($('ss').children,function(b,i){b.setAttribute('aria-pressed',i===sFix)});
+ $('cnt').textContent='The same shot, before and after';say([['The left flipper is weak. The ball barely leaves it.','With a new sleeve, the same flip sends the ball up the table.'],['The top bumper is dead. The ball just rolls off it.','With its switch set, the bumper kicks the ball away.'],['The left ring is worn. The ball lands on it and drops.','With a fresh ring, the ball bounces back into play.']][si][sFix])}
+F.forEach(function(f,i){var b=document.createElement('button');b.type='button';b.textContent=f.name;b.onclick=function(){si=i;sFix=0;stills()};$('sf').appendChild(b)});
+[].forEach.call($('ss').children,function(b,i){b.onclick=function(){sFix=i;stills()}});
+function mode(s){still=s;$('stillbox').hidden=!s;$('thumbs').hidden=$('acts').hidden=s;$('snd').hidden=false;$('stage').classList.remove('up');$('parts').style.visibility='';$('mode').textContent=s?'Play it instead':'Show it as a still picture';$('back').hidden=false;$('fix').hidden=true;if(s){sFix=0;stills()}else{trail=null;n=0;fresh();say('One part on this table is tired. Launch a ball, try both flippers and see if you can feel it.');$('bg').setAttribute('aria-disabled','false')}}
+$('mode').onclick=function(){mode(!still)};
+
+/* ---------- note ---------- */
+function note(){var f=$('nf'),g=function(k){var r=f.querySelector('[name='+k+']:checked');return r?r.value:''},d=[].map.call(f.querySelectorAll('[name=d]:checked'),function(x){return x.value}),m=$('gm').value.trim(),o=['Hi, I have a pinball machine that needs repair.'];
+ if(m)o.push('Machine: '+m);if(g('a'))o.push(g('a'));if(g('p'))o.push(g('p'));if(d.length)o.push('What it does: '+d.join(', ')+'.');if(g('b'))o.push(g('b'));o.push('Could we set up an appointment?');var t=o.join('\n');$('out').textContent=t;$('em').href='mailto:sales@elkhartpinball.com?subject='+encodeURIComponent('Pinball repair'+(m?': '+m:''))+'&body='+encodeURIComponent(t.replace(/\n/g,'\r\n'));$('said').textContent='';return t}
+$('nf').addEventListener('input',note);$('nf').addEventListener('change',note);$('nf').addEventListener('submit',function(e){e.preventDefault();$('dlg').showModal()});$('dx').onclick=function(){$('dlg').close()};
+$('cp').onclick=function(){var t=note(),ok=function(){$('said').textContent='Copied.'},no=function(){var r=document.createRange();r.selectNodeContents($('out'));var s=getSelection();s.removeAllRanges();s.addRange(r);$('said').textContent='The note is selected. Copy it from there.'};navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText(t).then(ok,no):no()};
+note();
+
+/* ---------- housekeeping ---------- */
+hook();size();addEventListener('resize',size);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(draw);
+if(mq.matches)mode(true);
+if('IntersectionObserver'in window){new IntersectionObserver(function(e){vis=e[0].isIntersecting;if(!vis){flip('L',false);flip('R',false);near=false}else{last=0;if(T.live)kick()}}).observe($('stage'));
+ new IntersectionObserver(function(e){document.body.classList.toggle('play',e[0].isIntersecting)}).observe($('ctl'));var seen={};var io=new IntersectionObserver(function(es){es.forEach(function(e){seen[e.target.id]=e.isIntersecting});var off=seen.reels||seen.game;if($('bar').classList.contains('off')!==!!off){$('bar').classList.toggle('off',!!off);setTimeout(function(){dispatchEvent(new Event('resize'))},300)}});io.observe($('reels'));io.observe($('game'))}
+document.addEventListener('visibilitychange',function(){last=0;if(!document.hidden&&T.live)kick()});
+})();
+</script>
+</body></html>

@@ -1,0 +1,9 @@
+Photos (all from Elkhart Pinball's own site, cropped and resized only):
+rotisserie.jpg  http://elkhartpinball.com/images/IMG_0137.JPG (playfield rotisserie page, copyright line 2009)
+lineup.jpg      http://elkhartpinball.com/images/15235531_1266502146750399_7867422710443267141_o.jpg (home page; top cropped so the advertising signs on the back wall are left out)
+bench.jpg       http://elkhartpinball.com/images/IMG_0001_043.JPG (home page; cropped to the testers, beer signs left out)
+drawers.jpg     http://elkhartpinball.com/images/img_4293_000.jpg (home page; cropped)
+van.jpg         http://elkhartpinball.com/images/img_3128.jpg (home page; cropped)
+og.jpg          a picture of this preview's own first screen
+No stock images. The pinball table, the elk and the repair drawings are original, drawn in code.
+Fonts: Bowlby One and Albert Sans (Google Fonts, open license).

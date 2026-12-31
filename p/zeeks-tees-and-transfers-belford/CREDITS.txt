@@ -1,0 +1,5 @@
+assets/logo.png       the shop's own logo, https://zeekstees.com/wordpress/wp-content/uploads/2011/04/zeeks.png, empty edge trimmed only
+assets/tee-close.jpg  the shop's own photo, https://zeekstees.com/images/zeek1.jpg, cropped only, true size (248x125)
+assets/og.jpg         picture of this preview's own page
+Press, screens, squeegee, shirt, fish, sun, waves and size chart: drawn in code for this preview. No stock images.
+Fonts: Dela Gothic One and Albert Sans (Google Fonts, open licence).

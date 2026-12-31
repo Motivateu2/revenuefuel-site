@@ -1,0 +1,10 @@
+All photos are RWM Inc.'s own finished work, from its live site, read Dec 31 2026. Resized only; nothing recoloured, cut out or enlarged past true size.
+assets/oval-lit.jpg        https://rwm-inc.com/domes/images/od64x38/od64x38-lc-ornaments-finished-lit.jpeg
+assets/round-coffered.jpg  https://rwm-inc.com/domes/images/rd6ft/ceiling-dome-6ft-24OR-coffered-panels-acanthus-pearl.jpg
+assets/round-14.jpg        https://rwm-inc.com/images/index-pictures/ceiling-dome-14ft-coffered-finish.jpg
+assets/round-plain.jpg     https://rwm-inc.com/domes/images/rd5ft/ceiling-dome-5ft-24OR-finished.jpeg
+assets/oval-sky.jpg        https://rwm-inc.com/domes/images/od153x90/oval-dome-153x90-faux.jpg
+assets/cove.jpg            https://rwm-inc.com/images/index-pictures/wall-to-ceiling-cove-installed-corner.JPG
+assets/og.jpg              made from this page's own drawing and type
+The ceiling, the cutaway and the layer sketch are drawn in code. No stock photos.
+Font: Quattrocento Sans (Google Fonts, open licence).

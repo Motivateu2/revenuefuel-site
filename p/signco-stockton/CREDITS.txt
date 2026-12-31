@@ -1,0 +1,9 @@
+All photos are from the business's own live site, read Dec 30 2026. Cropped and resized only; nothing recoloured, cut out or enlarged past true size.
+assets/stop-here.jpg      https://www.teamsignco.com/amass/images/portfolio/26/Stop%20Here.jpg (Sandblasted Signs gallery)
+assets/entrance-arrow.jpg https://www.teamsignco.com/amass/images/portfolio/26/Office%20Entrance.jpg (Sandblasted Signs gallery; top cropped off, which leaves out a petroleum company's logo whole and the word Office)
+assets/mark-in-stone.jpg  https://www.teamsignco.com/amass/images/portfolio/26/Signco%20Logo.jpg (Sandblasted Signs gallery)
+assets/shop.jpg           https://www.teamsignco.com/amass/skins/default/images/about-main.jpg (About page; no street number shows)
+assets/logo-mark.jpg      https://www.teamsignco.com/amass/skins/default/images/logo.jpg (site header; cropped to the mark)
+assets/og.jpg             made from this page's own drawing and type
+The board, rock, nozzle, sand and wood bands are drawn in code. No stock photos.
+Fonts: Bowlby One, Figtree, Arimo, Libre Caslon Text (Google Fonts, open licence). None were taken from the business's site.

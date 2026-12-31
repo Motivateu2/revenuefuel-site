@@ -1,0 +1,8 @@
+All photos are Oceana Cycles' own, from https://www.oceanacycles.com/, cropped only.
+assets/panhead.jpg    images/2011_gallery17.jpg (their caption: 1956 Panhead Engine Build)
+assets/flywheels.jpg  images/2011_gallery14.jpg (their caption: Trueing Flywheels on the Lathe)
+assets/bench.jpg      images/harley-motorcycle-service-home-2.jpg
+assets/shelves.jpg    images/service-2020-2.jpg
+assets/og.jpg         the page's own drawing
+Engine drawing and engine sound: made for this page, in code. No stock images.
+Fonts: Sansita and Onest (Google Fonts, SIL Open Font License).

@@ -1,0 +1,14 @@
+All photos are Dorothy Duflo's own, from https://www.duffysdigs.com/ (read Dec 31 2026), cropped and resized only. No retouching, no stock.
+Base: https://www.duffysdigs.com/resources/
+pendant-board.jpg     DSCN1255.JPG (home page), cropped so no price can be read
+studio-counter.jpg    DSCN0398.JPG (home page), cropped to leave out the windows, card logos and signs
+agate-garnet.jpg      DSCN1433.JPG (pendants.php)
+amber-druzy.jpg       DSCN0197.JPG (pendants.php)
+copper-earrings.jpg   DSCN0702.JPG (earrings.php)
+copper-square.jpg     227863_199622343408911_193788777325601_458421_4693299_n.jpg (pendants.php)
+twig-ring.jpg         DSCN0349.JPG (rings.php)
+s-link-bracelet.jpg   DSCN0767.JPG (bracelets.php)
+viking-knit.jpg       226954_199622526742226_193788777325601_458431_1749119_n.jpg (necklaces.php)
+og.jpg                made from DSCN0197.JPG
+The pendant, stones, metals, chains and display form are original drawings made in code.
+Fonts: Overlock, Commissioner (Google Fonts).

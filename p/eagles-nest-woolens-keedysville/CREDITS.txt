@@ -1,0 +1,8 @@
+All photos are from the shop's own site, eaglesnestwoolens.com. Cropped and resized only; none shown larger than the original.
+wool-shelves.webp, sheep-sign.webp = two pictures cropped from images/eagles_nest_wool.png
+cutting-table.webp, hooked-name.webp, rug-detail-apple-tree.webp, rug-detail-blue-trees.webp = cropped from images/welcome_collage.png (the photo of the house front and the hooked house are left out on purpose)
+rug-fierce-lion.webp = images/gallery/fierce_lion.png, no maker named there. Its see-through background sits on the page's pale gray; otherwise untouched.
+og.jpg = the drawing from this page.
+Pear, linen, wool loops, hook, strip swatches: drawn in code for this page. Not a shop pattern.
+Fonts: Overlock, Atkinson Hyperlegible (Google Fonts, open licence).
+No stock photos.
